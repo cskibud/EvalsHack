@@ -1,7 +1,7 @@
 """Blind human-labelling sheet: one static HTML page of A/B pairs, sides randomised.
 
   uv run labeling/make_sheet.py                       # all kept pairs -> labeling/sheet/
-  uv run labeling/make_sheet.py --pairs-dir ../EvalsHack-a/pairs --seed 7
+  uv run labeling/make_sheet.py --pairs-dir path/to/pairs --seed 7
 
 Writes:
   labeling/sheet/index.html   open in a browser, label each pair, then "Copy CSV" / "Download CSV"

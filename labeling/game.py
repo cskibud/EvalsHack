@@ -270,7 +270,7 @@ def main() -> None:
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--host", default="0.0.0.0")
     ap.add_argument("--sync", type=int, default=0, help="push labels.csv every N seconds (needs GITHUB_PUSH_TOKEN)")
-    ap.add_argument("--remote", default="https://github.com/cskibud/EvalsHack.git")
+    ap.add_argument("--remote", default="https://github.com/cskibud/ShipTheSlop.git")
     ap.add_argument("--branch", default="stream-c-valkyrie")
     ap.add_argument("--no-judges", action="store_true", help="hide judge results (e.g. pairs differ from the judged run)")
     a = ap.parse_args()

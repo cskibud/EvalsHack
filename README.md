@@ -182,4 +182,5 @@ Ask before any run over about 500 calls.
 - **Images are downscaled** to 720 px wide and cut at 4,000 px, the same for every judge and for humans.
 - **"Designer page = better" is an assumption** behind the `ship` key. Pairs that labelers rate `gap = none`
   are dropped from the headline numbers.
-- **Few human labelers** (the team plus anyone recruited), who are not blind to the project's hypothesis.
+- **Three human labellers.** One is on the team and used the game, which shows the answer after each pick; the
+  other two used the offline sheet with no feedback. None were blind to the project's hypothesis.

@@ -34,8 +34,8 @@ eval runner, analysis, Valkyrie packaging, labels, README, write-up, video.
 ## Setup (every stream)
 
 ```powershell
-git clone https://github.com/cskibud/EvalsHack.git
-cd EvalsHack
+git clone https://github.com/cskibud/ShipTheSlop.git
+cd ShipTheSlop
 git switch design-perception-eval
 git switch -c <your-stream-branch>      # names below
 uv sync
