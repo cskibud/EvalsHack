@@ -4,12 +4,13 @@
 
 > **Status: results so far.** 60 kept pairs × 2 prompts × 2 orders × 2 judges = 480 model trials on Valkyrie,
 > plus three human labellers (`designer1`–`designer3`) on all 60 pairs. One pair that most labellers said has no design
-> gap is dropped, leaving 59. `uv run analyze.py --raw results/valkyrie-60/raw --out results/valkyrie-60` regenerates every table.
+> gap is dropped, leaving 59. `sh reproduce.sh` regenerates every number, table and chart here.
 
 **TL;DR.** Shown a designer's page and an AI recreation of the same content, Kimi K3.1 Pro picks out the designer's
 page 89% of the time, about as often as our three human labellers (88% pooled). GLM 5.4 gets 74%. But asked
 which page they would **ship**, both models are at chance overall (54% and 46%). Recognising designer work does not make
-them prefer it: they ship the designer page only when the gap is obvious.
+them prefer it: they ship the designer page only when the gap is obvious. A recognition-style test alone would say these
+models judge design like designers; the ship question shows they don't act on it.
 
 ## The question
 
@@ -94,6 +95,37 @@ By gap tier: [`results/valkyrie-60/accuracy.png`](https://github.com/cskibud/Shi
    clue (the AI page said "Brand"). All pairs were re-captured with the real name on both pages. Kimi's origin
    accuracy barely moved (0.90 to 0.89) and GLM's rose (0.59 to 0.73).
 
+## Against the judging criteria
+
+Numbers below come from `results/valkyrie-60/validation.md` (`scripts/validate.py`, run by `reproduce.sh`).
+
+**1. It finds what other evals miss.** AI-vs-human detection evals ask a recognition question:
+*which one did a human make?* Our `origin` prompt is that question, and on it Kimi looks as good as designers (89% vs
+88%, difference +0.01 [−0.08, +0.10]). Asked the same pair as a decision, *which would you ship?*, both judges fall to
+chance. Side by side, the drop is +0.35 [+0.25, +0.45] for Kimi and +0.28 [+0.19, +0.38] for GLM (paired, p < 0.001).
+It is not noise: the two judges pick the same page on 85% of ship trials, so they share a preference (for "hierarchy"
+and scannability, see below) that does not match designers. A recognition-only benchmark would miss this. We have
+not run other public benchmarks on these models, so this comparison is within our eval.
+
+**2. The tasks are worth trusting.** Every task has a reference answer from how the pair was built (the side the
+designer's page is on, in a hidden `answer_key.json`). Three designers checked every pair blind: the designer majority
+matches the reference answer on 57 of 59 kept pairs (97%), and individual picks match 155 of 180 times (86%;
+inter-designer Fleiss' κ = 0.56). The one pair most designers saw no gap in is dropped; the 2 kept pairs where the
+majority disagrees (`oldtomcapital-com`, `sevengrid-app`) are listed for review.
+
+**3. The grader is checked.** `grader.py` is deterministic code with 37 unit tests. Its parsed choice agrees with an
+independent regex-only reading of the raw replies on 471 of 472 trials; the one difference is a Kimi reply cut off
+mid-JSON, which the grader rejects by design. Re-grading every valid answer against the designer majority instead of
+the reference answer gives the same verdict on 440 of 455 (97%).
+
+**4. The results tell models apart.** Kimi beats GLM on `origin` by +0.15 [+0.07, +0.23] (p < 0.001) and GLM is below
+the designers (−0.14 [−0.24, −0.05]). On `ship` both are near chance, yet Kimi is still ahead by +0.08 [+0.01, +0.17]
+(p = 0.02): the scores look similar likely because both share the same "hierarchy" preference, and GLM follows it more often
+on subtle pairs (AI preference 0.63) and shows more position bias (picks A 59% on `origin`).
+
+**5. Anyone can rerun it.** `sh reproduce.sh` regenerates every table, chart and validation number above from the
+saved trials with no API key (see README).
+
 **What the judges say.** Each trial's reasons were checked for keywords (all 60 pairs):
 
 | answer | most common terms | count |
@@ -143,4 +175,4 @@ See `README.md`. Valkyrie runs on dataset `design-perception/clean60@1` (built f
 - Superseded 29-pair run on `design-perception/all@1` (old captures): `48c3d8ba-…` (GLM) and `69357012-…` (Kimi).
 - Pilot on `design-perception/pilot@2`: `d51bb65a-…` and `6a060e80-…`.
 
-Export the runs with `uv run valkyrie/export_run.py <run ids>`, then run `uv run analyze.py --raw results/valkyrie-60/raw --out results/valkyrie-60`.
+Export the runs with `uv run valkyrie/export_run.py <run ids>` into `results/valkyrie-60/raw/`, then run `sh reproduce.sh`.
