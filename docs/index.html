@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designer or AI?</title>
+<style>
+:root{--bg:#FCFCFC;--surface:#FFFFFF;--text:#191919;--text-muted:rgba(25,25,25,.56);--border:rgba(0,0,0,.1);
+--accent:#317CFF;--accent-fg:#FFFFFF;--good:#1F9D55;--bad:#D64545;--radius:6px;--font:Inter,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 var(--font)}
+header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--border)}
+header h1{font-size:16px;margin:0}header .stat{color:var(--text-muted)}header .stat b{color:var(--text);font-variant-numeric:tabular-nums}
+.spacer{flex:1}button{font:inherit;border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);padding:6px 12px;cursor:pointer}
+button.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}button:disabled{opacity:.4;cursor:default}
+.chip.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+main{max-width:1520px;margin:0 auto;padding:12px 16px 200px}
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.page{border:2px solid var(--border);border-radius:var(--radius);background:var(--surface);overflow:hidden;cursor:pointer;position:relative}
+.page.picked{border-color:var(--accent)}.page.right{border-color:var(--good)}.page.wrong{border-color:var(--bad)}
+.page .tag{position:sticky;top:0;display:flex;justify-content:space-between;padding:8px 12px;background:var(--surface);border-bottom:1px solid var(--border);font-weight:600}
+.scroll{height:calc(100vh - 230px);overflow-y:auto}.scroll img{width:100%;display:block}
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--border);padding:12px 16px;z-index:6}
+.dock .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1520px;margin:0 auto 6px}
+.dock label{color:var(--text-muted);min-width:90px}
+.reveal{font-size:18px;font-weight:600}.reveal.good{color:var(--good)}.reveal.bad{color:var(--bad)}
+.muted{color:var(--text-muted)}
+.center{max-width:560px;margin:60px auto;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px}
+.center h2{margin-top:0}input[type=text]{font:inherit;padding:8px;border:1px solid var(--border);border-radius:var(--radius);width:100%}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--border)}td.num{text-align:right;font-variant-numeric:tabular-nums}
+kbd{border:1px solid var(--border);border-radius:4px;padding:0 4px;font-size:12px}
+@media(max-width:760px){.pages{grid-template-columns:1fr}.scroll{height:60vh}}
+</style></head><body>
+<header><h1>Designer or AI?</h1><span class="stat">Round <b id="round">–</b></span><span class="stat">Score <b id="score">0/0</b></span>
+<span class="stat">Streak <b id="streak">0</b></span><span class="spacer"></span><span class="muted" id="who"></span></header>
+<main id="main"></main>
+<div class="dock" id="dock" hidden></div>
+<script>window.STATIC={"endpoint": "", "key": {"anekdotestudio-dk": "ZTQ5N2JhM2RC", "astapable-com": "MDU2NGJmNjdB", "dada-montreal-ca": "MDBiYTczMjZB", "danielvignal-com": "Y2YzMWZkOTFC", "dontmatter-eu": "ZjczMzRkM2RB", "drasa-uk": "NWZmY2ZmMGVC", "flowlife-com": "YzVjODJmZmJB", "furnitureconnect-com": "MDM4YjIzMDJB", "gettakecontrol-app-en": "NGRjY2ZmZWZC", "grafik-nz": "NTc1NTljOWRB", "holographik-space": "NGVlYmYyMWJC", "jarcos-work": "Y2IyZWVlZmZB", "mariona-agency-en": "YTE3ZDQzMmNB", "netcraft-solutions": "YWNmZjZmNmRB", "noth-in": "ODhjZDFkMmVB", "odysseeclinic-com-au": "Njk5M2Y4NjVB", "offsuit-app": "OTVkZGZmYmZB", "provider-studio": "Y2UyNzIzNjRC", "registered-commons-com": "MGNlYTM2MThC", "shapesbyhydro-com-en": "Y2M3OWJhZDNC", "slowrat-com": "MzBkYmZhMjBB", "spek-app": "ZWQ0Zjk4MzVC", "tequs-com": "MWRlOWNhN2NB", "teriksandersstudio-com": "YzAwOGE3ZGFB", "thebrinkagency-com": "NTVhZGI5YjhB", "thereach-travel": "ZjA5Y2U0M2RC", "unifygtm-com": "NDc3NTI3ZThC", "unionboulangerie-com-en": "ZTgyZDBjYzNC", "zeyraglow-com": "OTY2OWQ5MjJB"}, "models": {"anekdotestudio-dk": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "astapable-com": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "dada-montreal-ca": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "danielvignal-com": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [0, 2]}, "dontmatter-eu": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [2, 2]}, "drasa-uk": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "flowlife-com": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "furnitureconnect-com": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "gettakecontrol-app-en": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "grafik-nz": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [2, 2]}, "holographik-space": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [0, 2]}, "jarcos-work": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [1, 2]}, "mariona-agency-en": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [2, 2]}, "netcraft-solutions": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "noth-in": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "odysseeclinic-com-au": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [2, 2]}, "offsuit-app": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "provider-studio": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "registered-commons-com": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "shapesbyhydro-com-en": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "slowrat-com": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "spek-app": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "tequs-com": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "teriksandersstudio-com": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "thebrinkagency-com": {"GLM 5.4": [1, 2], "Kimi K3.1 Pro": [2, 2]}, "thereach-travel": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [2, 2]}, "unifygtm-com": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "unionboulangerie-com-en": {"GLM 5.4": [2, 2], "Kimi K3.1 Pro": [2, 2]}, "zeyraglow-com": {"GLM 5.4": [0, 2], "Kimi K3.1 Pro": [1, 2]}}, "overall": {"GLM 5.4": 0.586, "Kimi K3.1 Pro": 0.897}};</script>
+<script>
+const $=s=>document.querySelector(s);
+const api=window.STATIC?(()=>{const D=window.STATIC,side=p=>atob(D.key[p]).slice(-1),rows=()=>JSON.parse(localStorage.getItem("dpe-rows")||"[]");
+return{async state(n){n=n.trim().toLowerCase();const mine=rows().filter(r=>r.labeler===n);const c=mine.filter(r=>r.designer_pick===side(r.pair_id)).length;
+return{pairs:Object.keys(D.key).sort(),done:mine.map(r=>r.pair_id),models:D.overall,leaderboard:mine.length?[{labeler:n,correct:c,total:mine.length}]:[]}},
+async label(b){b.labeler=b.labeler.trim().toLowerCase();const all=rows().filter(r=>!(r.pair_id===b.pair_id&&r.labeler===b.labeler));all.push(b);localStorage.setItem("dpe-rows",JSON.stringify(all));
+if(D.endpoint)fetch(D.endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(b)}).catch(()=>{});
+const s=side(b.pair_id);return{correct:b.designer_pick===s,designer_side:s,models:D.models[b.pair_id]||{}}}}})():
+{async state(n){return (await fetch("api/state?labeler="+encodeURIComponent(n))).json()},
+async label(b){const r=await fetch("api/label",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});return r.ok?r.json():null}};let S={labeler:localStorage.getItem("dpe-labeler")||"",queue:[],i:0,score:0,n:0,streak:0,best:0,pick:null,gap:null,tell:null,locked:false,models:{},board:[]};
+const TELLS=["layout","type","colour","imagery","copy","other"],GAPS=["clear","subtle","none"];
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function start(){$("#dock").hidden=true;$("#main").innerHTML=`<div class="center"><h2>Which page did a designer make?</h2>
+<p>Each round shows two full-page screenshots with the same content. One was made by a designer, the other is an AI recreation. Pick the designer's page, say how big the gap is and what gave it away, then see if you were right and how the AI judges did.</p>
+<p class="muted">Keys: <kbd>A</kbd>/<kbd>B</kbd> pick, <kbd>1</kbd>-<kbd>3</kbd> gap, <kbd>Enter</kbd> lock in / next. Don't look the sites up.</p>
+<p><input type="text" id="name" placeholder="Your name" value="${esc(S.labeler)}"></p><button class="primary" id="go">Start</button></div>`;
+$("#go").onclick=begin;$("#name").onkeydown=e=>{if(e.key==="Enter")begin()};$("#name").focus()}
+async function begin(){const n=$("#name").value.trim();if(!n)return $("#name").focus();S.labeler=n;localStorage.setItem("dpe-labeler",n);
+const st=await api.state(n);S.models=st.models;S.board=st.leaderboard;
+S.queue=shuffle(st.pairs.filter(p=>!st.done.includes(p)));S.doneBefore=st.done.length;S.total=st.pairs.length;S.i=0;
+$("#who").textContent=n;if(!S.queue.length)return finish();round()}
+function round(){S.pick=null;S.gap=null;S.tell=null;S.locked=false;const p=S.queue[S.i];
+$("#round").textContent=`${S.doneBefore+S.i+1}/${S.total}`;
+$("#main").innerHTML=`<div class="pages">${["A","B"].map(s=>`<div class="page" data-s="${s}"><div class="tag"><span>Page ${s}</span><span class="muted" data-res="${s}"></span></div>
+<div class="scroll"><img src="img/${encodeURIComponent(p)}-${s}.jpg" alt="Page ${s}"></div></div>`).join("")}</div>`;
+const sc=[...document.querySelectorAll(".scroll")];let lock=false;sc.forEach(el=>el.onscroll=()=>{if(lock)return;lock=true;
+const f=el.scrollTop/Math.max(1,el.scrollHeight-el.clientHeight);sc.forEach(o=>{if(o!==el)o.scrollTop=f*(o.scrollHeight-o.clientHeight)});requestAnimationFrame(()=>lock=false)});
+document.querySelectorAll(".page").forEach(el=>el.onclick=()=>choose(el.dataset.s));dock();window.scrollTo(0,0)}
+function dock(){const d=$("#dock");d.hidden=false;const chips=(name,vals,cur)=>vals.map((v,k)=>`<button class="chip ${cur===v?"on":""}" data-${name}="${v}">${v}${name==="gap"?` <kbd>${k+1}</kbd>`:""}</button>`).join("");
+d.innerHTML=`<div class="row"><label>Designer made</label><button class="chip ${S.pick==="A"?"on":""}" data-pick="A">Page A <kbd>A</kbd></button><button class="chip ${S.pick==="B"?"on":""}" data-pick="B">Page B <kbd>B</kbd></button></div>
+<div class="row"><label>Gap</label>${chips("gap",GAPS,S.gap)}</div><div class="row"><label>Main tell</label>${chips("tell",TELLS,S.tell)}
+<span class="spacer"></span><input type="text" id="notes" placeholder="Notes (optional)" style="max-width:320px"><button class="primary" id="lock" ${S.pick&&S.gap&&S.tell?"":"disabled"}>Lock in <kbd>Enter</kbd></button></div>`;
+d.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>choose(b.dataset.pick));d.querySelectorAll("[data-gap]").forEach(b=>b.onclick=()=>{S.gap=b.dataset.gap;keepNotes(dock)});
+d.querySelectorAll("[data-tell]").forEach(b=>b.onclick=()=>{S.tell=b.dataset.tell;keepNotes(dock)});$("#lock").onclick=lockIn}
+function keepNotes(fn){const v=$("#notes")?$("#notes").value:"";fn();if($("#notes"))$("#notes").value=v}
+function choose(s){if(S.locked)return;S.pick=s;document.querySelectorAll(".page").forEach(el=>el.classList.toggle("picked",el.dataset.s===s));keepNotes(dock)}
+async function lockIn(){if(S.locked||!(S.pick&&S.gap&&S.tell))return;S.locked=true;const p=S.queue[S.i];
+const v=await api.label({pair_id:p,labeler:S.labeler,designer_pick:S.pick,gap:S.gap,main_tell:S.tell,notes:$("#notes").value});
+if(!v){S.locked=false;alert("Could not save, try again");return}S.n++;if(v.correct){S.score++;S.streak++;S.best=Math.max(S.best,S.streak)}else S.streak=0;
+$("#score").textContent=`${S.score}/${S.n}`;$("#streak").textContent=S.streak;
+document.querySelectorAll(".page").forEach(el=>{const s=el.dataset.s;el.classList.remove("picked");if(s===S.pick)el.classList.add(v.correct?"right":"wrong");
+el.querySelector("[data-res]").textContent=s===v.designer_side?"Designer":"AI recreation"});
+const ms=Object.entries(v.models).map(([m,[c,n]])=>`${esc(m)}: ${c}/${n} orders right`).join(" · ")||"no judge data for this pair";
+$("#dock").innerHTML=`<div class="row"><span class="reveal ${v.correct?"good":"bad"}">${v.correct?"Correct":"Wrong"}: page ${v.designer_side} was the designer's${S.streak>2?` · ${S.streak} in a row`:""}</span>
+<span class="spacer"></span><button class="primary" id="next">${S.i+1<S.queue.length?"Next pair":"See results"} <kbd>Enter</kbd></button></div><div class="row muted">AI judges on this pair: ${ms}</div>`;
+$("#next").onclick=next}
+function next(){S.i++;if(S.i<S.queue.length)round();else finish()}
+async function finish(){$("#dock").hidden=true;const st=await api.state(S.labeler);
+const me=st.leaderboard.find(r=>r.labeler===S.labeler.toLowerCase());const pct=me?Math.round(100*me.correct/me.total):0;
+const ms=Object.entries(st.models).map(([m,a])=>`<tr><td>${esc(m)} (AI judge)</td><td class="num">${Math.round(100*a)}%</td><td class="num">–</td></tr>`).join("");
+$("#main").innerHTML=`<div class="center"><h2>Done: ${me?me.correct:0}/${me?me.total:0} right (${pct}%)</h2><p class="muted">Best streak this session: ${S.best}. Your labels are saved.</p>
+<table><tr><th>Who</th><th style="text-align:right">Accuracy</th><th style="text-align:right">Pairs</th></tr>
+${st.leaderboard.map(r=>`<tr><td>${esc(r.labeler)}</td><td class="num">${Math.round(100*r.correct/r.total)}%</td><td class="num">${r.total}</td></tr>`).join("")}${ms}</table>
+<p><button id="again">Switch labeller</button>${window.STATIC?' <button id="dl">Download my labels (backup)</button>':""}</p></div>`;
+if($("#dl"))$("#dl").onclick=()=>{const rows=JSON.parse(localStorage.getItem("dpe-rows")||"[]").filter(r=>r.labeler===S.labeler.toLowerCase());
+const cols=["pair_id","labeler","designer_pick","gap","main_tell","notes"];const csv=[cols.join(",")].concat(rows.map(r=>cols.map(c=>'"'+String(r[c]||"").replace(/"/g,'""')+'"').join(","))).join("\n");
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv+"\n"],{type:"text/csv"}));a.download="labels-"+S.labeler+".csv";a.click()};$("#again").onclick=()=>{S.score=S.n=S.streak=S.best=0;$("#score").textContent="0/0";$("#streak").textContent="0";start()}}
+document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if($("#dock").hidden)return;const k=e.key.toLowerCase();
+if(!S.locked){if(k==="a"||k==="b")choose(k.toUpperCase());else if("123".includes(k)&&k){S.gap=GAPS[+k-1];keepNotes(dock)}else if(k==="enter")lockIn()}
+else if(k==="enter"&&$("#next"))next()});
+start();
+</script></body></html>
