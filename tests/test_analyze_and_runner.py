@@ -139,3 +139,24 @@ def test_api_error_is_logged_not_recorded(tmp_path, monkeypatch):
                                      "designer_side": "A"}, mock=True, max_tokens=10)
     assert not ok and not (tmp_path / "raw").exists()
     assert "503" in (tmp_path / "errors" / "m.jsonl").read_text()
+
+
+def test_human_rows_all_labelled_and_designer_split(tmp_path):
+    labels = tmp_path / "labels.csv"
+    key = tmp_path / "key.csv"
+    # p3 is gap=none and both got it wrong: it must count in "all labelled" but not in "all"
+    labels.write_text("pair_id,labeler,designer_pick,gap,main_tell,notes\n"
+                      "p1,dana,A,clear,layout,\np1,chelsea,A,clear,layout,\n"
+                      "p2,dana,B,subtle,type,\np2,chelsea,A,subtle,type,\n"
+                      "p3,dana,A,none,other,\np3,chelsea,A,none,other,\n")
+    key.write_text("pair_id,designer_side\np1,A\np2,B\np3,B\n")
+    tiers = analyze.load_tiers(labels)
+    hb = analyze.human_baseline(labels, key)
+
+    rows = {r["tier"]: r for r in analyze.human_rows(hb, tiers)}
+    assert rows["all labelled"]["n_pairs"] == 3 and rows["all labelled"]["accuracy"] == 3 / 6
+    assert rows["all"]["n_pairs"] == 2 and rows["all"]["accuracy"] == 3 / 4
+
+    split = {(r["model"], r["tier"]): r for r in analyze.human_rows(hb, tiers, designers=frozenset({"dana"}))}
+    assert split[("humans (designers)", "all")]["accuracy"] == 1.0
+    assert split[("humans (non-designers)", "all")]["accuracy"] == 0.5

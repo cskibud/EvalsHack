@@ -201,22 +201,31 @@ def summarize(trials, tiers, keep_none=False, n_boot=N_BOOT):
     return rows
 
 
-def human_rows(hb, tiers, keep_none=False):
+def human_rows(hb, tiers, keep_none=False, designers=frozenset()):
+    """Human accuracy rows. Tier "all labelled" covers every labelled pair, including those later
+    dropped as gap=none, so filtering cannot inflate the human score; "all" and the tier rows use
+    the same kept pairs as the model rows. With `designers`, designer and non-designer labelers
+    get separate rows."""
     if not hb:
         return []
     rng = random.Random(SEED)
-    if tiers and not keep_none:
-        hb = [h for h in hb if tiers.get(h["pair_id"]) != "none"]
+    if designers:
+        groups = {"humans (designers)": [h for h in hb if h["labeler"].lower() in designers],
+                  "humans (non-designers)": [h for h in hb if h["labeler"].lower() not in designers]}
+    else:
+        groups = {"humans (labelers)": hb}
     out = []
-    for tier in ("all", *TIERS):
-        hs = hb if tier == "all" else [h for h in hb if tiers.get(h["pair_id"]) == tier]
-        if not hs:
-            continue
-        acc = accuracy(hs)
-        lo, hi = bootstrap_ci(hs, accuracy, rng)
-        out.append({"model": "humans (labelers)", "variant": "origin", "tier": tier,
-                    "n_pairs": len({h["pair_id"] for h in hs}), "n_trials": len(hs), "n_malformed": 0,
-                    "accuracy": acc, "accuracy_lo": lo, "accuracy_hi": hi})
+    for name, everyone in groups.items():
+        kept = everyone if (keep_none or not tiers) else [h for h in everyone if tiers.get(h["pair_id"]) != "none"]
+        slices = [("all labelled", everyone)] if tiers and not keep_none else []
+        slices += [("all", kept)] + [(t, [h for h in kept if tiers.get(h["pair_id"]) == t]) for t in TIERS]
+        for tier, hs in slices:
+            if not hs:
+                continue
+            lo, hi = bootstrap_ci(hs, accuracy, rng)
+            out.append({"model": name, "variant": "origin", "tier": tier,
+                        "n_pairs": len({h["pair_id"] for h in hs}), "n_trials": len(hs), "n_malformed": 0,
+                        "accuracy": accuracy(hs), "accuracy_lo": lo, "accuracy_hi": hi})
     return out
 
 
@@ -242,7 +251,9 @@ def to_markdown(rows, notes):
     lines += ["", "Values are point estimates with 95% bootstrap CIs over pairs (1,000 resamples). "
               "Chance accuracy is 0.50. A malformed answer counts as wrong. "
               "position_bias_A: 0.50 = no side preference. ai_preference (ship only): share of valid "
-              "answers choosing the AI page. brier: lower is better (always answering 0.5 scores 0.25)."]
+              "answers choosing the AI page. brier: lower is better (always answering 0.5 scores 0.25). "
+              "Human rows: blind labelers answering the origin question; tier \"all labelled\" includes "
+              "pairs later dropped as gap=none."]
     lines += [f"- {n}" for n in notes]
     return "\n".join(lines) + "\n"
 
@@ -360,6 +371,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path, default=RESULTS)
     ap.add_argument("--include-mock", action="store_true")
     ap.add_argument("--keep-none", action="store_true", help="keep pairs designers marked gap=none")
+    ap.add_argument("--designers", help="comma-separated labeler names who are designers (separate human rows)")
     a = ap.parse_args()
 
     trials = load_trials(a.raw, a.include_mock)
@@ -368,7 +380,8 @@ def main() -> int:
         return 1
     tiers = load_tiers(a.labels)
     rows = summarize(trials, tiers, a.keep_none)
-    rows += human_rows(human_baseline(a.labels, a.key), tiers, a.keep_none)
+    designers = frozenset(x.strip().lower() for x in (a.designers or "").split(",") if x.strip())
+    rows += human_rows(human_baseline(a.labels, a.key), tiers, a.keep_none, designers)
 
     notes = generator_notes(trials)
     if tiers:
@@ -384,7 +397,8 @@ def main() -> int:
     write_csv(rows, a.out / "summary.csv")
     md = to_markdown(rows, notes)
     (a.out / "summary.md").write_text(md, encoding="utf-8")
-    plotted = plot([r for r in rows if r["tier"] != "all" or not tiers], a.out / "accuracy.png", bool(tiers))
+    plotted = plot([r for r in rows if r["tier"] != "all labelled" and (r["tier"] != "all" or not tiers)],
+                   a.out / "accuracy.png", bool(tiers))
     print(md)
     print(f"wrote {a.out / 'summary.csv'}, {a.out / 'summary.md'}" + (f", {a.out / 'accuracy.png'}" if plotted else ""))
     return 0
