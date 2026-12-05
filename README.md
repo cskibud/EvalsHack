@@ -36,8 +36,8 @@ It needs only [uv](https://docs.astral.sh/uv/): no API key and no model calls. `
 does the same for Stream B's local run in `results/raw/`. To regenerate the trials themselves, see
 [Rerun every step](#rerun-every-step).
 
-**Result:** Kimi K3.1 Pro picks the designer page 89% of the time (two human labellers: 84%), GLM 5.4 73%. Asked
-which page to ship, both are at chance (55% and 47%). Details in [`WRITEUP.md`](WRITEUP.md).
+**Result:** Kimi K3.1 Pro picks the designer page 89% of the time (three human labellers: 88%), GLM 5.4 74%. Asked
+which page to ship, both are at chance (54% and 46%), rising to 75% and 69% only on pairs with a clear design gap. Details in [`WRITEUP.md`](WRITEUP.md).
 
 ## Layout
 
