@@ -105,7 +105,8 @@ apply();
 """
 
 
-def build(raw: Path, out: Path, labels: Path, pairs_dir: Path, include_mock: bool) -> Path:
+def build(raw: Path, out: Path, labels: Path, pairs_dir: Path, include_mock: bool,
+          name: str = "index.html", back: str = "") -> Path:
     trials = load_trials(raw, include_mock)
     if not trials:
         sys.exit(f"no trials in {raw}")
@@ -125,11 +126,11 @@ def build(raw: Path, out: Path, labels: Path, pairs_dir: Path, include_mock: boo
         d = pairs_dir / pid
         meta = json.loads((d / "meta.json").read_text(encoding="utf-8")) if (d / "meta.json").exists() else {}
         imgs = {}
-        for name in ("original", "ai"):
-            src = d / f"{name}.png"
+        for kind in ("original", "ai"):
+            src = d / f"{kind}.png"
             if src.exists():
-                thumb(src, out / "img" / f"{pid}-{name}.jpg")
-                imgs[name] = f"img/{pid}-{name}.jpg"
+                thumb(src, out / "img" / f"{pid}-{kind}.jpg")
+                imgs[kind] = f"img/{pid}-{kind}.jpg"
         rows = []
         for t in sorted(ts, key=lambda t: (t["model"], t["variant"] != "origin", t["designer_side"])):
             cls, label = verdict(t)
@@ -152,7 +153,7 @@ def build(raw: Path, out: Path, labels: Path, pairs_dir: Path, include_mock: boo
             for k, lab in (("original", "Designer page (correct answer)"), ("ai", "AI recreation")))
         search = " ".join([pid, url, meta.get("page_type") or ""]).lower()
         blocks.append(
-            f"<section class='pair' data-wrong='{' '.join(wrong_models(ts))}' data-search='{esc(search)}'>"
+            f"<section class='pair' id='{esc(pid)}' data-wrong='{' '.join(wrong_models(ts))}' data-search='{esc(search)}'>"
             f"<h2>{esc(pid)}{tags}</h2><div class='meta'>"
             + (f"<a href='{esc(url)}' target='_blank' rel='noopener'>{esc(url)}</a> · " if url else "")
             + f"<span class='score'>{n_ok}/{len(ts)}</span> judge answers picked the designer page</div>"
@@ -172,10 +173,12 @@ def build(raw: Path, out: Path, labels: Path, pairs_dir: Path, include_mock: boo
                "<button data-mode='anywrong' aria-pressed='false'>Any judge wrong</button>"
                + "".join(f"<button data-mode='{esc(m)}' aria-pressed='false'>{esc(m)} wrong</button>" for m in models))
     mock = any(t.get("mock") for t in trials)
+    back = (f"<div class='spoiler' style='background:#f4f4f4;color:inherit;border-color:#e4e4e4'>"
+            f"<a href='{esc(back)}'>Back to the handout</a></div>") if back else ""
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Design perception eval: answer review</title>
 <style>{CSS}</style></head><body>
-<div class="spoiler">Contains the answers. Don't open this before you finish blind labelling.{' Includes MOCK answers.' if mock else ''}</div>
+{back}<div class="spoiler">Contains the answers. Don't open this before you finish blind labelling.{' Includes MOCK answers.' if mock else ''}</div>
 <header><h1>Design perception eval: answer review</h1>
 <div class="sub">{len(by_pair)} pairs · {len(trials)} judge answers · sorted by most wrong answers first ·
 <span id="shown"></span> shown</div>
@@ -184,8 +187,8 @@ def build(raw: Path, out: Path, labels: Path, pairs_dir: Path, include_mock: boo
 <div class="controls">{buttons}<input id="q" type="search" placeholder="Filter by site or page type"></div></header>
 <main>{''.join(blocks)}</main><script>{JS}</script></body></html>"""
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.html").write_text(page, encoding="utf-8")
-    return out / "index.html"
+    (out / name).write_text(page, encoding="utf-8")
+    return out / name
 
 
 def main() -> int:
@@ -195,8 +198,10 @@ def main() -> int:
     ap.add_argument("--labels", type=Path, default=ROOT / "labels.csv")
     ap.add_argument("--pairs", type=Path, default=ROOT / "pairs")
     ap.add_argument("--include-mock", action="store_true")
+    ap.add_argument("--name", default="index.html", help="output file name inside --out")
+    ap.add_argument("--back", default="", help="optional link back to another page, e.g. index.html")
     a = ap.parse_args()
-    path = build(a.raw, a.out, a.labels, a.pairs, a.include_mock)
+    path = build(a.raw, a.out, a.labels, a.pairs, a.include_mock, a.name, a.back)
     print(f"wrote {path}")
     return 0
 
