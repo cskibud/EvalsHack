@@ -4,8 +4,6 @@
   python labeling/game.py --port 8765    # then open http://localhost:8765
 
 Each pick (plus gap and main tell) is appended to labels.csv before the answer is revealed.
-Public version: --static docs --endpoint <Apps Script URL> writes a GitHub Pages site that
-POSTs each label to a Google Sheet; --pull-sheet <sheet id> merges that sheet into labels.csv.
 With --sync N and GITHUB_PUSH_TOKEN set, labels.csv is committed and pushed every N seconds.
 The reveal also shows how the Valkyrie judges did on that pair (origin prompt, both orders).
 """
@@ -183,15 +181,7 @@ kbd{border:1px solid var(--border);border-radius:4px;padding:0 4px;font-size:12p
 <main id="main"></main>
 <div class="dock" id="dock" hidden></div>
 <script>
-const $=s=>document.querySelector(s);
-const api=window.STATIC?(()=>{const D=window.STATIC,side=p=>atob(D.key[p]).slice(-1),rows=()=>JSON.parse(localStorage.getItem("dpe-rows")||"[]");
-return{async state(n){n=n.trim().toLowerCase();const mine=rows().filter(r=>r.labeler===n);const c=mine.filter(r=>r.designer_pick===side(r.pair_id)).length;
-return{pairs:Object.keys(D.key).sort(),done:mine.map(r=>r.pair_id),models:D.overall,leaderboard:mine.length?[{labeler:n,correct:c,total:mine.length}]:[]}},
-async label(b){b.labeler=b.labeler.trim().toLowerCase();const all=rows().filter(r=>!(r.pair_id===b.pair_id&&r.labeler===b.labeler));all.push(b);localStorage.setItem("dpe-rows",JSON.stringify(all));
-if(D.endpoint)fetch(D.endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(b)}).catch(()=>{});
-const s=side(b.pair_id);return{correct:b.designer_pick===s,designer_side:s,models:D.models[b.pair_id]||{}}}}})():
-{async state(n){return (await fetch("api/state?labeler="+encodeURIComponent(n))).json()},
-async label(b){const r=await fetch("api/label",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});return r.ok?r.json():null}};let S={labeler:localStorage.getItem("dpe-labeler")||"",queue:[],i:0,score:0,n:0,streak:0,best:0,pick:null,gap:null,tell:null,locked:false,models:{},board:[]};
+const $=s=>document.querySelector(s);let S={labeler:localStorage.getItem("dpe-labeler")||"",queue:[],i:0,score:0,n:0,streak:0,best:0,pick:null,gap:null,tell:null,locked:false,models:{},board:[]};
 const TELLS=["layout","type","colour","imagery","copy","other"],GAPS=["clear","subtle","none"];
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -201,7 +191,7 @@ function start(){$("#dock").hidden=true;$("#main").innerHTML=`<div class="center
 <p><input type="text" id="name" placeholder="Your name" value="${esc(S.labeler)}"></p><button class="primary" id="go">Start</button></div>`;
 $("#go").onclick=begin;$("#name").onkeydown=e=>{if(e.key==="Enter")begin()};$("#name").focus()}
 async function begin(){const n=$("#name").value.trim();if(!n)return $("#name").focus();S.labeler=n;localStorage.setItem("dpe-labeler",n);
-const st=await api.state(n);S.models=st.models;S.board=st.leaderboard;
+const st=await (await fetch("api/state?labeler="+encodeURIComponent(n))).json();S.models=st.models;S.board=st.leaderboard;
 S.queue=shuffle(st.pairs.filter(p=>!st.done.includes(p)));S.doneBefore=st.done.length;S.total=st.pairs.length;S.i=0;
 $("#who").textContent=n;if(!S.queue.length)return finish();round()}
 function round(){S.pick=null;S.gap=null;S.tell=null;S.locked=false;const p=S.queue[S.i];
@@ -220,8 +210,8 @@ d.querySelectorAll("[data-tell]").forEach(b=>b.onclick=()=>{S.tell=b.dataset.tel
 function keepNotes(fn){const v=$("#notes")?$("#notes").value:"";fn();if($("#notes"))$("#notes").value=v}
 function choose(s){if(S.locked)return;S.pick=s;document.querySelectorAll(".page").forEach(el=>el.classList.toggle("picked",el.dataset.s===s));keepNotes(dock)}
 async function lockIn(){if(S.locked||!(S.pick&&S.gap&&S.tell))return;S.locked=true;const p=S.queue[S.i];
-const v=await api.label({pair_id:p,labeler:S.labeler,designer_pick:S.pick,gap:S.gap,main_tell:S.tell,notes:$("#notes").value});
-if(!v){S.locked=false;alert("Could not save, try again");return}S.n++;if(v.correct){S.score++;S.streak++;S.best=Math.max(S.best,S.streak)}else S.streak=0;
+const r=await fetch("api/label",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({pair_id:p,labeler:S.labeler,designer_pick:S.pick,gap:S.gap,main_tell:S.tell,notes:$("#notes").value})});
+if(!r.ok){S.locked=false;alert("Could not save, try again");return}const v=await r.json();S.n++;if(v.correct){S.score++;S.streak++;S.best=Math.max(S.best,S.streak)}else S.streak=0;
 $("#score").textContent=`${S.score}/${S.n}`;$("#streak").textContent=S.streak;
 document.querySelectorAll(".page").forEach(el=>{const s=el.dataset.s;el.classList.remove("picked");if(s===S.pick)el.classList.add(v.correct?"right":"wrong");
 el.querySelector("[data-res]").textContent=s===v.designer_side?"Designer":"AI recreation"});
@@ -230,67 +220,18 @@ $("#dock").innerHTML=`<div class="row"><span class="reveal ${v.correct?"good":"b
 <span class="spacer"></span><button class="primary" id="next">${S.i+1<S.queue.length?"Next pair":"See results"} <kbd>Enter</kbd></button></div><div class="row muted">AI judges on this pair: ${ms}</div>`;
 $("#next").onclick=next}
 function next(){S.i++;if(S.i<S.queue.length)round();else finish()}
-async function finish(){$("#dock").hidden=true;const st=await api.state(S.labeler);
+async function finish(){$("#dock").hidden=true;const st=await (await fetch("api/state?labeler="+encodeURIComponent(S.labeler))).json();
 const me=st.leaderboard.find(r=>r.labeler===S.labeler.toLowerCase());const pct=me?Math.round(100*me.correct/me.total):0;
 const ms=Object.entries(st.models).map(([m,a])=>`<tr><td>${esc(m)} (AI judge)</td><td class="num">${Math.round(100*a)}%</td><td class="num">–</td></tr>`).join("");
 $("#main").innerHTML=`<div class="center"><h2>Done: ${me?me.correct:0}/${me?me.total:0} right (${pct}%)</h2><p class="muted">Best streak this session: ${S.best}. Your labels are saved.</p>
 <table><tr><th>Who</th><th style="text-align:right">Accuracy</th><th style="text-align:right">Pairs</th></tr>
 ${st.leaderboard.map(r=>`<tr><td>${esc(r.labeler)}</td><td class="num">${Math.round(100*r.correct/r.total)}%</td><td class="num">${r.total}</td></tr>`).join("")}${ms}</table>
-<p><button id="again">Switch labeller</button>${window.STATIC?' <button id="dl">Download my labels (backup)</button>':""}</p></div>`;
-if($("#dl"))$("#dl").onclick=()=>{const rows=JSON.parse(localStorage.getItem("dpe-rows")||"[]").filter(r=>r.labeler===S.labeler.toLowerCase());
-const cols=["pair_id","labeler","designer_pick","gap","main_tell","notes"];const csv=[cols.join(",")].concat(rows.map(r=>cols.map(c=>'"'+String(r[c]||"").replace(/"/g,'""')+'"').join(","))).join("\n");
-const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv+"\n"],{type:"text/csv"}));a.download="labels-"+S.labeler+".csv";a.click()};$("#again").onclick=()=>{S.score=S.n=S.streak=S.best=0;$("#score").textContent="0/0";$("#streak").textContent="0";start()}}
+<p><button id="again">Switch labeller</button></p></div>`;$("#again").onclick=()=>{S.score=S.n=S.streak=S.best=0;$("#score").textContent="0/0";$("#streak").textContent="0";start()}}
 document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if($("#dock").hidden)return;const k=e.key.toLowerCase();
 if(!S.locked){if(k==="a"||k==="b")choose(k.toUpperCase());else if("123".includes(k)&&k){S.gap=GAPS[+k-1];keepNotes(dock)}else if(k==="enter")lockIn()}
 else if(k==="enter"&&$("#next"))next()});
 start();
 </script></body></html>"""
-
-
-def build_static(out: Path, endpoint: str) -> None:
-    import base64
-    import secrets
-    import shutil
-    key, models = load_key(), load_models()
-    tot: dict[str, list[int]] = defaultdict(lambda: [0, 0])
-    for per in models.values():
-        for name, (c, n) in per.items():
-            tot[name][0] += c
-            tot[name][1] += n
-    data = {"endpoint": endpoint,
-            "key": {p: base64.b64encode((secrets.token_hex(4) + s).encode()).decode() for p, s in key.items()},
-            "models": models, "overall": {k: round(c / n, 3) for k, (c, n) in tot.items() if n}}
-    (out / "img").mkdir(parents=True, exist_ok=True)
-    for p in key:
-        for s in "AB":
-            shutil.copy(IMG / f"{p}-{s}.jpg", out / "img" / f"{p}-{s}.jpg")
-    html = PAGE.replace("<script>", f"<script>window.STATIC={json.dumps(data)};</script>\n<script>", 1)
-    (out / "index.html").write_text(html, encoding="utf-8")
-    (out / ".nojekyll").write_text("")
-    print(f"static game: {len(key)} pairs -> {out} (endpoint: {endpoint or 'none'})")
-
-
-def pull_sheet(sheet_id: str) -> None:
-    import urllib.request
-    url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=csv"
-    with urllib.request.urlopen(url, timeout=30) as r:
-        sheet = list(csv.DictReader(r.read().decode("utf-8").splitlines()))
-    key = load_key()
-    merged = {(r["pair_id"], r["labeler"]): r for r in read_labels()}
-    added = 0
-    for r in sheet:
-        row = {c: " ".join(str(r.get(c) or "").split()) for c in COLUMNS}
-        row["labeler"] = row["labeler"].lower()[:40]
-        row["designer_pick"] = row["designer_pick"].upper()
-        if (row["pair_id"] in key and row["labeler"] and row["designer_pick"] in {"A", "B"}
-                and row["gap"] in GAPS and row["main_tell"] in TELLS):
-            added += (row["pair_id"], row["labeler"]) not in merged
-            merged[(row["pair_id"], row["labeler"])] = row
-    with LABELS.open("w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=COLUMNS)
-        w.writeheader()
-        w.writerows(merged.values())
-    print(f"{len(sheet)} sheet rows, {added} new -> {LABELS} ({len(merged)} total)")
 
 
 def git(*args: str, auth: bool = False) -> subprocess.CompletedProcess:
@@ -331,14 +272,7 @@ def main() -> None:
     ap.add_argument("--sync", type=int, default=0, help="push labels.csv every N seconds (needs GITHUB_PUSH_TOKEN)")
     ap.add_argument("--remote", default="https://github.com/cskibud/EvalsHack.git")
     ap.add_argument("--branch", default="stream-c-valkyrie")
-    ap.add_argument("--static", type=Path, help="write a static site (e.g. docs/) instead of serving")
-    ap.add_argument("--endpoint", default="", help="URL the static site POSTs each label to (Apps Script web app)")
-    ap.add_argument("--pull-sheet", metavar="SHEET_ID", help="merge a Google Sheet of labels into labels.csv and exit")
     a = ap.parse_args()
-    if a.pull_sheet:
-        return pull_sheet(a.pull_sheet)
-    if a.static:
-        return build_static(a.static, a.endpoint)
     Handler.key, Handler.models = load_key(), load_models()
     if not LABELS.exists():
         LABELS.write_text(",".join(COLUMNS) + "\n")

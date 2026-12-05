@@ -122,18 +122,6 @@ rows (without the header) to `labels.csv`. Answers stay in browser localStorage 
 `uv run labeling/make_sheet.py --score labels.csv` prints each labeler's accuracy against the key.
 The same pages are in `sheet/img/`, so do not look at `key.csv` until you're done labelling.
 
-**Labelling game.** `labeling/game.py` serves the same pairs as a side-by-side game: pick, tag gap and tell, then
-see the answer and how the judges did. Picks are saved before the reveal, so seeing earlier answers may help on later pairs.
-
-```bash
-python labeling/game.py --port 8765                                   # local server, writes labels.csv
-python labeling/game.py --static docs --endpoint <apps-script-url>    # public GitHub Pages copy in docs/
-python labeling/game.py --pull-sheet <google-sheet-id>                # merge Pages labels into labels.csv
-```
-
-The Pages copy POSTs each label to a Google Apps Script web app that appends a row to a sheet
-(`ts,pair_id,labeler,designer_pick,gap,main_tell,notes`). Its answer key is lightly obfuscated, not secret.
-
 ### 4. Analyse (Stream B)
 
 ```bash
