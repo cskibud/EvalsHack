@@ -24,6 +24,21 @@ The main questions are:
 - On `ship`, do models pick the AI page more often than chance?
 - Do models prefer whichever page is shown as A (position bias)?
 
+## Reproduce the results in one command
+
+```bash
+uv run analyze.py --raw results/valkyrie-60/raw --out results/valkyrie-60
+```
+
+This rebuilds the tables in `WRITEUP.md` (`results/valkyrie-60/summary.md`) and the chart (`accuracy.png`) from the
+saved Valkyrie trials (60 pairs × 2 prompts × 2 orders × 2 judges = 480), `labels.csv` and `labeling/key.csv`.
+It needs only [uv](https://docs.astral.sh/uv/): no API key and no model calls. `uv run analyze.py` with no flags
+does the same for Stream B's local run in `results/raw/`. To regenerate the trials themselves, see
+[Rerun every step](#rerun-every-step).
+
+**Result:** Kimi K3.1 Pro picks the designer page 89% of the time (two human labellers: 84%), GLM 5.4 73%. Asked
+which page to ship, both are at chance (55% and 47%). Details in [`WRITEUP.md`](WRITEUP.md).
+
 ## Layout
 
 | path | owner | what |
