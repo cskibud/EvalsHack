@@ -97,7 +97,7 @@ By gap tier: [`results/valkyrie-60/accuracy.png`](https://github.com/cskibud/Shi
 
 ## Against the judging criteria
 
-Numbers below come from `results/valkyrie-60/validation.md` (`scripts/validate.py`, run by `reproduce.sh`).
+Numbers below come from [`results/valkyrie-60/validation.md`](https://github.com/cskibud/ShipTheSlop/blob/design-perception-eval/results/valkyrie-60/validation.md) (`scripts/validate.py`, run by `reproduce.sh`).
 
 **1. It finds what other evals miss.** AI-vs-human detection evals ask a recognition question:
 *which one did a human make?* Our `origin` prompt is that question, and on it Kimi looks as good as designers (89% vs
