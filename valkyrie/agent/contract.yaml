@@ -1,0 +1,44 @@
+name: design-judge
+install_cmd: ""
+run_cmd: >-
+  python3 /bundle/design-judge/run_agent.py "{problem_statement_path}"
+  --model "{model}" --base-url "{base_url}"
+  --max-tokens {max_tokens} --temperature {temperature}
+  || { echo "AgentError: model call failed, see agent logs" > "$VALKYRIE_ERROR_PATH"; exit 1; }
+final_output: /logs/agent
+output_artifacts:
+  - path: artifacts/answer.txt
+    source: /logs/agent/answer.txt
+    required: false
+  - path: artifacts/response.json
+    source: /logs/agent/response.json
+    required: false
+
+secrets:
+  MODAL_MODEL_KEY: modal-model-key
+
+defaults:
+  model:
+    type: str
+    required: true
+    description: A key of models.json (e.g. glm-5.4, kimi-k3.1-pro) or a raw model id with --base-url
+
+kwargs:
+  base_url:
+    type: str
+    required: false
+    default: ""
+    description: OpenAI-compatible base URL (ending in /v1). Empty = look up the model in models.json
+  max_tokens:
+    type: int
+    required: false
+    default: 8192
+  temperature:
+    type: float
+    required: false
+    default: 0.0
+
+provided: >-
+  Single-call vision judge for the design perception eval. Sends A.jpg, B.jpg and the instruction
+  (text before the '---' footer) to the model, the same message run_eval.py builds, and writes the
+  reply to ./answer.txt and /logs/agent/answer.txt. Stdlib only.
