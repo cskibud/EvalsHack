@@ -67,7 +67,9 @@ By gap tier (16 pairs all three labellers called `clear`, 43 `subtle`):
 the human row pools all three labellers (3 picks per pair). Full table (order consistency, position bias, Brier,
 malformed rate) and chart: `results/valkyrie-60/`.
 
-![accuracy](results/valkyrie-60/accuracy.png)
+![Humans 88% and Kimi 89% spot the designer page; asked which to ship, Kimi 54% and GLM 46%, around chance](https://raw.githubusercontent.com/cskibud/ShipTheSlop/design-perception-eval/results/valkyrie-60/headline.png)
+
+By gap tier: [`results/valkyrie-60/accuracy.png`](https://github.com/cskibud/ShipTheSlop/blob/design-perception-eval/results/valkyrie-60/accuracy.png).
 
 **Findings**
 
