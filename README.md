@@ -1,4 +1,6 @@
-# Design Perception Eval
+# Spot the Designer, Ship the Slop
+
+*Design Perception Eval · Johnny Wangs (Team 59) · Design track, Frontier AI Evals hackathon, Dec 5 2026.*
 
 Can a model tell a page a designer made from a generic AI recreation of the same content?
 
