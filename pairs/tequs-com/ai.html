@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — CO₂ Heat Pumps</title>
+<style>
+  :root{
+    --ink:#0e1110;
+    --ink-soft:#3a403d;
+    --muted:#6b736f;
+    --line:#e2e5e3;
+    --bg:#ffffff;
+    --bg-alt:#f4f6f5;
+    --bg-dark:#0e1110;
+    --accent:#9ee6b8;
+    --radius:18px;
+    --max:1240px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4,p,ul{margin:0;}
+  ul{padding:0;list-style:none;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 40px;}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:78px;gap:32px;
+  }
+  .logo{
+    font-size:24px;font-weight:800;letter-spacing:-.03em;
+    display:flex;align-items:center;gap:9px;
+  }
+  .logo::before{
+    content:"";width:11px;height:11px;border-radius:50%;
+    background:var(--ink);display:inline-block;
+  }
+  .nav-links{
+    display:flex;align-items:center;gap:30px;
+    font-size:14px;font-weight:500;color:var(--ink-soft);
+  }
+  .nav-links a{white-space:nowrap;transition:color .2s;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:#fff !important;
+    padding:11px 22px;border-radius:999px;
+    font-size:14px;font-weight:600;
+    transition:transform .2s, background .2s;
+  }
+  .nav-cta:hover{background:#232927;transform:translateY(-1px);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;background:var(--bg-dark);
+    color:#fff;overflow:hidden;
+  }
+  .hero-media{
+    position:relative;height:620px;
+  }
+  .hero-media img{
+    width:100%;height:100%;object-fit:cover;
+    opacity:.85;
+  }
+  .hero-overlay{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(14,17,16,.25) 0%,rgba(14,17,16,.15) 45%,rgba(14,17,16,.92) 100%);
+  }
+  .hero-content{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:0 0 64px;
+  }
+  .hero-content h2{
+    max-width:900px;
+    font-size:44px;line-height:1.12;letter-spacing:-.035em;
+    font-weight:600;
+  }
+  .hero-content h2 span{color:var(--accent);}
+
+  /* ---------- Proof strip ---------- */
+  .proof{
+    background:var(--bg-alt);
+    border-bottom:1px solid var(--line);
+  }
+  .proof-row{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    gap:0;align-items:stretch;
+  }
+  .proof-item{
+    display:flex;align-items:center;gap:14px;
+    padding:34px 28px;
+    border-right:1px solid var(--line);
+    font-size:15px;font-weight:600;letter-spacing:-.01em;
+    color:var(--ink-soft);
+  }
+  .proof-item:last-child{border-right:none;}
+  .proof-item img{width:30px;height:30px;object-fit:contain;}
+  .proof-item svg{width:30px;height:30px;}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--ink);color:#fff;
+    padding:16px 30px;border-radius:999px;
+    font-size:15px;font-weight:600;
+    transition:transform .2s, background .2s;
+    border:none;cursor:pointer;font-family:inherit;
+  }
+  .btn:hover{background:#232927;transform:translateY(-1px);}
+  .btn.ghost{
+    background:transparent;color:var(--ink);
+    border:1.5px solid var(--ink);
+  }
+  .btn.ghost:hover{background:var(--ink);color:#fff;}
+
+  /* ---------- Sections ---------- */
+  section{padding:96px 0;}
+  .eyebrow{
+    font-size:12px;font-weight:700;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted);
+    margin-bottom:18px;
+  }
+  h2.section-title{
+    font-size:40px;line-height:1.1;letter-spacing:-.035em;
+    font-weight:600;margin-bottom:22px;
+  }
+  .lede{
+    font-size:18px;color:var(--ink-soft);max-width:620px;line-height:1.55;
+  }
+
+  /* ---------- Intro split ---------- */
+  .intro-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center;
+  }
+  .intro-img{
+    border-radius:var(--radius);overflow:hidden;
+    aspect-ratio:4/3;background:var(--bg-alt);
+  }
+  .intro-img img{width:100%;height:100%;object-fit:cover;}
+  .intro-text h2{
+    font-size:38px;line-height:1.14;letter-spacing:-.035em;font-weight:600;
+    margin-bottom:28px;
+  }
+  .intro-text .btn{margin-top:8px;}
+
+  /* ---------- Logos strip ---------- */
+  .logos{
+    padding:56px 0;background:var(--bg-alt);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .logos-row{
+    display:flex;align-items:center;justify-content:center;
+    gap:56px;flex-wrap:wrap;opacity:.75;
+  }
+  .logos-row img{height:26px;width:auto;object-fit:contain;}
+
+  /* ---------- Product feature ---------- */
+  .feature{
+    display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;
+  }
+  .feature-media{
+    border-radius:var(--radius);overflow:hidden;
+    background:var(--bg-alt);aspect-ratio:1/1;
+  }
+  .feature-media img{width:100%;height:100%;object-fit:cover;}
+  .feature-text .tag{
+    display:inline-block;font-size:12px;font-weight:700;
+    letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:20px;
+  }
+  .feature-text h2{
+    font-size:34px;line-height:1.16;letter-spacing:-.03em;font-weight:600;
+    margin-bottom:22px;
+  }
+  .feature-text p{font-size:17px;color:var(--ink-soft);margin-bottom:18px;}
+  .feature-list{
+    margin:28px 0 32px;display:grid;gap:14px;
+  }
+  .feature-list li{
+    display:flex;gap:14px;align-items:flex-start;
+    font-size:16px;color:var(--ink);
+  }
+  .feature-list li::before{
+    content:"";flex:0 0 auto;width:20px;height:20px;margin-top:2px;
+    border-radius:50%;background:var(--accent);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e1110' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+    background-size:13px;background-position:center;background-repeat:no-repeat;
+  }
+
+  /* ---------- Stats ---------- */
+  .stats{
+    background:var(--bg-dark);color:#fff;
+  }
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:64px;
+  }
+  .stat-value{
+    font-size:64px;font-weight:600;letter-spacing:-.04em;line-height:1;
+    color:var(--accent);margin-bottom:16px;
+  }
+  .stat-value small{font-size:26px;color:#fff;letter-spacing:-.02em;margin-left:6px;}
+  .stat-label{font-size:16px;color:#b9c1bd;max-width:360px;line-height:1.55;}
+
+  /* ---------- Comfort / precision ---------- */
+  .split{
+    display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;
+  }
+  .split-media{
+    border-radius:var(--radius);overflow:hidden;
+    aspect-ratio:4/3;background:var(--bg-alt);
+  }
+  .split-media img{width:100%;height:100%;object-fit:cover;}
+  .split-text h2{
+    font-size:38px;line-height:1.12;letter-spacing:-.035em;font-weight:600;
+    margin-bottom:20px;
+  }
+  .split-text p{font-size:17px;color:var(--ink-soft);margin-bottom:28px;}
+  .text-link{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:15px;font-weight:600;letter-spacing:.02em;
+    border-bottom:1.5px solid var(--ink);padding-bottom:4px;
+    transition:gap .2s;
+  }
+  .text-link:hover{gap:16px;}
+  .text-link::after{content:"→";}
+
+  /* ---------- References ---------- */
+  .refs{background:var(--bg-alt);}
+  .refs-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;gap:40px;}
+  .refs-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:28px;
+  }
+  .ref-card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .25s, box-shadow .25s;
+  }
+  .ref-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(14,17,16,.25);}
+  .ref-card-img{aspect-ratio:16/10;overflow:hidden;background:var(--bg-alt);}
+  .ref-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .ref-card:hover .ref-card-img img{transform:scale(1.04);}
+  .ref-card-body{padding:26px 26px 30px;display:flex;flex-direction:column;gap:12px;flex:1;}
+  .ref-card-body h3{
+    font-size:20px;font-weight:600;letter-spacing:-.02em;
+    border-bottom:1.5px solid var(--ink);align-self:flex-start;padding-bottom:3px;
+  }
+  .ref-card-body p{font-size:15px;color:var(--ink-soft);line-height:1.55;}
+
+  /* ---------- Backed ---------- */
+  .backed-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center;
+  }
+  .backed-text h2{
+    font-size:38px;line-height:1.12;letter-spacing:-.035em;font-weight:600;margin-bottom:24px;
+  }
+  .backed-text p{font-size:17px;color:var(--ink-soft);margin-bottom:20px;}
+  .backed-img{
+    border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:var(--bg-alt);
+  }
+  .backed-img img{width:100%;height:100%;object-fit:cover;}
+
+  /* ---------- Recognition ---------- */
+  .recognition{background:var(--bg-alt);}
+  .rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:8px;}
+  .rec-card{
+    background:#fff;border-radius:var(--radius);padding:34px 30px 36px;
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .rec-card h3{
+    font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.3;
+  }
+  .rec-card p{font-size:15px;color:var(--ink-soft);line-height:1.55;flex:1;}
+  .rec-card .text-link{font-size:14px;align-self:flex-start;}
+
+  /* ---------- Key features ---------- */
+  .kf-head{margin-bottom:56px;max-width:640px;}
+  .kf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);}
+  .kf-item{
+    padding:38px 32px 38px 0;
+    border-bottom:1px solid var(--line);
+    border-right:1px solid var(--line);
+  }
+  .kf-item:nth-child(3n){border-right:none;padding-right:0;}
+  .kf-item:nth-child(3n+1){padding-left:0;}
+  .kf-item:nth-child(3n+2){padding-left:32px;}
+  .kf-item:nth-child(3n){padding-left:32px;}
+  .kf-item h3{
+    font-size:21px;font-weight:600;letter-spacing:-.025em;line-height:1.25;
+    margin-bottom:14px;
+  }
+  .kf-item p{font-size:15px;color:var(--ink-soft);line-height:1.55;}
+  .kf-num{
+    font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted);
+    display:block;margin-bottom:18px;
+  }
+
+  /* ---------- News ---------- */
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;}
+  .news-card{
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;display:flex;flex-direction:column;gap:12px;
+    transition:border-color .2s, transform .2s;
+  }
+  .news-card:hover{border-color:var(--ink);transform:translateY(-3px);}
+  .news-card .date{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;}
+  .news-card h3{font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.35;}
+
+  /* ---------- Compare ---------- */
+  .compare{background:var(--bg-dark);color:#fff;}
+  .compare h2{color:#fff;}
+  .compare .lede{color:#b9c1bd;}
+  .table-scroll{overflow-x:auto;margin-top:44px;border-radius:var(--radius);}
+  table.compare-table{
+    width:100%;border-collapse:collapse;min-width:820px;
+    font-size:15px;
+  }
+  .compare-table th,.compare-table td{
+    padding:20px 24px;text-align:left;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .compare-table thead th{
+    font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+    color:#8f9995;font-weight:700;border-bottom:1px solid rgba(255,255,255,.25);
+  }
+  .compare-table thead th.hl{color:var(--accent);}
+  .compare-table td:first-child{font-weight:600;color:#fff;}
+  .compare-table td{color:#b9c1bd;}
+  .compare-table td.hl{color:#fff;font-weight:600;}
+  .compare-table tr:last-child td{border-bottom:none;}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:880px;}
+  .faq-list{margin-top:44px;border-top:1px solid var(--line);}
+  .faq-item{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:24px;
+    background:none;border:none;border-bottom:1px solid var(--line);
+    padding:26px 0;text-align:left;cursor:pointer;
+    font-family:inherit;font-size:18px;font-weight:600;letter-spacing:-.015em;
+    color:var(--ink);
+  }
+  .faq-item .plus{
+    flex:0 0 auto;width:34px;height:34px;border-radius:50%;
+    border:1.5px solid var(--line);display:grid;place-items:center;
+    font-size:18px;font-weight:400;color:var(--ink-soft);
+    transition:background .2s, border-color .2s;
+  }
+  .faq-item:hover .plus{background:var(--bg-alt);border-color:var(--ink);}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--bg-dark);color:#fff;padding:80px 0 40px;
+  }
+  .footer-top{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1.4fr;gap:56px;
+    padding-bottom:64px;border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .footer-brand .logo{color:#fff;margin-bottom:20px;}
+  .footer-brand .logo::before{background:var(--accent);}
+  .footer-tag{
+    font-size:26px;font-weight:600;letter-spacing:-.03em;
+    color:var(--accent);
+  }
+  .footer-col h4{
+    font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:#8f9995;margin-bottom:20px;
+  }
+  .footer-col ul{display:grid;gap:12px;}
+  .footer-col a{font-size:15px;color:#c5ccc8;transition:color .2s;}
+  .footer-col a:hover{color:#fff;}
+  .newsletter p.newsletter-title{
+    font-size:17px;font-weight:600;margin-bottom:20px;color:#fff;
+  }
+  .newsletter-form{display:flex;gap:10px;margin-bottom:16px;}
+  .newsletter-form input{
+    flex:1;background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.15);border-radius:999px;
+    padding:14px 20px;color:#fff;font-family:inherit;font-size:14px;outline:none;
+  }
+  .newsletter-form input::placeholder{color:#8f9995;}
+  .newsletter-form input:focus{border-color:var(--accent);}
+  .newsletter-form button{
+    background:var(--accent);color:var(--ink);border:none;border-radius:999px;
+    padding:14px 26px;font-family:inherit;font-size:14px;font-weight:700;
+    cursor:pointer;transition:transform .2s, background .2s;white-space:nowrap;
+  }
+  .newsletter-form button:hover{transform:translateY(-1px);background:#b4eec8;}
+  .newsletter .fine{font-size:12px;color:#8f9995;line-height:1.6;}
+  .footer-bottom{
+    display:flex;justify-content:space-between;align-items:center;
+    gap:32px;flex-wrap:wrap;padding-top:32px;
+    font-size:14px;color:#8f9995;
+  }
+  .footer-bottom-links{display:flex;gap:28px;flex-wrap:wrap;}
+  .footer-bottom-links a{color:#c5ccc8;}
+  .footer-bottom-links a:hover{color:#fff;}
+
+  /* ---------- Cookie banner ---------- */
+  .cookie{
+    position:fixed;left:24px;bottom:24px;z-index:100;
+    width:400px;max-width:calc(100vw - 48px);
+    background:#fff;border:1px solid var(--line);border-radius:20px;
+    padding:28px 26px;box-shadow:0 24px 60px -20px rgba(14,17,16,.35);
+  }
+  .cookie h3{font-size:16px;font-weight:700;margin-bottom:12px;letter-spacing:-.01em;}
+  .cookie p{font-size:14px;color:var(--ink-soft);line-height:1.55;margin-bottom:14px;}
+  .cookie a{font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px;}
+  .cookie-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+  .cookie-actions button{
+    font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;
+    border-radius:999px;padding:10px 16px;border:1.5px solid var(--line);
+    background:#fff;color:var(--ink);transition:background .2s,border-color .2s;
+  }
+  .cookie-actions button:hover{background:var(--bg-alt);border-color:var(--ink);}
+  .cookie-actions button.primary{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .cookie-actions button.primary:hover{background:#232927;}
+
+  @media (max-width:1100px){
+    .nav-links{display:none;}
+    .intro-grid,.feature,.split,.backed-grid{grid-template-columns:1fr;gap:48px;}
+    .proof-row{grid-template-columns:1fr 1fr;}
+    .proof-item:nth-child(2){border-right:none;}
+    .proof-item:nth-child(1),.proof-item:nth-child(2){border-bottom:1px solid var(--line);}
+    .refs-grid,.rec-grid,.news-grid,.kf-grid,.stats-grid{grid-template-columns:1fr 1fr;}
+    .footer-top{grid-template-columns:1fr 1fr;}
+    .kf-item{border-right:none !important;padding-left:0 !important;}
+  }
+  @media (max-width:720px){
+    .wrap{padding:0 22px;}
+    section{padding:64px 0;}
+    .hero-media{height:480px;}
+    .hero-content h2{font-size:30px;}
+    .refs-grid,.rec-grid,.news-grid,.kf-grid,.stats-grid,.proof-row,.footer-top{grid-template-columns:1fr;}
+    .proof-item{border-right:none;border-bottom:1px solid var(--line);}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#" class="logo">Brand</a>
+    <nav class="nav-links">
+      <a href="#">C O ₂ H e a t p u m p s</a>
+      <a href="#">R e f e r e n c e s</a>
+      <a href="#">A b o u t</a>
+      <a href="#">G e t i n t o u c h</a>
+      <a href="#">CO₂ Heat pumps</a>
+      <a href="#">Configurator</a>
+      <a href="#">Aqua Series</a>
+      <a href="#">Air Series Soon</a>
+      <a href="#">References</a>
+      <a href="#">About</a>
+    </nav>
+    <a href="#" class="nav-cta">Get in touch</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding:0;">
+  <div class="hero-media">
+    <img src="https://www.tequs.com/images/hero-brand-film-poster.webp" alt="">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="wrap">
+        <h2>For industry, hospitality, healthcare and public buildings. <span>Heating, cooling and hot water, all at once.</span></h2>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF STRIP -->
+<div class="proof">
+  <div class="wrap">
+    <div class="proof-row">
+      <div class="proof-item">
+        <img src="https://www.tequs.com/images/proven-across-norway.svg" alt="Globe icon with a star">
+        <span>Proven across Norway</span>
+      </div>
+      <div class="proof-item">
+        <img src="https://www.tequs.com/images/recycle-2-streamline-sharp-f8174783.svg" alt="Mountain peak with a star">
+        <span>Environmental Product Declaration</span>
+      </div>
+      <div class="proof-item">
+        <img src="https://www.tequs.com/images/icons-small-dark-f1eaa1f2.svg" alt="">
+        <a href="#" class="text-link">C o n f i g u r e p u m p</a>
+      </div>
+      <div class="proof-item">
+        <img src="https://www.tequs.com/images/union-4c66ab77.svg" alt="Letter C in gray on dark background">
+        <span>Cooling Post · EnergiAktuelt</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section>
+  <div class="wrap intro-grid">
+    <div class="intro-img">
+      <img src="https://www.tequs.com/images/union-c7e30248.svg" alt="Dark curved arc on gray background">
+    </div>
+    <div class="intro-text">
+      <p class="eyebrow">Natural Refrigerants</p>
+      <h2>Aqua series</h2>
+      <p class="lede" style="margin-bottom:22px;">Proven through the coldest winters and the most extreme summers. Decades of CO₂ engineering.</p>
+      <p class="lede" style="margin-bottom:28px;">One unit heats through winter and cools through summer, no equipment swap needed. Built by engineers who have run CO₂ systems for decades.</p>
+      <ul class="feature-list">
+        <li>Supply temperatures up to 90°C</li>
+        <li>Preconfigured</li>
+        <li>Remote access and monitoring with 5G and Ethernet</li>
+        <li>Cooling, heating, and domestic hot water simultaneously</li>
+      </ul>
+      <a href="#" class="btn">D i s c o v e r A q u a s e r i e s</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div>
+        <div class="stat-value">— <small>kWh saved.</small></div>
+        <p class="stat-label">Equivalent to the energy consumption of ~ European homes per year.</p>
+      </div>
+      <div>
+        <div class="stat-value">— <small>kg CO₂ reduced.</small></div>
+        <p class="stat-label">Equivalent to the annual CO₂ absorption of ~ trees.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMFORT -->
+<section>
+  <div class="wrap split">
+    <div class="split-media">
+      <img src="https://files.cure.no/media/_agency/2026/10/1790941199422_Klippede_filmer_02_Kunder_thumb.jpg" alt="">
+    </div>
+    <div class="split-text">
+      <h2>Feel the comfort.</h2>
+      <p>One unit handles it all, in any climate: simultaneous heating, cooling and domestic hot water production.</p>
+      <a href="#" class="text-link">S e e w h e r e i t r u n s</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRECISION -->
+<section style="padding-top:0;">
+  <div class="wrap split">
+    <div class="split-text">
+      <h2>Feel the precision.</h2>
+      <p>Every unit is tuned by engineers with years of hands-on CO₂ experience.</p>
+      <a href="#" class="text-link">R e a d m o r e a b o u t u s</a>
+    </div>
+    <div class="split-media">
+      <img src="https://www.tequs.com/images/feel-precision-poster.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section class="refs">
+  <div class="wrap">
+    <div class="refs-head">
+      <h2 class="section-title" style="margin-bottom:0;">References.</h2>
+    </div>
+    <div class="refs-grid">
+      <article class="ref-card">
+        <div class="ref-card-img">
+          <img src="https://www.tequs.com/images/ado-arena.webp" alt="Indoor swimming pool with water slides reflected in the water">
+        </div>
+        <div class="ref-card-body">
+          <h3>Ado Arena</h3>
+          <p>Pool heating saving up to 750,000 kWh a year, through the coldest winter in 20 years.</p>
+        </div>
+      </article>
+      <article class="ref-card">
+        <div class="ref-card-img">
+          <img src="https://www.tequs.com/images/left-image-548f9942.webp" alt="Doctor in a white coat holding a tablet">
+        </div>
+        <div class="ref-card-body">
+          <h3>Oslo University Hospital</h3>
+          <p>Three units, field COP 3.2, around 105 tonnes of CO₂ avoided per year.</p>
+        </div>
+      </article>
+      <article class="ref-card">
+        <div class="ref-card-img">
+          <img src="https://www.tequs.com/images/left-image-73998c3d.webp" alt="Green plants under the glass roof of a greenhouse">
+        </div>
+        <div class="ref-card-body">
+          <h3>Statkraft, Meråker,</h3>
+          <p>Three units in a greenhouse, COP 4.8, around 750 tonnes of CO₂ avoided per year.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BACKED -->
+<section>
+  <div class="wrap backed-grid">
+    <div class="backed-text">
+      <h2>Backed to scale.</h2>
+      <p>Brand is backed by Eviny, Momentum, Kongsberg Innovation, StartupLab and Hafslund, alongside a 1 MEUR Research Council grant. Our sales pipeline has grown 7.5x in twelve months, with €15M in active deals.</p>
+      <p>The goal is straightforward: take the platform from Norway to Europe and the US, and make burning obsolete as the way the world makes heat.</p>
+      <a href="#" class="text-link">V i e w i n v e s t o r r e l a t i o n s</a>
+    </div>
+    <div class="backed-img">
+      <img src="https://www.tequs.com/images/left-image-dc65d43e.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section class="recognition">
+  <div class="wrap">
+    <h2 class="section-title">Recognition.</h2>
+    <div class="rec-grid">
+      <article class="rec-card">
+        <h3>A world first in CO₂ heat pump technology</h3>
+        <p>Brand becomes the first manufacturer to achieve Ecodesign certification for high-temperature, water-to-water CO₂ heat pumps.</p>
+        <a href="#" class="text-link">R e a d m o r e</a>
+      </article>
+      <article class="rec-card">
+        <h3>Cutting district heating consumption by 36%</h3>
+        <p>A Brand CO₂ heat pump combined with hybrid solar panels is helping AdO Arena produce approximately 700,000 kWh of thermal energy annually.</p>
+      </article>
+      <article class="rec-card">
+        <h3>Award-winning zero-emission energy system</h3>
+        <p>Brand heat pumps are at the heart of Norway’s first zero-emission energy system for greenhouse production.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KEY FEATURES -->
+<section>
+  <div class="wrap">
+    <div class="kf-head">
+      <p class="eyebrow">Key features.</p>
+    </div>
+    <div class="kf-grid">
+      <div class="kf-item">
+        <span class="kf-num">01</span>
+        <h3>Supply temperatures up to 90°C.</h3>
+        <p>High enough to replace a fossil boiler outright, with no electric top-up needed to reach the last degrees.</p>
+      </div>
+      <div class="kf-item">
+        <span class="kf-num">02</span>
+        <h3>Cooling, heating, and domestic hot water simultaneously.</h3>
+        <p>A single industrial unit covers all three thermal loads at the same time, removing the need for separate systems and duplicate pipework.</p>
+      </div>
+      <div class="kf-item">
+        <span class="kf-num">03</span>
+        <h3>High return-temperature tolerance.</h3>
+        <p>Accepts return water up to 50 °C without losing high supply temperatures, solving the main bottleneck where conventional heat pump retrofits fail.</p>
+      </div>
+      <div class="kf-item">
+        <span class="kf-num">04</span>
+        <h3>Retrofit-ready through standard doors.</h3>
+        <p>Every unit is skid-mounted and 68 to 89 cm wide. It reaches existing plant rooms through standard doors without structural work.</p>
+      </div>
+      <div class="kf-item">
+        <span class="kf-num">05</span>
+        <h3>Natural CO₂ with zero F-gas exposure.</h3>
+        <p>Operates on pure R744 with a GWP of 1. Non-flammable, PFAS-free, and permanently compliant with EU regulations beyond 2030.</p>
+      </div>
+      <div class="kf-item">
+        <span class="kf-num">06</span>
+        <h3>Remote access and monitoring with 5G.</h3>
+        <p>Factory-configured with integrated telemetry and touchscreen control, enabling remote diagnostics, continuous COP tracking, and rapid commissioning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LATEST NEWS -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <h2 class="section-title">Latest news.</h2>
+    <div class="news-grid">
+      <article class="news-card">
+        <span class="date">News</span>
+        <h3>World's first EcoDesign certification for high-temperature CO₂</h3>
+      </article>
+      <article class="news-card">
+        <span class="date">News</span>
+        <h3>New investors on board</h3>
+      </article>
+      <article class="news-card">
+        <span class="date">News</span>
+        <h3>Expanding to the U.S. market</h3>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="compare">
+  <div class="wrap">
+    <h2 class="section-title">See how we compare.</h2>
+    <p class="lede">Swipe the table sideways to see all columns.</p>
+    <div class="table-scroll">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="hl">Brand</th>
+            <th>Conventional heat pump</th>
+            <th>Fossil boiler</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Supply temperature</td>
+            <td class="hl">Up to 90°C</td>
+            <td>55–65°C</td>
+            <td>Up to 90°C</td>
+          </tr>
+          <tr>
+            <td>Heating, cooling &amp; hot water</td>
+            <td class="hl">Simultaneous</td>
+            <td>Separate systems</td>
+            <td>Heating only</td>
+          </tr>
+          <tr>
+            <td>Refrigerant</td>
+            <td class="hl">Natural CO₂ (R744)</td>
+            <td>F-gas</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Return-temperature tolerance</td>
+            <td class="hl">Up to 50°C</td>
+            <td>Limited</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Retrofit through standard doors</td>
+            <td class="hl">Yes, 68–89 cm</td>
+            <td>Often requires work</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Remote monitoring</td>
+            <td class="hl">5G &amp; Ethernet</td>
+            <td>Optional</td>
+            <td>No</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap faq">
+    <h2 class="section-title">Frequently asked questions.</h2>
+    <p class="lede">A few of the questions we get most before switching to Brand.</p>
+    <div class="faq-list">
+      <button class="faq-item">What makes Brand different from other heat pumps?<span class="plus">+</span></button>
+      <button class="faq-item">Can a Brand unit replace our existing gas, oil or electric boiler?<span class="plus">+</span></button>
+      <button class="faq-item">How much energy can we expect to save?<span class="plus">+</span></button>
+      <button class="faq-item">What size of building or facility is this suited for?<span class="plus">+</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- COOKIE BANNER -->
+<div class="cookie" role="dialog" aria-label="Cookie consent">
+  <h3>Cookies and privacy</h3>
+  <p>We use cookies to make the website work as well as possible, and to give you relevant content and a better experience.</p>
+  <a href="#">Read our privacy policy</a>
+  <div class="cookie-actions">
+    <button class="primary">Accept all</button>
+    <button>Reject all</button>
+    <button>Settings</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">Brand</a>
+        <p class="footer-tag">Heated by Nature.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#">Air Series</a></li>
+          <li><a href="#">Markets</a></li>
+          <li><a href="#">Public buildings</a></li>
+          <li><a href="#">Healthcare</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Industry</a></li>
+          <li><a href="#">Hospitality</a></li>
+          <li><a href="#">Other</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter">
+        <p class="newsletter-title">Stay updated. Be the first to receive the latest news.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" aria-label="Email address">
+          <button type="submit">S u b s c r i b e</button>
+        </form>
+        <p class="fine">By clicking Subscribe, I agree to receive the newsletter with news. You can unsubscribe at any time via the link in each email. See our Privacy Policy for how we handle your data.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-links">
+        <a href="tel:+4722172000">+47 221 72 000</a>
+        <a href="#">Cookies</a>
+        <a href="#">Privacy policy</a>
+      </div>
+      <span>Brand© 2026. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

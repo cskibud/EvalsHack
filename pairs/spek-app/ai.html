@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Self-learning marketing agents</title>
+<style>
+  :root{
+    --ink:#0d0f12;
+    --ink-soft:#3c424b;
+    --muted:#6b7280;
+    --line:#e6e8ec;
+    --bg:#ffffff;
+    --bg-soft:#f7f8fa;
+    --accent:#1a6bff;
+    --accent-soft:#eef4ff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px;}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;
+    padding:10px 16px;border-radius:8px;z-index:100;
+  }
+  .skip:focus{left:16px;top:16px;}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.85);
+    backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;gap:28px;
+    height:64px;
+  }
+  .logo{
+    font-weight:700;font-size:20px;letter-spacing:-.02em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .logo .dot{
+    width:22px;height:22px;border-radius:7px;
+    background:linear-gradient(135deg,#1a6bff,#7aa8ff);
+    display:inline-block;
+  }
+  nav.main{display:flex;gap:22px;font-size:14.5px;color:var(--ink-soft);}
+  nav.main a:hover{color:var(--ink);}
+  .nav-right{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:14.5px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    padding:9px 16px;border-radius:10px;font-size:14.5px;font-weight:500;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    cursor:pointer;transition:.15s ease;
+  }
+  .btn:hover{border-color:#c9ced6;}
+  .btn.primary{
+    background:var(--ink);color:#fff;border-color:var(--ink);
+  }
+  .btn.primary:hover{background:#1d2129;}
+  .btn.ghost{background:transparent;border-color:transparent;color:var(--ink-soft);}
+  .btn.ghost:hover{color:var(--ink);}
+
+  /* ---------- Announcement ---------- */
+  .announce{
+    display:flex;justify-content:center;
+    padding:12px 0;font-size:14px;color:var(--ink-soft);
+    border-bottom:1px solid var(--line);
+    background:var(--bg-soft);
+  }
+  .announce a{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border-radius:999px;background:#fff;
+    border:1px solid var(--line);font-weight:500;color:var(--ink);
+  }
+  .announce a:hover{border-color:#c9ced6;}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:72px 0 40px;text-align:center;}
+  .hero h1{
+    font-size:56px;line-height:1.08;letter-spacing:-.03em;
+    margin:0 auto;max-width:960px;font-weight:700;
+  }
+  .hero .marquee{
+    margin-top:28px;
+    display:flex;justify-content:center;flex-wrap:wrap;gap:10px;
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  .hero .marquee span{
+    padding:6px 12px;border:1px solid var(--line);border-radius:999px;
+    background:#fff;
+  }
+  .brandmarks{
+    display:flex;justify-content:center;flex-wrap:wrap;gap:18px;
+    margin:44px auto 0;max-width:900px;
+  }
+  .brandmarks img{
+    width:36px;height:36px;object-fit:contain;
+    filter:grayscale(1);opacity:.7;transition:.2s;
+  }
+  .brandmarks img:hover{filter:none;opacity:1;}
+  .hero-cta{margin-top:44px;display:flex;justify-content:center;gap:12px;}
+  .hero-cta .btn{padding:12px 22px;font-size:15px;border-radius:12px;}
+
+  /* ---------- Chips ---------- */
+  .chips{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:10px;
+    margin:36px auto 0;max-width:1000px;
+  }
+  .chip{
+    padding:8px 14px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:13.5px;color:var(--ink-soft);
+    cursor:pointer;transition:.15s;
+  }
+  .chip:hover{border-color:#c9ced6;color:var(--ink);background:var(--bg-soft);}
+
+  /* ---------- Chat mock ---------- */
+  .chat{
+    max-width:820px;margin:56px auto 0;
+    border:1px solid var(--line);border-radius:20px;
+    background:#fff;box-shadow:0 24px 60px -30px rgba(15,20,30,.18);
+    overflow:hidden;
+  }
+  .chat-head{
+    display:flex;align-items:center;gap:10px;
+    padding:14px 18px;border-bottom:1px solid var(--line);
+    font-size:13px;color:var(--muted);background:var(--bg-soft);
+  }
+  .chat-head .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;}
+  .chat-body{padding:24px 26px 28px;}
+  .msg{margin-bottom:16px;max-width:90%;}
+  .msg.user{margin-left:auto;background:var(--ink);color:#fff;padding:12px 16px;border-radius:16px 16px 4px 16px;font-size:15px;}
+  .msg.bot{background:var(--bg-soft);padding:14px 16px;border-radius:16px 16px 16px 4px;font-size:15px;color:var(--ink-soft);}
+  .msg.bot strong{color:var(--ink);}
+  .chat-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;padding-top:14px;border-top:1px dashed var(--line);}
+  .chat-tools .chip{font-size:12.5px;padding:6px 11px;}
+
+  /* ---------- Sections ---------- */
+  section{padding:80px 0;}
+  section.soft{background:var(--bg-soft);}
+  .section-head{max-width:760px;margin:0 auto 48px;text-align:center;}
+  .section-head h2{
+    font-size:40px;line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;font-weight:700;
+  }
+  .section-head p{color:var(--muted);font-size:17px;margin:0;}
+  .eyebrow{
+    display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);font-weight:600;margin-bottom:12px;
+  }
+
+  /* ---------- Table mock ---------- */
+  .table-mock{
+    max-width:1000px;margin:0 auto;border:1px solid var(--line);
+    border-radius:18px;background:#fff;overflow:hidden;
+    box-shadow:0 20px 50px -34px rgba(15,20,30,.2);
+  }
+  .table-mock .tm-head{
+    display:grid;grid-template-columns:2fr 1fr 1fr;
+    padding:14px 20px;background:var(--bg-soft);border-bottom:1px solid var(--line);
+    font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;
+  }
+  .table-mock .tm-row{
+    display:grid;grid-template-columns:2fr 1fr 1fr;
+    padding:14px 20px;border-bottom:1px solid var(--line);font-size:14.5px;align-items:center;
+  }
+  .table-mock .tm-row:last-child{border-bottom:none;}
+  .table-mock .tm-row .up{color:#0f9d58;font-weight:600;}
+  .two-col{
+    display:grid;grid-template-columns:1fr 1fr;gap:24px;
+    max-width:1000px;margin:0 auto;
+  }
+  .card{
+    border:1px solid var(--line);border-radius:16px;background:#fff;padding:24px;
+  }
+  .card h3{font-size:16px;margin:0 0 6px;letter-spacing:-.01em;}
+  .card .sub{font-size:13px;color:var(--muted);margin-bottom:16px;}
+  .kw-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;}
+  .kw-list li{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:10px 12px;border-radius:10px;background:var(--bg-soft);font-size:14px;
+  }
+  .kw-list li .delta{color:#0f9d58;font-weight:600;font-size:13px;}
+
+  /* ---------- Quote ---------- */
+  .quote{
+    max-width:900px;margin:0 auto;text-align:center;
+  }
+  .quote blockquote{
+    font-size:30px;line-height:1.35;letter-spacing:-.015em;
+    margin:0 0 24px;font-weight:600;color:var(--ink);
+  }
+  .quote figcaption{font-size:14px;color:var(--muted);}
+
+  /* ---------- Competitor grid ---------- */
+  .comp-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+    max-width:1200px;margin:0 auto;
+  }
+  .comp-card{
+    border:1px solid var(--line);border-radius:16px;background:#fff;padding:20px;
+  }
+  .comp-card h3{font-size:15px;margin:0 0 4px;letter-spacing:-.01em;}
+  .comp-card .tag{font-size:12px;color:var(--muted);margin-bottom:14px;}
+  .comp-card ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;}
+  .comp-card li{font-size:13.5px;color:var(--ink-soft);padding-left:14px;position:relative;}
+  .comp-card li::before{
+    content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;
+    background:var(--accent);opacity:.6;
+  }
+
+  /* ---------- Changelog ---------- */
+  .changelog{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:0;}
+  .entry{
+    display:grid;grid-template-columns:260px 1fr;gap:40px;
+    padding:28px 0;border-top:1px solid var(--line);
+  }
+  .entry:first-child{border-top:none;}
+  .entry h3{
+    font-size:16px;margin:0;letter-spacing:-.01em;color:var(--ink);
+    text-decoration:underline;text-decoration-color:transparent;transition:.15s;
+  }
+  .entry h3:hover{text-decoration-color:var(--ink);}
+  .entry p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6;}
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background:#0d0f12;color:#c8ccd3;padding:80px 0 40px;margin-top:40px;
+  }
+  .foot-top{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    gap:48px;flex-wrap:wrap;padding-bottom:48px;border-bottom:1px solid #23262d;
+  }
+  .foot-brand h2{
+    color:#fff;font-size:32px;letter-spacing:-.02em;margin:0 0 12px;max-width:420px;
+    line-height:1.15;
+  }
+  .foot-brand p{color:#8b919b;font-size:14px;margin:0;}
+  .foot-cols{
+    display:grid;grid-template-columns:repeat(6,minmax(120px,1fr));
+    gap:32px;padding:48px 0;
+  }
+  .foot-cols h4{
+    color:#fff;font-size:13px;letter-spacing:.06em;text-transform:uppercase;
+    margin:0 0 16px;font-weight:600;
+  }
+  .foot-cols ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;}
+  .foot-cols li{font-size:13.5px;color:#8b919b;}
+  .foot-cols li a:hover{color:#fff;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-top:32px;border-top:1px solid #23262d;font-size:13px;color:#8b919b;
+    flex-wrap:wrap;gap:16px;
+  }
+  .foot-bottom .logo{color:#fff;}
+
+  @media (max-width:1024px){
+    .comp-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-cols{grid-template-columns:repeat(3,1fr);}
+    .entry{grid-template-columns:1fr;gap:10px;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#"><span class="dot"></span>Brand</a>
+    <nav class="main">
+      <a href="#">Product</a>
+      <a href="#">Customers</a>
+      <a href="#">Pricing</a>
+      <a href="#">Changelog</a>
+      <a href="#">Ranking analytics</a>
+      <a href="#">Marketing teams</a>
+      <a href="#">Vs Sensor Tower</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn ghost" href="#">Sign in</a>
+      <a class="btn primary" href="#">Talk to sales</a>
+    </div>
+  </div>
+</header>
+
+<div class="announce">
+  <a href="#">See what’s new in Brand Changelog →</a>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Grow your app with self-learning marketing agents with Codex</h1>
+      <div class="marquee">
+        <span>Codex</span>
+        <span>ChatGPT</span>
+        <span>Claude</span>
+        <span>Claude Code</span>
+        <span>Grok Bot</span>
+        <span>Muse</span>
+        <span>OpenAI dots</span>
+        <span>OpenClaw</span>
+        <span>Hermes Agent</span>
+      </div>
+
+      <div class="brandmarks">
+        <img src="https://spek.app/brand-marks/codex.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/chatgpt.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/claude.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/claude-code.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/grok-bot.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/muse.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/openai-dots.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/openclaw.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+        <img src="https://spek.app/brand-marks/hermes-agent.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="">
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn primary" href="#">Get started</a>
+      </div>
+
+      <div class="chips">
+        <button class="chip">ASO Update</button>
+        <button class="chip">Where are installs up?</button>
+        <button class="chip">Which terms dropped out?</button>
+        <button class="chip">Which terms are missing?</button>
+        <button class="chip">Show me Headspace ads</button>
+        <button class="chip">Fastest 🇺🇸 US growth</button>
+        <button class="chip">Fastest campaign payback</button>
+        <button class="chip">Which headlines repeat?</button>
+        <button class="chip">App Store ads by country</button>
+        <button class="chip">Who runs Instagram ads?</button>
+        <button class="chip">Where is CPI rising?</button>
+        <button class="chip">Revenue per download</button>
+      </div>
+
+      <div class="chat">
+        <div class="chat-head"><span class="dot"></span> Brand Agent · live session</div>
+        <div class="chat-body">
+          <div class="msg user">What would you like me to help you improve?</div>
+          <div class="msg user">Which sleep keyword should we prioritize in the 🇺🇸 US ?</div>
+          <div class="msg bot">I’d replace “relaxation” with “bedtime stories” in the 🇺🇸 US keyword field. The search fits Calm’s narrated Sleep Stories, but Calm slipped from #8 to #13 for it this week.</div>
+          <div class="chat-tools">
+            <button class="chip">Suggestions 14</button>
+            <button class="chip">Good 21</button>
+            <button class="chip">All countries</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABLE / KEYWORDS -->
+  <section class="soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Ranking analytics</span>
+        <h2>Name 3</h2>
+        <p>Subtitle 1</p>
+      </div>
+
+      <div class="table-mock">
+        <div class="tm-head">
+          <div>Keywords 10</div>
+          <div>Rank</div>
+          <div>Change</div>
+        </div>
+        <div class="tm-row"><div>sleep meditation</div><div>#12</div><div class="up">+5</div></div>
+        <div class="tm-row"><div>meditation</div><div>#18</div><div class="up">+3</div></div>
+        <div class="tm-row"><div>guided meditation</div><div>#21</div><div class="up">+4</div></div>
+        <div class="tm-row"><div>sleep stories</div><div>#9</div><div class="up">+3</div></div>
+        <div class="tm-row"><div>deep sleep</div><div>#27</div><div class="up">+6</div></div>
+        <div class="tm-row"><div>body scan</div><div>#34</div><div class="up">+2</div></div>
+        <div class="tm-row"><div>rain sounds</div><div>#15</div><div class="up">+4</div></div>
+        <div class="tm-row"><div>box breathing</div><div>#41</div><div class="up">+3</div></div>
+        <div class="tm-row"><div>white noise</div><div>#22</div><div class="up">+2</div></div>
+        <div class="tm-row"><div>sleep sounds</div><div>#19</div><div class="up">+2</div></div>
+      </div>
+
+      <div class="two-col" style="margin-top:32px;">
+        <div class="card">
+          <h3>Needs attention</h3>
+          <div class="sub">Keywords slipping in the US this week</div>
+          <ul class="kw-list">
+            <li>sleep meditation <span class="delta">+5</span></li>
+            <li>meditation <span class="delta">+3</span></li>
+            <li>guided meditation <span class="delta">+4</span></li>
+            <li>sleep stories <span class="delta">+3</span></li>
+            <li>deep sleep <span class="delta">+6</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Opportunities</h3>
+          <div class="sub">Suggested additions to your listing</div>
+          <ul class="kw-list">
+            <li>body scan <span class="delta">+2</span></li>
+            <li>rain sounds <span class="delta">+4</span></li>
+            <li>box breathing <span class="delta">+3</span></li>
+            <li>white noise <span class="delta">+2</span></li>
+            <li>sleep sounds <span class="delta">+2</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section>
+    <div class="wrap">
+      <figure class="quote">
+        <blockquote>Brand turned hours of manual research into a system that keeps learning &amp; pushing our growth forward.</blockquote>
+        <figcaption>Murat Odemis Founder, UNIVENN</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STRUCTURE / AGENT -->
+  <section class="soft">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>You needed a marketing structure to scale, so we built Brand</h2>
+        <p>Every app founder has that spreadsheet of keywords, competitor ads and revenue estimates. Now you can just ask.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Marketing</h3>
+          <div class="sub">Research each app and its competitors</div>
+          <ul class="kw-list">
+            <li>How should our ad open?</li>
+            <li>Which collage terms fit?</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Research</h3>
+          <div class="sub">Ask the Agent</div>
+          <ul class="kw-list">
+            <li>How do our templates rank?</li>
+            <li>Where do creators get stuck?</li>
+            <li>How do rivals pitch templates?</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:32px;">
+        <img src="https://spek.app/marketing/landing2/dock/grok.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N" alt="" style="width:44px;height:44px;margin:0 auto;opacity:.85;">
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETITORS -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Research your app and its competitors</h2>
+        <p>Brand keeps a live picture of every rival in your category.</p>
+      </div>
+
+      <div class="comp-grid">
+        <div class="comp-card">
+          <h3>Clay</h3>
+          <div class="tag">Marketing</div>
+          <ul>
+            <li>How should our ad open?</li>
+            <li>Which collage terms fit?</li>
+          </ul>
+        </div>
+        <div class="comp-card">
+          <h3>Aesthetic</h3>
+          <div class="tag">Design</div>
+          <ul>
+            <li>Which theme should lead?</li>
+            <li>How do people find icons?</li>
+            <li>Which screenshot gets a tap?</li>
+            <li>Is widget setup too long?</li>
+            <li>Where do rival widgets rank?</li>
+            <li>What belongs in a paid pack?</li>
+            <li>What do reviewers want?</li>
+          </ul>
+        </div>
+        <div class="comp-card">
+          <h3>Whisper</h3>
+          <div class="tag">Voice</div>
+          <ul>
+            <li>Is our store pitch clear?</li>
+            <li>What pairs with “voice memo”?</li>
+            <li>How do accents affect accuracy?</li>
+            <li>Can a rival rank for dictation?</li>
+          </ul>
+        </div>
+        <div class="comp-card">
+          <h3>Kompanion</h3>
+          <div class="tag">Habits</div>
+          <ul>
+            <li>How do we pitch a challenge?</li>
+            <li>How do people find meal plans?</li>
+            <li>When do streaks break?</li>
+            <li>Which reminder time works?</li>
+            <li>Is our listing easy to find?</li>
+            <li>What do rival plans promise?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANGELOG -->
+  <section class="soft">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Recently shipped</h2>
+      </div>
+
+      <div class="changelog">
+        <div class="entry">
+          <h3><a href="#">Your next market, already selected</a></h3>
+          <p>Generate suggestions now starts with markets you haven't researched yet. Markets you've already worked on are marked Reviewed, so you can expand your reach without accidentally repeating the last run.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">New languages, more ways in</a></h3>
+          <p>An English listing shouldn't limit the markets you explore. Brand now offers better support for discovering keyword opportunities in other languages.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">A clearer path into new markets</a></h3>
+          <p>Localized drafts now have a clearer place in the Editor. Languages with prepared suggestions are marked Suggestions waiting, even before the localization is open in App Store Connect.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Set your competitive context</a></h3>
+          <p>Competitor setup now starts with a focused search. Find the apps that matter to your category and choose the rivals you want the Agent to research.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Less pinch, more progress</a></h3>
+          <p>Keyword research and proposal review fit smaller screens more naturally. Keyword tables become stacked cards, country labels sit above their changes, and section tabs scroll without crowding the page actions.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Every keyword decision, in context</a></h3>
+          <p>The Needs attention view now groups keywords by market. Open a removal to inspect the affected phrases alongside rank, estimated volume, relevance, and chance.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Cleaner signals, clearer trends</a></h3>
+          <p>A day that's still collecting observations should not look like a sudden drop. Analytics now leaves incomplete days out of the trend instead of treating missing observations as lost visibility.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Your listing has a memory</a></h3>
+          <p>Listing history now keeps an archive of the App Store versions Brand has observed. Older updates remain on your timeline even after they leave App Store Connect's available version history.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Meet Analytics</a></h3>
+          <p>A dedicated view of your app's App Store search visibility. Follow tracked keyword rankings, compare competitor share of voice, and explore how the picture changes from one country to another.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Your brand, your boundaries</a></h3>
+          <p>Keyword suggestions now better respect your brand preferences across markets, with fewer unwanted competitor names in proposed listing text.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Research each market in its own language</a></h3>
+          <p>The Agent writes for the country you are shipping to, not a translated copy of the US listing. You choose which markets go into a run; the rest stay out of that draft.</p>
+        </div>
+        <div class="entry">
+          <h3><a href="#">Accept or reject one keyword at a time</a></h3>
+          <p>Each chip shows the current word next to the proposed one. Tap a chip for Target and Related, then keep or drop that change without touching the rest of the field.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:0;">
+        <h2>Your next stage of growth starts with Brand</h2>
+        <div style="margin-top:28px;">
+          <a class="btn primary" href="#" style="padding:14px 26px;font-size:15px;border-radius:12px;">Get started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="#" style="color:#fff;margin-bottom:16px;"><span class="dot"></span>Brand</a>
+        <h2>Self-learning marketing agents</h2>
+        <p>Built for founders who want their growth to compound.</p>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+        <a class="btn" href="#" style="background:#fff;border-color:#fff;color:#0d0f12;">Talk to sales</a>
+        <a class="btn" href="#" style="background:transparent;border-color:#2b2f37;color:#fff;">Sign in</a>
+      </div>
+    </div>
+
+    <div class="foot-cols">
+      <div>
+        <h4>AI Agents</h4>
+        <ul>
+          <li>ChatGPT</li>
+          <li>OpenAI dots</li>
+          <li>Claude</li>
+          <li>Claude Duet</li>
+          <li>Claude Cowork</li>
+          <li>Claude Code</li>
+          <li>Codex</li>
+          <li>Cursor</li>
+          <li>Gemini</li>
+          <li>OpenClaw</li>
+          <li>Hermes Agent</li>
+          <li>Grok Bot</li>
+          <li>Grok Build</li>
+          <li>DeepSeek</li>
+          <li>Kimi K3</li>
+          <li>Muse</li>
+          <li>Manus</li>
+          <li>Cue</li>
+          <li>Perplexity Computer</li>
+          <li>Paperclip</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Use cases</h4>
+        <ul>
+          <li><a href="#">Ranking analytics</a></li>
+          <li><a href="#">Marketing teams</a></li>
+          <li><a href="#">Vs Sensor Tower</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Alternatives</h4>
+        <ul>
+          <li><a href="#">Vs Sensor Tower</a></li>
+          <li><a href="#">Ranking analytics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reports</h4>
+        <ul>
+          <li><a href="#">Changelog</a></li>
+          <li><a href="#">Product</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Talk to sales</a></li>
+          <li><a href="#">Sign in</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Customers</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Customers</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Changelog</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© Brand. All rights reserved.</span>
+      <span>Self-learning marketing agents</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "pair_id": "milkinside-com",
+  "url": "https://milkinside.com/",
+  "page_type": "agency",
+  "brand": "milkinside",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 9090,
+    "captured_height": 8000,
+    "blank_fraction": 0.87
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

@@ -1,0 +1,126 @@
+{
+  "pair_id": "offsuit-app",
+  "page_type": "games",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Dead simple, deliberately designed."
+    },
+    {
+      "type": "p",
+      "text": "Poker"
+    },
+    {
+      "type": "p",
+      "text": "Blackjack"
+    },
+    {
+      "type": "p",
+      "text": "What should we make next?"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Solitaire"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Baccarat"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "Roulette"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Slots"
+    },
+    {
+      "type": "p",
+      "text": "Brand Games is a small team of designers and developers who love card games, but hate scams. We care deeply about building experiences that are as thoughtful as they are fun."
+    },
+    {
+      "type": "p",
+      "text": "Games"
+    },
+    {
+      "type": "p",
+      "text": "Company"
+    },
+    {
+      "type": "link",
+      "text": "About"
+    },
+    {
+      "type": "link",
+      "text": "Terms"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "p",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "Email"
+    },
+    {
+      "type": "link",
+      "text": "Discord"
+    },
+    {
+      "type": "link",
+      "text": "Facebook"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "Reddit"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand Games, Inc."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://offsuit.app/_next/image?url=%2Fimages%2Fsolitaire.png&w=3840&q=75",
+      "alt": "Solitaire"
+    },
+    {
+      "src": "https://offsuit.app/_next/image?url=%2Fimages%2Fbaccarat.png&w=3840&q=75",
+      "alt": "Baccarat"
+    },
+    {
+      "src": "https://offsuit.app/_next/image?url=%2Fimages%2Froulette.png&w=3840&q=75",
+      "alt": "Roulette"
+    },
+    {
+      "src": "https://offsuit.app/_next/image?url=%2Fimages%2Fslots.png&w=3840&q=75",
+      "alt": "Slots"
+    }
+  ]
+}

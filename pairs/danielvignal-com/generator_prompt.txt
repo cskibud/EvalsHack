@@ -1,0 +1,79 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: portfolio
+Navigation links: Work, About, Photo
+
+Content, in order (images are referenced as IMAGE n):
+h1: Brand Director of Photography
+button: Filters
+button: All
+button: Commercial
+button: Music Video
+button: Narrative
+[IMAGE 0]
+p: The Row Spring '26 Alexandre Silberstein
+[IMAGE 1]
+p: Myth Magazine TORSO
+[IMAGE 2]
+p: NIKE DN8 Ilya Chemetoff
+[IMAGE 3]
+p: Louis Vuitton Gabriel Moses
+[IMAGE 4]
+p: Sp5der x Adidas Bing Cao
+[IMAGE 5]
+p: Nike x Carhartt WIP Bing Cao
+[IMAGE 6]
+p: Tiffany & Co Ramez Silyan
+[IMAGE 7]
+p: Strange Goodbye (2026) Gonzalo Hergueta
+[IMAGE 8]
+p: Cosmos Aidan Cullen
+[IMAGE 9]
+p: Orebella Elizaveta Porodina
+[IMAGE 10]
+p: Necessaire Vitali Gelwich
+[IMAGE 11]
+p: Lee Jeans Sergi Castella
+p: The Designer is Dead (2025) Gonzalo Hergueta
+p: Liquid IV Simon Cahn
+p: Tosca Sergi Castella
+p: La Pistola Ramez Silyan
+p: Latto - It's Givin Chandler Lass
+p: Lil Tjay ft. Summer Walker - Stressed Omar Jones
+p: Aime Leon Dore - Monster Aidan Cullen
+p: Aime Leon Dore - Newsstand Aidan Cullen
+p: Ela Minus - They Told Us It Was Hard Will Dohrn
+p: Embaci Studio Junbi
+p: Blame My Youth - Fantastic Nathan Smith
+p: Gus Dapperton - Palms Kevin Lombardo
+p: Bitget 91 Rules
+p: Khaite x Oliver People Hanna Tveite
+p: Laura Mercier Charlotte Wales
+p: McVeigh (2025) Mike Ott
+p: Parsons Roger Guardia
+p: SCAD Jess Farran
+p: Shiseido Jo Motoya
+p: Tems - Boy O Boy Loris Russier
+p: The Knocks - All About You Nathan R. Smith
+p: Limbo Alex Ramsey
+
+Images:
+IMAGE 0: https://cdn.sanity.io/images/hbafqp0r/production/f277be4feb2f0f2f0332aac30ef157e42880b7c6-1920x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: The Row Spring '26 · Alexandre Silberstein)
+IMAGE 1: https://cdn.sanity.io/images/hbafqp0r/production/57751dc84ec5691ff94b538a036722712148ca15-1440x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Myth Magazine · TORSO)
+IMAGE 2: https://cdn.sanity.io/images/hbafqp0r/production/c810dd26c43f0b417a1d74baeab442072ea248b9-1920x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: NIKE DN8 · Ilya Chemetoff)
+IMAGE 3: https://cdn.sanity.io/images/hbafqp0r/production/4315c12ffe130a9b0467b3f528e54bf8204ea6ba-1920x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Louis Vuitton · Gabriel Moses)
+IMAGE 4: https://cdn.sanity.io/images/hbafqp0r/production/c93f5a39ef15ed82e8950a1bcee2a97fe2031588-1920x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Sp5der x Adidas · Bing Cao)
+IMAGE 5: https://cdn.sanity.io/images/hbafqp0r/production/96ff21fb2383c0333456fef006ab842b851217a0-1422x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Nike x Carhartt WIP · Bing Cao)
+IMAGE 6: https://cdn.sanity.io/images/hbafqp0r/production/42d562cf82bf54889b1a3db4de6c9d0867a563b5-1440x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Tiffany & Co · Ramez Silyan)
+IMAGE 7: https://cdn.sanity.io/images/hbafqp0r/production/f5c4e223d82bbd5e1c340caebbe237dd55180816-1800x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Strange Goodbye (2026) · Gonzalo Hergueta)
+IMAGE 8: https://cdn.sanity.io/images/hbafqp0r/production/f1731fc0cb3617051451184540dc4d592a45fcac-1440x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Cosmos · Aidan Cullen)
+IMAGE 9: https://cdn.sanity.io/images/hbafqp0r/production/b1c1e2f9f1facedc52fecb3ea0a95dadb500fd6b-1920x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Orebella · Elizaveta Porodina)
+IMAGE 10: https://cdn.sanity.io/images/hbafqp0r/production/877f44e56a5ae94ea2b5ad8964474de730b905c5-1440x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Necessaire · Vitali Gelwich)
+IMAGE 11: https://cdn.sanity.io/images/hbafqp0r/production/ef4b7acfbe0abc4b316cd607bbda9f1f6c2cd408-1440x1080.jpg?auto=format&fit=max&q=85&w=1100  (alt: Lee Jeans · Sergi Castella)

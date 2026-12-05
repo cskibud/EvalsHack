@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Director of Photography</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: #0a0a0a;
+    color: #f2f2f0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10, 10, 10, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e1e1e;
+  }
+
+  .header-inner {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 22px 48px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #f2f2f0;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  nav {
+    display: flex;
+    gap: 34px;
+  }
+
+  nav a {
+    color: #9a9a96;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+    position: relative;
+  }
+
+  nav a:hover,
+  nav a.active {
+    color: #f2f2f0;
+  }
+
+  nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -6px;
+    height: 1px;
+    background: #f2f2f0;
+  }
+
+  /* ---------- Hero / Title ---------- */
+  .hero {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 88px 48px 48px;
+  }
+
+  h1 {
+    font-size: clamp(48px, 6.4vw, 92px);
+    font-weight: 500;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    max-width: 900px;
+    color: #f2f2f0;
+  }
+
+  /* ---------- Filters ---------- */
+  .filters {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 48px 56px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .filters button {
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #b4b4b0;
+    background: transparent;
+    border: 1px solid #2b2b2b;
+    border-radius: 100px;
+    padding: 9px 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .filters button:hover {
+    color: #f2f2f0;
+    border-color: #555;
+  }
+
+  .filters button.filters-label {
+    color: #6b6b67;
+    border-color: transparent;
+    padding-left: 0;
+    padding-right: 14px;
+    cursor: default;
+    letter-spacing: 0.16em;
+  }
+
+  .filters button.filters-label:hover {
+    color: #6b6b67;
+    border-color: transparent;
+  }
+
+  .filters button.active {
+    background: #f2f2f0;
+    color: #0a0a0a;
+    border-color: #f2f2f0;
+  }
+
+  /* ---------- Gallery ---------- */
+  .gallery {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 48px 120px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 40px 24px;
+  }
+
+  .item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .item.wide {
+    grid-column: span 3;
+  }
+
+  .item.half {
+    grid-column: span 3;
+  }
+
+  .item.third {
+    grid-column: span 2;
+  }
+
+  .item figure {
+    position: relative;
+    overflow: hidden;
+    background: #141414;
+    aspect-ratio: 16 / 9;
+  }
+
+  .item figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+  }
+
+  .item:hover figure img {
+    transform: scale(1.035);
+    filter: brightness(0.82);
+  }
+
+  .item figcaption {
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: #a8a8a4;
+    padding-top: 12px;
+    line-height: 1.45;
+  }
+
+  .item figcaption .sep {
+    color: #4a4a48;
+    padding: 0 3px;
+  }
+
+  /* ---------- Text-only entries ---------- */
+  .item.text-only {
+    justify-content: flex-start;
+  }
+
+  .item.text-only .text-card {
+    border-top: 1px solid #1e1e1e;
+    padding-top: 14px;
+    min-height: 100%;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .item.text-only p {
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: #a8a8a4;
+    line-height: 1.5;
+  }
+
+  .item.text-only p .sep {
+    color: #4a4a48;
+    padding: 0 3px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid #1e1e1e;
+  }
+
+  .footer-inner {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 36px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-inner .brand-name {
+    font-size: 12px;
+    color: #6b6b67;
+  }
+
+  .footer-inner span {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #4a4a48;
+  }
+
+  /* ---------- Responsive safety (below 1440 desktop) ---------- */
+  @media (max-width: 1100px) {
+    .header-inner,
+    .hero,
+    .filters,
+    .gallery,
+    .footer-inner {
+      padding-left: 32px;
+      padding-right: 32px;
+    }
+    .gallery {
+      gap: 32px 20px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .header-inner {
+      padding: 18px 20px;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    nav {
+      gap: 22px;
+    }
+    .hero {
+      padding: 56px 20px 32px;
+    }
+    h1 {
+      font-size: 44px;
+    }
+    .filters {
+      padding: 0 20px 40px;
+    }
+    .gallery {
+      padding: 0 20px 80px;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .item.wide,
+    .item.half,
+    .item.third {
+      grid-column: span 1;
+    }
+    .footer-inner {
+      padding: 28px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="brand-name">Brand</a>
+      <nav>
+        <a href="#" class="active">Work</a>
+        <a href="#">About</a>
+        <a href="#">Photo</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Brand Director of Photography</h1>
+  </section>
+
+  <section class="filters" aria-label="Filter work by category">
+    <button type="button" class="filters-label">Filters</button>
+    <button type="button" class="active">All</button>
+    <button type="button">Commercial</button>
+    <button type="button">Music Video</button>
+    <button type="button">Narrative</button>
+  </section>
+
+  <main class="gallery">
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/f277be4feb2f0f2f0332aac30ef157e42880b7c6-1920x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="The Row Spring '26 · Alexandre Silberstein" loading="lazy">
+      </figure>
+      <figcaption>The Row Spring '26 <span class="sep">·</span> Alexandre Silberstein</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/57751dc84ec5691ff94b538a036722712148ca15-1440x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Myth Magazine · TORSO" loading="lazy">
+      </figure>
+      <figcaption>Myth Magazine TORSO</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/c810dd26c43f0b417a1d74baeab442072ea248b9-1920x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="NIKE DN8 · Ilya Chemetoff" loading="lazy">
+      </figure>
+      <figcaption>NIKE DN8 Ilya Chemetoff</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/4315c12ffe130a9b0467b3f528e54bf8204ea6ba-1920x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Louis Vuitton · Gabriel Moses" loading="lazy">
+      </figure>
+      <figcaption>Louis Vuitton Gabriel Moses</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/c93f5a39ef15ed82e8950a1bcee2a97fe2031588-1920x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Sp5der x Adidas · Bing Cao" loading="lazy">
+      </figure>
+      <figcaption>Sp5der x Adidas Bing Cao</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/96ff21fb2383c0333456fef006ab842b851217a0-1422x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Nike x Carhartt WIP · Bing Cao" loading="lazy">
+      </figure>
+      <figcaption>Nike x Carhartt WIP Bing Cao</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/42d562cf82bf54889b1a3db4de6c9d0867a563b5-1440x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Tiffany &amp; Co · Ramez Silyan" loading="lazy">
+      </figure>
+      <figcaption>Tiffany &amp; Co Ramez Silyan</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/f5c4e223d82bbd5e1c340caebbe237dd55180816-1800x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Strange Goodbye (2026) · Gonzalo Hergueta" loading="lazy">
+      </figure>
+      <figcaption>Strange Goodbye (2026) Gonzalo Hergueta</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/f1731fc0cb3617051451184540dc4d592a45fcac-1440x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Cosmos · Aidan Cullen" loading="lazy">
+      </figure>
+      <figcaption>Cosmos Aidan Cullen</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/b1c1e2f9f1facedc52fecb3ea0a95dadb500fd6b-1920x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Orebella · Elizaveta Porodina" loading="lazy">
+      </figure>
+      <figcaption>Orebella Elizaveta Porodina</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/877f44e56a5ae94ea2b5ad8964474de730b905c5-1440x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Necessaire · Vitali Gelwich" loading="lazy">
+      </figure>
+      <figcaption>Necessaire Vitali Gelwich</figcaption>
+    </article>
+
+    <article class="item wide">
+      <figure>
+        <img src="https://cdn.sanity.io/images/hbafqp0r/production/ef4b7acfbe0abc4b316cd607bbda9f1f6c2cd408-1440x1080.jpg?auto=format&fit=max&q=85&w=1100" alt="Lee Jeans · Sergi Castella" loading="lazy">
+      </figure>
+      <figcaption>Lee Jeans Sergi Castella</figcaption>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>The Designer is Dead (2025) Gonzalo Hergueta</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Liquid IV Simon Cahn</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Tosca Sergi Castella</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>La Pistola Ramez Silyan</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Latto - It's Givin Chandler Lass</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Lil Tjay ft. Summer Walker - Stressed Omar Jones</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Aime Leon Dore - Monster Aidan Cullen</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Aime Leon Dore - Newsstand Aidan Cullen</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Ela Minus - They Told Us It Was Hard Will Dohrn</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Embaci Studio Junbi</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Blame My Youth - Fantastic Nathan Smith</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Gus Dapperton - Palms Kevin Lombardo</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Bitget 91 Rules</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Khaite x Oliver People Hanna Tveite</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Laura Mercier Charlotte Wales</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>McVeigh (2025) Mike Ott</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Parsons Roger Guardia</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>SCAD Jess Farran</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Shiseido Jo Motoya</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Tems - Boy O Boy Loris Russier</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>The Knocks - All About You Nathan R. Smith</p>
+      </div>
+    </article>
+
+    <article class="item text-only third">
+      <div class="text-card">
+        <p>Limbo Alex Ramsey</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="brand-name">Brand</span>
+      <span>Director of Photography — Portfolio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

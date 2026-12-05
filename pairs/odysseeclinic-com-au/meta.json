@@ -1,0 +1,34 @@
+{
+  "pair_id": "odysseeclinic-com-au",
+  "url": "https://www.odysseeclinic.com.au/",
+  "page_type": "healthcare",
+  "brand": "odysseeclinic",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 9066,
+    "captured_height": 8000,
+    "blank_fraction": 0.2
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:06:29",
+    "usage": {
+      "prompt_tokens": 1865,
+      "total_tokens": 7814,
+      "completion_tokens": 5949,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 7320,
+    "captured_height": 7320,
+    "blank_fraction": 0.31
+  },
+  "length_ratio": 0.92,
+  "kept": true,
+  "qa_notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "pair_id": "onlines-com-ar",
+  "url": "https://onlines.com.ar/",
+  "page_type": "agency",
+  "brand": "onlines",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 9050,
+    "captured_height": 8000,
+    "blank_fraction": 0.47
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

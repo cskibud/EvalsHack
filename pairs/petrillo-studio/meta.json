@@ -1,0 +1,14 @@
+{
+  "pair_id": "petrillo-studio",
+  "url": "https://petrillo.studio/",
+  "page_type": "portfolio",
+  "brand": "petrillo",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.02
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

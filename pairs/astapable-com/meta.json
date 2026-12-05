@@ -1,0 +1,34 @@
+{
+  "pair_id": "astapable-com",
+  "url": "https://astapable.com/",
+  "page_type": "portfolio",
+  "brand": "astapable",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 4293,
+    "captured_height": 4293,
+    "blank_fraction": 0.33
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:04:08",
+    "usage": {
+      "prompt_tokens": 1395,
+      "total_tokens": 7782,
+      "completion_tokens": 6387,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4878,
+    "captured_height": 4878,
+    "blank_fraction": 0.17
+  },
+  "length_ratio": 1.14,
+  "kept": true,
+  "qa_notes": ""
+}

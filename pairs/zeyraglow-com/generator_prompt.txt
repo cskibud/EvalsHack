@@ -1,0 +1,70 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: Our story, Shop, Cart ( 0 ), Shop our products, Home, Shipping & returns, Privacy policy, Terms & conditions, +971 50 512 7936, enquiries@Brand.com
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+button: Close
+p: Taxes, shipping and promos are calculated at checkout.
+[IMAGE 0]
+h1: Body care you'll actually keep using
+p: Inspired by Moroccan beauty rituals and crafted with natural ingredients for soft, radiant skin.
+link: Shop now
+[IMAGE 1]
+link: Scroll down
+[IMAGE 2]
+[IMAGE 3]
+link: Glow Nila Body Cream
+p: Soft daily moisture, with argan
+[IMAGE 4]
+[IMAGE 5]
+link: Glow Nila Body Scrub
+p: A rinse-off body scrub with argan, for uneven-feeling
+[IMAGE 6]
+[IMAGE 7]
+link: Glow Nila Powder
+p: A traditional beauty powder with Moroccan roots
+[IMAGE 8]
+[IMAGE 9]
+link: The Zeyra Ritual Bag
+p: Elevate your order with our signature Brand
+h2: Some days are quick. Some aren't
+p: Our products work individually, and they also sit well together.
+[IMAGE 10]
+h2: Natural ingredients for everyday rituals
+h2: Natural ingredients for everyday rituals.
+p: Inspired by Moroccan Nila, argan oil and botanicals for soft, radiant skin.
+link: Learn more
+link: @Brand
+h2: Let's connect through #HonestBeauty
+link: @tsulangeyor
+[IMAGE 11]
+link: @38fuel
+link: @ringailedemsyte
+link: See more
+p: © Brand, All rights reserved
+p: Products
+p: Pages
+p: Contacts Phone Email Instagram
+
+Images:
+IMAGE 0: https://zeyraglow.com/wp-content/uploads/2026/07/star.png  (alt: none)
+IMAGE 1: https://zeyraglow.com/wp-content/uploads/2026/07/front.png  (alt: none)
+IMAGE 2: https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_jar.webp  (alt: Glow Nila Body Cream)
+IMAGE 3: https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_texture.webp  (alt: none)
+IMAGE 4: https://zeyraglow.com/wp-content/uploads/2026/06/product-page-scrub_jar.webp  (alt: Glow Nila Body Scrub)
+IMAGE 5: https://zeyraglow.com/wp-content/uploads/2026/06/product-page_texture.webp  (alt: none)
+IMAGE 6: https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_jar.webp  (alt: Glow Nila Powder)
+IMAGE 7: https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_texture.webp  (alt: none)
+IMAGE 8: https://zeyraglow.com/wp-content/uploads/2026/06/bag.webp  (alt: The Zeyra Ritual Bag)
+IMAGE 9: https://zeyraglow.com/wp-content/uploads/2026/06/products.webp  (alt: none)
+IMAGE 10: https://zeyraglow.com/wp-content/uploads/2026/06/woodygphoto_1728458946_3474887954097108156_201706637-1.png  (alt: Blue ingredient powder)
+IMAGE 11: https://zeyraglow.com/wp-content/uploads/2026/06/Instagram-post-6.png  (alt: Social post)

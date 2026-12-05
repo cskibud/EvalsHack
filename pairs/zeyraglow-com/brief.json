@@ -1,0 +1,241 @@
+{
+  "pair_id": "zeyraglow-com",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "Our story",
+    "Shop",
+    "Cart ( 0 )",
+    "Shop our products",
+    "Home",
+    "Shipping & returns",
+    "Privacy policy",
+    "Terms & conditions",
+    "+971 50 512 7936",
+    "enquiries@Brand.com"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "button",
+      "text": "Close"
+    },
+    {
+      "type": "p",
+      "text": "Taxes, shipping and promos are calculated at checkout."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Body care you'll actually keep using"
+    },
+    {
+      "type": "p",
+      "text": "Inspired by Moroccan beauty rituals and crafted with natural ingredients for soft, radiant skin."
+    },
+    {
+      "type": "link",
+      "text": "Shop now"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "link",
+      "text": "Scroll down"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "link",
+      "text": "Glow Nila Body Cream"
+    },
+    {
+      "type": "p",
+      "text": "Soft daily moisture, with argan"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "link",
+      "text": "Glow Nila Body Scrub"
+    },
+    {
+      "type": "p",
+      "text": "A rinse-off body scrub with argan, for uneven-feeling"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "link",
+      "text": "Glow Nila Powder"
+    },
+    {
+      "type": "p",
+      "text": "A traditional beauty powder with Moroccan roots"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "The Zeyra Ritual Bag"
+    },
+    {
+      "type": "p",
+      "text": "Elevate your order with our signature Brand"
+    },
+    {
+      "type": "h2",
+      "text": "Some days are quick. Some aren't"
+    },
+    {
+      "type": "p",
+      "text": "Our products work individually, and they also sit well together."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "h2",
+      "text": "Natural ingredients for everyday rituals"
+    },
+    {
+      "type": "h2",
+      "text": "Natural ingredients for everyday rituals."
+    },
+    {
+      "type": "p",
+      "text": "Inspired by Moroccan Nila, argan oil and botanicals for soft, radiant skin."
+    },
+    {
+      "type": "link",
+      "text": "Learn more"
+    },
+    {
+      "type": "link",
+      "text": "@Brand"
+    },
+    {
+      "type": "h2",
+      "text": "Let's connect through #HonestBeauty"
+    },
+    {
+      "type": "link",
+      "text": "@tsulangeyor"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "@38fuel"
+    },
+    {
+      "type": "link",
+      "text": "@ringailedemsyte"
+    },
+    {
+      "type": "link",
+      "text": "See more"
+    },
+    {
+      "type": "p",
+      "text": "© Brand, All rights reserved"
+    },
+    {
+      "type": "p",
+      "text": "Products"
+    },
+    {
+      "type": "p",
+      "text": "Pages"
+    },
+    {
+      "type": "p",
+      "text": "Contacts Phone Email Instagram"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/07/star.png",
+      "alt": ""
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/07/front.png",
+      "alt": ""
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_jar.webp",
+      "alt": "Glow Nila Body Cream"
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_texture.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/product-page-scrub_jar.webp",
+      "alt": "Glow Nila Body Scrub"
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/product-page_texture.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_jar.webp",
+      "alt": "Glow Nila Powder"
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_texture.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/bag.webp",
+      "alt": "The Zeyra Ritual Bag"
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/products.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/woodygphoto_1728458946_3474887954097108156_201706637-1.png",
+      "alt": "Blue ingredient powder"
+    },
+    {
+      "src": "https://zeyraglow.com/wp-content/uploads/2026/06/Instagram-post-6.png",
+      "alt": "Social post"
+    }
+  ]
+}

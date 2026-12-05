@@ -1,0 +1,65 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: healthcare
+Navigation links: Treatments, Book Consultation, Concerns, About, Instagram, Gift Cards
+
+Content, in order (images are referenced as IMAGE n):
+h1: Medical aesthetics for timeless results.
+button: Menu
+[IMAGE 0]
+[IMAGE 1]
+h2: At Odyssée, we prioritise a personalised approach. Visit our Hunters Hill space for a transformative experience in your aesthetic journey.
+p: Clarity precedes creation. Begin your tailored journey with a bespoke plan guided by science, precision, and exceptional care.
+h2: Why Odyssée?
+h3: An experience like no other
+p: More than a treatment, Odyssée is a restoration. Each visit offers a moment to relax, rejuvenate, and feel reborn.
+h3: Bespoke treatment
+p: No two faces are the same. Every treatment is carefully tailored to your lifestyle, your goals, your unique skin type and the time you have to recover.
+h3: Multi-modality efficiency
+p: Innovation delivers synergy. Using our expertise, we combine complimentary treatments and products to provide you with more efficient and cohesive results.
+h3: The art of skin renewal
+p: Where your skin meets its potential. We restore integrity and balance to skin that's been stretched, stressed, or scarred - gently guiding it back to its best.
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+p: Our Philosophy
+h3: Every treatment at Odyssée is grounded in evidence-based medicine and the latest advances in aesthetic science. Our practitioners combine anatomical precision with research-backed techniques to achieve results that are both safe and long lasting.
+link: Explore treatments
+h2: Method, not myth.
+p: Behind every treatment lies a commitment to science, research and refinement, ensuring results that are safe, precise and enduring.
+[IMAGE 5]
+h2: B E S P O K E M E D I C A L A E S T H E T I C
+h3: We combine medical knowledge with aesthetic artistry to create care that feels personal and precise.
+h2: Our approach
+p: Every treatment is carefully tailored to your lifestyle, your goals, your unique skin type and the time you have to recover. Learn about the treatments that define our approach and the team who bring it to life.
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+link: Get Directions
+link: info@Brand.com.au
+link: (02) 9140 0868
+link: Privacy Policy
+link: Terms of Use
+link: Site by Nightjar
+p: Begin your tailored journey
+[IMAGE 9]
+p: Medical aesthetics for timeless results. A transformative experience in your aesthetic journey.
+
+Images:
+IMAGE 0: https://cdn.sanity.io/images/jk7ok3ks/production/7b0fe4636ce1a622cb71e46f97ce9e27cf6bac7a-2821x1667.jpg/SHOT02_0309.jpg?rect=134,42,2492,1625&fp-x=0.4892718294797087&fp-y=0.5124781804086795&w=320&h=209&q=90&fit=crop&crop=focalpoint&auto=format  (alt: A womans face close up)
+IMAGE 1: https://cdn.sanity.io/images/jk7ok3ks/production/9f881c9ea6cf60a329fea3dfb73b15cd9b00e2e6-1856x2304.jpg/Gemini_Generated_Image_t6uesdt6uesdt6ue.jpeg?rect=160,0,1536,2304&w=320&h=480&q=90&fit=min&auto=format  (alt: none)
+IMAGE 2: https://cdn.sanity.io/images/jk7ok3ks/production/ff754d51a5655e1d95a03df098f4725ad426d2c5-8114x5412.png/SHOT05_0465.png?rect=2196,416,3416,4996&fp-x=0.4811236746667801&fp-y=0.5384545725730845&w=320&h=468&q=90&fit=crop&crop=focalpoint&auto=format  (alt: none)
+IMAGE 3: https://cdn.sanity.io/images/jk7ok3ks/production/e007bf68879e72e879605abf15f147bac664a2bd-2001x3000.jpg/SHOT05_00410_Web.jpg?rect=0,108,2001,2892&fp-x=0.5240609186660918&fp-y=0.4311501201917502&w=320&h=462&q=90&fit=crop&crop=focalpoint&auto=format  (alt: none)
+IMAGE 4: https://cdn.sanity.io/images/jk7ok3ks/production/d353e73bc43a53e2b0b85238433845a6129bec6c-5292x7934.jpg/SHOT01_0295.jpg?w=320&h=480&q=90&auto=format  (alt: none)
+IMAGE 5: https://cdn.sanity.io/images/jk7ok3ks/production/c762884e694a9e04d78ceae2b04aba058518c1fe-2500x1667.jpg/SHOT02_0300_collaged_Web.jpg?rect=147,0,2275,1469&fp-x=0.5474243494020029&fp-y=0.4481215816397982&w=320&h=207&q=90&fit=crop&crop=focalpoint&auto=format  (alt: none)
+IMAGE 6: https://cdn.sanity.io/images/jk7ok3ks/production/a882186ef21fc35c8eb2671c07c44c8f008e2d9e-5412x8114.png/SHOT05_0465.png?rect=1112,3251,3362,4523&fp-x=0.5160088956512576&fp-y=0.651393432454424&w=320&h=395&q=90&fit=crop&crop=focalpoint&auto=format  (alt: none)
+IMAGE 7: https://cdn.sanity.io/images/jk7ok3ks/production/9e284294e96ad7d01dbb9adfd40879149fcb2bc7-3689x4611.jpg/SHOT01_0100.jpg?fp-x=0.5203481496007387&fp-y=0.4258733089025302&w=320&h=395&q=90&fit=crop&crop=focalpoint&auto=format  (alt: none)
+IMAGE 8: https://cdn.sanity.io/images/jk7ok3ks/production/ae5b913ffc4321f0d2da40e5e3a1f028879adea4-1520x2688.png/hf_20260924_180002_2a73ec96-9c14-4cb3-aba4-0b5145b77fc3.png?fp-x=0.5&fp-y=0.4240910849895023&w=320&h=395&q=90&fit=crop&crop=focalpoint&auto=format  (alt: none)
+IMAGE 9: https://cdn.sanity.io/images/jk7ok3ks/production/854e3909493c914faad6408954aa816f8b3650e0-4096x2732.jpg/854e3909493c914faad6408954aa816f8b3650e0.jpg?rect=0,3,4096,2726&w=320&h=213&q=90&auto=format  (alt: none)

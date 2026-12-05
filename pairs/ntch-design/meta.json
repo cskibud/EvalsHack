@@ -1,0 +1,14 @@
+{
+  "pair_id": "ntch-design",
+  "url": "https://ntch.design/",
+  "page_type": "portfolio",
+  "brand": "ntch",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.04
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

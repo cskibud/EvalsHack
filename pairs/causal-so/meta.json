@@ -1,0 +1,14 @@
+{
+  "pair_id": "causal-so",
+  "url": "https://causal.so/",
+  "page_type": "startup",
+  "brand": "causal",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 12665,
+    "captured_height": 8000,
+    "blank_fraction": 0.52
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

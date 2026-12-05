@@ -1,0 +1,14 @@
+{
+  "pair_id": "nomadlabs-es",
+  "url": "https://nomadlabs.es/",
+  "page_type": "agency",
+  "brand": "nomadlabs",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.58
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

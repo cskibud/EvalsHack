@@ -1,0 +1,14 @@
+{
+  "pair_id": "jay-tel",
+  "url": "https://jay.tel/",
+  "page_type": "portfolio",
+  "brand": "jay",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 1982,
+    "captured_height": 1982,
+    "blank_fraction": 0.59
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

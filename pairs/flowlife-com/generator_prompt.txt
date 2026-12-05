@@ -1,0 +1,218 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: startup
+Navigation links: All Products, Black Friday, Gifting Season, Bundle Deals, Bestsellers, New Arrivals, Massage, Red Light, Vagus Stimulation, Pemf
+
+Content, in order (images are referenced as IMAGE n):
+link: Consent
+link: Details
+link: [#IABV2SETTINGS#]
+link: About
+button: Show more
+link: Show details
+button: Necessary 13
+link: Google 1
+link: Learn more about this provider
+p: Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.
+link: Hotjar 1
+link: LinkedIn 2
+link: OpenAI 2
+link: Pinterest 1
+link: bzr.openai.com linkedin.com 3
+link: collect.Brand.com consent.cookiebot.com 2
+link: helloretailcdn.com 1
+button: Preferences 2
+link: Klaviyo 1
+link: LinkedIn 1
+button: Statistics 17
+link: Hotjar 10
+link: TikTok 1
+link: assets.voyado.com 1
+link: Brand.com 4
+button: Marketing 45
+link: Meta Platforms, Inc. 4
+link: Google 6
+link: Klaviyo 5
+link: Microsoft 7
+link: Myvisitors.se 3
+link: OpenAI 3
+link: Pinterest 3
+link: TikTok 7
+link: collect.Brand.com 1
+link: Brand.com 1
+link: ojrq.net pxf.io 2
+link: utt.impactcdn.com 2
+button: Unclassified 20
+link: Impact 1
+link: Impact Radius 1
+link: Myvisitors.se 5
+link: app.socialproofy.io 2
+link: Brand.com 6
+link: utt.impactcdn.com 1
+link: Cross-domain consent [#BULK_CONSENT_DOMAINS_COUNT#]
+link: Cookiebot
+button: [#IABV2_LABEL_PURPOSES#]
+button: [#IABV2_LABEL_FEATURES#]
+button: [#IABV2_LABEL_PARTNERS#]
+button: Deny
+button: Allow selection
+button: Customize
+button: Allow all
+link: Skip to main content
+link: Last chance. Black Friday prices, up to 40% off.
+link: Up to 10,000 SEK off red light panels.
+link: This external link will open in a new tab: This external link will open in a new tab: 8 out of 10 give Brand 5 stars.
+button: Help center
+button: Shop
+button: Science
+button: Pain
+button: Community
+button: Other
+button: Upper Body
+button: Lower Body
+button: Our Athletes
+button: Returns
+button: Order & Payment
+button: Shipping & Delivery
+button: SE / SEK
+p: © 2026 Brand
+button: Search
+h2: Suggested searches
+button: Energy in the dark
+button: Lower back pain
+button: Neck pain
+button: Tense shoulders
+button: Stiff after training
+button: Tired legs
+button: Massage pillow
+button: Foot massage
+h2: Choose language and country
+button: Sweden (SEK) +
+button: English +
+p: Delivery & Returns
+p: We ship fast from our warehouse in Sweden. Orders placed before 11:00 AM CET/CEST are dispatched the same day in 90% of cases. All other orders ship within one business day. Choose between express, home delivery, parcel, parcel locker or business delivery and enjoy free shipping on orders over 500 SEK.
+p: Your basket is empty
+[IMAGE 0]
+[IMAGE 1]
+h3: SAVE UP TO 40%.
+link: TO BLACK FRIDAY SAVE UP TO 40%.
+[IMAGE 2]
+[IMAGE 3]
+h3: RED LIGHT FOR DAILY RECOVERY
+link: RED LIGHT PANELS RED LIGHT FOR DAILY RECOVERY
+link: ALL RED LIGHT RED LIGHT FOR DAILY RECOVERY
+h2: Trending now. Most bought, at the year's best prices.
+button: Previous
+button: Next
+[IMAGE 4]
+p: Flowlymph Roller Go
+p: 1 499 SEK 1 199 SEK
+[IMAGE 5]
+p: Flowfeet Pro
+p: 2 999 SEK 2 399 SEK
+[IMAGE 6]
+p: Flowgun Heat
+p: 1 999 SEK 1 499 SEK
+[IMAGE 7]
+p: Flowlight Panel 4300 Eight Waves
+p: 39 999 SEK 29 999 SEK
+[IMAGE 8]
+p: Flowpression Boots Ultra Red Light S/M
+p: 9 999 SEK 7 999 SEK
+[IMAGE 9]
+p: Flowlight Panel 1500 Seven Waves
+p: 14 999 SEK 11 499 SEK
+[IMAGE 10]
+p: Flowplate Vibe Pro
+p: 5 999 SEK 4 999 SEK
+[IMAGE 11]
+p: Flowpillow Heat
+p: 1 299 SEK 899 SEK
+p: Flowpillow Pro
+p: Flowfeet Heat
+p: Flowlight Panel 300 Seven Waves
+p: 6 999 SEK 4 999 SEK
+h2: Gifting Season. Give recovery.
+p: Gifts they will use every day. With a 100-day money-back guarantee.
+link: Shop gifts Gifting Season. Give recovery.
+p: Trusted by +300 000 Athletes
+p: 8 out of 10 give Brand 5 stars
+p: Featured in Vogue
+p: Best Cold Plunge 2026
+p: Tested and loved by Women's Health
+p: Best rehab product in Runners world
+p: Up to 100-days money-back guarantee
+h2: Are you in pain? Read about what helps.
+p: Tension and stiffness in the lower and upper back after long days at the desk or heavy training.
+p: Aching knees after running, squats and jumps, when the joint takes the load of every step.
+p: Stiffness and tension that build up from screen time, training and a neck that never gets to rest.
+p: Sore heels and tired feet after long days on the move. The foot absorbs the force of every step.
+p: Tight, aching hips from running, lifting and long hours of sitting.
+p: Stiff, sore shoulders after training, overhead work and long hours at the screen.
+p: Tight calves and cramps after running and hard training sessions.
+p: Tired hands and wrists from gripping, typing and repetitive movement.
+p: Jaw tension and tired facial muscles from stress, clenching and long days.
+p: Sore elbows from gripping, pulling and lifting.
+p: Heavy, sore arms after training and repetitive work.
+p: Tight glutes that affect running, squatting and sitting.
+p: Tight chest muscles after pressing, heavy lifting and a forward-leaning posture.
+p: A tight, overloaded core that affects almost every movement the body makes.
+button: 10
+button: 11
+button: 12
+button: 13
+button: 14
+h2: 10 Years of Flow. 10 New Products. At Black Friday Prices.
+p: Flowlight LED Mask Pro+ Three Waves
+p: 4 999 SEK 3 499 SEK
+p: Flowlight Laser Mask Ultra+ Four Waves
+p: Flowpression Boots Ultra Red Light L/XL
+p: Flowlight Wearable Knee 60 Two Waves (excl motor)
+p: 1 499 SEK 1 299 SEK
+p: Flowlight Wearable Foot 60 Two Waves (excl motor)
+p: Flowlight Wearable Motor
+p: Flowlight Wearable Foot & Knee + Motor Kit
+p: 4 497 SEK 3 497 SEK
+p: Flowlight Wearable Knee + Motor Kit
+p: 2 998 SEK 2 498 SEK
+p: Flowlight Wearable Foot + Motor Kit
+p: Flownerve Neck Pro
+p: 3 999 SEK 2 999 SEK
+h2: Beyond Limits.
+p: We exist for those who refuse to settle. For the ones who push further, recover smarter, and demand more from themselves. This is Brand. Made Possible.
+link: About us Beyond Limits.
+h2: Our athletes. See how they recover.
+p: Professional tennis player and Brand global ambassador.
+p: Professional footballer and Brand ambassador.
+h2: Ten Years of flow
+p: Ten years of building what recovery actually looks like. 10 Products. In 10 weeks.
+link: Read more Ten Years of flow
+h2: Our Therapies
+p: Red light therapy with both red and near-infrared wavelengths. Supports skin, muscle recovery, and inflammation reduction.
+p: Lymphatic drainage therapy uses rhythmic external pressure to move fluid the body cannot move on its own. Reduces swelling and relieves heaviness in the legs.
+p: Vagus nerve stimulation uses a gentle electrical signal to activate the body's recovery system. Lowers the stress response and supports sleep and recovery.
+p: PEMF therapy with pulsed electromagnetic fields. Supports circulation, muscle recovery, and inflammation reduction.
+p: Percussion therapy stimulates muscles and fascia with rhythmic pulses. Enhance circulation, alleviate stiffness, and expedite recovery.
+p: Compression therapy enhances circulation, reduces swelling, and accelerates recovery. A proven method for athletes and individuals with active lifestyles.
+p: Cold therapy triggers vasoconstriction and reduces inflammation at the tissue level. Supports faster recovery, pain relief, and nervous system resilience.
+
+Images:
+IMAGE 0: https://a.storyblok.com/f/287548624629656/1200x1500/2eba6eb949/hero-lc26-woman_desktop_en.jpg/m/1920x0/filters:quality(75)  (alt: A woman in sunglasses in red light. Text: Last chance, Black Friday prices.)
+IMAGE 1: https://a.storyblok.com/f/287548624629656/930x1500/733a518870/hero-lc26-woman_mobile_en.jpg/m/1920x0/filters:quality(75)  (alt: A woman in sunglasses in red light. Text: Last chance, Black Friday prices.)
+IMAGE 2: https://a.storyblok.com/f/287548624629656/1600x2000/0fab73da67/hero-lc26-red-light-pilates_desktop_en.jpg/m/1920x0/filters:quality(75)  (alt: A woman training on a mat in front of a red light panel. Text: Last chance, Black Friday prices.)
+IMAGE 3: https://a.storyblok.com/f/287548624629656/1080x1742/5a96eda865/hero-lc26-red-light-pilates_mobile_en.jpg/m/1920x0/filters:quality(75)  (alt: A woman training on a mat in front of a red light panel. Text: Last chance, Black Friday prices.)
+IMAGE 4: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F354_flowlymph-roller-go_product_2-original.jpg&w=1920&q=75  (alt: Flowlymph Roller Go)
+IMAGE 5: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F349_flowfeet-pro_product_1-original.jpg&w=1920&q=75  (alt: Flowfeet Pro)
+IMAGE 6: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F177_9155091756-flowgun-heat_product_website_3-original.jpg&w=1920&q=75  (alt: Flowgun Heat)
+IMAGE 7: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F226_18c8670bb9-flowlight-4300_product_1-original.jpg&w=1920&q=75  (alt: Flowlight Panel 4300 Eight Waves)
+IMAGE 8: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F305_ddbf0d8cf2-flowpression-boots-ultra-red-light_product_6-original.jpg&w=1920&q=75  (alt: Flowpression Boots Ultra Red Light S/M)
+IMAGE 9: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F191_aaaf8fd2a2-flowlight-seven-1500-original.jpg&w=1920&q=75  (alt: Flowlight Panel 1500 Seven Waves)
+IMAGE 10: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F358_20128abbf7_flowplate_vibe_pro_product_4-original.jpg&w=1920&q=75  (alt: Flowplate Vibe Pro)
+IMAGE 11: https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F2_91f7562760-flowpillow-heat-red-black-original.jpg&w=1920&q=75  (alt: Flowpillow Heat)

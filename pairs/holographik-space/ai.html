@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Space — Zagreb</title>
+<style>
+  :root{
+    --bg:#f4f1ec;
+    --ink:#161514;
+    --muted:#6f6a63;
+    --line:#d8d2c9;
+    --accent:#161514;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+  }
+  img{display:block;width:100%;height:100%;object-fit:cover;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{width:1440px;max-width:100%;margin:0 auto;padding:0 56px;}
+  .eyebrow{
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- top bar ---------- */
+  header.top{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,241,236,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .top-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    height:64px;
+  }
+  .brandmark{
+    font-size:20px;font-weight:700;letter-spacing:-.02em;
+  }
+  .brandmark span{font-weight:300;color:var(--muted);}
+  .pills{display:flex;gap:8px;}
+  .pill{
+    font-size:12px;letter-spacing:.04em;
+    padding:8px 16px;border:1px solid var(--ink);border-radius:999px;
+    background:transparent;color:var(--ink);cursor:pointer;
+    transition:background .2s,color .2s;
+  }
+  .pill:hover{background:var(--ink);color:var(--bg);}
+
+  /* ---------- hero ---------- */
+  .hero{padding:72px 0 40px;}
+  .hero h1{
+    font-size:64px;line-height:1.02;letter-spacing:-.035em;font-weight:600;
+    max-width:1180px;
+  }
+  .hero p.lede{
+    margin-top:32px;max-width:720px;font-size:17px;color:#2c2a27;line-height:1.6;
+  }
+  .hero-actions{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:14px;letter-spacing:.02em;
+    padding:14px 26px;border-radius:999px;
+    border:1px solid var(--ink);cursor:pointer;
+    transition:background .2s,color .2s;
+  }
+  .btn.solid{background:var(--ink);color:var(--bg);}
+  .btn.solid:hover{background:#000;}
+  .btn.ghost:hover{background:var(--ink);color:var(--bg);}
+
+  /* ---------- booking strip ---------- */
+  .bookstrip{
+    margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;
+  }
+  .bookstrip .big{
+    font-size:26px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;
+  }
+  .bookstrip .links{display:flex;gap:28px;flex-wrap:wrap;}
+  .bookstrip .links a{
+    font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+    border-bottom:1px solid transparent;padding-bottom:2px;transition:color .2s,border-color .2s;
+  }
+  .bookstrip .links a:hover{color:var(--ink);border-color:var(--ink);}
+
+  /* ---------- image blocks ---------- */
+  .figure{border-radius:6px;overflow:hidden;background:#e6e1d9;}
+  .fig-full{height:560px;}
+  .fig-tall{height:640px;}
+  .fig-mid{height:420px;}
+  .fig-sm{height:300px;}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px;}
+  .three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px;}
+
+  section{padding:72px 0;}
+  section.tight{padding:40px 0;}
+
+  .section-head{
+    display:flex;align-items:baseline;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:32px;
+  }
+  .section-head h2{font-size:34px;letter-spacing:-.02em;font-weight:600;}
+  .section-head .eyebrow{margin-bottom:0;}
+
+  /* ---------- bar / hours ---------- */
+  .bar-block{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;}
+  .hours{
+    margin-top:20px;font-size:14px;color:var(--muted);letter-spacing:.03em;
+  }
+  .stack-links{display:flex;flex-direction:column;gap:0;margin-top:8px;}
+  .stack-links a{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:18px 0;border-bottom:1px solid var(--line);
+    font-size:18px;letter-spacing:-.01em;transition:padding-left .2s;
+  }
+  .stack-links a:hover{padding-left:8px;}
+  .stack-links a::after{content:"→";color:var(--muted);font-size:15px;}
+
+  /* ---------- next up ---------- */
+  .nextup{
+    display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:56px 0;
+  }
+  .nextup .poster{height:520px;border-radius:6px;overflow:hidden;background:#e6e1d9;}
+  .nextup h3{font-size:30px;letter-spacing:-.02em;line-height:1.15;margin-top:14px;}
+  .nextup .meta{margin-top:18px;font-size:14px;color:var(--muted);letter-spacing:.03em;}
+
+  /* ---------- event cards ---------- */
+  .event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .event-card{
+    border-top:1px solid var(--line);padding-top:18px;
+    display:flex;flex-direction:column;gap:10px;
+    transition:transform .2s;
+  }
+  .event-card:hover{transform:translateY(-3px);}
+  .event-card .num{font-size:11px;letter-spacing:.18em;color:var(--muted);}
+  .event-card h2{font-size:19px;line-height:1.3;letter-spacing:-.01em;font-weight:600;}
+
+  /* ---------- about / gallery ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+  .about-grid h2{font-size:40px;line-height:1.1;letter-spacing:-.025em;font-weight:600;}
+  .about-grid p{margin-top:20px;font-size:16px;color:#2c2a27;line-height:1.65;max-width:520px;}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+
+  /* ---------- footer ---------- */
+  footer{
+    border-top:1px solid var(--line);padding:72px 0 40px;margin-top:40px;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:56px;
+  }
+  .foot-grid h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;}
+  .foot-grid .block p{font-size:15px;line-height:1.7;}
+  .foot-grid .block a{display:block;font-size:15px;line-height:1.9;transition:opacity .2s;}
+  .foot-grid .block a:hover{opacity:.55;}
+  .foot-note{
+    margin-top:56px;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;gap:24px;
+    font-size:13px;color:var(--muted);letter-spacing:.03em;
+  }
+  .foot-note .legal{display:flex;gap:24px;}
+  .foot-note .legal a:hover{color:var(--ink);}
+
+  /* ---------- newsletter ---------- */
+  .newsletter{
+    background:var(--ink);color:var(--bg);border-radius:10px;
+    padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;
+    margin-top:56px;
+  }
+  .newsletter h3{font-size:32px;letter-spacing:-.02em;line-height:1.15;font-weight:600;}
+  .newsletter p{margin-top:16px;font-size:15px;color:#b9b3aa;line-height:1.65;max-width:480px;}
+  .newsletter .form{display:flex;flex-direction:column;gap:14px;}
+  .newsletter input{
+    background:transparent;border:1px solid #4a453f;border-radius:999px;
+    padding:16px 22px;color:var(--bg);font-size:14px;outline:none;
+  }
+  .newsletter input::placeholder{color:#7d7770;}
+  .newsletter .btn{border-color:var(--bg);color:var(--bg);justify-content:center;}
+  .newsletter .btn:hover{background:var(--bg);color:var(--ink);}
+
+  /* ---------- cookie bar ---------- */
+  .cookie{
+    position:fixed;left:24px;right:24px;bottom:24px;z-index:100;
+    background:var(--ink);color:var(--bg);border-radius:10px;
+    padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+    max-width:1392px;margin:0 auto;
+  }
+  .cookie p{font-size:14px;color:#cfc9c1;max-width:720px;}
+  .cookie .actions{display:flex;gap:12px;flex-shrink:0;}
+  .cookie .pill{border-color:#4a453f;color:var(--bg);}
+  .cookie .pill:hover{background:var(--bg);color:var(--ink);}
+
+  @media (max-width:1100px){
+    .wrap{padding:0 28px;}
+    .hero h1{font-size:44px;}
+    .two-col,.three-col,.event-grid,.gallery,.bar-block,.nextup,.about-grid,.foot-grid,.newsletter{grid-template-columns:1fr;}
+    .fig-full,.fig-tall,.nextup .poster{height:380px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brandmark">Brand<span> Space</span></div>
+    <div class="pills">
+      <button class="pill">Space</button>
+      <button class="pill">Bar</button>
+      <button class="pill">Events</button>
+      <button class="pill">More</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Brand Space, a 180 m² space in Zagreb for events, exhibitions and photo shoots</h1>
+    <p class="lede">180 m² in Zagreb, built for vision and production. Brands rent it for events: showroom presentations, brand nights, exhibitions, concerts and shoots, in a space rebuilt for every idea. The bar is open to everyone, every day: specialty coffee from the morning, cocktails from 17:00. No booking, just walk in.</p>
+    <div class="hero-actions">
+      <a class="btn solid" href="#">Book the Space</a>
+      <a class="btn ghost" href="#">Organize an event</a>
+    </div>
+
+    <div class="bookstrip">
+      <a class="big" href="#">B o o k t h e S p a c e B o o k</a>
+      <div class="links">
+        <a href="#">The Space</a>
+        <a href="#">Showroom</a>
+        <a href="#">Photo Studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMAGE 0 -->
+  <div class="figure fig-full">
+    <img src="https://holographik.space/photos/about/about-07-1600.webp" alt="">
+  </div>
+
+  <!-- BOOK / RENTAL / BAR -->
+  <section class="tight">
+    <div class="bar-block">
+      <div class="stack-links">
+        <a href="#">Book the Space</a>
+        <a href="#">Objects Rental</a>
+        <a href="#">The Bar</a>
+        <a href="#">Menu</a>
+      </div>
+      <div class="figure fig-mid">
+        <img src="https://holographik.space/photos/about/about-09-1600.webp" alt="">
+      </div>
+    </div>
+    <p class="hours">Mon-Thu 8-22 · Fri 8-24 · Sat 9-24 · Sun 10-18</p>
+  </section>
+
+  <!-- EVENTS -->
+  <section>
+    <div class="section-head">
+      <h2>Events</h2>
+      <span class="eyebrow">What's on</span>
+    </div>
+    <div class="stack-links" style="margin-top:0;">
+      <a href="#">Upcoming events</a>
+      <a href="#">Past events</a>
+      <a href="#">DJ Sets</a>
+      <a href="#">Organize an event</a>
+    </div>
+
+    <div class="nextup" style="margin-top:56px;">
+      <div class="poster">
+        <img src="https://holographik.space/photos/news-poma/poma-poster-1200.webp?v=2612033" alt="">
+      </div>
+      <div>
+        <span class="eyebrow">Next up</span>
+        <h3>POMA from Copenhagen, first time in Croatia</h3>
+        <p class="meta">Sat 12 and Sun 13 Dec · Cupping Sat 15:00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / ABOUT / GALLERY -->
+  <section>
+    <div class="section-head">
+      <h2>News, About & Gallery</h2>
+      <span class="eyebrow">Brand Space</span>
+    </div>
+    <div class="two-col">
+      <div class="stack-links">
+        <a href="#">News</a>
+        <a href="#">About</a>
+        <a href="#">Gallery</a>
+      </div>
+      <div class="figure fig-mid">
+        <img src="https://holographik.space/photos/news-cocktails/news-cocktails-03-1200.webp" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- UTILITY LINKS -->
+  <section class="tight">
+    <div class="stack-links">
+      <a href="#">FAQ</a>
+      <a href="#">House Rules</a>
+      <a href="#">Contact</a>
+      <a href="#">Newsletter</a>
+    </div>
+  </section>
+
+  <!-- BOTTONE FEATURE -->
+  <section>
+    <div class="section-head">
+      <h2>Bottone, Three Days of Furniture and Sound from Berlin</h2>
+      <span class="eyebrow">Feature</span>
+    </div>
+    <div class="figure fig-tall">
+      <img src="https://holographik.space/photos/bottone-showroom/bottone-showroom-wide-1600.webp" alt="Bottone, Objects and Frequencies at Brand Space, Zagreb">
+    </div>
+    <div class="two-col">
+      <div class="figure fig-mid">
+        <img src="https://holographik.space/photos/bottone-showroom/bottone-showroom-hero-1600.webp" alt="Bottone founders with the Bonbon floor cushions in the showroom">
+      </div>
+      <div class="figure fig-mid">
+        <img src="https://holographik.space/photos/bottone-showroom/bottone-showroom-wide2-1600.webp" alt="Bottone chair and table in the showroom at Brand Space">
+      </div>
+    </div>
+    <div class="three-col">
+      <div class="figure fig-sm">
+        <img src="https://holographik.space/photos/bottone-showroom/bottone-showroom-wide-320.webp" alt="">
+      </div>
+      <div class="figure fig-sm">
+        <img src="https://holographik.space/photos/bottone-showroom/bottone-showroom-hero-320.webp" alt="">
+      </div>
+      <div class="figure fig-sm">
+        <img src="https://holographik.space/photos/bottone-showroom/bottone-showroom-wide2-320.webp" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMME -->
+  <section>
+    <div class="section-head">
+      <h2>Programme</h2>
+      <span class="eyebrow">Past & upcoming</span>
+    </div>
+    <div class="event-grid">
+      <div class="event-card"><span class="num">01</span><h2>Bottone, Three Days of Furniture and Sound from Berlin</h2></div>
+      <div class="event-card"><span class="num">02</span><h2>Eddie Chacon and John Carroll Kirby, One Night in the Main Room</h2></div>
+      <div class="event-card"><span class="num">03</span><h2>Lucas Zito, Collectible Design from Paris and a Dinner with the Artist</h2></div>
+      <div class="event-card"><span class="num">04</span><h2>New Works, an Evening with the Brand and the Design Community</h2></div>
+      <div class="event-card"><span class="num">05</span><h2>Sonic Twins, a Neoclassical Concert Performed Live in the Space</h2></div>
+      <div class="event-card"><span class="num">06</span><h2>Audo Copenhagen, a Brand Experience with Architects and Designers</h2></div>
+      <div class="event-card"><span class="num">07</span><h2>RAPRAVE Collective, DJ Sessions from New York and Paris to Zagreb</h2></div>
+      <div class="event-card"><span class="num">08</span><h2>Movie Talks, an Evening of Film, Conversation and Good Company</h2></div>
+      <div class="event-card"><span class="num">09</span><h2>Audio Spaces, a New Kind of Listening Session in the Space</h2></div>
+      <div class="event-card"><span class="num">10</span><h2>BOIR Studio, a Product Showcase in Our Window Gallery</h2></div>
+      <div class="event-card"><span class="num">11</span><h2>Drop Co. & VIRAGO, a Fashion Showroom and Talk</h2></div>
+    </div>
+  </section>
+
+  <!-- ALTO FEATURE -->
+  <section>
+    <div class="two-col" style="margin-top:0;">
+      <div class="figure fig-tall">
+        <img src="https://holographik.space/photos/alto-popup/alto-slide-1-1600.webp" alt="ALTO x BURO. x HW Studio, a Limited Edition Pop-Up">
+      </div>
+      <div class="figure fig-tall">
+        <img src="https://holographik.space/photos/alto-popup/alto-slide-2-1600.webp" alt="Guests at the ALTO x BURO. x HW Studio pop-up evening">
+      </div>
+    </div>
+    <div class="event-grid" style="margin-top:28px;">
+      <div class="event-card"><span class="num">12</span><h2>ALTO x BURO. x HW Studio, a Limited Edition Pop-Up</h2></div>
+      <div class="event-card"><span class="num">13</span><h2>Interspace, an Exhibition Rethinking the Gallery Experience</h2></div>
+      <div class="event-card"><span class="num">14</span><h2>Matter of Time by Vida Meić</h2></div>
+      <div class="event-card"><span class="num">15</span><h2>Our First Coffee Bean Selection</h2></div>
+    </div>
+  </section>
+
+  <!-- ABOUT / GALLERY -->
+  <section>
+    <div class="about-grid">
+      <div>
+        <h2>About Brand Space</h2>
+        <p>180 m² in Zagreb, built for vision and production. Brands rent it for events: showroom presentations, brand nights, exhibitions, concerts and shoots, in a space rebuilt for every idea. The bar is open to everyone, every day: specialty coffee from the morning, cocktails from 17:00. No booking, just walk in.</p>
+      </div>
+      <div class="gallery">
+        <div class="figure fig-sm"><img src="https://holographik.space/photos/about/about-07-1600.webp" alt=""></div>
+        <div class="figure fig-sm"><img src="https://holographik.space/photos/about/about-09-1600.webp" alt=""></div>
+        <div class="figure fig-sm"><img src="https://holographik.space/photos/news-cocktails/news-cocktails-03-1200.webp" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter">
+    <div>
+      <h3>The space is open every day, and there is always something new in it.</h3>
+      <p>Once a month we write about what is new at the bar, the events and DJ nights we put on, and the evenings worth coming out for.</p>
+    </div>
+    <div class="form">
+      <input type="email" placeholder="Your email address">
+      <a class="btn" href="#">Learn more</a>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="block">
+        <h4>Brand Space</h4>
+        <p>Brand Space</p>
+        <a href="#">Ulica Franje Petračića 3 10000 Zagreb, Croatia</a>
+        <a href="#">hello@Brand.space</a>
+        <a href="#">+385 (95) 582 01 75</a>
+        <a href="#">Contact us</a>
+      </div>
+      <div class="block">
+        <h4>Opening hours</h4>
+        <p>Mon-Thu 8-22 · Fri 8-24 · Sat 9-24 · Sun 10-18</p>
+        <p style="margin-top:16px;">Talks, exhibitions and DJ nights. One email a month, in time to actually come.</p>
+      </div>
+      <div class="block">
+        <h4>Happening soon</h4>
+        <p>POMA from Copenhagen: first time in Croatia Sat 12. and Sun 13.12. Cupping: Sat 15:00</p>
+      </div>
+    </div>
+
+    <div class="foot-note">
+      <div class="legal">
+        <a href="#">Legal</a>
+        <a href="#">Instagram</a>
+      </div>
+      <div>© Brand Space, Zagreb</div>
+    </div>
+  </div>
+</footer>
+
+<!-- COOKIE -->
+<div class="cookie">
+  <p>We use cookies to make the site work and to understand how it is used. You can accept or decline non-essential cookies.</p>
+  <div class="actions">
+    <button class="pill">Accept</button>
+    <button class="pill">Decline</button>
+  </div>
+</div>
+
+</body>
+</html>

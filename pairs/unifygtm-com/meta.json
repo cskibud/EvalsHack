@@ -1,0 +1,34 @@
+{
+  "pair_id": "unifygtm-com",
+  "url": "https://www.unifygtm.com/",
+  "page_type": "saas",
+  "brand": "unifygtm",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 7841,
+    "captured_height": 7841,
+    "blank_fraction": 0.16
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:02:38",
+    "usage": {
+      "prompt_tokens": 1987,
+      "total_tokens": 11748,
+      "completion_tokens": 9761,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 6666,
+    "captured_height": 6666,
+    "blank_fraction": 0.17
+  },
+  "length_ratio": 0.85,
+  "kept": true,
+  "qa_notes": ""
+}

@@ -1,0 +1,109 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: portfolio
+Navigation links: Brand®
+
+Content, in order (images are referenced as IMAGE n):
+[IMAGE 0]
+button: Menu
+link: Impossible Toronto
+link: Beings
+link: Jhana Millers
+link: Tom Gould
+link: Today Design
+link: Motion Sickness
+link: Victoria Spicer
+link: Agnes Lloyd-Platt
+link: Ben Pearce
+link: Glasfurd & Walker
+link: Pilot
+link: Michael McManus
+link: Miles Calder
+link: Porter Packaging
+link: Marx Design
+link: Match Artists
+link: Patchwork
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+link: Work
+link: About Brand
+button: Draw Something
+link: Drawing Gallery
+link: Guestbook
+link: Instagram
+p: Brand is a studio making websites that define brands. It's run by solo designer and developer Nick de Jardine.
+p: Level 1, 85 Victoria Street, Te Aro, Wellington, 6011, New Zealand
+link: nick@Brand.co.nz
+h1: Brand, Design & Development Hoahoa Pae tukutuku Te Whanganui-a-Tara, Aotearoa Wellington, New Zealand
+p: Impossible Toronto is an initiative of the Neptis Foundation, imagining the housing a city needs but doesn't yet allow itself to build. The first investigation: On the Courtyard, Learning from European Blocks.
+p: A yearlong study is a dense thing to hand a city. The site turns it into one continuous scroll, the whole argument unfolding section by section as you move. Research you read the way you'd walk a courtyard.
+p: Digital design, Digital development
+p: 2025—
+p: What we put on stage and screen matters. Yet, despite the wealth of talent available, identities are often misrepresented because roles are given to those without lived experience.
+p: BEINGS is an online directory to represent, explore, discover, and cast Aotearoa’s POC, Rainbow, and Disabled talent.
+p: Digital design, Digital development, Identity design
+p: Jhana Millers is a contemporary art gallery in Te Whanganui-a-Tara, Wellington, representing artists from across Aotearoa and Australia. A gallery identity has one job: never compete with the art.
+p: This one is bilingual at its core. The wordmark reads Jhana Millers Whare Toi Te Whanganui-a-Tara, te reo set into the name itself rather than translated beneath it. The reo isn't an accommodation in the system; it's the system.
+p: 2024—
+p: In 2023 New Zealand film director and photographer Tom Gould engaged me to create his digital brand.
+p: This website uses a brutalist, mainframe-inspired interface to create a stark, high-impact digital presence that showcases his work with clarity and attitude.
+p: 2023—
+p: A UX agency that refused to look like one. Today.design hired me to translate their updated identity into a website that competes on craft rather than process. I designed an editorial-inspired system where typography and rhythm do the work that wireframes can't.
+p: Digital design
+p: 2022—
+p: Motion Sickness are an advertising agency based in Auckland, New Zealand. They came to me for a new website, with a re-developed identity to go with it.
+p: The result is a web experience designed to stupefy, relax, and disorientate. True to the name.
+p: Victoria Spicer was a set designer based in London. Off the back of a rebrand, she needed a website for an image-led, changeable body of work.
+p: The site was designed entirely in the browser, no desktop design tools: drawn and built in the same place. It exhibited Spicer in her best colours.
+p: Digital design, Digital development, Animation
+p: 2017—2022
+p: Agnes Lloyd-Platt is a fashion and beauty photographer and filmmaker based in London.
+p: Her signature is colour, so the website is built around nothing else: an exhibition of it, and a shot of optimism in a field that often takes itself too seriously.
+p: 2018—2025
+p: Ben Pearce is a New Zealand sculptor working with wood, found objects and bronze. His art explores memory through the one past we all share: childhood.
+p: The website follows Pearce's practice from the inside, making visible the quirks and tragedies of a mind and its recording machinery. It is Pearce the artist, rendered as Pearce the website.
+p: Glasfurd & Walker are a brand and design agency in Vancouver, Canada, founded by a strategist and a designer. They call what they do building brand worlds, mostly for restaurants, hotels, and the things people eat and drink in them.
+p: The website takes them at their word. Each project is entered as its own world, led by a single line of story rather than a client name, with the frame kept deliberately quiet so every world holds its own atmosphere.
+p: Pilot are a strategic digital marketing agency based in Auckland. Following a rebrand, they needed a website that could carry the new name and win the next tier of clients.
+p: The name set the concept. The site takes the bird's eye view: calm, ordered, everything laid out below you. A restrained typographic treatment does the persuading, signalling trust without ever saying the word.
+p: 2021—
+p: Michael McManus Architects work across Victoria from their studio in North Melbourne. In 2020 they pledged to take the practice carbon neutral, a commitment that shapes how they think about the built environment.
+p: The website answers with an unexpected, earthy palette, a deliberate counterpoint to the polish of the architecture. Every hue is drawn from their projects: deep green for landscape, yellow for sunlight, grey as breathing space, and burnt orange for brick.
+p: 2020—
+p: Miles Calder & The Rumours were a five-piece alt-country and Americana band from New Zealand. The website opens at the summit of an American national park and descends from there. The deeper you go, the closer you get to the band.
+p: 2014—2019
+p: Porter Packaging are a creative production house based in Auckland, manufacturing high-end packaging for the design industry. A market repositioning called for a new identity and website with one unforgiving audience: the designers who commission them.
+p: A brand for people who judge brands for a living has nowhere to hide. The relaunch passed: a flood of new business, and writeups across the design press.
+p: 2020—2024
+p: Marx are a branding and packaging design agency based in Auckland, known for idea-led work with no house formula. They came to me for a new website, and a re-developed identity along the way.
+p: An agency without a formula shouldn't get a formulaic site. The answer was interaction: rich, playful, a little mischievous, every moment its own small idea, the way every Marx project is.
+
+Images:
+IMAGE 0: https://grafik.nz/icons/eraser.png  (alt: Eraser)
+IMAGE 1: https://images.prismic.io/grafik/EtYpLKriVLMcWHkD_aJvGVaTt2nPbaPz9_vignette_balcony_02.jpg?auto=format,compress&w=4000&h=5334  (alt: Impossible Toronto rendering of a timber housing block at dusk with plant-covered balconies and lit windows)
+IMAGE 2: https://images.prismic.io/grafik/aIcvp1GsbswqTVIz_0923_BEINGS_Jennifer_0780_HighRes.jpg?auto=format,compress&w=4000&h=5998  (alt: BEINGS black and white portrait of a woman with sculpted hair buns and hoop earrings)
+IMAGE 3: https://images.prismic.io/grafik/aVtk4XNYClf9oxV2_5.jpg?auto=format,compress&w=4000&h=5334  (alt: Black Jhana Millers Gallery tote bag with pink bilingual wordmark sitting on a metal stool)
+IMAGE 4: https://images.prismic.io/grafik/abZgU7bci2UF6BST_Z3EWlJbqstJ983_S_grafik-tom-gould-3.webp?auto=format,compress&w=4000&h=2884  (alt: Tom Gould website on a tablet showing a motion-blurred red image for the Travis Scott × NBA project)
+IMAGE 5: https://images.prismic.io/grafik/s54NAP54HNBixTgA_girl-standing-by-the-ocean-with-hair-flying-in-her-face-austockphoto-000078647.jpg?auto=format,compress&w=4000&h=5998  (alt: Today photograph of a girl in denim overalls with windswept hair and a yellow flower by the sea)
+IMAGE 6: https://images.prismic.io/grafik/mrbZFbUtomC0vvN7_motion.jpg?auto=format,compress&w=4000&h=2836  (alt: Motion Sickness website on a tablet showing a pile of colourful stones on a grey background with sound controls)
+IMAGE 7: https://images.prismic.io/grafik/f53edc05-d0a9-4877-8992-c8992162dbf8_grafik-victoria-spicer12.jpg?auto=format,compress&rect=191,135,4774,3385&w=4000&h=2836  (alt: Victoria Spicer set design photograph of a figure posing behind a frosted, curved screen)
+IMAGE 8: https://images.prismic.io/grafik/rQqYf4No4EPJjLgl_agnes.png?auto=format,compress&w=4000&h=2978  (alt: Agnes Lloyd-Platt photograph of a dancer in a flowing red cape balancing with legs extended on yellow)
+IMAGE 9: https://images.prismic.io/grafik/8a0a46b4-9ce0-4709-9546-f0d45d2ba9d8_ben-pearce-massa-portrait.jpg?auto=format,compress&w=4000&h=5696  (alt: Ben Pearce tent-like sculpture made from a black painted sign with white lettering on green legs)
+IMAGE 10: https://images.prismic.io/grafik/Xzf1NUPi9oYZ_Mej_grafik-g-and-w-menu.jpg?auto=format,compress&w=4000&h=3068  (alt: Glasfurd & Walker website on a tablet showing a blue macaw with outstretched wings and the line Building Brand Worlds)
+IMAGE 11: https://images.prismic.io/grafik/xxoTB9Q9bxY5NdMO_grafik-pilot-menu.jpg?auto=format,compress&w=4000&h=3068  (alt: Pilot website homepage on a tablet with the large PILOT wordmark over floating fashion and product images)

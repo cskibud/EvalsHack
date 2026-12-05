@@ -1,0 +1,351 @@
+{
+  "pair_id": "thereach-travel",
+  "page_type": "travel",
+  "brand_name": "Brand",
+  "navigation": [
+    "About",
+    "Destination",
+    "How we work",
+    "Services"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "button",
+      "text": "Plan your trip Reach out"
+    },
+    {
+      "type": "p",
+      "text": "Travel, edited ."
+    },
+    {
+      "type": "p",
+      "text": "For those who know the difference."
+    },
+    {
+      "type": "p",
+      "text": "Brand is built for travelers who value experience over exhibition."
+    },
+    {
+      "type": "p",
+      "text": "We believe the most meaningful journeys are shaped not by excess, but by intention. Every itinerary is approached as an edit — refined, purposeful, and guided by perspective."
+    },
+    {
+      "type": "p",
+      "text": "Through long-standing relationships and trusted local insight, we design travel that feels effortless from the outside and quietly transformative from within."
+    },
+    {
+      "type": "button",
+      "text": "Reach out"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Italy, Ponza An experience shaped for stillness"
+    },
+    {
+      "type": "p",
+      "text": "This is not about the places you go. It is about who you are when you return."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "French Riviera, France"
+    },
+    {
+      "type": "p",
+      "text": "At a slower, more private pace."
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "California, United States"
+    },
+    {
+      "type": "p",
+      "text": "Beyond the expected coast, into a wider rhythm."
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Where do you want to go?"
+    },
+    {
+      "type": "p",
+      "text": "A considered selection of destinations, guided by local insight."
+    },
+    {
+      "type": "h3",
+      "text": "Greece 7"
+    },
+    {
+      "type": "h3",
+      "text": "Iceland 4"
+    },
+    {
+      "type": "h3",
+      "text": "Canada 3"
+    },
+    {
+      "type": "h3",
+      "text": "Bhutan 4"
+    },
+    {
+      "type": "h3",
+      "text": "Peru 5"
+    },
+    {
+      "type": "h3",
+      "text": "Costa Rica 7"
+    },
+    {
+      "type": "h3",
+      "text": "Mexico 7"
+    },
+    {
+      "type": "h3",
+      "text": "Chile & Patagonia 3"
+    },
+    {
+      "type": "h3",
+      "text": "Italy 10"
+    },
+    {
+      "type": "h3",
+      "text": "Vietnam 7"
+    },
+    {
+      "type": "h3",
+      "text": "France 6"
+    },
+    {
+      "type": "h3",
+      "text": "Japan 8"
+    },
+    {
+      "type": "h3",
+      "text": "United States 6"
+    },
+    {
+      "type": "h3",
+      "text": "Morocco 5"
+    },
+    {
+      "type": "li",
+      "text": "Mykonos ·"
+    },
+    {
+      "type": "li",
+      "text": "Naxos ·"
+    },
+    {
+      "type": "li",
+      "text": "Paros ·"
+    },
+    {
+      "type": "li",
+      "text": "Folegandros ·"
+    },
+    {
+      "type": "li",
+      "text": "Milos ·"
+    },
+    {
+      "type": "li",
+      "text": "Santorini ·"
+    },
+    {
+      "type": "li",
+      "text": "Crete"
+    },
+    {
+      "type": "button",
+      "text": "Discover Greece"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "p",
+      "text": "Design your travels the way you design your life — with intention."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Marrakech, Morocco"
+    },
+    {
+      "type": "p",
+      "text": "Into the desert, and further from the noise."
+    },
+    {
+      "type": "p",
+      "text": "Brand creates bespoke journeys through relationships with the world’s leading properties and insiders. Each itinerary is built around you — your rhythm, your preferences, your definition of exceptional."
+    },
+    {
+      "type": "p",
+      "text": "Every detail considered. Every experience, distinctly yours."
+    },
+    {
+      "type": "p",
+      "text": "Curated to move the body, shift perspective, and pause for stillness."
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Sicily, Italy"
+    },
+    {
+      "type": "p",
+      "text": "Timed for quieter hours at the edge of day."
+    },
+    {
+      "type": "h3",
+      "text": "01 The Stay"
+    },
+    {
+      "type": "p",
+      "text": "Hotel sourcing and booking informed by relationships, not algorithms. The right room, in the right property, at the right moment."
+    },
+    {
+      "type": "h3",
+      "text": "02 The Edit"
+    },
+    {
+      "type": "p",
+      "text": "Full journey planning, thoughtfully shaped from first inquiry to final night. From where to stay and how to get there to the experiences, reservations, and details in between, every element is considered with intention. A seamless, highly personal itinerary designed entirely around you. *Planning fees may apply."
+    },
+    {
+      "type": "h3",
+      "text": "03 The Experience"
+    },
+    {
+      "type": "p",
+      "text": "Full-service travel planning for frequent travelers who value discretion, ease, and a highly personal approach. Thoughtfully curated around how you want to travel—focused on what’s exceptional, not what’s expected. Brand becomes your dedicated travel partner, already familiar with your preferences and always looking one step ahead. *Offered as an annual membership with limited availability."
+    },
+    {
+      "type": "p",
+      "text": "01"
+    },
+    {
+      "type": "p",
+      "text": "02"
+    },
+    {
+      "type": "p",
+      "text": "03"
+    },
+    {
+      "type": "p",
+      "text": "Brand, beyond the map."
+    },
+    {
+      "type": "p",
+      "text": "Tell us where you want to go. We’ll take it from there."
+    },
+    {
+      "type": "li",
+      "text": "© 2026 Brand"
+    },
+    {
+      "type": "link",
+      "text": "Terms & Conditions Terms & Conditions"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Instagram Instagram"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/36ad15349dfb83b3e61f906ed2d2f85cb7de3356-1920x1080.png",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/0cd0d93f412597bf5ab80be55d9c15e81f1a27f9-1920x1080.png",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/c035b17b5114c4b6c931c8a8acbe620be6e90b49-2143x3000.jpg?auto=format",
+      "alt": "image 1"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/b8c6aa4b004a1a3c884b8c7b6640de2893f354d9-2000x3000.jpg?auto=format",
+      "alt": "image 2"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/217707725c4c9f7c46a36781f761f70833f4ddfd-2143x3000.jpg?auto=format",
+      "alt": "French Rivera"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/c8d3b918998e840b7cc8a3eb826de48fb7708811-3000x2000.jpg?auto=format",
+      "alt": "Sunset"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/9450776b71414ae79eb8050bcbfefb9b1a07af01-3000x2143.jpg?auto=format",
+      "alt": "Surfer"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/c1e3fafaba1a262140d92d01938f335043e4638b-3000x2250.jpg?auto=format",
+      "alt": "Palm Trees"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/0037b8fa69ac2320853613ee80e1ded54eab6d9f-1920x1080.png?auto=format",
+      "alt": "kids jumping off rock into water. Greece"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/0a2229d082599b1a198493a845c5f016453cd00f-2205x3000.jpg?auto=format",
+      "alt": "Beach"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/cf952e75dac9d7e6268cd8d4ef0abde3e83d9401-3000x2399.jpg?auto=format",
+      "alt": "Beach front"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/is24hfs2/production/271d8393b824a4d7a9a9b2e20fc9f5a077c1bf04-2000x3000.jpg?auto=format",
+      "alt": "Cliffs in Sicily"
+    }
+  ]
+}

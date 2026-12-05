@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Design & Development</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f4f1ec;
+    --muted:#6f6a63;
+    --line:#d8d3ca;
+    --accent:#c8452a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:fixed;
+    top:0;left:0;right:0;
+    z-index:100;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 40px;
+    background:rgba(244,241,236,0.86);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .brand-mark{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:700;
+    font-size:22px;
+    letter-spacing:-0.02em;
+  }
+  .brand-mark img{
+    width:26px;height:26px;
+    object-fit:contain;
+  }
+  .menu-btn{
+    font:inherit;
+    font-size:14px;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    background:none;
+    border:1px solid var(--ink);
+    border-radius:999px;
+    padding:9px 22px;
+    cursor:pointer;
+    transition:background .2s,color .2s;
+  }
+  .menu-btn:hover{background:var(--ink);color:var(--paper);}
+
+  /* ---------- LAYOUT ---------- */
+  .wrap{
+    max-width:1440px;
+    margin:0 auto;
+    padding:0 40px;
+  }
+  .hero{
+    padding-top:150px;
+    padding-bottom:60px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:end;
+  }
+  .hero h1{
+    grid-column:1 / -1;
+    font-size:clamp(38px,5vw,72px);
+    line-height:1.02;
+    letter-spacing:-0.035em;
+    font-weight:600;
+    max-width:16ch;
+  }
+  .hero .intro{
+    font-size:15px;
+    color:var(--muted);
+    max-width:34ch;
+  }
+  .hero .contact{
+    font-size:14px;
+    color:var(--muted);
+    text-align:right;
+    justify-self:end;
+    max-width:30ch;
+  }
+  .hero .contact a{color:var(--accent);border-bottom:1px solid currentColor;}
+
+  /* ---------- CLIENT LIST ---------- */
+  .clients{
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:34px 0 40px;
+    margin-bottom:70px;
+  }
+  .clients h2{
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    margin-bottom:22px;
+  }
+  .client-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px 40px;
+  }
+  .client-grid a{
+    font-size:19px;
+    letter-spacing:-0.01em;
+    padding:6px 0;
+    border-bottom:1px solid transparent;
+    transition:border-color .2s,color .2s;
+  }
+  .client-grid a:hover{
+    border-color:var(--ink);
+  }
+
+  /* ---------- PROJECTS ---------- */
+  .projects{
+    display:flex;
+    flex-direction:column;
+    gap:90px;
+    padding-bottom:90px;
+  }
+  .project{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+  }
+  .project:nth-child(even) .project-media{order:2;}
+  .project-media{
+    overflow:hidden;
+    border-radius:2px;
+    background:#e6e1d8;
+  }
+  .project-media img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    aspect-ratio:4/3;
+    transition:transform .8s cubic-bezier(.2,.7,.2,1);
+  }
+  .project:hover .project-media img{transform:scale(1.03);}
+  .project-body{
+    max-width:44ch;
+  }
+  .project-body .tag{
+    font-size:12px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:600;
+    margin-bottom:14px;
+  }
+  .project-body h3{
+    font-size:28px;
+    letter-spacing:-0.02em;
+    line-height:1.1;
+    margin-bottom:18px;
+    font-weight:600;
+  }
+  .project-body p{
+    font-size:15.5px;
+    color:#3a3733;
+    margin-bottom:14px;
+  }
+  .project-body p:last-child{margin-bottom:0;}
+  .project-meta{
+    font-size:13px;
+    color:var(--muted);
+    display:flex;
+    gap:18px;
+    margin-top:18px;
+    padding-top:16px;
+    border-top:1px solid var(--line);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid var(--line);
+    padding:60px 0 80px;
+    margin-top:40px;
+  }
+  .footer-top{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:40px;
+    margin-bottom:60px;
+  }
+  .footer-top h4{
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:16px;
+    font-weight:600;
+  }
+  .footer-links{display:flex;flex-direction:column;gap:8px;font-size:15px;}
+  .footer-links a{border-bottom:1px solid transparent;width:fit-content;transition:border-color .2s;}
+  .footer-links a:hover{border-color:var(--ink);}
+  .draw-btn{
+    font:inherit;
+    font-size:14px;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    background:var(--ink);
+    color:var(--paper);
+    border:none;
+    border-radius:999px;
+    padding:12px 26px;
+    cursor:pointer;
+    transition:background .2s;
+  }
+  .draw-btn:hover{background:var(--accent);}
+  .footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:40px;
+    padding-top:34px;
+    border-top:1px solid var(--line);
+  }
+  .footer-bottom .about{
+    max-width:52ch;
+    font-size:15px;
+    color:#3a3733;
+  }
+  .footer-bottom .about p{margin-bottom:14px;}
+  .footer-bottom .about a{color:var(--accent);border-bottom:1px solid currentColor;}
+  .footer-bottom .address{
+    font-size:13px;
+    color:var(--muted);
+    text-align:right;
+    line-height:1.6;
+  }
+  .copyright{
+    margin-top:50px;
+    font-size:12px;
+    color:var(--muted);
+    letter-spacing:0.04em;
+  }
+
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;padding-top:130px;}
+    .hero .contact{text-align:left;justify-self:start;}
+    .client-grid{grid-template-columns:repeat(2,1fr);}
+    .project{grid-template-columns:1fr;}
+    .project:nth-child(even) .project-media{order:0;}
+    .footer-top{grid-template-columns:1fr;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+    .footer-bottom .address{text-align:left;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand-mark" href="#top">
+    <img src="https://grafik.nz/icons/eraser.png" alt="Eraser">
+    Brand®
+  </a>
+  <button class="menu-btn" type="button">Menu</button>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Brand, Design &amp; Development Hoahoa Pae tukutuku Te Whanganui-a-Tara, Aotearoa Wellington, New Zealand</h1>
+    <div class="intro">
+      Brand is a studio making websites that define brands. It's run by solo designer and developer Nick de Jardine.
+    </div>
+    <div class="contact">
+      Level 1, 85 Victoria Street, Te Aro, Wellington, 6011, New Zealand<br>
+      <a href="mailto:nick@Brand.co.nz">nick@Brand.co.nz</a>
+    </div>
+  </section>
+
+  <!-- CLIENT LIST -->
+  <section class="clients">
+    <h2>Selected Clients</h2>
+    <nav class="client-grid">
+      <a href="#">Impossible Toronto</a>
+      <a href="#">Beings</a>
+      <a href="#">Jhana Millers</a>
+      <a href="#">Tom Gould</a>
+      <a href="#">Today Design</a>
+      <a href="#">Motion Sickness</a>
+      <a href="#">Victoria Spicer</a>
+      <a href="#">Agnes Lloyd-Platt</a>
+      <a href="#">Ben Pearce</a>
+      <a href="#">Glasfurd &amp; Walker</a>
+      <a href="#">Pilot</a>
+      <a href="#">Michael McManus</a>
+      <a href="#">Miles Calder</a>
+      <a href="#">Porter Packaging</a>
+      <a href="#">Marx Design</a>
+      <a href="#">Match Artists</a>
+      <a href="#">Patchwork</a>
+    </nav>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/EtYpLKriVLMcWHkD_aJvGVaTt2nPbaPz9_vignette_balcony_02.jpg?auto=format,compress&w=4000&h=5334" alt="Impossible Toronto rendering of a timber housing block at dusk with plant-covered balconies and lit windows">
+      </div>
+      <div class="project-body">
+        <div class="tag">Impossible Toronto</div>
+        <p>Impossible Toronto is an initiative of the Neptis Foundation, imagining the housing a city needs but doesn't yet allow itself to build. The first investigation: On the Courtyard, Learning from European Blocks.</p>
+        <p>A yearlong study is a dense thing to hand a city. The site turns it into one continuous scroll, the whole argument unfolding section by section as you move. Research you read the way you'd walk a courtyard.</p>
+        <div class="project-meta">
+          <span>Digital design, Digital development</span>
+          <span>2025—</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/aIcvp1GsbswqTVIz_0923_BEINGS_Jennifer_0780_HighRes.jpg?auto=format,compress&w=4000&h=5998" alt="BEINGS black and white portrait of a woman with sculpted hair buns and hoop earrings">
+      </div>
+      <div class="project-body">
+        <div class="tag">Beings</div>
+        <p>What we put on stage and screen matters. Yet, despite the wealth of talent available, identities are often misrepresented because roles are given to those without lived experience.</p>
+        <p>BEINGS is an online directory to represent, explore, discover, and cast Aotearoa’s POC, Rainbow, and Disabled talent.</p>
+        <div class="project-meta">
+          <span>Digital design, Digital development, Identity design</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/aVtk4XNYClf9oxV2_5.jpg?auto=format,compress&w=4000&h=5334" alt="Black Jhana Millers Gallery tote bag with pink bilingual wordmark sitting on a metal stool">
+      </div>
+      <div class="project-body">
+        <div class="tag">Jhana Millers</div>
+        <p>Jhana Millers is a contemporary art gallery in Te Whanganui-a-Tara, Wellington, representing artists from across Aotearoa and Australia. A gallery identity has one job: never compete with the art.</p>
+        <p>This one is bilingual at its core. The wordmark reads Jhana Millers Whare Toi Te Whanganui-a-Tara, te reo set into the name itself rather than translated beneath it. The reo isn't an accommodation in the system; it's the system.</p>
+        <div class="project-meta">
+          <span>2024—</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/abZgU7bci2UF6BST_Z3EWlJbqstJ983_S_grafik-tom-gould-3.webp?auto=format,compress&w=4000&h=2884" alt="Tom Gould website on a tablet showing a motion-blurred red image for the Travis Scott × NBA project">
+      </div>
+      <div class="project-body">
+        <div class="tag">Tom Gould</div>
+        <p>In 2023 New Zealand film director and photographer Tom Gould engaged me to create his digital brand.</p>
+        <p>This website uses a brutalist, mainframe-inspired interface to create a stark, high-impact digital presence that showcases his work with clarity and attitude.</p>
+        <div class="project-meta">
+          <span>2023—</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/s54NAP54HNBixTgA_girl-standing-by-the-ocean-with-hair-flying-in-her-face-austockphoto-000078647.jpg?auto=format,compress&w=4000&h=5998" alt="Today photograph of a girl in denim overalls with windswept hair and a yellow flower by the sea">
+      </div>
+      <div class="project-body">
+        <div class="tag">Today Design</div>
+        <p>A UX agency that refused to look like one. Today.design hired me to translate their updated identity into a website that competes on craft rather than process. I designed an editorial-inspired system where typography and rhythm do the work that wireframes can't.</p>
+        <div class="project-meta">
+          <span>Digital design</span>
+          <span>2022—</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/mrbZFbUtomC0vvN7_motion.jpg?auto=format,compress&w=4000&h=2836" alt="Motion Sickness website on a tablet showing a pile of colourful stones on a grey background with sound controls">
+      </div>
+      <div class="project-body">
+        <div class="tag">Motion Sickness</div>
+        <p>Motion Sickness are an advertising agency based in Auckland, New Zealand. They came to me for a new website, with a re-developed identity to go with it.</p>
+        <p>The result is a web experience designed to stupefy, relax, and disorientate. True to the name.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/f53edc05-d0a9-4877-8992-c8992162dbf8_grafik-victoria-spicer12.jpg?auto=format,compress&rect=191,135,4774,3385&w=4000&h=2836" alt="Victoria Spicer set design photograph of a figure posing behind a frosted, curved screen">
+      </div>
+      <div class="project-body">
+        <div class="tag">Victoria Spicer</div>
+        <p>Victoria Spicer was a set designer based in London. Off the back of a rebrand, she needed a website for an image-led, changeable body of work.</p>
+        <p>The site was designed entirely in the browser, no desktop design tools: drawn and built in the same place. It exhibited Spicer in her best colours.</p>
+        <div class="project-meta">
+          <span>Digital design, Digital development, Animation</span>
+          <span>2017—2022</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/rQqYf4No4EPJjLgl_agnes.png?auto=format,compress&w=4000&h=2978" alt="Agnes Lloyd-Platt photograph of a dancer in a flowing red cape balancing with legs extended on yellow">
+      </div>
+      <div class="project-body">
+        <div class="tag">Agnes Lloyd-Platt</div>
+        <p>Agnes Lloyd-Platt is a fashion and beauty photographer and filmmaker based in London.</p>
+        <p>Her signature is colour, so the website is built around nothing else: an exhibition of it, and a shot of optimism in a field that often takes itself too seriously.</p>
+        <div class="project-meta">
+          <span>2018—2025</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/8a0a46b4-9ce0-4709-9546-f0d45d2ba9d8_ben-pearce-massa-portrait.jpg?auto=format,compress&w=4000&h=5696" alt="Ben Pearce tent-like sculpture made from a black painted sign with white lettering on green legs">
+      </div>
+      <div class="project-body">
+        <div class="tag">Ben Pearce</div>
+        <p>Ben Pearce is a New Zealand sculptor working with wood, found objects and bronze. His art explores memory through the one past we all share: childhood.</p>
+        <p>The website follows Pearce's practice from the inside, making visible the quirks and tragedies of a mind and its recording machinery. It is Pearce the artist, rendered as Pearce the website.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/Xzf1NUPi9oYZ_Mej_grafik-g-and-w-menu.jpg?auto=format,compress&w=4000&h=3068" alt="Glasfurd & Walker website on a tablet showing a blue macaw with outstretched wings and the line Building Brand Worlds">
+      </div>
+      <div class="project-body">
+        <div class="tag">Glasfurd &amp; Walker</div>
+        <p>Glasfurd &amp; Walker are a brand and design agency in Vancouver, Canada, founded by a strategist and a designer. They call what they do building brand worlds, mostly for restaurants, hotels, and the things people eat and drink in them.</p>
+        <p>The website takes them at their word. Each project is entered as its own world, led by a single line of story rather than a client name, with the frame kept deliberately quiet so every world holds its own atmosphere.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/xxoTB9Q9bxY5NdMO_grafik-pilot-menu.jpg?auto=format,compress&w=4000&h=3068" alt="Pilot website homepage on a tablet with the large PILOT wordmark over floating fashion and product images">
+      </div>
+      <div class="project-body">
+        <div class="tag">Pilot</div>
+        <p>Pilot are a strategic digital marketing agency based in Auckland. Following a rebrand, they needed a website that could carry the new name and win the next tier of clients.</p>
+        <p>The name set the concept. The site takes the bird's eye view: calm, ordered, everything laid out below you. A restrained typographic treatment does the persuading, signalling trust without ever saying the word.</p>
+        <div class="project-meta">
+          <span>2021—</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/EtYpLKriVLMcWHkD_aJvGVaTt2nPbaPz9_vignette_balcony_02.jpg?auto=format,compress&w=4000&h=5334" alt="Michael McManus Architects project image">
+      </div>
+      <div class="project-body">
+        <div class="tag">Michael McManus</div>
+        <p>Michael McManus Architects work across Victoria from their studio in North Melbourne. In 2020 they pledged to take the practice carbon neutral, a commitment that shapes how they think about the built environment.</p>
+        <p>The website answers with an unexpected, earthy palette, a deliberate counterpoint to the polish of the architecture. Every hue is drawn from their projects: deep green for landscape, yellow for sunlight, grey as breathing space, and burnt orange for brick.</p>
+        <div class="project-meta">
+          <span>2020—</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/aIcvp1GsbswqTVIz_0923_BEINGS_Jennifer_0780_HighRes.jpg?auto=format,compress&w=4000&h=5998" alt="Miles Calder project image">
+      </div>
+      <div class="project-body">
+        <div class="tag">Miles Calder</div>
+        <p>Miles Calder &amp; The Rumours were a five-piece alt-country and Americana band from New Zealand. The website opens at the summit of an American national park and descends from there. The deeper you go, the closer you get to the band.</p>
+        <div class="project-meta">
+          <span>2014—2019</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/aVtk4XNYClf9oxV2_5.jpg?auto=format,compress&w=4000&h=5334" alt="Porter Packaging project image">
+      </div>
+      <div class="project-body">
+        <div class="tag">Porter Packaging</div>
+        <p>Porter Packaging are a creative production house based in Auckland, manufacturing high-end packaging for the design industry. A market repositioning called for a new identity and website with one unforgiving audience: the designers who commission them.</p>
+        <p>A brand for people who judge brands for a living has nowhere to hide. The relaunch passed: a flood of new business, and writeups across the design press.</p>
+        <div class="project-meta">
+          <span>2020—2024</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-media">
+        <img src="https://images.prismic.io/grafik/abZgU7bci2UF6BST_Z3EWlJbqstJ983_S_grafik-tom-gould-3.webp?auto=format,compress&w=4000&h=2884" alt="Marx Design project image">
+      </div>
+      <div class="project-body">
+        <div class="tag">Marx Design</div>
+        <p>Marx are a branding and packaging design agency based in Auckland, known for idea-led work with no house formula. They came to me for a new website, and a re-developed identity along the way.</p>
+        <p>An agency without a formula shouldn't get a formulaic site. The answer was interaction: rich, playful, a little mischievous, every moment its own small idea, the way every Marx project is.</p>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <h4>Navigate</h4>
+        <div class="footer-links">
+          <a href="#">Work</a>
+          <a href="#">About Brand</a>
+        </div>
+      </div>
+      <div>
+        <h4>Play</h4>
+        <div class="footer-links">
+          <button class="draw-btn" type="button">Draw Something</button>
+          <a href="#">Drawing Gallery</a>
+          <a href="#">Guestbook</a>
+        </div>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="footer-links">
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="about">
+        <p>Brand is a studio making websites that define brands. It's run by solo designer and developer Nick de Jardine.</p>
+        <p>Level 1, 85 Victoria Street, Te Aro, Wellington, 6011, New Zealand</p>
+        <p><a href="mailto:nick@Brand.co.nz">nick@Brand.co.nz</a></p>
+      </div>
+      <div class="address">
+        Te Whanganui-a-Tara, Aotearoa<br>
+        Wellington, New Zealand
+      </div>
+    </div>
+
+    <div class="copyright">© Brand® — Design &amp; Development</div>
+  </div>
+</footer>
+
+</body>
+</html>

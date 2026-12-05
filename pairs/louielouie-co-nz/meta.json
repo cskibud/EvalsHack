@@ -1,0 +1,14 @@
+{
+  "pair_id": "louielouie-co-nz",
+  "url": "https://www.louielouie.co.nz/",
+  "page_type": "agency",
+  "brand": "louielouie",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.4
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

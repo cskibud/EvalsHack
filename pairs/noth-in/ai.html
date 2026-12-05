@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Brand — Creative studio in Paris</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f4f1ec;
+    --muted:#6b6b66;
+    --line:rgba(17,17,17,.14);
+    --accent:#1d1d1b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-font-smoothing:antialiased;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.45;
+    width:1440px;
+    margin:0 auto;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none;}
+  h1,h2{font-weight:500;letter-spacing:-.02em;}
+  h1{font-size:88px;line-height:.98;letter-spacing:-.035em;}
+  h2{font-size:38px;line-height:1.08;letter-spacing:-.025em;}
+  p{max-width:640px;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:26px 48px;
+    border-bottom:1px solid var(--line);
+    position:sticky;top:0;background:var(--paper);z-index:50;
+  }
+  .logo{font-size:26px;font-weight:600;letter-spacing:-.04em;}
+  .nav{display:flex;gap:32px;align-items:center;font-size:14px;text-transform:none;}
+  .nav a{position:relative;padding-bottom:2px;}
+  .nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);transition:width .3s;}
+  .nav a:hover::after{width:100%;}
+  .nav .studio{text-transform:uppercase;letter-spacing:.08em;font-size:13px;}
+
+  .utility{
+    display:flex;align-items:center;gap:22px;
+    padding:12px 48px;
+    font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted);
+    border-bottom:1px solid var(--line);
+  }
+  .utility .spacer{flex:1;}
+  .utility a:hover{color:var(--ink);}
+
+  /* ---------- hero ---------- */
+  .hero{padding:0 48px 80px;}
+  .hero-top{
+    display:flex;justify-content:space-between;align-items:flex-end;
+    padding:28px 0 40px;
+  }
+  .hero-top .meta{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .book-call{
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    border:1px solid var(--ink);border-radius:999px;padding:12px 22px;
+    transition:background .25s,color .25s;
+  }
+  .book-call:hover{background:var(--ink);color:var(--paper);}
+
+  .hero h1{max-width:1000px;}
+
+  /* ---------- image grid ---------- */
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:14px;
+    padding:56px 48px 90px;
+  }
+  .grid figure{
+    background:linear-gradient(160deg,#eceae5,#dedbd4);
+    border-radius:4px;
+    overflow:hidden;
+    aspect-ratio:1/1;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .grid img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .grid figure:hover img{transform:scale(1.06);}
+  .g-a{grid-column:span 2;}
+  .g-b{grid-column:span 2;}
+  .g-c{grid-column:span 2;}
+  .g-d{grid-column:span 3;aspect-ratio:auto;min-height:340px;}
+  .g-e{grid-column:span 3;aspect-ratio:auto;min-height:340px;}
+  .g-f{grid-column:span 2;}
+  .g-g{grid-column:span 2;}
+  .g-h{grid-column:span 2;}
+  .g-i{grid-column:span 2;}
+  .g-j{grid-column:span 2;}
+  .g-k{grid-column:span 2;}
+  .g-l{grid-column:span 6;aspect-ratio:auto;height:300px;}
+
+  /* ---------- statements ---------- */
+  .statements{
+    padding:20px 48px 90px;
+    display:grid;gap:28px;
+    border-top:1px solid var(--line);
+  }
+  .statements h2{max-width:900px;font-size:44px;}
+
+  /* ---------- projects ---------- */
+  .projects{padding:0 48px 100px;border-top:1px solid var(--line);}
+  .projects-head{
+    display:flex;justify-content:space-between;align-items:baseline;
+    padding:36px 0 8px;
+  }
+  .projects-head .label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .project{
+    display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+    padding:48px 0;border-bottom:1px solid var(--line);
+  }
+  .project h2{font-size:52px;margin-bottom:14px;}
+  .project p{color:var(--muted);font-size:17px;}
+  .project .swatch{
+    height:260px;border-radius:6px;
+    background:linear-gradient(135deg,#d9d5cd,#c3beb4);
+    display:flex;align-items:center;justify-content:center;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7d786f;
+  }
+  .view-all{
+    display:inline-block;margin-top:36px;
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    border-bottom:1px solid var(--ink);padding-bottom:3px;
+  }
+
+  /* ---------- forms / team ---------- */
+  .split{padding:90px 48px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+  .split h2{font-size:44px;margin-bottom:28px;}
+  .team-list{display:grid;gap:14px;margin-top:8px;}
+  .team-list a{font-size:18px;border-bottom:1px solid var(--line);padding-bottom:12px;display:flex;justify-content:space-between;transition:padding-left .25s;}
+  .team-list a:hover{padding-left:8px;}
+  .team-list a span{color:var(--muted);font-size:13px;letter-spacing:.06em;text-transform:uppercase;}
+
+  /* ---------- essay blocks ---------- */
+  .essay{padding:0 48px 40px;border-top:1px solid var(--line);padding-top:70px;}
+  .essay h2{font-size:40px;margin-bottom:22px;max-width:820px;}
+  .essay p{font-size:17px;line-height:1.6;color:#2a2a28;margin-bottom:22px;max-width:760px;}
+  .essay .read{
+    display:inline-block;margin-top:6px;
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    border-bottom:1px solid var(--ink);padding-bottom:3px;
+  }
+
+  /* ---------- CTA ---------- */
+  .cta{
+    margin:80px 48px 0;
+    background:var(--accent);color:var(--paper);
+    border-radius:8px;padding:70px 60px;
+    display:flex;justify-content:space-between;align-items:flex-end;gap:40px;
+  }
+  .cta h2{font-size:56px;color:var(--paper);max-width:640px;}
+  .cta p{color:rgba(244,241,236,.7);font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-top:18px;}
+  .cta .behance{
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    border:1px solid rgba(244,241,236,.5);border-radius:999px;padding:12px 22px;
+    transition:background .25s,color .25s;
+  }
+  .cta .behance:hover{background:var(--paper);color:var(--ink);}
+
+  /* ---------- footer ---------- */
+  footer{padding:60px 48px 40px;}
+  .foot-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;padding-bottom:36px;border-bottom:1px solid var(--line);}
+  .foot-top .copyright{font-size:14px;color:var(--muted);max-width:520px;}
+  .foot-links{display:flex;gap:34px;flex-wrap:wrap;font-size:13px;letter-spacing:.06em;text-transform:uppercase;}
+  .foot-links a{color:var(--muted);transition:color .2s;}
+  .foot-links a:hover{color:var(--ink);}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+  /* ---------- cookie bar ---------- */
+  .cookie{
+    position:fixed;left:50%;transform:translateX(-50%);bottom:22px;
+    width:720px;max-width:calc(100% - 96px);
+    background:var(--ink);color:var(--paper);
+    border-radius:8px;padding:18px 22px;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    font-size:13px;z-index:80;
+    box-shadow:0 18px 50px rgba(0,0,0,.25);
+  }
+  .cookie .btns{display:flex;gap:10px;}
+  .cookie button{
+    font:inherit;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    padding:9px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(244,241,236,.4);
+    background:transparent;color:var(--paper);transition:.2s;
+  }
+  .cookie button.accept{background:var(--paper);color:var(--ink);border-color:var(--paper);}
+  .cookie button:hover{opacity:.8;}
+
+  /* ---------- contact drawer ---------- */
+  .drawer{
+    position:fixed;right:0;top:0;height:100%;width:420px;
+    background:var(--paper);border-left:1px solid var(--line);
+    padding:40px 36px;z-index:90;
+    box-shadow:-20px 0 60px rgba(0,0,0,.08);
+    display:flex;flex-direction:column;gap:22px;
+  }
+  .drawer .close{
+    align-self:flex-end;font:inherit;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;
+  }
+  .drawer h2{font-size:30px;}
+  .drawer input,.drawer textarea{
+    font:inherit;font-size:14px;padding:12px 14px;border:1px solid var(--line);
+    border-radius:6px;background:#fff;width:100%;resize:none;
+  }
+  .drawer .send{
+    align-self:flex-start;font:inherit;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    background:var(--ink);color:var(--paper);border:none;border-radius:999px;padding:12px 26px;cursor:pointer;
+  }
+  .fab{
+    position:fixed;right:28px;bottom:28px;z-index:70;
+    font:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    background:var(--ink);color:var(--paper);border:none;border-radius:999px;
+    padding:16px 26px;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.22);
+    transition:transform .25s;
+  }
+  .fab:hover{transform:translateY(-2px);}
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">Brand</div>
+    <nav class="nav">
+      <a href="#works">works</a>
+      <a href="#studio" class="studio">STUDIO</a>
+      <a href="#awards">awards</a>
+      <a href="#method">method</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <div class="utility">
+    <a href="#studio">studio</a>
+    <a href="#contact">Let’s chat</a>
+    <a href="#contact">drop us an email</a>
+    <span class="spacer"></span>
+    <a href="#">LKDN</a>
+    <a href="#">Linkedin</a>
+    <a href="#">Instagram</a>
+    <a href="#">insta</a>
+    <a href="#">ENG</a>
+    <a href="#">FR</a>
+  </div>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div class="meta">Paris — Est. 2019</div>
+      <a href="#contact" class="book-call">book a call</a>
+    </div>
+    <h1>Creative studio in Paris</h1>
+  </section>
+
+  <section class="grid" id="works">
+    <figure class="g-a"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4026551468ed05521_coeur-bulle-nb.webp" alt="Black and white heart shape wrapped in bubble wrap on a transparent background."></figure>
+    <figure class="g-b"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf3288a762026817436_papier-froisse.webp" alt="Crinkled, shiny metallic blue foil forming a star-like abstract shape."></figure>
+    <figure class="g-c"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf33377567d8f2bd507_asterix.webp" alt="Black shiny balloon shaped like an asterisk symbol with six rounded arms."></figure>
+    <figure class="g-d"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cbb4dfa4268c289f_smiley.webp" alt="Crinkled metallic foil shaped like a smiley face with eyes and a smile."></figure>
+    <figure class="g-e"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4d60716b3d6959657_bonbon.webp" alt="A candy wrapped in shiny, crinkled silver foil with twisted ends on both sides."></figure>
+    <figure class="g-f"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101c34913dd6111b16324e_chwing.webp" alt="Close-up of a textured dollop of smooth pink cream or frosting with glossy highlights."></figure>
+    <figure class="g-g"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfc0_sac-plastic.webp" alt="Shiny black plastic shopping bag with handles on a transparent background."></figure>
+    <figure class="g-h"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfd6_chien.webp" alt="Shiny pink balloon sculpture shaped like a dog on a dark gradient background."></figure>
+    <figure class="g-i"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084f7d5b72a2a90fb9f_piniata.webp" alt="Shiny silver pom-pom with metallic fringes used for cheerleading or decoration."></figure>
+    <figure class="g-j"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cd10902f9b8c60cb_ballon.webp" alt="Deflated pink balloon with visible wrinkles and folds on a transparent background."></figure>
+    <figure class="g-k"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a70847eeb828c7456d387_cube.webp" alt="A shiny blue inflated cube-shaped object with visible creases and folds."></figure>
+    <figure class="g-l"><img src="https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a70843445399a04fbee92_bouee.webp" alt="Inflatable shiny mauve ring float with creases and folds on a transparent background."></figure>
+  </section>
+
+  <section class="statements">
+    <h2>Most brands produce content. We prefer ideas.</h2>
+    <h2>Good brands communicate. Great brands surprise.</h2>
+  </section>
+
+  <section class="projects" id="studio">
+    <div class="projects-head">
+      <span class="label">Selected work</span>
+      <span class="label">2024 — 2026</span>
+    </div>
+
+    <div class="project">
+      <div>
+        <h2>Utopia</h2>
+        <p>Where taste meets meaning.</p>
+        <a href="#" class="view-all">explore</a>
+      </div>
+      <div class="swatch">Utopia</div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h2>Aurbse</h2>
+        <p>A living instrument for reading territory.</p>
+      </div>
+      <div class="swatch">Aurbse</div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h2>In_Cognita</h2>
+        <p>Seize the unexpected: the invisible, made visible.</p>
+      </div>
+      <div class="swatch">In_Cognita</div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h2>Lgm</h2>
+        <p>Swiss clarity for French engineering.</p>
+      </div>
+      <div class="swatch">Lgm</div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h2>Haptify</h2>
+        <p>Branding the forgotten sense.</p>
+      </div>
+      <div class="swatch">Haptify</div>
+    </div>
+
+    <a href="#" class="view-all">View all</a>
+  </section>
+
+  <section class="split" id="awards">
+    <div>
+      <h2>Forms follow perspective.</h2>
+      <p style="color:var(--muted);margin-top:18px;max-width:420px;">A studio built on decisions, not decoration. We work with founders who want to know why, not only what.</p>
+    </div>
+    <div>
+      <h2>founders &amp; management</h2>
+      <div class="team-list">
+        <a href="#">Sara Guedj <span>Founder</span></a>
+        <a href="#">Pierre Patrault <span>Founder</span></a>
+      </div>
+      <h2 style="margin-top:44px;">creative partners</h2>
+      <div class="team-list">
+        <a href="#">Thomas Carré <span>Partner</span></a>
+        <a href="#">Guillaume Perrette <span>Partner</span></a>
+      </div>
+      <a href="#contact" class="view-all" style="margin-top:34px;">Not your question? Ask us.</a>
+    </div>
+  </section>
+
+  <section class="essay" id="method">
+    <h2>Choose the branding studio that can explain how it decides, not only show what it has made.</h2>
+    <p>Before you sign, check seven things you can verify in one meeting: who does the work, how many directions you will see, how the price is set, what sets the timeline, what proof you can check yourself, how AI is used, and what you keep afterwards.</p>
+    <a href="#" class="read">Read more</a>
+  </section>
+
+  <section class="essay">
+    <p>A luxury website works when every interaction is decided, not decorated. Fewer elements, each one deliberate. The site is not a catalogue. It is the brand's point of view, held in motion. Identity and site should be designed as one piece of work, not two disciplines.</p>
+    <p>A brand identity takes four to six weeks for a young brand, six to ten weeks for an established company. Identity and website together: under six months. What sets the pace is how fast decisions are made, Brandow fast files are produced. For LGM, both were delivered in time for a launch at a major trade show.</p>
+    <p>An advertising agency sells campaigns. A branding studio decides what the brand is, then every form follows: name, identity, site, campaign, space. If your problem is that the brand cannot be explained in three sentences, you need the decision first. The campaign comes after.</p>
+    <p>At Brandin', a logotype starts at €3,000 and a complete brand identity at €7,500, as a fixed fee. The price depends on scope: how many forms the identity has to hold, how many markets, how many rounds. No day rates. You know what is included before the work starts.</p>
+  </section>
+
+  <section class="cta" id="contact">
+    <div>
+      <h2>Let’s start from Brandin’</h2>
+      <p>ask us anything</p>
+    </div>
+    <a href="#" class="behance">Behance</a>
+  </section>
+
+  <footer>
+    <div class="foot-top">
+      <div class="copyright">©2026 — Founded by Sara Guedj &amp; Pierre Patrault — +33 1 89 48 02 99</div>
+      <div class="foot-links">
+        <a href="#">Pierre Patrault</a>
+        <a href="#">Thomas Carré</a>
+        <a href="#">Guillaume Perrette</a>
+        <a href="#awards">AWARDS</a>
+        <a href="#method">METHOD</a>
+        <a href="#">Privacy policy</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Brand — Creative studio in Paris</span>
+      <span>ENG / FR</span>
+    </div>
+  </footer>
+
+  <div class="cookie">
+    <span>We use cookies to make this site work and to understand how it is used.</span>
+    <div class="btns">
+      <button class="decline">Decline</button>
+      <button class="accept">Accept</button>
+    </div>
+  </div>
+
+  <button class="fab">ASK US</button>
+
+  <aside class="drawer">
+    <button class="close">Close</button>
+    <h2>Let’s chat</h2>
+    <p style="color:var(--muted);font-size:14px;">drop us an email</p>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea rows="5" placeholder="Your message"></textarea>
+    <button class="send">Send</button>
+  </aside>
+
+</body>
+</html>

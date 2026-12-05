@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — A Local Shop For a Local Community</title>
+<style>
+  :root{
+    --cream:#f6f1e7;
+    --ink:#1c1a17;
+    --warm:#b8542f;
+    --muted:#6f675c;
+    --line:#d9d0c1;
+    --card:#fffdf8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 48px;}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-0.01em;line-height:1.12;}
+
+  /* Skip link */
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--cream);
+    padding:12px 20px;z-index:100;
+  }
+  .skip:focus{left:16px;top:16px;}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,241,231,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:32px;padding:18px 48px;max-width:1240px;margin:0 auto;
+  }
+  .logo{
+    font-family:Georgia,serif;font-size:26px;letter-spacing:.18em;
+    text-transform:uppercase;
+  }
+  .nav-links{display:flex;gap:26px;flex-wrap:wrap;align-items:center;font-size:13px;letter-spacing:.04em;}
+  .nav-links a{position:relative;padding-bottom:2px;}
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);
+    transition:width .3s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-links .lang{font-weight:600;}
+  .nav-links .lang + .lang{font-weight:400;color:var(--muted);}
+  .nav-meta{display:flex;gap:22px;font-size:12px;color:var(--muted);letter-spacing:.03em;}
+  .nav-meta a:hover{color:var(--ink);}
+
+  /* Hero */
+  .hero{padding:56px 0 24px;}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .hero-media{
+    position:relative;overflow:hidden;border-radius:4px;background:#e6ded0;aspect-ratio:4/5;
+  }
+  .hero-media img{width:100%;height:100%;object-fit:cover;}
+  .hero-media .poster-tag{
+    position:absolute;left:16px;bottom:16px;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:#fff;background:rgba(0,0,0,.45);padding:6px 12px;border-radius:2px;
+  }
+  .hero-head{grid-column:1/-1;margin-top:36px;}
+  .hero-head h1{
+    font-size:clamp(44px,6vw,84px);
+    max-width:1000px;
+  }
+  .hero-head h1 span{
+    display:block;font-size:.42em;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--muted);margin-top:18px;font-family:"Helvetica Neue",Arial,sans-serif;
+  }
+
+  /* Arrondissement links */
+  .arr-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:36px;}
+  .arr-links a{
+    display:inline-flex;align-items:center;gap:12px;
+    border:1px solid var(--ink);border-radius:999px;
+    padding:14px 26px;font-size:14px;letter-spacing:.04em;
+    transition:background .25s ease,color .25s ease;
+  }
+  .arr-links a:hover{background:var(--ink);color:var(--cream);}
+
+  /* Section base */
+  section{padding:96px 0;}
+  .eyebrow{
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:22px;
+  }
+
+  /* Story */
+  .story-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:64px;align-items:start;}
+  .story-grid h2{
+    font-size:clamp(30px,3.4vw,46px);
+  }
+  .story-grid h2 .spaced{
+    display:block;margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
+    font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--muted);line-height:2;
+  }
+  .story-grid p{font-size:17px;color:#3a352e;margin-top:24px;max-width:560px;}
+  .bread-mark{margin-top:40px;max-width:340px;opacity:.85;}
+
+  /* Values list */
+  .values{padding-top:24px;}
+  .values ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 48px;}
+  .values li{
+    border-top:1px solid var(--line);padding:22px 0;font-size:16px;color:#3a352e;
+    display:flex;gap:16px;align-items:baseline;
+  }
+  .values li span.num{
+    font-family:Georgia,serif;font-size:13px;color:var(--warm);min-width:28px;
+  }
+
+  /* Gallery */
+  .gallery{padding:24px 0 96px;}
+  .gallery-grid{
+    display:grid;grid-template-columns:repeat(12,1fr);gap:16px;
+  }
+  .gallery-grid figure{overflow:hidden;border-radius:4px;background:#e6ded0;}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;}
+  .gallery-grid figure:hover img{transform:scale(1.04);}
+  .g1{grid-column:span 5;aspect-ratio:4/3;}
+  .g2{grid-column:span 7;aspect-ratio:16/10;}
+  .g3{grid-column:span 4;aspect-ratio:1/1;}
+  .g4{grid-column:span 4;aspect-ratio:1/1;}
+  .g5{grid-column:span 4;aspect-ratio:1/1;}
+
+  /* Craft */
+  .craft{background:#efe8db;}
+  .craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .craft h2{font-size:clamp(28px,3vw,40px);}
+  .craft p{font-size:16px;color:#3a352e;margin-top:24px;max-width:520px;}
+
+  /* Ingredients */
+  .ingredient{
+    display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;
+    padding:72px 0;border-top:1px solid var(--line);
+  }
+  .ingredient:first-child{border-top:none;}
+  .ingredient .media{
+    border-radius:4px;overflow:hidden;background:#e6ded0;aspect-ratio:5/4;
+  }
+  .ingredient .media img{width:100%;height:100%;object-fit:cover;}
+  .ingredient .media.contain{background:#fffdf8;display:flex;align-items:center;justify-content:center;padding:40px;}
+  .ingredient .media.contain img{object-fit:contain;height:100%;width:auto;}
+  .ingredient p{font-size:16px;color:#3a352e;margin-bottom:16px;max-width:520px;}
+  .ingredient p:last-child{margin-bottom:0;}
+  .ingredient.reverse .media{order:2;}
+
+  .btn{
+    display:inline-block;margin-top:26px;
+    background:var(--ink);color:var(--cream);
+    border:none;border-radius:999px;padding:14px 34px;
+    font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;
+    transition:background .25s ease,transform .25s ease;
+  }
+  .btn:hover{background:var(--warm);transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);}
+  .btn.ghost:hover{background:var(--ink);color:var(--cream);}
+
+  /* Find us */
+  .find{background:#1c1a17;color:var(--cream);}
+  .find h2{font-size:clamp(36px,4.4vw,60px);color:var(--cream);}
+  .find h2 .spaced{
+    display:block;margin-top:18px;font-family:"Helvetica Neue",Arial,sans-serif;
+    font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:#a99e8c;line-height:2;
+  }
+  .find .lead{font-size:17px;color:#cfc6b7;max-width:640px;margin-top:28px;}
+  .stores{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px;}
+  .store{
+    border:1px solid #3a352e;border-radius:6px;padding:36px;background:#232019;
+  }
+  .store h4{font-family:Georgia,serif;font-size:22px;font-weight:400;margin-bottom:18px;}
+  .store p{font-size:15px;color:#c3baaa;margin-bottom:6px;}
+  .store .soon{display:inline-block;margin-top:14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--warm);}
+  .find .arr-links a{border-color:#5a5348;color:var(--cream);}
+  .find .arr-links a:hover{background:var(--cream);color:var(--ink);}
+
+  /* Team / contact */
+  .team-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .team h2{font-size:clamp(28px,3vw,42px);}
+  .team h2 .spaced{
+    display:block;margin-top:18px;font-family:"Helvetica Neue",Arial,sans-serif;
+    font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--muted);line-height:2;
+  }
+  .team p{font-size:16px;color:#3a352e;margin-top:24px;max-width:520px;}
+
+  /* Contact form */
+  .contact-card{
+    background:var(--card);border:1px solid var(--line);border-radius:8px;padding:40px;
+  }
+  .contact-card label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+  .contact-card input,.contact-card textarea{
+    width:100%;border:1px solid var(--line);border-radius:4px;background:#fff;
+    padding:14px 16px;font-size:15px;font-family:inherit;color:var(--ink);margin-bottom:20px;
+  }
+  .contact-card input:focus,.contact-card textarea:focus{outline:2px solid var(--warm);outline-offset:1px;}
+  .contact-card textarea{resize:vertical;min-height:120px;}
+
+  /* Rewards */
+  .rewards{
+    display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:72px 0;margin-top:72px;
+  }
+  .rewards p{font-size:16px;color:#3a352e;margin-bottom:16px;max-width:520px;}
+  .rewards .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px;}
+
+  /* Newsletter */
+  .newsletter{background:#efe8db;}
+  .newsletter-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+  .newsletter h3{font-size:clamp(28px,3vw,40px);}
+  .newsletter p{font-size:16px;color:#3a352e;margin-top:18px;max-width:480px;}
+  .steps{list-style:none;margin-top:32px;}
+  .steps li{
+    display:flex;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line);
+    font-family:Georgia,serif;font-style:italic;font-size:18px;color:#3a352e;
+  }
+  .steps li span.num{font-family:"Helvetica Neue",Arial,sans-serif;font-style:normal;font-size:11px;letter-spacing:.2em;color:var(--warm);min-width:24px;}
+  .newsletter-form{
+    background:var(--card);border:1px solid var(--line);border-radius:8px;padding:40px;
+  }
+  .newsletter-form label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+  .newsletter-form input{
+    width:100%;border:1px solid var(--line);border-radius:4px;background:#fff;
+    padding:14px 16px;font-size:15px;font-family:inherit;margin-bottom:20px;
+  }
+  .newsletter-form input:focus{outline:2px solid var(--warm);outline-offset:1px;}
+
+  /* Footer */
+  footer{background:#1c1a17;color:#cfc6b7;padding:64px 0 40px;}
+  .footer-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;align-items:flex-start;}
+  .footer-logo{font-family:Georgia,serif;font-size:30px;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);}
+  .footer-links{display:flex;gap:40px;flex-wrap:wrap;font-size:13px;}
+  .footer-links a:hover{color:var(--cream);}
+  .footer-bottom{
+    margin-top:56px;padding-top:24px;border-top:1px solid #3a352e;
+    display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:12px;color:#8d8474;
+  }
+
+  @media (max-width:900px){
+    .wrap{padding:0 24px;}
+    .nav{padding:16px 24px;flex-wrap:wrap;}
+    .hero-grid,.story-grid,.craft-grid,.ingredient,.team-grid,.rewards,.newsletter-grid,.stores{grid-template-columns:1fr;}
+    .ingredient.reverse .media{order:0;}
+    .values ul{grid-template-columns:1fr;}
+    .g1,.g2,.g3,.g4,.g5{grid-column:span 12;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <div class="logo">Brand</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#find-us">Find Us</a>
+      <a href="#commander">Commander ma Buche de Noël</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#fr" class="lang">FR</a>
+      <a href="#en" class="lang">EN</a>
+      <a href="#instagram">Instagram</a>
+    </div>
+    <div class="nav-meta">
+      <a href="#credit">Site Credit View Source</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Use</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-media">
+          <img src="https://unionboulangerie.com/cdn/shop/files/preview_images/14866c6a92ca46eab6a80cfabdbee5ab.thumbnail.0000000000.jpg?v=1781026002" alt="video poster">
+          <span class="poster-tag">Video</span>
+        </div>
+        <div class="hero-media">
+          <img src="https://unionboulangerie.com/cdn/shop/files/preview_images/fd0cf2ca2fc944bdb08d0b7f7cbdfd52.thumbnail.0000000000.jpg?v=1781026019" alt="video poster">
+          <span class="poster-tag">Video</span>
+        </div>
+        <div class="hero-head">
+          <h1>A Local Shop For a Local Community
+            <span>Local Community</span>
+          </h1>
+          <div class="arr-links">
+            <a href="#union09">Union 09 Arr. Let's go!</a>
+            <a href="#union11">Union 11 Arr. Let's go!</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="about">
+    <div class="wrap">
+      <div class="story-grid">
+        <div>
+          <div class="eyebrow">Our Story</div>
+          <h2>As a native Parisian, we grew up going to the bakery everday.
+            <span class="spaced">A s a n a t i v e P a r i s i a n , w e g r e w u p g o i n g t o t h e b a k e r y e v e r d a y .</span>
+          </h2>
+          <img class="bread-mark" src="https://unionboulangerie.com/cdn/shop/files/Bread-outline_2000x.png?v=1777442487" alt="">
+        </div>
+        <div>
+          <p>We’ve founded Brand in January 2020 2021 to share our own vision of a French Bakery. We wanted to create a local shop for a local community. A place where everybody can gather, chat and laugh with their neighbors and the Union team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values" style="padding-top:0;">
+    <div class="wrap">
+      <ul>
+        <li><span class="num">01</span>We respect timeless recipes while adding a touch of modern creativity</li>
+        <li><span class="num">02</span>Providing high-quality products at a fair price is a top priority for us</li>
+        <li><span class="num">03</span>We support local farmers by prioritizing regional ingredients</li>
+        <li><span class="num">04</span>Every recipe reflects a balance between the past and the present</li>
+        <li><span class="num">05</span>We focus on the French terroir by using seasonal ingredients</li>
+        <li><span class="num">06</span>We wanted to create a warm and friendly space for neighbors</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+    <div class="wrap">
+      <div class="gallery-grid">
+        <figure class="g1"><img src="https://unionboulangerie.com/cdn/shop/files/UNION_HD-18_2000x.jpg?v=1780657442" alt=""></figure>
+        <figure class="g2"><img src="https://unionboulangerie.com/cdn/shop/files/UNION_HD-49_2000x.jpg?v=1780658182" alt=""></figure>
+        <figure class="g3"><img src="https://unionboulangerie.com/cdn/shop/files/UNION_HD-27_2000x.jpg?v=1780657752" alt=""></figure>
+        <figure class="g4"><img src="https://unionboulangerie.com/cdn/shop/files/UNION_HD-30_2000x.jpg?v=1780657830" alt=""></figure>
+        <figure class="g5"><img src="https://unionboulangerie.com/cdn/shop/files/UNION_HD-41_2000x.jpg?v=1780657927" alt=""></figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- CRAFT -->
+  <section class="craft">
+    <div class="wrap">
+      <div class="craft-grid">
+        <div>
+          <div class="eyebrow">Craftsmanship</div>
+          <h2>Our team consists of passionate &amp; skilled workers who ensure high-quality craftsmanship.</h2>
+          <p>As bakers, we are also the gatekeepers of culinary traditions, keeping alive the timeless recipes passed down through generations. While we pay homage to tradition, we sometimes push the boundaries of flavor, experimenting with new combinations, and add a touch of creativity to classic recipes. Another very important point for us was to give our community the best quality at a fair price.</p>
+        </div>
+        <div class="media" style="border-radius:4px;overflow:hidden;aspect-ratio:5/4;">
+          <img src="https://unionboulangerie.com/cdn/shop/files/Flour_2000x.png?v=1777441828" alt="" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section id="ingredients">
+    <div class="wrap">
+
+      <div class="ingredient">
+        <div class="media contain">
+          <img src="https://unionboulangerie.com/cdn/shop/files/Flour_2000x.png?v=1777441828" alt="">
+        </div>
+        <div>
+          <div class="eyebrow">Flour</div>
+          <p>Notre farine provient des Moulins de Brasseuil, situés dans les Yvelines.</p>
+          <p>Elle est certifiée biologique et produite à moins de 30 km de Paris.</p>
+          <button class="btn" type="button">Collect</button>
+        </div>
+      </div>
+
+      <div class="ingredient reverse">
+        <div class="media contain">
+          <img src="https://unionboulangerie.com/cdn/shop/files/BUTTER_2000x.png?v=1777441828" alt="">
+        </div>
+        <div>
+          <div class="eyebrow">Butter</div>
+          <p>Le beurre que nous utilisons est fabriqué à partir de crème issue des régions laitières du Charentes-Poitou, selon un cahier des charges AOP strict qui garantit l'origine et le savoir-faire traditionnel.</p>
+          <p>Grâce à la maturation de la crème et au procédé de barattage, il développe une texture régulière et une saveur délicate aux légères notes de noisette.</p>
+        </div>
+      </div>
+
+      <div class="ingredient">
+        <div class="media">
+          <img src="https://unionboulangerie.com/cdn/shop/files/030ff5ff-60cc-45f5-936e-b683e9a5f0ea_2000x.jpg?v=1780658886" alt="">
+        </div>
+        <div>
+          <div class="eyebrow">Sourcing</div>
+          <p>We prioritize local and seasonal sourcing to enhance the unique French terroir. It was crucial for us to support our local farmers.</p>
+          <p>We respect timeless recipes while adding a touch of modern art creativity</p>
+        </div>
+      </div>
+
+      <div class="ingredient reverse">
+        <div class="media">
+          <img src="https://unionboulangerie.com/cdn/shop/files/02_2000x.jpg?v=1775804639" alt="">
+        </div>
+        <div>
+          <div class="eyebrow">Honey</div>
+          <p>Notre miel provient de l'exploitation apicole de Philippe Belmonte, située sur le Chemin du Grand Montagné à Villeneuve-lès-Avignon, qui gère plus de 200 ruches certifiées en agriculture biologique.</p>
+          <p>Les ruches sont installées dans la garrigue locale et déplacées au rythme des floraisons : le châtaignier dans les Cévennes, la lavande sur le plateau d'Albion, et le lavandin sur le plateau de Valensole.</p>
+          <p>Le strict respect des normes biologiques et la sélection rigoureuse des emplacements garantissent un miel de grande qualité, aux arômes subtils et typés.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FIND US -->
+  <section id="find-us" class="find">
+    <div class="wrap">
+      <div class="eyebrow" style="color:#a99e8c;">Locations</div>
+      <h2>Find Brand close to you
+        <span class="spaced">F i n d Brand c l o s e t o y o u</span>
+      </h2>
+      <p class="lead">Each bakery shares the same love for handmade bread, slow fermentation, and warm daily moments, while keeping its own neighborhood soul.</p>
+
+      <div class="stores">
+        <div class="store" id="union09">
+          <h4>Union 09</h4>
+          <p>2, rue Bleue,75009</p>
+          <p>Monday to Friday 8AM - 8PM</p>
+          <p>Saturday 8AM - 3PM</p>
+          <p>Sunday Closed</p>
+          <div class="arr-links" style="margin-top:20px;">
+            <a href="#union09">Let's Go!</a>
+          </div>
+        </div>
+        <div class="store" id="union11">
+          <h4>Union 11</h4>
+          <p>149 BVD de Charonne, 75011</p>
+          <p>Saturday 8AM - 8PM</p>
+          <span class="soon">Autumn 2026</span>
+          <div class="arr-links" style="margin-top:20px;">
+            <a href="#union11">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM + CONTACT -->
+  <section id="contact" class="team">
+    <div class="wrap">
+      <div class="team-grid">
+        <div>
+          <div class="eyebrow">The Team</div>
+          <h2>Passionate &amp; skilled workers who ensure high-quality craftsmanship.
+            <span class="spaced">P a s s i o n a t e &amp; s k i l l e d w o r k e r s w h o e n s u r e h i g h - q u a l i t y c r a f t s m a n s h i p .</span>
+          </h2>
+        </div>
+        <form class="contact-card" onsubmit="return false;">
+          <label for="c-name">Name</label>
+          <input id="c-name" type="text" placeholder="Your name">
+          <label for="c-email">Email</label>
+          <input id="c-email" type="email" placeholder="you@example.com">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" placeholder="Write us a note…"></textarea>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- REWARDS -->
+      <div class="rewards">
+        <div>
+          <div class="eyebrow">Sourcing Notes</div>
+          <p>Dans notre boulangerie, nous privilégions les fruits et légumes français, sélectionnés au fil des saisons et approvisionnés localement dès que possible.</p>
+          <p>Cette démarche nous permet de proposer des produits choisis pour leur fraîcheur, leur saveur et le respect du rythme naturel des récoltes.</p>
+          <p>Mathieu Martinet est un producteur passionné qui dirige son exploitation de noisettes au cœur du Sud-Ouest de la France.</p>
+          <p>Engagé dans une démarche de qualité, il prend soin de ses vergers familiaux pour produire des fruits savoureux et croquants. Son exploitation reflète un savoir-faire authentique, alliant le respect de la terre à des techniques de récolte modernes</p>
+          <p>Notre lait provient de la coopérative normande les Maîtres Laitiers du Cotentin, issu de fermes situées principalement dans la Manche, une région reconnue pour sa tradition laitière.</p>
+          <p>Collecté localement, puis pasteurisé et conditionné dans les laiteries de la coopérative, il est apprécié pour sa fraîcheur, sa régularité et le goût naturellement doux et authentique du lait normand.</p>
+        </div>
+        <div>
+          <div class="eyebrow">Rewards</div>
+          <h2 style="font-size:clamp(26px,2.8vw,36px);">A little thank-you, baked in.</h2>
+          <div class="btns">
+            <button class="btn ghost" type="button">Off</button>
+            <button class="btn" type="button">Claim Reward</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="newsletter">
+    <div class="wrap">
+      <div class="newsletter-grid">
+        <div>
+          <h3>Get Newsletter</h3>
+          <p>Enter your email and we’ll send you a recipe from our kitchen !</p>
+          <ul class="steps">
+            <li><span class="num">01</span>a pinch of sea salt...</li>
+            <li><span class="num">02</span>a little sugar...</li>
+            <li><span class="num">03</span>a few grams of butter...</li>
+            <li><span class="num">04</span>Your recipe is fresh out of the oven in your inbox and ready to be enjoyed!</li>
+          </ul>
+        </div>
+        <form class="newsletter-form" onsubmit="return false;">
+          <label for="n-email">Email</label>
+          <input id="n-email" type="email" placeholder="you@example.com">
+          <button class="btn" type="submit">Got it!</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-logo">Brand</div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#find-us">Find Us</a>
+        <a href="#commander">Commander ma Buche de Noël</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#fr">FR</a>
+        <a href="#en">EN</a>
+        <a href="#instagram">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Brand — A Local Shop For a Local Community</span>
+      <span>
+        <a href="#credit">Site Credit View Source</a> &nbsp;·&nbsp;
+        <a href="#privacy">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="#terms">Terms of Use</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,395 @@
+{
+  "pair_id": "provider-studio",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "Services",
+    "Profile",
+    "Journal",
+    "Contact"
+  ],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "We craft hotel brands that build desire before guests arrive, and stay with them long after they leave."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "I."
+    },
+    {
+      "type": "h2",
+      "text": "Visual Branding"
+    },
+    {
+      "type": "p",
+      "text": "Capture the feeling of being there. True to the guest experience, felt before arrival."
+    },
+    {
+      "type": "li",
+      "text": "Storytelling"
+    },
+    {
+      "type": "li",
+      "text": "Identity Design"
+    },
+    {
+      "type": "li",
+      "text": "Art Direction and Photography"
+    },
+    {
+      "type": "li",
+      "text": "Website Design"
+    },
+    {
+      "type": "li",
+      "text": "Wayfinding"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "II."
+    },
+    {
+      "type": "h2",
+      "text": "Scent Branding"
+    },
+    {
+      "type": "p",
+      "text": "Create your signature scent. Distinct to place, enduring in memory."
+    },
+    {
+      "type": "li",
+      "text": "Scent Design"
+    },
+    {
+      "type": "li",
+      "text": "Packaging Design"
+    },
+    {
+      "type": "li",
+      "text": "In-house Amenities"
+    },
+    {
+      "type": "li",
+      "text": "Retail Ranges"
+    },
+    {
+      "type": "li",
+      "text": "Production"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "Who we work with"
+    },
+    {
+      "type": "h2",
+      "text": "We partner with design-led hotels to create immersive guest experiences."
+    },
+    {
+      "type": "link",
+      "text": "Get in Touch"
+    },
+    {
+      "type": "h2",
+      "text": "We’ll help you build a brand that captures the mood of your hotel so the right guests feel it, from first impression to check-out."
+    },
+    {
+      "type": "p",
+      "text": "Earn more direct bookings"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Be known by name, not by an internet search. When guest book directly, you own the relationship, creating thoughtful stays and lasting loyalty. Keep the margin, remove the OTAs."
+    },
+    {
+      "type": "p",
+      "text": "Stand out from the crowd"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Compete on experience, not price by creating a stay guests remember. Build a brand that commands higher rates, inspires repeat bookings and can't be compared on price alone."
+    },
+    {
+      "type": "p",
+      "text": "III."
+    },
+    {
+      "type": "p",
+      "text": "Attract the right guests"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "The right guests are part of the experience. A brand that's clear about who it's for naturally attracts like-minded travellers - leading to better stays, better reviews and more repeat bookings."
+    },
+    {
+      "type": "p",
+      "text": "IV."
+    },
+    {
+      "type": "p",
+      "text": "Build lasting loyalty"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "The best stays don't end at check-out. When every detail holds together, the feeling stays with them. Create an experience guests remember, recommend, and return to for years to come."
+    },
+    {
+      "type": "p",
+      "text": "Work with us"
+    },
+    {
+      "type": "p",
+      "text": "For project enquiries and to learn more about how we can help you build a brand that deepens the guest experience, please contact us below."
+    },
+    {
+      "type": "link",
+      "text": "hello@Brand.studio"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Brand House"
+    },
+    {
+      "type": "h2",
+      "text": "Our design-led stay that taught us how to craft a memorable guest experience."
+    },
+    {
+      "type": "link",
+      "text": "View on The Design Files ↗"
+    },
+    {
+      "type": "h2",
+      "text": "Brand Studio is a hospitality branding studio, led by Tara and Dan. We craft sensory brands that shape how a place is seen, felt, and remembered."
+    },
+    {
+      "type": "link",
+      "text": "Read our story"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "h3",
+      "text": "Tara Bennett"
+    },
+    {
+      "type": "p",
+      "text": "Tara is a maker, drawn to craft since childhood. A trip to Japan in 2013 changed everything. She fell in love with the country's deep respect for craftsmanship, the patience behind every process, and the stories each handmade object carries. She returned home and founded Brand Store , spending more than a decade building relationships with artisans across Japan and Australia, designing products, hand-pouring candles, and creating spaces that celebrate thoughtful living."
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h3",
+      "text": "Daniel Sammut"
+    },
+    {
+      "type": "p",
+      "text": "Dan is an award-winning brand designer who loves the art of visual storytelling. Having launched his first design studio at the age of 21, he's spent nearly two decades running an independent practice, building brands for founder-led companies across hospitality, fashion, retail and tech. He's a dual Australian and Italian citizen, which explains his love of food, travel, and the way both bring people together. When he's not building brands you'll find him exploring Europe, seeking out the design-led stays worth travelling for."
+    },
+    {
+      "type": "h2",
+      "text": "A collection of our favourite design-led hotels"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Palazzo Daniele"
+    },
+    {
+      "type": "p",
+      "text": "Salento, Italy"
+    },
+    {
+      "type": "p",
+      "text": "A 163-year-old aristocratic palazzo, majestic and intimate at once. The brand asks little of it, only that it be honoured. A logo drawn from the arches. Photography that invites you in. In the kitchen, local women and the recipes of the region. Some places you visit. This one you travel for."
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Masseria Moroseta"
+    },
+    {
+      "type": "p",
+      "text": "Ostuni, Italy"
+    },
+    {
+      "type": "p",
+      "text": "A modern Apulian farmhouse built around the table. White walls, clean lines, set against ancient olive groves and hard Puglian light. The oil is pressed here, the garden feeds the kitchen. There is no menu. You trust Giorgia, and eat what the land gives that day. Guests eat together, outside, as the light goes. Strangers from around the world, connected through their love of food."
+    },
+    {
+      "type": "p",
+      "text": "Petunia"
+    },
+    {
+      "type": "p",
+      "text": "Ibiza, Spain"
+    },
+    {
+      "type": "p",
+      "text": "A hotel that steps back so the island can speak. It faces Es Vedrà, the dramatic limestone rock rising 413 metres from the sea. The hotel is built around it, so its beauty, its sunsets, its myths are always in view. The rooms recall the seventies, when artists and dreamers first made this island their own."
+    },
+    {
+      "type": "p",
+      "text": "Nita Lake Lodge"
+    },
+    {
+      "type": "p",
+      "text": "Whistler, Canada"
+    },
+    {
+      "type": "p",
+      "text": "The feel of a mountain lodge, with the polish of a Michelin key hotel. Timber and stone on the shore of a glacier-fed lake, at the foot of Whistler. Outside, the frozen lake and the cold. Inside, fire, cedar, a rooftop tub, and a table worth dressing for. Everything you need to relax after a day on the mountains."
+    },
+    {
+      "type": "p",
+      "text": "V."
+    },
+    {
+      "type": "p",
+      "text": "Il Delfino"
+    },
+    {
+      "type": "p",
+      "text": "Yamba, Australia"
+    },
+    {
+      "type": "p",
+      "text": "A seaside inn that transports you to the Italian coast, without leaving Australia. The feeling is carried in the details: tiled signs, a handwritten note waiting on arrival, a name that belongs to another shore. The branding does the work, quietly, everywhere. You go for the beach. You leave feeling like you summered in Italy."
+    },
+    {
+      "type": "p",
+      "text": "VI."
+    },
+    {
+      "type": "p",
+      "text": "Domu Antiga"
+    },
+    {
+      "type": "p",
+      "text": "Gergei, Sardinia"
+    },
+    {
+      "type": "p",
+      "text": "A 19th-century farmhouse brought back to life by the family who grew up here. The Lais left their old jobs to run it together, and it shows. Cheese from their own sheep, eggs from the yard, cooking taught by Giulia and her mother, music after dinner. No screens, no rush. You arrive a guest and leave feeling like one of them."
+    },
+    {
+      "type": "p",
+      "text": "VII."
+    },
+    {
+      "type": "p",
+      "text": "Kidera No Ie"
+    },
+    {
+      "type": "p",
+      "text": "Nara, Japan"
+    },
+    {
+      "type": "p",
+      "text": "Kidera no Ie is a collection of five beautifully restored 100-year-old machiya (traditional Japanese townhouses), thoughtfully renovated by an architectural firm and reimagined as an intimate inn. Designed to offer guests the experience of living in old-world Japan, each self-contained home features a tranquil garden and a traditional hinoki cypress bathtub. It was this beautiful balance of simplicity, craftsmanship and calm that became the inspiration for the design of Brand House."
+    },
+    {
+      "type": "p",
+      "text": "VIII."
+    },
+    {
+      "type": "p",
+      "text": "Baixa House"
+    },
+    {
+      "type": "p",
+      "text": "Lisbon, Portugal"
+    }
+  ],
+  "images": [
+    {
+      "src": "http://provider.studio/_astro/provider-studio-visual-branding.Du8J2UY4_1imeQK.webp",
+      "alt": "A sunlit hotel room interior with timber furniture and a large window onto trees."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-scent-branding.CQrk70jS_20aaKk.webp",
+      "alt": "A room spray bottle, fabric swatches, and magazines styled on a wooden table."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-who-we-work-with.zGPBgckS_18YQNP.webp",
+      "alt": "A design-led hotel interior, softly lit."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-how-we-can-help-1.q4D5NtLc_Z2r6LSL.webp",
+      "alt": "A pump bottle and natural loofah styled on a warm-toned surface."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-how-we-can-help-2.CrxVf_mv_58Lgo.webp",
+      "alt": "Striped beach umbrellas along a shoreline with a sailboat on the horizon."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-how-we-can-help-3.f9TPkTFV_xHRVW.webp",
+      "alt": "A blurred figure walking past a textured wall beside a pale blue cushion."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-how-we-can-help-4.DgltJX6G_ZFzzl9.webp",
+      "alt": "A wall-mounted reading lamp above a wooden desk with amenity bottles."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-provider-house.eSxw5ZNE.jpg",
+      "alt": "Brand House, a design-led stay in Hobart."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-tara.CUmHNf8h_njRA2.webp",
+      "alt": "Tara Bennett, co-founder of Brand Studio."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-dan.CeAM32aL_Z2onSph.webp",
+      "alt": "Daniel Sammut, co-founder of Brand Studio."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-palazzo-daniele.CSGxBR1P_1FVh3l.webp",
+      "alt": "An arched hallway inside Palazzo Daniele."
+    },
+    {
+      "src": "http://provider.studio/_astro/provider-studio-masseria-moroseta.5Qxth7m4_nlwu4.webp",
+      "alt": "Masseria Moroseta, an Apulian farmhouse among olive groves."
+    }
+  ]
+}

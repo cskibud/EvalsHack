@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Travel, edited.</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --ink: #1c1a17;
+    --paper: #f4f1ea;
+    --muted: #6f6a61;
+    --line: #d8d2c6;
+    --accent: #2f3a2f;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  .wrap {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 64px;
+  }
+
+  /* ---------- NAV ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(244, 241, 234, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+  }
+
+  .logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    letter-spacing: 0.02em;
+    font-weight: 400;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding-bottom: 4px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.25s ease;
+  }
+
+  .nav-links a:hover { border-color: var(--ink); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    height: 88vh;
+    min-height: 620px;
+    overflow: hidden;
+  }
+
+  .hero img { object-position: center; }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.35) 100%);
+  }
+
+  .hero-content {
+    position: absolute;
+    left: 64px;
+    bottom: 72px;
+    z-index: 2;
+    color: #fff;
+    max-width: 640px;
+  }
+
+  .hero-content h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(48px, 5.4vw, 78px);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin-bottom: 32px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    opacity: 0.9;
+  }
+
+  .hero .cta {
+    position: absolute;
+    right: 64px;
+    bottom: 72px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--ink);
+    color: var(--paper);
+    border: 1px solid var(--ink);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 16px 26px;
+    border-radius: 999px;
+    transition: background 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+  }
+
+  .btn:hover { background: transparent; color: var(--ink); }
+
+  .btn.light {
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--paper);
+  }
+
+  .btn.light:hover { background: transparent; color: var(--paper); }
+
+  .btn .arrow { transition: transform 0.25s ease; }
+  .btn:hover .arrow { transform: translateX(4px); }
+
+  /* ---------- SECTION BASICS ---------- */
+  section { padding: 120px 0; }
+
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .serif {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------- INTRO ---------- */
+  .intro { padding-top: 100px; }
+
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 96px;
+    align-items: start;
+  }
+
+  .intro h2 {
+    font-size: clamp(40px, 4vw, 60px);
+    line-height: 1.05;
+    margin-bottom: 48px;
+  }
+
+  .intro-copy p {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #3c3833;
+    margin-bottom: 26px;
+    max-width: 480px;
+  }
+
+  .intro-copy .btn { margin-top: 20px; }
+
+  .intro-media {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .intro-media .tall { aspect-ratio: 2 / 3; }
+  .intro-media .tall.offset { margin-top: 80px; }
+
+  .frame { overflow: hidden; background: #ddd8cf; }
+  .frame img { transition: transform 0.9s ease; }
+  .frame:hover img { transform: scale(1.04); }
+
+  /* ---------- DESTINATION FEATURE ---------- */
+  .feature { padding: 40px 0 120px; }
+
+  .feature-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .feature-media {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .feature-media .f1 { aspect-ratio: 3 / 4; }
+  .feature-media .f2 { aspect-ratio: 3 / 4; margin-top: 64px; }
+
+  .feature-copy .place {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 20px;
+  }
+
+  .feature-copy h2 {
+    font-size: clamp(34px, 3.4vw, 50px);
+    line-height: 1.1;
+    margin-bottom: 32px;
+  }
+
+  .feature-copy p {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #3c3833;
+    max-width: 440px;
+  }
+
+  /* ---------- TRIPTYCH ---------- */
+  .triptych { padding: 0 0 120px; }
+
+  .triptych-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 20px;
+    align-items: end;
+  }
+
+  .triptych-grid .t1 { aspect-ratio: 4 / 5; }
+  .triptych-grid .t2 { aspect-ratio: 3 / 4; }
+  .triptych-grid .t3 { aspect-ratio: 3 / 4; }
+
+  .caption {
+    margin-top: 20px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+
+  .caption strong {
+    display: block;
+    color: var(--ink);
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    margin-bottom: 4px;
+  }
+
+  /* ---------- DESTINATIONS LIST ---------- */
+  .destinations {
+    background: #ece7dd;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .dest-head {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: end;
+    margin-bottom: 72px;
+  }
+
+  .dest-head h2 {
+    font-size: clamp(40px, 4vw, 58px);
+    line-height: 1.05;
+  }
+
+  .dest-head p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 380px;
+    justify-self: end;
+  }
+
+  .dest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .dest-item {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 26px 24px 26px 0;
+    border-bottom: 1px solid var(--line);
+    cursor: default;
+    transition: padding-left 0.25s ease;
+  }
+
+  .dest-item:hover { padding-left: 10px; }
+
+  .dest-item h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 22px;
+    letter-spacing: 0.01em;
+  }
+
+  .dest-item span {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+
+  .dest-item:nth-child(4n) { border-right: none; }
+
+  .greece {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .greece-media { aspect-ratio: 16 / 10; }
+
+  .greece-copy h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 38px;
+    margin-bottom: 24px;
+  }
+
+  .greece-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 4px;
+    margin-bottom: 36px;
+    font-size: 15px;
+    color: #3c3833;
+  }
+
+  .greece-list li { letter-spacing: 0.02em; }
+
+  /* ---------- SPLIT STATEMENT ---------- */
+  .statement {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 0;
+  }
+
+  .statement-media { aspect-ratio: 4 / 5; }
+  .statement-media img { height: 100%; }
+
+  .statement-copy {
+    display: flex;
+    align-items: center;
+    padding: 96px 80px;
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  .statement-copy h2 {
+    font-size: clamp(34px, 3.6vw, 52px);
+    line-height: 1.12;
+    max-width: 460px;
+  }
+
+  /* ---------- MARRAKECH ---------- */
+  .marrakech { padding: 120px 0; }
+
+  .marrakech-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .marrakech-media { aspect-ratio: 4 / 5; }
+
+  .marrakech-copy .place {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 20px;
+  }
+
+  .marrakech-copy h2 {
+    font-size: clamp(34px, 3.4vw, 48px);
+    line-height: 1.1;
+    margin-bottom: 32px;
+    max-width: 480px;
+  }
+
+  .marrakech-copy p {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #3c3833;
+    max-width: 460px;
+    margin-bottom: 22px;
+  }
+
+  /* ---------- SICILY BAND ---------- */
+  .sicily { padding: 0 0 120px; }
+
+  .sicily-band {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .sicily-media { aspect-ratio: 16 / 10; }
+
+  .sicily-copy .place {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  .sicily-copy h2 {
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.15;
+    max-width: 380px;
+  }
+
+  /* ---------- SERVICES ---------- */
+  .services {
+    background: #ece7dd;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .services-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 64px;
+  }
+
+  .services-head h2 {
+    font-size: clamp(38px, 3.8vw, 54px);
+    line-height: 1.05;
+    max-width: 560px;
+  }
+
+  .services-list { border-top: 1px solid var(--line); }
+
+  .service {
+    display: grid;
+    grid-template-columns: 90px 1fr 1.4fr;
+    gap: 40px;
+    padding: 44px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+
+  .service .num {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    padding-top: 4px;
+  }
+
+  .service h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 28px;
+    letter-spacing: 0.01em;
+  }
+
+  .service p {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #3c3833;
+  }
+
+  .service p em {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* ---------- NUMBERS ---------- */
+  .numbers {
+    display: flex;
+    justify-content: space-between;
+    padding: 64px 0 0;
+    border-top: 1px solid var(--line);
+    margin-top: 64px;
+  }
+
+  .numbers span {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+  }
+
+  /* ---------- CTA ---------- */
+  .cta-section {
+    position: relative;
+    height: 70vh;
+    min-height: 520px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .cta-section img {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .cta-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 20, 18, 0.42);
+    z-index: 1;
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    max-width: 720px;
+    padding: 0 32px;
+  }
+
+  .cta-inner h2 {
+    font-size: clamp(40px, 4.4vw, 64px);
+    line-height: 1.08;
+    margin-bottom: 24px;
+  }
+
+  .cta-inner p {
+    font-size: 17px;
+    letter-spacing: 0.02em;
+    opacity: 0.9;
+    margin-bottom: 40px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 88px 0 48px;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    padding-bottom: 64px;
+    border-bottom: 1px solid rgba(244, 241, 234, 0.16);
+  }
+
+  .footer-top h2 {
+    font-size: clamp(34px, 3.4vw, 48px);
+    line-height: 1.1;
+    max-width: 480px;
+  }
+
+  .footer-top p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(244, 241, 234, 0.7);
+    max-width: 380px;
+    margin-bottom: 32px;
+  }
+
+  .footer-top .btn {
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--paper);
+  }
+
+  .footer-top .btn:hover {
+    background: transparent;
+    color: var(--paper);
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 32px;
+    font-size: 13px;
+    color: rgba(244, 241, 234, 0.6);
+    letter-spacing: 0.04em;
+  }
+
+  .footer-bottom ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .footer-bottom a {
+    color: rgba(244, 241, 234, 0.6);
+    text-decoration: none;
+    transition: color 0.25s ease;
+  }
+
+  .footer-bottom a:hover { color: var(--paper); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Brand</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#destination">Destination</a></li>
+      <li><a href="#how">How we work</a></li>
+      <li><a href="#services">Services</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding:0;">
+  <img src="https://cdn.sanity.io/images/is24hfs2/production/36ad15349dfb83b3e61f906ed2d2f85cb7de3356-1920x1080.png" alt="">
+  <div class="hero-content">
+    <h1 class="serif">Travel,<br>edited.</h1>
+    <p>For those who know the difference.</p>
+  </div>
+  <div class="cta">
+    <a href="#contact" class="btn light">Plan your trip <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro" id="about">
+  <div class="wrap">
+    <div class="intro-grid">
+      <div class="intro-copy">
+        <div class="eyebrow">About</div>
+        <h2 class="serif">Brand is built for travelers who value experience over exhibition.</h2>
+        <p>We believe the most meaningful journeys are shaped not by excess, but by intention. Every itinerary is approached as an edit — refined, purposeful, and guided by perspective.</p>
+        <p>Through long-standing relationships and trusted local insight, we design travel that feels effortless from the outside and quietly transformative from within.</p>
+        <a href="#contact" class="btn">Reach out <span class="arrow">→</span></a>
+      </div>
+      <div class="intro-media">
+        <div class="frame tall">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/0cd0d93f412597bf5ab80be55d9c15e81f1a27f9-1920x1080.png" alt="">
+        </div>
+        <div class="frame tall offset">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/c035b17b5114c4b6c931c8a8acbe620be6e90b49-2143x3000.jpg?auto=format" alt="image 1">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE: PONZA -->
+<section class="feature" id="destination">
+  <div class="wrap">
+    <div class="feature-grid">
+      <div class="feature-media">
+        <div class="frame f1">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/b8c6aa4b004a1a3c884b8c7b6640de2893f354d9-2000x3000.jpg?auto=format" alt="image 2">
+        </div>
+        <div class="frame f2">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/217707725c4c9f7c46a36781f761f70833f4ddfd-2143x3000.jpg?auto=format" alt="French Rivera">
+        </div>
+      </div>
+      <div class="feature-copy">
+        <div class="place">Italy, Ponza</div>
+        <h2 class="serif">An experience shaped for stillness</h2>
+        <p>This is not about the places you go. It is about who you are when you return.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRIPTYCH -->
+<section class="triptych">
+  <div class="wrap">
+    <div class="triptych-grid">
+      <div>
+        <div class="frame t1">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/c8d3b918998e840b7cc8a3eb826de48fb7708811-3000x2000.jpg?auto=format" alt="Sunset">
+        </div>
+        <div class="caption">
+          <strong>French Riviera, France</strong>
+          At a slower, more private pace.
+        </div>
+      </div>
+      <div>
+        <div class="frame t2">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/9450776b71414ae79eb8050bcbfefb9b1a07af01-3000x2143.jpg?auto=format" alt="Surfer">
+        </div>
+      </div>
+      <div>
+        <div class="frame t3">
+          <img src="https://cdn.sanity.io/images/is24hfs2/production/c1e3fafaba1a262140d92d01938f335043e4638b-3000x2250.jpg?auto=format" alt="Palm Trees">
+        </div>
+        <div class="caption">
+          <strong>California, United States</strong>
+          Beyond the expected coast, into a wider rhythm.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="destinations">
+  <div class="wrap">
+    <div class="dest-head">
+      <h2 class="serif">Where do you want to go?</h2>
+      <p>A considered selection of destinations, guided by local insight.</p>
+    </div>
+
+    <div class="dest-grid">
+      <div class="dest-item"><h3>Greece</h3><span>7</span></div>
+      <div class="dest-item"><h3>Iceland</h3><span>4</span></div>
+      <div class="dest-item"><h3>Canada</h3><span>3</span></div>
+      <div class="dest-item"><h3>Bhutan</h3><span>4</span></div>
+      <div class="dest-item"><h3>Peru</h3><span>5</span></div>
+      <div class="dest-item"><h3>Costa Rica</h3><span>7</span></div>
+      <div class="dest-item"><h3>Mexico</h3><span>7</span></div>
+      <div class="dest-item"><h3>Chile &amp; Patagonia</h3><span>3</span></div>
+      <div class="dest-item"><h3>Italy</h3><span>10</span></div>
+      <div class="dest-item"><h3>Vietnam</h3><span>7</span></div>
+      <div class="dest-item"><h3>France</h3><span>6</span></div>
+      <div class="dest-item"><h3>Japan</h3><span>8</span></div>
+      <div class="dest-item"><h3>United States</h3><span>6</span></div>
+      <div class="dest-item"><h3>Morocco</h3><span>5</span></div>
+    </div>
+
+    <div class="greece">
+      <div class="frame greece-media">
+        <img src="https://cdn.sanity.io/images/is24hfs2/production/0037b8fa69ac2320853613ee80e1ded54eab6d9f-1920x1080.png?auto=format" alt="kids jumping off rock into water. Greece">
+      </div>
+      <div class="greece-copy">
+        <h3>Greece</h3>
+        <ul class="greece-list">
+          <li>Mykonos ·</li>
+          <li>Naxos ·</li>
+          <li>Paros ·</li>
+          <li>Folegandros ·</li>
+          <li>Milos ·</li>
+          <li>Santorini ·</li>
+          <li>Crete</li>
+        </ul>
+        <a href="#contact" class="btn">Discover Greece <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement" style="padding:0;">
+  <div class="statement-media">
+    <img src="https://cdn.sanity.io/images/is24hfs2/production/0a2229d082599b1a198493a845c5f016453cd00f-2205x3000.jpg?auto=format" alt="Beach">
+  </div>
+  <div class="statement-copy">
+    <h2 class="serif">Design your travels the way you design your life — with intention.</h2>
+  </div>
+</section>
+
+<!-- MARRAKECH -->
+<section class="marrakech">
+  <div class="wrap">
+    <div class="marrakech-grid">
+      <div class="frame marrakech-media">
+        <img src="https://cdn.sanity.io/images/is24hfs2/production/cf952e75dac9d7e6268cd8d4ef0abde3e83d9401-3000x2399.jpg?auto=format" alt="Beach front">
+      </div>
+      <div class="marrakech-copy">
+        <div class="place">Marrakech, Morocco</div>
+        <h2 class="serif">Into the desert, and further from the noise.</h2>
+        <p>Brand creates bespoke journeys through relationships with the world’s leading properties and insiders. Each itinerary is built around you — your rhythm, your preferences, your definition of exceptional.</p>
+        <p>Every detail considered. Every experience, distinctly yours.</p>
+        <p>Curated to move the body, shift perspective, and pause for stillness.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SICILY -->
+<section class="sicily">
+  <div class="wrap">
+    <div class="sicily-band">
+      <div class="frame sicily-media">
+        <img src="https://cdn.sanity.io/images/is24hfs2/production/271d8393b824a4d7a9a9b2e20fc9f5a077c1bf04-2000x3000.jpg?auto=format" alt="Cliffs in Sicily">
+      </div>
+      <div class="sicily-copy">
+        <div class="place">Sicily, Italy</div>
+        <h2 class="serif">Timed for quieter hours at the edge of day.</h2>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="services-head">
+      <h2 class="serif">How we work</h2>
+    </div>
+
+    <div class="services-list">
+      <div class="service">
+        <div class="num">01</div>
+        <h3>The Stay</h3>
+        <p>Hotel sourcing and booking informed by relationships, not algorithms. The right room, in the right property, at the right moment.</p>
+      </div>
+      <div class="service">
+        <div class="num">02</div>
+        <h3>The Edit</h3>
+        <p>Full journey planning, thoughtfully shaped from first inquiry to final night. From where to stay and how to get there to the experiences, reservations, and details in between, every element is considered with intention. A seamless, highly personal itinerary designed entirely around you. <em>*Planning fees may apply.</em></p>
+      </div>
+      <div class="service">
+        <div class="num">03</div>
+        <h3>The Experience</h3>
+        <p>Full-service travel planning for frequent travelers who value discretion, ease, and a highly personal approach. Thoughtfully curated around how you want to travel—focused on what’s exceptional, not what’s expected. Brand becomes your dedicated travel partner, already familiar with your preferences and always looking one step ahead. <em>*Offered as an annual membership with limited availability.</em></p>
+      </div>
+    </div>
+
+    <div class="numbers" id="how">
+      <span>01</span>
+      <span>02</span>
+      <span>03</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact" style="padding:0;">
+  <img src="https://cdn.sanity.io/images/is24hfs2/production/271d8393b824a4d7a9a9b2e20fc9f5a077c1bf04-2000x3000.jpg?auto=format" alt="Cliffs in Sicily">
+  <div class="cta-inner">
+    <h2 class="serif">Brand, beyond the map.</h2>
+    <p>Tell us where you want to go. We’ll take it from there.</p>
+    <a href="#contact" class="btn light">Reach out <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <h2 class="serif">Brand, beyond the map.</h2>
+      <div>
+        <p>Tell us where you want to go. We’ll take it from there.</p>
+        <a href="#contact" class="btn">Reach out <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <ul>
+        <li>© 2026 Brand</li>
+      </ul>
+      <ul>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

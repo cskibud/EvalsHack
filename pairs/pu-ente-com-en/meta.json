@@ -1,0 +1,14 @@
+{
+  "pair_id": "pu-ente-com-en",
+  "url": "https://www.pu-ente.com/en/",
+  "page_type": "portfolio",
+  "brand": "pu-ente",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.49
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

@@ -1,0 +1,44 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: games
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+p: Dead simple, deliberately designed.
+p: Poker
+p: Blackjack
+p: What should we make next?
+[IMAGE 0]
+p: Solitaire
+[IMAGE 1]
+p: Baccarat
+[IMAGE 2]
+p: Roulette
+[IMAGE 3]
+p: Slots
+p: Brand Games is a small team of designers and developers who love card games, but hate scams. We care deeply about building experiences that are as thoughtful as they are fun.
+p: Games
+p: Company
+link: About
+link: Terms
+link: Privacy
+p: Contact
+link: Email
+link: Discord
+link: Facebook
+link: Instagram
+link: Reddit
+p: © 2026 Brand Games, Inc.
+
+Images:
+IMAGE 0: https://offsuit.app/_next/image?url=%2Fimages%2Fsolitaire.png&w=3840&q=75  (alt: Solitaire)
+IMAGE 1: https://offsuit.app/_next/image?url=%2Fimages%2Fbaccarat.png&w=3840&q=75  (alt: Baccarat)
+IMAGE 2: https://offsuit.app/_next/image?url=%2Fimages%2Froulette.png&w=3840&q=75  (alt: Roulette)
+IMAGE 3: https://offsuit.app/_next/image?url=%2Fimages%2Fslots.png&w=3840&q=75  (alt: Slots)

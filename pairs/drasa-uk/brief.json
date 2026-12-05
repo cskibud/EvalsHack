@@ -1,0 +1,309 @@
+{
+  "pair_id": "drasa-uk",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "Home",
+    "Projects",
+    "Philosophy",
+    "Collective",
+    "Start Brave",
+    "All Projects"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "h1",
+      "text": "DRĄSA — UX research, product design & coaching studio in London"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h2",
+      "text": "A unique Philosophy."
+    },
+    {
+      "type": "p",
+      "text": "DRĄSA is a studio and a workshop. We help businesses experiment their way to better products, using the same design and innovation methodologies the best teams trust."
+    },
+    {
+      "type": "link",
+      "text": "Read the full manifesto"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h2",
+      "text": "Aleks Melnikova ."
+    },
+    {
+      "type": "p",
+      "text": "A Lithuanian-born leader, researcher, designer, and coach who uses research rigour, cross-industry experience, and design to help people and organisations see themselves clearly and think more bravely."
+    },
+    {
+      "type": "link",
+      "text": "Read the Full Story"
+    },
+    {
+      "type": "h2",
+      "text": "Powered by the Courageous."
+    },
+    {
+      "type": "link",
+      "text": "Meet the collective"
+    },
+    {
+      "type": "link",
+      "text": "Kirsten Research & Design Ops"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "link",
+      "text": "Ekta Strategy & Delivery"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "link",
+      "text": "Tom AI Product Design"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "link",
+      "text": "Stuart Product Design"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "Pete Product & Editorial"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "Franco Brand + System Design"
+    },
+    {
+      "type": "link",
+      "text": "Gareth Engineering"
+    },
+    {
+      "type": "link",
+      "text": "Benny Design Systems & Leadership"
+    },
+    {
+      "type": "link",
+      "text": "Jenny Product Design"
+    },
+    {
+      "type": "link",
+      "text": "Marc Agency Growth"
+    },
+    {
+      "type": "link",
+      "text": "Jed Technology & Energy"
+    },
+    {
+      "type": "link",
+      "text": "Ilaria UX Design & Research"
+    },
+    {
+      "type": "link",
+      "text": "Brenden Business & Systems"
+    },
+    {
+      "type": "link",
+      "text": "Jason Future Shaping"
+    },
+    {
+      "type": "link",
+      "text": "Zoe EA & Operations"
+    },
+    {
+      "type": "h2",
+      "text": "Where we put our energy."
+    },
+    {
+      "type": "h3",
+      "text": "Behaviour Experience Lab"
+    },
+    {
+      "type": "p",
+      "text": "Leadership coaching · Team development · Design training · Facilitation"
+    },
+    {
+      "type": "h3",
+      "text": "Product Experience Lab"
+    },
+    {
+      "type": "p",
+      "text": "UX research · Product strategy · UX/UI design · Prototyping · Design systems"
+    },
+    {
+      "type": "h2",
+      "text": "Latest Work."
+    },
+    {
+      "type": "h3",
+      "text": "Cosmic Velocity"
+    },
+    {
+      "type": "h3",
+      "text": "Avanti West Coast"
+    },
+    {
+      "type": "h3",
+      "text": "IoGEN"
+    },
+    {
+      "type": "h3",
+      "text": "WordPrism"
+    },
+    {
+      "type": "h3",
+      "text": "Pearson Smart Lesson Generator"
+    },
+    {
+      "type": "h2",
+      "text": "What people say."
+    },
+    {
+      "type": "blockquote",
+      "text": "Working with Aleks and the team has been transformative for me as a founder. They helped bring long-held ideas to life with clarity and ambition, elevating the product beyond what I imagined."
+    },
+    {
+      "type": "blockquote",
+      "text": "Working with Aleks has been an absolute pleasure. Her deep knowledge of the rail industry, combined with her proactive and personable approach, makes her a standout partner."
+    },
+    {
+      "type": "blockquote",
+      "text": "Aleks and the team showed real pragmatism and flexibility to support us in getting our MVP to market in 16 weeks. They've supported us in each of our core stages of research, ideation and build."
+    },
+    {
+      "type": "blockquote",
+      "text": "The research was instrumental in sharpening our business strategy, we still refer to it and use it as a key part of any new team member's onboarding process."
+    },
+    {
+      "type": "blockquote",
+      "text": "The work that Aleks has done for us on the website and the proposition leaves everyone continuously impressed. I trust her immensely."
+    },
+    {
+      "type": "h2",
+      "text": "Let's build something brave"
+    },
+    {
+      "type": "p",
+      "text": "A research, design and coaching studio for teams ready to do the braver version of the work. Made calmly, with senior practitioners."
+    },
+    {
+      "type": "link",
+      "text": "The Collective"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Accessibility"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://drasa.uk/DRASA_Mark_Black_SW.svg?dpl=dpl_6LyXRLZpKsS86v6ouVRrG37qApEk",
+      "alt": "Brand"
+    },
+    {
+      "src": "https://drasa.uk/_next/image?url=%2FAleks%20Updated.jpg&w=3840&q=75&dpl=dpl_6LyXRLZpKsS86v6ouVRrG37qApEk",
+      "alt": "Aleks Melnikova, founder of Brand"
+    },
+    {
+      "src": "https://drasa.uk/collective/01_Kirsten.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/PP Hover_T-0.png",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/02_Ekta.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/PP Hover_T-5.png",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/03_Tom.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/PP Hover_T-7.png",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/04_Stuart.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/PP Hover_T-9.png",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/05_Pete.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://drasa.uk/collective/PP Hover_T-4.png",
+      "alt": ""
+    }
+  ]
+}

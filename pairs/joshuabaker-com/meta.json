@@ -1,0 +1,14 @@
+{
+  "pair_id": "joshuabaker-com",
+  "url": "https://www.joshuabaker.com/",
+  "page_type": "portfolio",
+  "brand": "joshuabaker",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 3990,
+    "captured_height": 3990,
+    "blank_fraction": 0.67
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

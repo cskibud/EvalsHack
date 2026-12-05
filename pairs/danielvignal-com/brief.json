@@ -1,0 +1,270 @@
+{
+  "pair_id": "danielvignal-com",
+  "page_type": "portfolio",
+  "brand_name": "Brand",
+  "navigation": [
+    "Work",
+    "About",
+    "Photo"
+  ],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "Brand Director of Photography"
+    },
+    {
+      "type": "button",
+      "text": "Filters"
+    },
+    {
+      "type": "button",
+      "text": "All"
+    },
+    {
+      "type": "button",
+      "text": "Commercial"
+    },
+    {
+      "type": "button",
+      "text": "Music Video"
+    },
+    {
+      "type": "button",
+      "text": "Narrative"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "The Row Spring '26 Alexandre Silberstein"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Myth Magazine TORSO"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "NIKE DN8 Ilya Chemetoff"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Louis Vuitton Gabriel Moses"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Sp5der x Adidas Bing Cao"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Nike x Carhartt WIP Bing Cao"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Tiffany & Co Ramez Silyan"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Strange Goodbye (2026) Gonzalo Hergueta"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Cosmos Aidan Cullen"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "p",
+      "text": "Orebella Elizaveta Porodina"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Necessaire Vitali Gelwich"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Lee Jeans Sergi Castella"
+    },
+    {
+      "type": "p",
+      "text": "The Designer is Dead (2025) Gonzalo Hergueta"
+    },
+    {
+      "type": "p",
+      "text": "Liquid IV Simon Cahn"
+    },
+    {
+      "type": "p",
+      "text": "Tosca Sergi Castella"
+    },
+    {
+      "type": "p",
+      "text": "La Pistola Ramez Silyan"
+    },
+    {
+      "type": "p",
+      "text": "Latto - It's Givin Chandler Lass"
+    },
+    {
+      "type": "p",
+      "text": "Lil Tjay ft. Summer Walker - Stressed Omar Jones"
+    },
+    {
+      "type": "p",
+      "text": "Aime Leon Dore - Monster Aidan Cullen"
+    },
+    {
+      "type": "p",
+      "text": "Aime Leon Dore - Newsstand Aidan Cullen"
+    },
+    {
+      "type": "p",
+      "text": "Ela Minus - They Told Us It Was Hard Will Dohrn"
+    },
+    {
+      "type": "p",
+      "text": "Embaci Studio Junbi"
+    },
+    {
+      "type": "p",
+      "text": "Blame My Youth - Fantastic Nathan Smith"
+    },
+    {
+      "type": "p",
+      "text": "Gus Dapperton - Palms Kevin Lombardo"
+    },
+    {
+      "type": "p",
+      "text": "Bitget 91 Rules"
+    },
+    {
+      "type": "p",
+      "text": "Khaite x Oliver People Hanna Tveite"
+    },
+    {
+      "type": "p",
+      "text": "Laura Mercier Charlotte Wales"
+    },
+    {
+      "type": "p",
+      "text": "McVeigh (2025) Mike Ott"
+    },
+    {
+      "type": "p",
+      "text": "Parsons Roger Guardia"
+    },
+    {
+      "type": "p",
+      "text": "SCAD Jess Farran"
+    },
+    {
+      "type": "p",
+      "text": "Shiseido Jo Motoya"
+    },
+    {
+      "type": "p",
+      "text": "Tems - Boy O Boy Loris Russier"
+    },
+    {
+      "type": "p",
+      "text": "The Knocks - All About You Nathan R. Smith"
+    },
+    {
+      "type": "p",
+      "text": "Limbo Alex Ramsey"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/f277be4feb2f0f2f0332aac30ef157e42880b7c6-1920x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "The Row Spring '26 · Alexandre Silberstein"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/57751dc84ec5691ff94b538a036722712148ca15-1440x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Myth Magazine · TORSO"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/c810dd26c43f0b417a1d74baeab442072ea248b9-1920x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "NIKE DN8 · Ilya Chemetoff"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/4315c12ffe130a9b0467b3f528e54bf8204ea6ba-1920x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Louis Vuitton · Gabriel Moses"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/c93f5a39ef15ed82e8950a1bcee2a97fe2031588-1920x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Sp5der x Adidas · Bing Cao"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/96ff21fb2383c0333456fef006ab842b851217a0-1422x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Nike x Carhartt WIP · Bing Cao"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/42d562cf82bf54889b1a3db4de6c9d0867a563b5-1440x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Tiffany & Co · Ramez Silyan"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/f5c4e223d82bbd5e1c340caebbe237dd55180816-1800x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Strange Goodbye (2026) · Gonzalo Hergueta"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/f1731fc0cb3617051451184540dc4d592a45fcac-1440x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Cosmos · Aidan Cullen"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/b1c1e2f9f1facedc52fecb3ea0a95dadb500fd6b-1920x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Orebella · Elizaveta Porodina"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/877f44e56a5ae94ea2b5ad8964474de730b905c5-1440x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Necessaire · Vitali Gelwich"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/hbafqp0r/production/ef4b7acfbe0abc4b316cd607bbda9f1f6c2cd408-1440x1080.jpg?auto=format&fit=max&q=85&w=1100",
+      "alt": "Lee Jeans · Sergi Castella"
+    }
+  ]
+}

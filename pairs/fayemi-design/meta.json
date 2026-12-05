@@ -1,0 +1,14 @@
+{
+  "pair_id": "fayemi-design",
+  "url": "https://fayemi.design/",
+  "page_type": "portfolio",
+  "brand": "fayemi",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.51
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}
