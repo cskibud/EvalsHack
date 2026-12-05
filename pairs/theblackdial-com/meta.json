@@ -1,0 +1,14 @@
+{
+  "pair_id": "theblackdial-com",
+  "url": "http://theblackdial.com/",
+  "page_type": "photography",
+  "brand": "theblackdial",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.27
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

@@ -1,0 +1,130 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: startup
+Navigation links: Skip to main content, News, Pricing, Sign in, Get started, AI Studio, Catalog, AI Visibility, DAM, In-Store
+
+Content, in order (images are referenced as IMAGE n):
+link: News Brand in The AI Journal: furniture retail has a discoverability problem, not a traffic problem December 2, 2026 Read
+button: Products
+button: Solutions
+button: Customers
+button: Resources
+button: EN
+h1: Show & Sell more furniture
+p: An Agentic Catalog that turns supplier PDFs, spreadsheets and missing dimensions into product data, imagery and listings that sell.
+link: Start building your catalog
+p: Trusted by 100+ furniture teams
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+link: Studio Studio Photoreal product and room imagery, without the studio day.
+[IMAGE 9]
+link: Catalog Catalog Supplier files in, complete product records out.
+[IMAGE 10]
+link: AI Search AI Search See which products AI assistants recommend, and what to fix.
+[IMAGE 11]
+link: DAM DAM Every asset organized, connected and ready to share.
+h2: Faster launches. More sales
+link: Sales Conversions +30% Furnished with style
+link: Faster to Market ~50% Bentincks
+link: Would Recommend 10/10 Furniture Box · Noir · Gabriella White · Hooker Furnishings
+h2: Do more with the products you already have
+h3: 1 . Product data becomes sales-ready
+p: Clean, enrich, and structure supplier information so every product has the data it needs to launch, list, quote, and sell.
+h3: 2 . Assets stay connected
+p: Keep images, room sets, specs, swatches, and sales materials tied to the products they support.
+h3: 3 . Imagery scales with the catalog
+p: Create product-accurate visuals, colorways, and room scenes without waiting on photoshoots or CGI.
+h3: 4 . Build quotes in minutes
+p: Turn trusted product information, pricing, and visuals into stronger quotes and proposals faster.
+p: AI Visibility checks ChatGPT, Claude, Gemini and Perplexity.
+li: ChatGPT
+li: Claude
+li: Gemini
+li: Perplexity
+h2: Make your products win in AI answers
+p: Shoppers ask ChatGPT which bedside table to buy. See whether the answer names your products, and what to fix when it doesn't.
+p: The questions shoppers ask
+p: Track the searches people really type, from a product by name to a price band, a city or a store you sell on.
+p: Product by product
+p: See which products answers name, which they skip, and where they send people.
+p: Fixed in your catalog
+p: See what each product is missing, then fill it in from the catalog that feeds every channel.
+link: See how it works
+p: Hill Country Bedside Table
+p: Named by three of four assistants
+li: ChatGPT #1
+li: Claude #3
+li: Gemini #2
+li: Perplexity Not named
+h2: How it works
+p: Brand is one connected platform for furniture product data, AI product imagery, digital assets and quotes, built for manufacturers, brands, retailers and distributors.
+button: Play video
+h2: Loved by furniture teams
+blockquote: “Honestly, it's completely revolutionized my processes. I've gained about a month on my brochure design.”
+p: Michelle · Marketing Manager, Hartman
+link: Read full story
+h2: Sell more of the catalog
+p: From product photography and catalog management to getting your products named in AI answers.
+link: Learn more : Studio
+link: Learn more : Catalog
+link: Learn more : AI Search
+link: Learn more : DAM
+h2: Questions? Answered
+p: What furniture teams ask before they book a demo.
+button: What is Brand?
+link: product data
+link: AI product imagery
+link: digital assets
+button: Who is Brand for?
+link: marketing and ecommerce teams
+link: design and product teams
+link: sales and store teams
+button: How is Brand different from generic AI image tools?
+link: See how we compare
+h2: Ready to show and sell?
+p: Give every team the product data, imagery and assets they need to launch faster, quote better and turn more of the catalog into revenue.
+p: No slides. We stage one of your products live, at a time you pick.
+link: Talk to sales
+link: Or see pricing
+p: AI native studio, catalog and DAM for the furniture industry
+h4: Demos
+h4: By topic
+h4: By team
+h4: Results
+h4: Explore your options
+h4: Learn
+h4: Get help
+h3: Company
+h4: Work with us
+link: Add us as a preferred source on Google
+p: © 2026 Brand Limited. All rights reserved
+button: Cookie settings
+button: Demo? Book your demo
+
+Images:
+IMAGE 0: https://www.furnitureconnect.com/landing-v2/brands/brand-barker-dark.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: Barker and Stonehouse)
+IMAGE 1: https://www.furnitureconnect.com/landing-v2/brands/brand-hartman.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: Hartman)
+IMAGE 2: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fvida.png&w=384&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: VIDA)
+IMAGE 3: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fnoir.png&w=640&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: NOIR)
+IMAGE 4: https://www.furnitureconnect.com/landing-v2/brands/brand-gabriella-white.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: Gabriella White)
+IMAGE 5: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fmaxfurn.png&w=384&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: Maxfurn)
+IMAGE 6: https://www.furnitureconnect.com/landing-v2/brands/brand-hooker-dark.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: Hooker Furnishings)
+IMAGE 7: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fbrand-x-rocker.png&w=1920&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: X Rocker)
+IMAGE 8: https://www.furnitureconnect.com/landing-v2/brands/brand-big-furniture-warehouse.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: Big Furniture Warehouse)
+IMAGE 9: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-1-blue.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: none)
+IMAGE 10: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-2-pink.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: none)
+IMAGE 11: https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-4-orange.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR  (alt: none)

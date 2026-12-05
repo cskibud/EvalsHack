@@ -1,0 +1,34 @@
+{
+  "pair_id": "mareksevcik-com",
+  "url": "https://www.mareksevcik.com/",
+  "page_type": "portfolio",
+  "brand": "mareksevcik",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 2140,
+    "captured_height": 2140,
+    "blank_fraction": 0.29
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T12:55:16",
+    "usage": {
+      "prompt_tokens": 1298,
+      "total_tokens": 5768,
+      "completion_tokens": 4470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 5789,
+    "captured_height": 5789,
+    "blank_fraction": 0.16
+  },
+  "length_ratio": 2.71,
+  "kept": false,
+  "qa_notes": "length ratio 2.71"
+}

@@ -1,0 +1,349 @@
+{
+  "pair_id": "dontmatter-eu",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand – home",
+    "E n g l i s h",
+    "G r e e k",
+    "A b o u t",
+    "S e r v i c e s",
+    "W o r k",
+    "C l i e n t s",
+    "B l o g",
+    "J o b s",
+    "A r c h i v e"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "S t a r t a p r o j e c t"
+    },
+    {
+      "type": "button",
+      "text": "Close"
+    },
+    {
+      "type": "link",
+      "text": "V i e w A l l"
+    },
+    {
+      "type": "button",
+      "text": "Grid"
+    },
+    {
+      "type": "button",
+      "text": "List"
+    },
+    {
+      "type": "button",
+      "text": "Start a project Start a project Start a project Start a project"
+    },
+    {
+      "type": "h2",
+      "text": "Get in touch with us"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "button",
+      "text": "Send"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service"
+    },
+    {
+      "type": "h2",
+      "text": "Want to start a project?"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "link",
+      "text": "Brand Is Now an Official Laravel Partner"
+    },
+    {
+      "type": "link",
+      "text": "( R E A D M O R E )"
+    },
+    {
+      "type": "button",
+      "text": "look"
+    },
+    {
+      "type": "h2",
+      "text": "Good Afternoon!"
+    },
+    {
+      "type": "p",
+      "text": "Dec 5"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "#Oct Playlist 2026"
+    },
+    {
+      "type": "p",
+      "text": "Your thought is ready."
+    },
+    {
+      "type": "button",
+      "text": "C o p y L i n k"
+    },
+    {
+      "type": "button",
+      "text": "Send another one"
+    },
+    {
+      "type": "h3",
+      "text": "Our Latest Project"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "OLON Energy"
+    },
+    {
+      "type": "h3",
+      "text": "What's New"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h4",
+      "text": "AI-Built Websites: Why a Demo Isn't Ready for Production"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "link",
+      "text": "View the project"
+    },
+    {
+      "type": "h1",
+      "text": "W e B u i l d W h a t M a t t e r s"
+    },
+    {
+      "type": "p",
+      "text": "Η Brand είναι digital agency στη Θεσσαλονίκη, με αντικείμενο το custom web design & development, την ανάπτυξη digital platforms και portals, το e-Commerce, το branding και το digital marketing. Σχεδιάζουμε και αναπτύσσουμε websites και συστήματα από το μηδέν, συνδυάζοντας UI/UX design, custom development, στρατηγική και τεχνολογία σε κάθε project. Έχουμε συνεργαστεί με επιχειρήσεις και brands από διαφορετικούς κλάδους, αναπτύσσοντας από εταιρικά websites και e-shops μέχρι μεγάλα ειδησεογραφικά portals, custom platforms και performance marketing στρατηγικές. Η προσέγγισή μας βασίζεται στη σωστή κατανόηση του project, στη λεπτομέρεια του design και σε τεχνικές λύσεις που μπορούν να εξελίσσονται μαζί με τις ανάγκες κάθε επιχείρησης."
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "About Us"
+    },
+    {
+      "type": "p",
+      "text": "We design what matters from identity and content to technology and development creating work with clear direction and real value."
+    },
+    {
+      "type": "h2",
+      "text": "Trusted By"
+    },
+    {
+      "type": "h3",
+      "text": "Logo Design & Visual Identity"
+    },
+    {
+      "type": "h3",
+      "text": "Web Design & Development"
+    },
+    {
+      "type": "h3",
+      "text": "Digital Marketing"
+    },
+    {
+      "type": "h3",
+      "text": "Social Media Content"
+    },
+    {
+      "type": "h2",
+      "text": "What’s New"
+    },
+    {
+      "type": "p",
+      "text": "Brand has joined the official Laravel Partner Program as a Laravel Community Partner. We are the first and only com..."
+    },
+    {
+      "type": "link",
+      "text": "Yannis Elpidis"
+    },
+    {
+      "type": "p",
+      "text": "AI has made building a website a matter of minutes. Architecture, security and maintenance still take real engineering."
+    },
+    {
+      "type": "link",
+      "text": "Matteo Bretsa"
+    },
+    {
+      "type": "h3",
+      "text": "The Details We Don't Notice: How Micro-interactions Build Trust"
+    },
+    {
+      "type": "p",
+      "text": "Small details we barely notice, but they shape how trustworthy a website feels."
+    },
+    {
+      "type": "link",
+      "text": "Anastasia Rentzou"
+    },
+    {
+      "type": "h3",
+      "text": "Matomo Analytics vs GA4: Your Data, in Europe, Yours"
+    },
+    {
+      "type": "p",
+      "text": "Matomo Analytics: your website statistics, hosted in Europe and 100% yours"
+    },
+    {
+      "type": "h3",
+      "text": "The Strategic Value of Newsletters in Modern Marketing"
+    },
+    {
+      "type": "p",
+      "text": "Why an email list is one of the most stable and measurable channels a brand can have."
+    },
+    {
+      "type": "link",
+      "text": "Nasia Plati"
+    },
+    {
+      "type": "h3",
+      "text": "Do You Still Need Sass? How Modern CSS Made Preprocessors Redundant"
+    },
+    {
+      "type": "p",
+      "text": "4 Min Read"
+    },
+    {
+      "type": "link",
+      "text": "Thanos Gkomisis"
+    },
+    {
+      "type": "p",
+      "text": "Right now, it’s 19:47 in Thessaloniki. We are currently fixing things before anyone notices they needed fixing."
+    },
+    {
+      "type": "link",
+      "text": "i n f o @ Brand . g r"
+    },
+    {
+      "type": "link",
+      "text": "I n s t a g r a m"
+    },
+    {
+      "type": "link",
+      "text": "F a c e b o o k"
+    },
+    {
+      "type": "link",
+      "text": "L i n k e d i n"
+    },
+    {
+      "type": "link",
+      "text": "T e r m s o f U s e"
+    },
+    {
+      "type": "link",
+      "text": "C o o k i e P o l i c y"
+    },
+    {
+      "type": "link",
+      "text": "P r i v a c y P o l i c y"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&fm=webp&q=82",
+      "alt": "Brand Is Now an Official Laravel Partner"
+    },
+    {
+      "src": "https://dontmatter.eu/portal-img/default/1/frame-1208.png",
+      "alt": "Brand Spotify playlist"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=1920&fm=webp&q=82",
+      "alt": "OLON Energy"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1920&fm=webp&q=82",
+      "alt": "AI-Built Websites: Why a Demo Isn&#x27;t Ready for Production"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=1920&fm=webp&q=82",
+      "alt": "Kasparian Jewels"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=1920&fm=webp&q=82",
+      "alt": "OLON Energy"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=198&fm=webp&q=82",
+      "alt": "Eat Out SKG"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=198&fm=webp&q=82",
+      "alt": "Inalan"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=198&fm=webp&q=82",
+      "alt": "OLON Energy"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=198&fm=webp&q=82",
+      "alt": "Kasparian Jewels"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=198&fm=webp&q=82",
+      "alt": "ODIO ANO POLIS"
+    },
+    {
+      "src": "https://cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=198&fm=webp&q=82",
+      "alt": "Athletiko.gr"
+    }
+  ]
+}

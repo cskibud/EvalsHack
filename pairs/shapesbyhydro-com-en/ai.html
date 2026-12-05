@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — All Things Aluminium</title>
+<style>
+  :root{
+    --ink:#111315;
+    --ink-soft:#4b5157;
+    --line:#e2e4e6;
+    --bg:#ffffff;
+    --bg-soft:#f4f5f6;
+    --accent:#0f5c4a;
+    --accent-soft:#e6f0ec;
+    --radius:2px;
+    --max:1200px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 40px;}
+
+  /* ---------- skip link ---------- */
+  .skip{
+    position:absolute;left:-9999px;top:0;
+    background:var(--ink);color:#fff;padding:12px 20px;z-index:999;
+  }
+  .skip:focus{left:16px;top:16px;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    height:76px;
+  }
+  .brand-lockup{display:flex;align-items:center;gap:14px;}
+  .brand-lockup img.symbol{height:30px;width:auto;}
+  .brand-lockup img.wordmark{height:18px;width:auto;}
+  nav.main ul{
+    list-style:none;display:flex;align-items:center;gap:30px;margin:0;padding:0;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+  }
+  nav.main a{color:var(--ink-soft);transition:color .18s ease;}
+  nav.main a:hover{color:var(--accent);}
+  .menu-btn{
+    display:none;
+    border:1px solid var(--line);background:#fff;border-radius:var(--radius);
+    padding:8px 14px;font:inherit;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;cursor:pointer;color:var(--ink);
+  }
+
+  /* ---------- consent strip ---------- */
+  .consent{
+    background:var(--bg-soft);
+    border-bottom:1px solid var(--line);
+    font-size:12px;
+    color:var(--ink-soft);
+  }
+  .consent .wrap{
+    display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    padding-top:12px;padding-bottom:12px;
+  }
+  .consent a{
+    color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px;
+  }
+  .consent a:hover{color:var(--accent);}
+  .consent .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:3px 10px;font-size:11px;letter-spacing:.04em;color:var(--ink-soft);
+  }
+
+  /* ---------- generic buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    border:1px solid var(--ink);background:var(--ink);color:#fff;
+    padding:13px 26px;border-radius:var(--radius);
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+    cursor:pointer;font-family:inherit;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .btn:hover{background:var(--accent);border-color:var(--accent);}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);}
+  .btn.ghost:hover{background:var(--ink);color:#fff;}
+  .btn.small{padding:9px 16px;font-size:11px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    display:grid;grid-template-columns:1.15fr .85fr;
+    gap:0;align-items:stretch;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-media{position:relative;overflow:hidden;background:var(--bg-soft);}
+  .hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;}
+  .hero-copy{
+    display:flex;flex-direction:column;justify-content:center;
+    padding:64px 56px 64px 64px;
+  }
+  .eyebrow{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:700;color:var(--accent);margin:0 0 22px;
+  }
+  .hero-copy h1{
+    font-size:44px;line-height:1.08;letter-spacing:-.02em;
+    font-weight:700;margin:0 0 26px;max-width:14ch;
+  }
+  .hero-copy h1 a{color:inherit;}
+  .hero-copy h1 a:hover{color:var(--accent);}
+  .byline{
+    display:flex;flex-wrap:wrap;gap:8px 22px;
+    font-size:13px;color:var(--ink-soft);
+    border-top:1px solid var(--line);padding-top:20px;margin-top:8px;
+  }
+  .byline li{list-style:none;}
+  .byline{list-style:none;padding-left:0;margin-left:0;}
+  .byline .name{color:var(--ink);font-weight:600;}
+
+  /* ---------- section headings ---------- */
+  .section{padding:80px 0;}
+  .section-head{
+    display:flex;align-items:baseline;justify-content:space-between;
+    gap:24px;margin-bottom:40px;
+  }
+  .section-head h2{
+    font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:700;margin:0;
+  }
+
+  /* ---------- latest articles grid ---------- */
+  .grid-3{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px;
+  }
+  .card{display:flex;flex-direction:column;}
+  .card .thumb{
+    overflow:hidden;background:var(--bg-soft);margin-bottom:18px;
+    aspect-ratio:4/5;
+  }
+  .card .thumb img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .5s ease;
+  }
+  .card:hover .thumb img{transform:scale(1.04);}
+  .card .author{
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink-soft);margin:0 0 8px;font-weight:600;
+  }
+  .card h3{
+    font-size:19px;line-height:1.3;font-weight:600;margin:0;
+    letter-spacing:-.01em;
+  }
+  .card h3 a:hover{color:var(--accent);}
+
+  /* ---------- learn banner ---------- */
+  .learn{
+    background:var(--ink);color:#fff;overflow:hidden;
+    display:grid;grid-template-columns:1fr 1fr;align-items:stretch;
+  }
+  .learn-media{overflow:hidden;}
+  .learn-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11;}
+  .learn-copy{
+    padding:72px 64px;display:flex;flex-direction:column;justify-content:center;
+  }
+  .learn-copy h2{
+    font-size:30px;line-height:1.2;letter-spacing:-.015em;
+    font-weight:600;margin:0 0 32px;max-width:22ch;
+  }
+  .learn-copy .btn{
+    background:#fff;color:var(--ink);border-color:#fff;align-self:flex-start;
+  }
+  .learn-copy .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+  /* ---------- popular ---------- */
+  .popular-list{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;
+    border-top:1px solid var(--line);
+  }
+  .pop-item{
+    display:grid;grid-template-columns:96px 1fr;gap:22px;
+    padding:26px 0;border-bottom:1px solid var(--line);
+    align-items:center;
+  }
+  .pop-item .thumb{
+    aspect-ratio:1/1;overflow:hidden;background:var(--bg-soft);
+  }
+  .pop-item .thumb img{width:100%;height:100%;object-fit:cover;}
+  .pop-item .author{
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink-soft);margin:0 0 6px;font-weight:600;
+  }
+  .pop-item h3{
+    font-size:16px;line-height:1.35;font-weight:600;margin:0;
+  }
+  .pop-item h3 a:hover{color:var(--accent);}
+
+  /* ---------- editorial rows ---------- */
+  .editorial{
+    display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;
+    padding:72px 0;border-top:1px solid var(--line);
+  }
+  .editorial .media{overflow:hidden;background:var(--bg-soft);}
+  .editorial .media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+  .editorial .kicker{
+    font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+    font-weight:700;color:var(--accent);margin:0 0 20px;
+  }
+  .editorial .author{
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink-soft);margin:0 0 10px;font-weight:600;
+  }
+  .editorial h3{
+    font-size:28px;line-height:1.2;letter-spacing:-.015em;
+    font-weight:600;margin:0;
+  }
+  .editorial h3 a:hover{color:var(--accent);}
+  .editorial.reverse .media{order:2;}
+  .editorial.reverse .body{order:1;}
+
+  /* ---------- manual ---------- */
+  .manual{
+    background:var(--accent-soft);
+    padding:88px 0;
+  }
+  .manual .inner{
+    max-width:760px;
+  }
+  .manual .eyebrow{color:var(--accent);}
+  .manual h2{
+    font-size:40px;line-height:1.1;letter-spacing:-.02em;
+    font-weight:700;margin:0 0 22px;
+  }
+  .manual p{
+    font-size:17px;color:var(--ink-soft);margin:0 0 32px;max-width:56ch;
+  }
+
+  /* ---------- footer ---------- */
+  footer.site{
+    background:var(--ink);color:#c8ccd0;padding:64px 0 40px;
+  }
+  footer.site .top{
+    display:flex;flex-wrap:wrap;justify-content:space-between;
+    gap:32px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  footer.site .top h2{
+    font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+    color:#fff;font-weight:700;margin:0 0 18px;
+  }
+  footer.site .top a{
+    font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+    color:#fff;font-weight:600;
+  }
+  footer.site .top a:hover{color:#9fd8c7;}
+  .footer-links{
+    display:flex;flex-wrap:wrap;gap:14px 32px;
+    font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    padding-top:32px;
+  }
+  .footer-links a{color:#c8ccd0;}
+  .footer-links a:hover{color:#fff;}
+  .footer-note{
+    margin-top:28px;font-size:12px;color:#7d848a;
+  }
+
+  /* ---------- cookie / consent panel ---------- */
+  .cookie-panel{
+    border-top:1px solid var(--line);
+    background:var(--bg-soft);
+    padding:56px 0;
+  }
+  .cookie-panel h2{
+    font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:700;margin:0 0 8px;
+  }
+  .cookie-panel .lead{
+    font-size:13px;color:var(--ink-soft);margin:0 0 28px;
+  }
+  .cookie-groups{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px 32px;
+  }
+  .cookie-group{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 20px;
+  }
+  .cookie-group .row{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .cookie-group .row .label{font-size:14px;font-weight:600;}
+  .cookie-group .count{
+    font-size:11px;letter-spacing:.1em;color:var(--ink-soft);
+    background:var(--bg-soft);border-radius:999px;padding:3px 10px;
+  }
+  .cookie-group .providers{
+    margin:12px 0 0;padding:0;list-style:none;
+    display:flex;flex-wrap:wrap;gap:8px 18px;
+    font-size:12px;color:var(--ink-soft);
+  }
+  .cookie-group .providers a{text-decoration:underline;text-underline-offset:2px;}
+  .cookie-group .providers a:hover{color:var(--accent);}
+  .cookie-group p.note{
+    font-size:12px;color:var(--ink-soft);margin:10px 0 0;
+  }
+  .cookie-actions{
+    display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;
+  }
+  .cookie-meta{
+    display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;
+    margin-top:24px;font-size:12px;color:var(--ink-soft);
+  }
+  .cookie-meta .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:4px 12px;
+  }
+  .cookie-meta a{text-decoration:underline;text-underline-offset:2px;}
+
+  @media (max-width:1024px){
+    .wrap{padding:0 24px;}
+    .hero{grid-template-columns:1fr;}
+    .hero-copy{padding:40px 24px;}
+    .hero-copy h1{font-size:34px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .popular-list{grid-template-columns:1fr;gap:0;}
+    .learn{grid-template-columns:1fr;}
+    .editorial{grid-template-columns:1fr;gap:28px;}
+    .editorial.reverse .media{order:0;}
+    .editorial.reverse .body{order:0;}
+    .cookie-groups{grid-template-columns:1fr;}
+    nav.main ul{display:none;}
+    .menu-btn{display:inline-block;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content ↘</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="brand-lockup" href="#" aria-label="Brand home">
+      <img class="symbol" src="https://www.shapesbyhydro.com/ShapesV2/img/shapes-symbol.svg?v=K_8ZFqvWKg5dXFHdM0gbA5ZLVItMM0ie_YRYhkawA3g" alt="Brand.com">
+      <img class="wordmark" src="https://www.shapesbyhydro.com/ShapesV2/img/shapes-wordmark.svg?v=6LaIALEp5lHrlMjp_LjKBxkLYVtpwn10eYCGBNVYK2I" alt="Brand.com">
+    </a>
+    <nav class="main" aria-label="Primary">
+      <ul>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Knowledge</a></li>
+        <li><a href="#">Industries</a></li>
+        <li><a href="#">CONTACT</a></li>
+        <li><a href="#">NEWSLETTER</a></li>
+        <li><a href="#">SEARCH</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" type="button">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="https://www.shapesbyhydro.com/contentassets/c74a7f4a2b12491883880793f456675f/daniel-rybakken-fields-1.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="Fields by Daniel Rybakken">
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow">ALL THINGS ALUMINIUM BY HYDRO</p>
+      <h1><a href="#">Why I made an aluminium object with no function</a></h1>
+      <ul class="byline">
+        <li class="name">Daniel Rybakken</li>
+        <li>Nov 26, 2026</li>
+        <li>Editorial contributor</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Latest articles -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>LATEST ARTICLES</h2>
+      </div>
+      <div class="grid-3">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/9fc999a249b44012805eb8ecefbdc53f/keiji-takeuchi-profil-1.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <p class="author">Keiji Takeuchi</p>
+          <h3><a href="#">How one aluminium profile grew into a family of outdoor furniture</a></h3>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/29873816338c4c70a34f600ae3a31f3c/copperminearizona_forweb.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <p class="author">Martin Lynch</p>
+          <h3><a href="#">Aluminium's untapped role in the global copper shortage</a></h3>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/a7a2ef46f77d4e2da02db4f94d804b77/spherevegas01.jpg?quality=85&width=573&height=716&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <p class="author">Sam Szaroz and Michael Flanagan</p>
+          <h3><a href="#">The aluminium engineering behind the Las Vegas Sphere and a giant guitar</a></h3>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/d7731bdbcfcf492991b2eb245765b77a/iittala-aalto-pavilion-3-atlas-woo.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <p class="author">Janni Vepsäläinen</p>
+          <h3><a href="#">Why we made the Aalto vase seven meters tall</a></h3>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/5cedc32374b540609ab9e2bc3bb0f7d6/fups.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <p class="author">Will Hamer</p>
+          <h3><a href="#">How aluminium is reducing the severity of head-on collisions between cars and trucks</a></h3>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/bd8d9f66c54b462d99ae318f289b96ba/drone-overflight-velodrome-looking-west.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <p class="author">Peter Junek</p>
+          <h3><a href="#">Why I designed the world’s first aluminium velodrome</a></h3>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Learn banner -->
+  <section class="learn">
+    <div class="learn-media">
+      <img src="https://www.shapesbyhydro.com/globalassets/shapes/design-thinking/1stool2bench-magnus-nordstrand1.jpg?quality=85&width=992&height=854&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="One stool and Two bench by Martin Høgh Olsen (Photo: Magnus Nordstrand)">
+    </div>
+    <div class="learn-copy">
+      <h2>Learn from our 1,000 engineers about how aluminium can push product innovation forward.</h2>
+      <a class="btn" href="#">SIGNUP NOW</a>
+    </div>
+  </section>
+
+  <!-- Popular right now -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Popular right now</h2>
+      </div>
+      <div class="popular-list">
+
+        <article class="pop-item">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/3ee3aece434444ef98744ac6e3a32ca2/joining-aluminium-to-copper-busbars.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <div>
+            <p class="author">Jonas Sunde</p>
+            <h3><a href="#">How to avoid galvanic corrosion when joining aluminium to copper busbars</a></h3>
+          </div>
+        </article>
+
+        <article class="pop-item">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/8f53b70f05314d1cb4e9ab2ed68f535a/here-are-the-best-aluminium-alloys-for-bending.jpeg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <div>
+            <p class="author">Freddy Leijon</p>
+            <h3><a href="#">Here are the best aluminum alloys for bending: a complete guide</a></h3>
+          </div>
+        </article>
+
+        <article class="pop-item">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/3ee3aece434444ef98744ac6e3a32ca2/joining-aluminium-to-copper-busbars.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <div>
+            <p class="author">Susanne Koch</p>
+            <h3><a href="#">A quick guide to understanding aluminum temper designations</a></h3>
+          </div>
+        </article>
+
+        <article class="pop-item">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/8f53b70f05314d1cb4e9ab2ed68f535a/here-are-the-best-aluminium-alloys-for-bending.jpeg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <div>
+            <p class="author">Shilpa Kumari</p>
+            <h3><a href="#">Does aluminium rust? Understanding aluminium corrosion</a></h3>
+          </div>
+        </article>
+
+        <article class="pop-item">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/3ee3aece434444ef98744ac6e3a32ca2/joining-aluminium-to-copper-busbars.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <div>
+            <p class="author">Arjan Bouvy</p>
+            <h3><a href="#">Galvanic corrosion in aluminum: how to prevent and protect against it</a></h3>
+          </div>
+        </article>
+
+        <article class="pop-item">
+          <div class="thumb">
+            <img src="https://www.shapesbyhydro.com/contentassets/8f53b70f05314d1cb4e9ab2ed68f535a/here-are-the-best-aluminium-alloys-for-bending.jpeg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+          </div>
+          <div>
+            <p class="author">Duncan Pitchford</p>
+            <h3><a href="#">Why keeping scrap aluminium home for recycling is good business</a></h3>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial: material and design -->
+  <section class="wrap">
+    <div class="editorial">
+      <div class="media">
+        <img src="https://www.shapesbyhydro.com/globalassets/shapes/design-thinking/1stool2bench-magnus-nordstrand1.jpg?quality=85&width=992&height=854&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="One stool and Two bench by Martin Høgh Olsen (Photo: Magnus Nordstrand)">
+      </div>
+      <div class="body">
+        <p class="kicker">EXPLORE HOW MATERIAL AND DESIGN ARE CONNECTED.</p>
+        <p class="author">Christian Eide Lodgaard</p>
+        <h3><a href="#">Using old aluminium in new ways to replace chrome in seating solutions</a></h3>
+      </div>
+    </div>
+
+    <div class="editorial reverse">
+      <div class="media">
+        <img src="https://www.shapesbyhydro.com/contentassets/d7731bdbcfcf492991b2eb245765b77a/iittala-aalto-pavilion-3-atlas-woo.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+      </div>
+      <div class="body">
+        <p class="author">John Tree</p>
+        <h3><a href="#">How working with aluminium has helped me grow as a designer</a></h3>
+      </div>
+    </div>
+
+    <div class="editorial">
+      <div class="media">
+        <img src="https://www.shapesbyhydro.com/contentassets/5cedc32374b540609ab9e2bc3bb0f7d6/fups.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+      </div>
+      <div class="body">
+        <p class="author">Max Lamb</p>
+        <h3><a href="#">How aluminium led me to rethink my approach to design</a></h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial: manufacturing -->
+  <section class="wrap">
+    <div class="editorial reverse">
+      <div class="media">
+        <img src="https://www.shapesbyhydro.com/contentassets/8f53b70f05314d1cb4e9ab2ed68f535a/here-are-the-best-aluminium-alloys-for-bending.jpeg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true" alt="">
+      </div>
+      <div class="body">
+        <p class="kicker">LEARN ABOUT HOW THE MANUFACTURING PROCESS CAN SHAPE THE PRODUCT AND THE AND THE ECONOMICS IN YOUR PROJECTOR</p>
+        <p class="author">Frode Paulsen</p>
+        <h3><a href="#">A complete guide to mechanical calibration for tight tolerances in aluminium extrusions</a></h3>
+        <h3 style="margin-top:22px;"><a href="#">How surface treatment is improving the contact performance of aluminium busbars</a></h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Manual -->
+  <section class="manual">
+    <div class="wrap">
+      <div class="inner">
+        <p class="eyebrow">Explore the Extrusion Design Manual</p>
+        <h2>Design Manual by Hydro</h2>
+        <p>Make your design better, using more than our 50 years of knowledge, experience and expertise about all things aluminium. All in one place.</p>
+        <a class="btn ghost" href="#">EXPLORE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cookie / consent panel -->
+  <section class="cookie-panel">
+    <div class="wrap">
+      <h2>Consent &amp; Cookies</h2>
+      <p class="lead">
+        <a href="#">Consent</a> &nbsp;·&nbsp;
+        <a href="#">Details</a> &nbsp;·&nbsp;
+        <a href="#">[#IABV2SETTINGS#]</a> &nbsp;·&nbsp;
+        <a href="#">About</a>
+      </p>
+
+      <div class="cookie-groups">
+
+        <div class="cookie-group">
+          <div class="row">
+            <span class="label">Necessary</span>
+            <span class="count">18</span>
+          </div>
+          <ul class="providers">
+            <li><a href="#">Azure</a> <span class="count">3</span></li>
+            <li><a href="#">Learn more about this provider</a></li>
+            <li><a href="#">Cloudflare</a> <span class="count">1</span></li>
+            <li><a href="#">Cookiebot</a> <span class="count">1</span></li>
+            <li><a href="#">Google</a> <span class="count">3</span></li>
+          </ul>
+          <p class="note">Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.</p>
+          <ul class="providers">
+            <li><a href="#">LinkedIn</a> <span class="count">2</span></li>
+            <li><a href="#">Vimeo</a> <span class="count">1</span></li>
+            <li><a href="#">linkedin.com vimeo.com</a> <span class="count">2</span></li>
+            <li><a href="#">www.Brand.com</a> <span class="count">5</span></li>
+          </ul>
+        </div>
+
+        <div class="cookie-group">
+          <div class="row">
+            <span class="label">Preferences</span>
+            <span class="count">1</span>
+          </div>
+          <ul class="providers">
+            <li><a href="#">LinkedIn</a> <span class="count">1</span></li>
+          </ul>
+        </div>
+
+        <div class="cookie-group">
+          <div class="row">
+            <span class="label">Statistics</span>
+            <span class="count">6</span>
+          </div>
+          <ul class="providers">
+            <li><a href="#">Azure</a> <span class="count">1</span></li>
+            <li><a href="#">Google</a> <span class="count">2</span></li>
+            <li><a href="#">Siteimprove</a> <span class="count">2</span></li>
+          </ul>
+        </div>
+
+        <div class="cookie-group">
+          <div class="row">
+            <span class="label">Marketing</span>
+            <span class="count">20</span>
+          </div>
+          <ul class="providers">
+            <li><a href="#">Meta Platforms, Inc.</a> <span class="count">3</span></li>
+            <li><a href="#">Vimeo</a> <span class="count">7</span></li>
+            <li><a href="#">YouTube</a> <span class="count">10</span></li>
+          </ul>
+        </div>
+
+        <div class="cookie-group">
+          <div class="row">
+            <span class="label">Unclassified</span>
+            <span class="count">0</span>
+          </div>
+          <p class="note">We do not use cookies of this type.</p>
+        </div>
+
+        <div class="cookie-group">
+          <div class="row">
+            <span class="label">Cross-domain consent</span>
+            <span class="count">[#BULK_CONSENT_DOMAINS_COUNT#]</span>
+          </div>
+          <ul class="providers">
+            <li><a href="#">Cookiebot</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="cookie-actions">
+        <button class="btn ghost small" type="button">Show more</button>
+        <a class="btn ghost small" href="#">Show details</a>
+        <button class="btn small" type="button">Deny</button>
+        <button class="btn small" type="button">Allow selection</button>
+        <button class="btn small" type="button">Customize</button>
+        <button class="btn small" type="button">Allow all</button>
+      </div>
+
+      <div class="cookie-meta">
+        <button class="btn ghost small" type="button">[#IABV2_LABEL_PURPOSES#]</button>
+        <button class="btn ghost small" type="button">[#IABV2_LABEL_FEATURES#]</button>
+        <button class="btn ghost small" type="button">[#IABV2_LABEL_PARTNERS#]</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2>HOW ALUMINIUM IS SHAPING INDUSTRIES</h2>
+        <a href="#">ABOUT SHAPES</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#">PRIVACY POLICY</a>
+      <a href="#">WEBSITE COOKIES</a>
+      <a href="#">LEGAL STATEMENT</a>
+      <a href="#">INSTAGRAM</a>
+      <a href="#">FACEBOOK</a>
+      <a href="#">LINKEDIN</a>
+    </div>
+    <p class="footer-note">© Brand. All things aluminium.</p>
+  </div>
+</footer>
+
+</body>
+</html>

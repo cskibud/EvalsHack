@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Teri Sanders</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #f4f1ec;
+    color: #1c1c1a;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap {
+    width: 1440px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 64px;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(244, 241, 236, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(28, 28, 26, 0.08);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 84px;
+  }
+
+  .brand-name {
+    font-size: 22px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .nav-links a {
+    position: relative;
+    padding-bottom: 3px;
+    transition: opacity 0.25s ease;
+  }
+
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background: #1c1c1a;
+    transition: width 0.3s ease;
+  }
+
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-links .menu-link {
+    border: 1px solid rgba(28, 28, 26, 0.35);
+    padding: 9px 18px;
+    border-radius: 999px;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+
+  .nav-links .menu-link::after { display: none; }
+
+  .nav-links .menu-link:hover {
+    background: #1c1c1a;
+    color: #f4f1ec;
+  }
+
+  /* ---------- Hero gallery ---------- */
+  .hero {
+    padding: 56px 0 96px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 12px;
+    gap: 20px;
+  }
+
+  .hero-grid figure {
+    overflow: hidden;
+    background: #e6e1d9;
+  }
+
+  .hero-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .hero-grid figure:hover img { transform: scale(1.04); }
+
+  .h0 { grid-column: 1 / span 5;  grid-row: 1 / span 22; }
+  .h1 { grid-column: 6 / span 3;  grid-row: 1 / span 14; }
+  .h2 { grid-column: 9 / span 4;  grid-row: 1 / span 20; }
+  .h3 { grid-column: 6 / span 3;  grid-row: 15 / span 16; }
+  .h4 { grid-column: 1 / span 4;  grid-row: 23 / span 18; }
+  .h5 { grid-column: 9 / span 4;  grid-row: 21 / span 20; }
+  .h6 { grid-column: 5 / span 4;  grid-row: 32 / span 18; }
+  .h7 { grid-column: 1 / span 4;  grid-row: 42 / span 16; }
+  .h8 { grid-column: 9 / span 4;  grid-row: 42 / span 16; }
+  .h9 { grid-column: 5 / span 4;  grid-row: 51 / span 14; }
+
+  .hero-grid .wide {
+    grid-column: 1 / span 12;
+    grid-row: 66 / span 10;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 24px;
+  }
+
+  .hero-grid .wide img {
+    object-fit: contain;
+    width: 220px;
+    height: auto;
+    opacity: 0.85;
+  }
+
+  /* ---------- Statement ---------- */
+  .statement {
+    padding: 40px 0 110px;
+    border-top: 1px solid rgba(28, 28, 26, 0.1);
+  }
+
+  .statement-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    padding-top: 72px;
+  }
+
+  .statement p {
+    font-size: 22px;
+    line-height: 1.62;
+    letter-spacing: 0.005em;
+    color: #2a2a27;
+    max-width: 560px;
+  }
+
+  .statement-figure {
+    overflow: hidden;
+    background: #e6e1d9;
+  }
+
+  .statement-figure img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .statement-figure:hover img { transform: scale(1.04); }
+
+  .link-line {
+    display: inline-block;
+    margin-top: 34px;
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #1c1c1a;
+    padding-bottom: 4px;
+    transition: opacity 0.25s ease;
+  }
+
+  .link-line:hover { opacity: 0.55; }
+
+  /* ---------- Pull quote ---------- */
+  .pullquote {
+    padding: 96px 0 110px;
+    text-align: center;
+    border-top: 1px solid rgba(28, 28, 26, 0.1);
+    border-bottom: 1px solid rgba(28, 28, 26, 0.1);
+  }
+
+  .pullquote h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 1.34;
+    letter-spacing: -0.01em;
+    max-width: 940px;
+    margin: 0 auto;
+    color: #1c1c1a;
+  }
+
+  /* ---------- Section heading ---------- */
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 96px 0 48px;
+  }
+
+  .section-head h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 40px;
+    letter-spacing: -0.01em;
+  }
+
+  .section-head .view-all {
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #1c1c1a;
+    padding-bottom: 4px;
+    transition: opacity 0.25s ease;
+  }
+
+  .section-head .view-all:hover { opacity: 0.55; }
+
+  /* ---------- Works grid ---------- */
+  .works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px 40px;
+    padding-bottom: 110px;
+  }
+
+  .work {
+    display: block;
+    cursor: pointer;
+  }
+
+  .work .frame {
+    overflow: hidden;
+    background: #e6e1d9;
+    aspect-ratio: 4 / 5;
+  }
+
+  .work .frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .work:hover .frame img { transform: scale(1.05); }
+
+  .work .caption {
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #2a2a27;
+  }
+
+  .work .caption .medium {
+    display: block;
+    font-size: 13px;
+    color: #77726a;
+    margin-top: 3px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Available ---------- */
+  .available {
+    border-top: 1px solid rgba(28, 28, 26, 0.1);
+    padding-bottom: 40px;
+  }
+
+  .available-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px 40px;
+    padding-bottom: 110px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid rgba(28, 28, 26, 0.1);
+    padding: 64px 0 72px;
+  }
+
+  .foot-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    padding-bottom: 56px;
+  }
+
+  .foot-brand {
+    font-size: 22px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+  }
+
+  .foot-brand span {
+    display: block;
+    margin-top: 16px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: none;
+    color: #77726a;
+  }
+
+  .foot-links {
+    display: flex;
+    gap: 56px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    color: #4a4843;
+  }
+
+  .foot-links ul { list-style: none; }
+  .foot-links li { margin-bottom: 12px; }
+  .foot-links a { transition: opacity 0.25s ease; }
+  .foot-links a:hover { opacity: 0.55; }
+
+  .foot-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: #8a857c;
+    border-top: 1px solid rgba(28, 28, 26, 0.08);
+    padding-top: 28px;
+  }
+
+  @media (max-width: 1100px) {
+    .wrap { padding: 0 32px; }
+    .nav-links { gap: 22px; }
+    .hero-grid { grid-auto-rows: auto; }
+    .hero-grid figure { grid-column: span 6 !important; grid-row: auto !important; aspect-ratio: 4/5; }
+    .hero-grid .wide { grid-column: span 12 !important; }
+    .statement-grid { grid-template-columns: 1fr; gap: 40px; }
+    .works-grid, .available-grid { grid-template-columns: repeat(2, 1fr); }
+    .pullquote h3 { font-size: 32px; }
+    .foot-top { flex-direction: column; }
+    .foot-links { flex-wrap: wrap; gap: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#" class="brand-name">Brand</a>
+      <div class="nav-links">
+        <a href="#">teri Sanders</a>
+        <a href="#works">works</a>
+        <a href="#about">About</a>
+        <a href="#">press</a>
+        <a href="#shop">shop</a>
+        <a href="#contact">contact</a>
+        <a href="#" class="menu-link">menu</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero image collage -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <figure class="h0"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e994b738d409fa8f3e40_NewYorker_2.avif" alt=""></figure>
+        <figure class="h1"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33ea5b84231952975f386c_Wrench.avif" alt=""></figure>
+        <figure class="h2"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a281c13ae0b5301b0d7e9fc_NewYorker.avif" alt=""></figure>
+        <figure class="h3"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e948aae8908e2716d7d0_Greg.jpg" alt=""></figure>
+        <figure class="h4"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e84e6da083839c9b6d97_Jar.jpg" alt=""></figure>
+        <figure class="h5"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33ea136f9035466aa8b67b_Teri.avif" alt=""></figure>
+        <figure class="h6"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e9f08117612c57e75e8c_TrainT.avif" alt=""></figure>
+        <figure class="h7"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a281c7c2e20ae160f65e7e0_Junior.avif" alt=""></figure>
+        <figure class="h8"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e8a1b21a0ba356d30a84_Elephant.jpg" alt=""></figure>
+        <figure class="h9"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33ea3c652466bb928b9a22_Scisscors.avif" alt=""></figure>
+        <figure class="wide"><img src="https://cdn.prod.website-files.com/6a1820df3cba5ae501f28bee/6a1f2523b73118d611e0f1e8_name-dark.svg" alt="Brand"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statement -->
+  <section class="statement" id="about">
+    <div class="wrap">
+      <div class="statement-grid">
+        <div>
+          <h4 style="font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:22px;line-height:1.62;max-width:560px;color:#2a2a27;">I’m interested in the space between observation and feeling — creating paintings that feel grounded, contemplative, and deeply human. Whether I’m painting a face, an object, or a fleeting scene, I aim to capture the dignity and atmosphere inside it.</h4>
+          <a href="#" class="link-line">more about me</a>
+        </div>
+        <figure class="statement-figure">
+          <img src="https://cdn.prod.website-files.com/6a1820df3cba5ae501f28bee/6a19e97cc8b195de4b335321_TrainT.avif" alt="">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pull quote -->
+  <section class="pullquote">
+    <div class="wrap">
+      <h3>Art is how I translate feeling into form, giving shape to the quiet moments that words often miss.</h3>
+    </div>
+  </section>
+
+  <!-- Selected works -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>selected Works</h2>
+        <a href="#" class="view-all">View All Works</a>
+      </div>
+
+      <div class="works-grid">
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e994b738d409fa8f3e40_NewYorker_2.avif" alt=""></div>
+          <div class="caption">Hillary Clinton<span class="medium">Oil on board , 12" x 18"</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33ea136f9035466aa8b67b_Teri.avif" alt=""></div>
+          <div class="caption">Self Portrait<span class="medium">Oil on board , 12" (w) x 18" (h)</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33ea5b84231952975f386c_Wrench.avif" alt=""></div>
+          <div class="caption">Ross Perot<span class="medium">Oil on board , 18" (w) x 21" (h)</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e948aae8908e2716d7d0_Greg.jpg" alt=""></div>
+          <div class="caption">Greg<span class="medium">Oil on board , 26" (w) x 26" (h)</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a281c13ae0b5301b0d7e9fc_NewYorker.avif" alt=""></div>
+          <div class="caption">Painting for “The New Yorker” film review<span class="medium">Oil on board , 16'' x 12''</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e9f08117612c57e75e8c_TrainT.avif" alt=""></div>
+          <div class="caption">Maborosi<span class="medium">Oil on board , 16" x 12"</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a281c7c2e20ae160f65e7e0_Junior.avif" alt=""></div>
+          <div class="caption">Yeats<span class="medium">Oil on board , 20" (w) x 22" (h)</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Available items -->
+  <section class="available" id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Available items</h2>
+        <a href="#" class="view-all">visit shop</a>
+      </div>
+
+      <div class="available-grid">
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e948aae8908e2716d7d0_Greg.jpg" alt=""></div>
+          <div class="caption">Greg<span class="medium">Oil on board , 26 x 26</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a33e84e6da083839c9b6d97_Jar.jpg" alt=""></div>
+          <div class="caption">Upper West Side Reflection<span class="medium">, x</span></div>
+        </a>
+        <a href="#" class="work">
+          <div class="frame"><img src="https://cdn.prod.website-files.com/6a1824c6778e61a102b2c12a/6a281c7c2e20ae160f65e7e0_Junior.avif" alt=""></div>
+          <div class="caption">Yeats<span class="medium">Oil on board , 20 x 28</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        Brand
+        <span>Paintings &amp; works on board</span>
+      </div>
+      <div class="foot-links">
+        <ul>
+          <li><a href="mailto:Brand@gmail.com">Brand@gmail.com</a></li>
+          <li><a href="#">Return &amp; Refund Policy</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">Heed Collective</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Brand</span>
+      <span>All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

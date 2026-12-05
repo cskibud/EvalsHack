@@ -1,0 +1,119 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+p: SERVICES
+p: WORK
+p: ABOUT
+p: CONTACT
+p: Your company has evolved, but your brand hasn't?
+link: We should talk.
+h1: We make brands and websites for companies ready to be taken seriously.
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+p: Strategy, design, and code. No middlemen, no handoffs, no gap between what’s designed and what goes live.
+[IMAGE 4]
+[IMAGE 5]
+p: Red Dot Award 2026
+p: 4× Awwwards Honorable Mention
+h2: Selected work
+h3: Netcraft Solutions
+p: A cybersecurity firm that went from blending in with competitors to winning enterprise clients on first impression.
+p: Logo design
+[IMAGE 6]
+p: Branding
+[IMAGE 7]
+p: Web design
+[IMAGE 8]
+p: Framer dev
+[IMAGE 9]
+h3: Oh My Bean
+p: A specialty coffee roastery that more than doubled its roasting volume within a year of its rebrand – and won a Red Dot Award for its packaging.
+[IMAGE 10]
+p: Packaging
+[IMAGE 11]
+h3: Foxdeli
+p: A SaaS scale-up that stopped looking like a startup and started closing like a category leader. Revenue up 52%.
+h3: Adam Mirek
+p: A science communicator whose new digital presence opened doors to collaborations and projects beyond his existing audience.
+p: UX design
+p: UI design
+p: Webflow dev
+p: View all projects →
+p: What we do
+h3: We design brands & build websites
+p: ← OUR CLIENTS →
+p: Strategy
+p: Every project starts here. We define who you are, who you're for, and how your brand should show up. Positioning, messaging, visual direction – the decisions that make everything else make sense. Without this, design is guesswork.
+h4: Brand identity
+p: Logo, typography, colour system, visual language, brand book. We build identities that hold up across touchpoints, markets, and languages – systems, not just logos. Everything your brand needs to show up consistently, wherever it shows up.
+p: Websites designed for clarity and conversion. We structure the experience, design every screen, and make sure it works across devices and contexts. Whether it's a full corporate site, a product page, or a campaign landing – designed to perform, not just to look good.
+h4: Development
+p: We build what we design. Framer, Webflow, custom solutions – responsive, fast, and easy to manage without a developer. Because we handle both design and code, what you approve is exactly what goes live. No handoff. No reinterpretation. No surprises.
+h2: How we work
+p: Every project follows the same four steps. We call them the 4 D's — not the most original name, but the process itself makes up for it.
+h3: Discovery
+p: We start with a conversation. We want to understand your company, your market, and what isn't working about your current brand or website. If we're the right fit, we follow up with a proposal tailored to your situation. No templates, no generic decks.
+h3: Direction
+p: Before any design work begins, we define the foundation: positioning, audience, visual direction. You'll see our thinking, our references, and our rationale before we move forward. Nothing is designed without a reason.
+h3: Design
+p: This is where the work becomes visible. Brand identity, website layouts, visual systems – developed through a structured process with clear rounds of revision. You work directly with us throughout. No handoffs to juniors, no surprises.
+h3: Delivery
+p: Websites go live in Framer or Webflow – built by the same team that designed them. Brand assets arrive in a comprehensive brand book with guidelines for consistent use. We don't disappear after launch – if you need us, we're here.
+p: KIND WORDS →
+h2: What our clients say
+p: Working with you guys was a smooth ride from start to finish – you nailed the vision and made the whole process feel effortless. Can only recommend to anyone looking for a brand identity or website that actually stands out.
+h3: Vladislav Bartošík
+p: CEO, Netcraft Solutions
+p: Highly recommended! Thanks to their creativity and expertise, we now have a fresh new brand and a clear direction that nothing and no one can stop!
+h3: Petr Chlup
+p: CRO, Foxdeli
+p: Working with Brand gave us far more than a new visual identity – they helped us clarify what we want to communicate, to whom, and how. Matt and Pavel were remarkably attentive to everything we shared with them, and the results reflected that immediately. The entire process was an enriching experience for us.
+h3: Lucia Tóthová
+p: Curator, CAT
+p: Pavel and Matt helped bring Slovak post-war modernist architecture closer to both local and international audiences. Their dedication, sense for current trends, and great personal energy led to a unique online platform that remains unmatched in the local digital space.
+h3: Adam Gajdoš
+p: Co-founder, Archtung
+p: Matt and Pavel instantly won me over with their unique, colorful, and stylish approach. I keep coming back with new projects, and the results are always outstanding.
+p: Science Communicator
+p: I have been working with the guys for years and it has always been inspiring. I really appreciate their style of work, the ability to look from a broad perspective, and the conversation we have.
+h3: Gabriela Warzycka-Tutak
+p: Head of the Gdańsk City Gallery 1
+p: Meet Matt & Pavel
+p: Your move
+h2: Let’s talk about your brand
+p: If your company has outgrown the way it looks, we'd like to hear about it. Tell us what you're working on.
+p: Start a conversation
+p: Book a video call
+p: Brand Identity & Web Design Studio
+link: hello@Brand.com
+link: @Brand_design
+link: Brand
+p: © 2026 Brand
+button: Cookie Settings
+p: We use cookies to personalize content, run ads, and analyze traffic.
+
+Images:
+IMAGE 0: https://framerusercontent.com/images/7HtKQ7jTNApaphGDLN723IDLi8.svg?width=44&height=28  (alt: English)
+IMAGE 1: https://framerusercontent.com/images/I3JyM8oEuXgbVs6xO2tVUn3hddg.svg?width=44&height=28  (alt: Polish)
+IMAGE 2: https://framerusercontent.com/images/iW5kRLlwr2gj1ezkLq3SrJkGYoE.svg?width=44&height=28  (alt: Czech)
+IMAGE 3: https://framerusercontent.com/images/QwTt6LD3xTDQOuFNdBXSBJXYTto.svg?width=45&height=14  (alt: Prague-based)
+IMAGE 4: https://framerusercontent.com/images/YDSN7o9RxdZ6VFdGQ4WiS51sVNE.svg?width=98&height=81  (alt: Red Dot Award 2026 – Packaging Design)
+IMAGE 5: https://framerusercontent.com/images/t0rT87sEX7Wk9YvE3Tl01eScRjs.svg?width=49&height=8  (alt: Awwwards Honorable Mention)
+IMAGE 6: https://framerusercontent.com/images/vWIX4XuaTxZc895XN4QW1F6Q1w.svg?width=12&height=16  (alt: Branding)
+IMAGE 7: https://framerusercontent.com/images/sf8LlzHanA6hSXHuFCy1QmKrBs.svg?width=12&height=16  (alt: Web design)
+IMAGE 8: https://framerusercontent.com/images/xalCpTMWTG8ZSpkFzZMLc5aZDPQ.svg?width=7&height=16  (alt: Framer development)
+IMAGE 9: https://framerusercontent.com/images/NOKmfgZ5rujPPtTwZi7FkKcaIVU.jpg?width=1280&height=854  (alt: Netcraft Solutions cybersecurity team photographed for their new brand identity by Brand)
+IMAGE 10: https://framerusercontent.com/images/OGeVYoroKTQSTlby8Zxlddo7oI.svg?width=12&height=16  (alt: Packaging design)
+IMAGE 11: https://framerusercontent.com/images/v4G0UddM0qVodUi7IPfP0A9jOak.jpg?width=1280&height=1280  (alt: Oh My Bean Colombia Geisha coffee packaging with floral flavour profile, designed by Brand)

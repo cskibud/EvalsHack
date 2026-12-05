@@ -1,0 +1,421 @@
+{
+  "pair_id": "mariona-agency-en",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "About us",
+    "Philosophy",
+    "Methodology",
+    "Services",
+    "Case studies",
+    "Portfolio",
+    "Events",
+    "Clients",
+    "+34 932 090 010",
+    "hello@Brand.agency"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Manage options"
+    },
+    {
+      "type": "link",
+      "text": "Manage services"
+    },
+    {
+      "type": "link",
+      "text": "Manage {vendor_count} vendors"
+    },
+    {
+      "type": "link",
+      "text": "Read more about these purposes"
+    },
+    {
+      "type": "button",
+      "text": "Accept"
+    },
+    {
+      "type": "button",
+      "text": "Reject"
+    },
+    {
+      "type": "button",
+      "text": "Settings"
+    },
+    {
+      "type": "button",
+      "text": "Save choices"
+    },
+    {
+      "type": "link",
+      "text": "Cookie policy"
+    },
+    {
+      "type": "link",
+      "text": "Privacy policy"
+    },
+    {
+      "type": "link",
+      "text": "Legal notice"
+    },
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "link",
+      "text": "Let’s talk"
+    },
+    {
+      "type": "h1",
+      "text": "Brand Agency, strategic and creative agency in Barcelona: Mediterranean design for brands and events"
+    },
+    {
+      "type": "link",
+      "text": "Clear Flow"
+    },
+    {
+      "type": "link",
+      "text": "Human First"
+    },
+    {
+      "type": "p",
+      "text": "Strategic and creative agency · Made in Barcelona"
+    },
+    {
+      "type": "p",
+      "text": "⁠ ⁠"
+    },
+    {
+      "type": "h2",
+      "text": "Selected branding and events work"
+    },
+    {
+      "type": "link",
+      "text": "Carolina Herrera · Caso"
+    },
+    {
+      "type": "link",
+      "text": "Mango · Pride 2026 activation"
+    },
+    {
+      "type": "link",
+      "text": "Pranarôm · Case study"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "link",
+      "text": "DANZ Barcelona · Branding"
+    },
+    {
+      "type": "p",
+      "text": "We take away noise and friction until the idea speaks for itself."
+    },
+    {
+      "type": "link",
+      "text": "Derby Hotels Collection · Case study"
+    },
+    {
+      "type": "link",
+      "text": "NTT DATA · Case study"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "link",
+      "text": "SYM España · Case study"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "link",
+      "text": "Grupo Motos Bordoy · Case study"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "link",
+      "text": "nume · Branding"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "We listen before we propose. A brand exists for the people who live it."
+    },
+    {
+      "type": "link",
+      "text": "Mercedes-Benz E-Class launch"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "link",
+      "text": "Tutichip · Case study"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "link",
+      "text": "Roca · Case study"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "link",
+      "text": "Mercedes-Benz Dreamer · Launch"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Every decision becomes a system: consistent today, easy to apply tomorrow."
+    },
+    {
+      "type": "link",
+      "text": "De la Lola · Branding"
+    },
+    {
+      "type": "link",
+      "text": "QJ Motor Spain brand convention 2026"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "Tortilla Chips · Leng-d’Or · Branding"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "link",
+      "text": "Branding"
+    },
+    {
+      "type": "h2",
+      "text": "Four disciplines. One way of thinking."
+    },
+    {
+      "type": "p",
+      "text": "The discipline changes; the way of thinking stays the same."
+    },
+    {
+      "type": "link",
+      "text": "Branding showreel"
+    },
+    {
+      "type": "p",
+      "text": "Brands with a clear idea and a system that carries it through every touchpoint."
+    },
+    {
+      "type": "link",
+      "text": "Visual identity"
+    },
+    {
+      "type": "link",
+      "text": "Naming"
+    },
+    {
+      "type": "link",
+      "text": "Rebranding"
+    },
+    {
+      "type": "link",
+      "text": "Packaging"
+    },
+    {
+      "type": "link",
+      "text": "Watch the showreel"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "QJ Motor — Press launch in Madrid"
+    },
+    {
+      "type": "p",
+      "text": "Concept, design and production to create unique experiences worthy of each brand."
+    },
+    {
+      "type": "link",
+      "text": "Conventions"
+    },
+    {
+      "type": "link",
+      "text": "Launches"
+    },
+    {
+      "type": "link",
+      "text": "Exhibition stands"
+    },
+    {
+      "type": "link",
+      "text": "Brand consulting"
+    },
+    {
+      "type": "link",
+      "text": "Artificial intelligence"
+    },
+    {
+      "type": "link",
+      "text": "All services"
+    },
+    {
+      "type": "h2",
+      "text": "Brand Agency clients: Relationships built to last."
+    },
+    {
+      "type": "p",
+      "text": "More than twenty-five years working with brands in automotive, consumer goods, hospitality, real estate, luxury, health and the public sector. The sector changes; the way we work does not."
+    },
+    {
+      "type": "link",
+      "text": "See all clients"
+    },
+    {
+      "type": "p",
+      "text": "Branding and events"
+    },
+    {
+      "type": "h2",
+      "text": "From the screen to the people."
+    },
+    {
+      "type": "p",
+      "text": "A complete service of visual and experiential solutions for your company."
+    },
+    {
+      "type": "h2",
+      "text": "Mediterranean design, made in Barcelona."
+    },
+    {
+      "type": "h2",
+      "text": "Let’s build something clear, useful and memorable."
+    },
+    {
+      "type": "p",
+      "text": "Tell us what you have in mind: a brand, an event or both. We reply with a first approach, not a catalogue."
+    },
+    {
+      "type": "link",
+      "text": "C/ Osi 10-12, local 2 · 08034 Barcelona"
+    },
+    {
+      "type": "link",
+      "text": "C/ Osi 10-12, local 2 08034 Barcelona"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "link",
+      "text": "Cookies"
+    },
+    {
+      "type": "button",
+      "text": "Cookie settings"
+    },
+    {
+      "type": "h2",
+      "text": "L e t ’ s t a l k"
+    },
+    {
+      "type": "link",
+      "text": "See the philosophy"
+    },
+    {
+      "type": "button",
+      "text": "Keep browsing"
+    },
+    {
+      "type": "button",
+      "text": "Skip"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco.jpg.webp",
+      "alt": "Stop-motion for Pranarôm coconut oil"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1024x768.jpg.webp",
+      "alt": "The Summer Sound from the air at dusk, with the festoon lights on"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-576x1024.jpg.webp",
+      "alt": "The SYM Maxsym TL 508 on the motorway, head-on and in motion"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-819x1024.jpg.webp",
+      "alt": "The red stage at Grupo Motos Bordoy’s “Desafío” convention in 2023"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-819x1024.jpg.webp",
+      "alt": "The nume symbol in three dimensions, in clay colour, on a two-level plinth in window light"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-1024x640.jpg.webp",
+      "alt": "Mercedes-Benz E-Class — a Brand Agency project"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-819x1024.jpg.webp",
+      "alt": "Corn snacks falling from the hopper on the Tutichip production line"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1024x640.jpg.webp",
+      "alt": "Pages of the Roca tapware catalogue on a table, seen from above"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-1024x576.jpg.webp",
+      "alt": "Mercedes-Benz Dreamer — a Brand Agency project"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-1024x683.jpg.webp",
+      "alt": "QJ Motor Spain brand convention 2026 — a Brand Agency project"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-1024x680.jpg.webp",
+      "alt": "Visualisation: a bag of Leng-d’Or Original Tortilla Chips in a restaurant kitchen, next to a tray of baked nachos"
+    },
+    {
+      "src": "https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp",
+      "alt": ""
+    }
+  ]
+}

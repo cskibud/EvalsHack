@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Strategic and creative agency in Barcelona</title>
+<style>
+  :root{
+    --ink:#141414;
+    --paper:#f4f1ec;
+    --paper-2:#eae5dd;
+    --line:#141414;
+    --accent:#c8452b;
+    --muted:#6b655c;
+    --radius:2px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    font-size:16px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;width:100%;height:100%;object-fit:cover;}
+  .wrap{max-width:1440px;margin:0 auto;padding:0 48px;}
+
+  /* ---------- utility bar ---------- */
+  .utility{
+    background:var(--ink);
+    color:#d9d4cb;
+    font-size:12px;
+    letter-spacing:.04em;
+  }
+  .utility .wrap{
+    display:flex;flex-wrap:wrap;align-items:center;gap:18px;
+    padding-top:10px;padding-bottom:10px;
+  }
+  .utility a{opacity:.85;border-bottom:1px solid transparent;transition:.2s;}
+  .utility a:hover{opacity:1;border-bottom-color:currentColor;}
+  .utility .sep{opacity:.3;}
+  .utility .btns{margin-left:auto;display:flex;gap:8px;}
+  .utility button{
+    font:inherit;font-size:12px;letter-spacing:.04em;
+    background:transparent;color:#d9d4cb;border:1px solid #4a463f;
+    padding:5px 12px;border-radius:var(--radius);cursor:pointer;transition:.2s;
+  }
+  .utility button:hover{background:#d9d4cb;color:var(--ink);}
+  .utility button.primary{background:#d9d4cb;color:var(--ink);border-color:#d9d4cb;}
+  .utility button.primary:hover{background:#fff;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,241,236,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--ink);
+  }
+  .nav{
+    display:flex;align-items:center;gap:32px;
+    padding-top:20px;padding-bottom:20px;
+  }
+  .logo{
+    font-size:26px;font-weight:800;letter-spacing:-.03em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .logo .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;}
+  .nav ul{
+    list-style:none;display:flex;gap:24px;font-size:14px;letter-spacing:.01em;
+  }
+  .nav ul a{position:relative;padding-bottom:2px;}
+  .nav ul a::after{
+    content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);transition:width .25s;
+  }
+  .nav ul a:hover::after{width:100%;}
+  .nav .contact{
+    margin-left:auto;display:flex;align-items:center;gap:22px;font-size:14px;
+  }
+  .nav .contact a.tel{font-weight:600;}
+  .nav .contact a.mail{
+    border-bottom:1px solid var(--ink);padding-bottom:1px;
+  }
+  .nav .contact a.mail:hover{color:var(--accent);border-color:var(--accent);}
+
+  .subnav{
+    border-bottom:1px solid var(--ink);
+    font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  .subnav .wrap{
+    display:flex;align-items:center;gap:22px;padding-top:10px;padding-bottom:10px;
+  }
+  .subnav a:hover{color:var(--ink);}
+  .subnav .skip{margin-left:auto;border:1px solid var(--ink);color:var(--ink);padding:4px 12px;border-radius:var(--radius);}
+  .subnav .skip:hover{background:var(--ink);color:var(--paper);}
+
+  /* ---------- hero ---------- */
+  .hero{padding:72px 0 56px;border-bottom:1px solid var(--ink);}
+  .hero .kicker{
+    font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+    display:flex;align-items:center;gap:14px;margin-bottom:28px;
+  }
+  .hero .kicker::before{content:"";width:44px;height:1px;background:var(--ink);}
+  h1{
+    font-size:64px;line-height:1.02;letter-spacing:-.035em;font-weight:700;
+    max-width:1120px;
+  }
+  h1 em{font-style:normal;color:var(--accent);}
+  .hero .row{
+    display:flex;align-items:flex-end;gap:40px;margin-top:44px;flex-wrap:wrap;
+  }
+  .hero .row p{
+    font-size:15px;letter-spacing:.02em;color:var(--muted);max-width:340px;
+  }
+  .hero .row .cta{
+    margin-left:auto;display:flex;gap:12px;align-items:center;
+  }
+  .pill{
+    display:inline-flex;align-items:center;gap:10px;
+    border:1px solid var(--ink);border-radius:999px;
+    padding:12px 22px;font-size:14px;letter-spacing:.02em;transition:.2s;
+  }
+  .pill:hover{background:var(--ink);color:var(--paper);}
+  .pill.solid{background:var(--ink);color:var(--paper);}
+  .pill.solid:hover{background:var(--accent);border-color:var(--accent);}
+  .pill .arrow{font-size:15px;line-height:1;}
+
+  /* ---------- section headings ---------- */
+  section{padding:72px 0;border-bottom:1px solid var(--ink);}
+  .sec-head{
+    display:flex;align-items:baseline;justify-content:space-between;gap:32px;
+    margin-bottom:40px;
+  }
+  h2{
+    font-size:40px;line-height:1.08;letter-spacing:-.03em;font-weight:700;max-width:760px;
+  }
+  .sec-head .count{
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;
+  }
+
+  /* ---------- work grid ---------- */
+  .work{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  }
+  .card{
+    display:flex;flex-direction:column;gap:12px;
+  }
+  .card .thumb{
+    position:relative;overflow:hidden;border-radius:var(--radius);
+    background:var(--paper-2);aspect-ratio:4/5;
+  }
+  .card .thumb img{transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .card:hover .thumb img{transform:scale(1.04);}
+  .card.wide{grid-column:span 2;}
+  .card.wide .thumb{aspect-ratio:16/10;}
+  .card .label{
+    font-size:14px;letter-spacing:.01em;display:flex;align-items:center;gap:8px;
+  }
+  .card .label .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;}
+  .card:hover .label{color:var(--accent);}
+  .quote{
+    grid-column:span 2;
+    display:flex;align-items:center;
+    padding:8px 8px 8px 0;
+  }
+  .quote p{
+    font-size:24px;line-height:1.28;letter-spacing:-.02em;font-weight:500;max-width:420px;
+  }
+  .quote p::before{content:"“";color:var(--accent);}
+  .quote p::after{content:"”";color:var(--accent);}
+
+  /* ---------- disciplines ---------- */
+  .disciplines .lede{
+    display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:48px;
+  }
+  .disciplines .lede p{font-size:18px;color:var(--muted);max-width:420px;}
+  .disc-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:24px;
+  }
+  .disc{
+    border:1px solid var(--ink);border-radius:var(--radius);
+    padding:32px;display:flex;flex-direction:column;gap:20px;background:transparent;
+    transition:background .25s;
+  }
+  .disc:hover{background:var(--paper-2);}
+  .disc .num{font-size:12px;letter-spacing:.16em;color:var(--accent);}
+  .disc h3{font-size:26px;letter-spacing:-.02em;font-weight:700;}
+  .disc p{font-size:15px;color:var(--muted);max-width:420px;}
+  .disc ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;}
+  .disc ul li{
+    font-size:13px;border:1px solid var(--ink);border-radius:999px;padding:6px 14px;
+  }
+  .disc ul li:hover{background:var(--ink);color:var(--paper);}
+  .disc .media{
+    aspect-ratio:16/10;overflow:hidden;border-radius:var(--radius);margin-top:8px;
+  }
+  .disc .media img{transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .disc:hover .media img{transform:scale(1.04);}
+  .disc .more{
+    font-size:14px;display:inline-flex;align-items:center;gap:8px;font-weight:600;
+    border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:2px;
+  }
+  .disc .more:hover{color:var(--accent);border-color:var(--accent);}
+
+  /* ---------- clients ---------- */
+  .clients .intro{font-size:18px;color:var(--muted);max-width:720px;margin-bottom:32px;}
+  .clients .row{
+    display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;
+  }
+  .clients .tag{
+    font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- statement ---------- */
+  .statement{
+    background:var(--ink);color:var(--paper);border-bottom:1px solid var(--ink);
+  }
+  .statement .wrap{padding-top:96px;padding-bottom:96px;}
+  .statement h2{font-size:56px;max-width:1000px;color:var(--paper);}
+  .statement p{font-size:18px;color:#a8a29a;max-width:560px;margin-top:28px;}
+
+  /* ---------- contact ---------- */
+  .contact-sec .grid{
+    display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start;
+  }
+  .contact-sec h2{font-size:48px;max-width:640px;}
+  .contact-sec .lead{font-size:18px;color:var(--muted);max-width:480px;margin-top:24px;}
+  .contact-sec .actions{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap;}
+  .info{
+    border-left:1px solid var(--ink);padding-left:40px;display:flex;flex-direction:column;gap:28px;
+  }
+  .info .block h4{
+    font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;
+  }
+  .info .block a{font-size:18px;letter-spacing:-.01em;border-bottom:1px solid transparent;}
+  .info .block a:hover{border-bottom-color:var(--ink);}
+  .info .socials{display:flex;gap:18px;font-size:15px;}
+  .info .socials a{border-bottom:1px solid var(--ink);padding-bottom:1px;}
+  .info .socials a:hover{color:var(--accent);border-color:var(--accent);}
+
+  /* ---------- footer ---------- */
+  footer{
+    background:var(--paper);padding:0;
+  }
+  .footer-top{
+    display:flex;align-items:center;justify-content:space-between;gap:32px;
+    padding:40px 0;flex-wrap:wrap;
+  }
+  .footer-top h2{
+    font-size:clamp(28px,4vw,52px);letter-spacing:.24em;font-weight:800;
+  }
+  .footer-links{display:flex;gap:26px;font-size:13px;flex-wrap:wrap;align-items:center;}
+  .footer-links a{border-bottom:1px solid transparent;}
+  .footer-links a:hover{border-bottom-color:var(--ink);}
+  .footer-links button{
+    font:inherit;font-size:13px;background:transparent;border:1px solid var(--ink);
+    padding:6px 14px;border-radius:var(--radius);cursor:pointer;
+  }
+  .footer-links button:hover{background:var(--ink);color:var(--paper);}
+  .footer-bottom{
+    border-top:1px solid var(--ink);padding:20px 0;display:flex;
+    justify-content:space-between;gap:24px;font-size:12px;color:var(--muted);
+    letter-spacing:.04em;flex-wrap:wrap;
+  }
+  .footer-bottom a:hover{color:var(--ink);}
+
+  @media (max-width:1100px){
+    .work{grid-template-columns:repeat(2,1fr);}
+    .card.wide,.quote{grid-column:span 2;}
+    .disc-grid{grid-template-columns:1fr;}
+    .contact-sec .grid{grid-template-columns:1fr;}
+    .info{border-left:0;padding-left:0;border-top:1px solid var(--ink);padding-top:32px;}
+    h1{font-size:48px;}
+    .nav ul{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- utility / cookie bar -->
+<div class="utility">
+  <div class="wrap">
+    <a href="#">Manage options</a>
+    <span class="sep">·</span>
+    <a href="#">Manage services</a>
+    <span class="sep">·</span>
+    <a href="#">Manage {vendor_count} vendors</a>
+    <span class="sep">·</span>
+    <a href="#">Read more about these purposes</a>
+    <div class="btns">
+      <button class="primary">Accept</button>
+      <button>Reject</button>
+      <button>Settings</button>
+      <button>Save choices</button>
+    </div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="wrap nav">
+    <a href="#" class="logo">Brand<span class="dot"></span></a>
+    <ul>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Philosophy</a></li>
+      <li><a href="#">Methodology</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Case studies</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Events</a></li>
+      <li><a href="#">Clients</a></li>
+    </ul>
+    <div class="contact">
+      <a class="tel" href="tel:+34932090010">+34 932 090 010</a>
+      <a class="mail" href="mailto:hello@Brand.agency">hello@Brand.agency</a>
+    </div>
+  </div>
+</header>
+
+<!-- subnav -->
+<div class="subnav">
+  <div class="wrap">
+    <a href="#">Cookie policy</a>
+    <a href="#">Privacy policy</a>
+    <a href="#">Legal notice</a>
+    <a href="#" class="skip">Skip to content</a>
+    <a href="#" class="skip">Let’s talk</a>
+  </div>
+</div>
+
+<!-- hero -->
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Strategic and creative agency · Made in Barcelona</div>
+    <h1>Brand Agency, strategic and creative agency in Barcelona: <em>Mediterranean design</em> for brands and events</h1>
+    <div class="row">
+      <p>⁠ ⁠</p>
+      <div class="cta">
+        <a href="#" class="pill">Clear Flow <span class="arrow">↗</span></a>
+        <a href="#" class="pill solid">Human First <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- selected work -->
+<section class="work-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Selected branding and events work</h2>
+      <span class="count">Case studies</span>
+    </div>
+
+    <div class="work">
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco.jpg.webp" alt="Stop-motion for Pranarôm coconut oil"></div>
+        <div class="label"><span class="dot"></span>Carolina Herrera · Caso</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1024x768.jpg.webp" alt="The Summer Sound from the air at dusk, with the festoon lights on"></div>
+        <div class="label"><span class="dot"></span>Mango · Pride 2026 activation</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-576x1024.jpg.webp" alt="The SYM Maxsym TL 508 on the motorway, head-on and in motion"></div>
+        <div class="label"><span class="dot"></span>Pranarôm · Case study</div>
+      </a>
+      <div class="quote">
+        <p>We take away noise and friction until the idea speaks for itself.</p>
+      </div>
+
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-819x1024.jpg.webp" alt="The red stage at Grupo Motos Bordoy’s “Desafío” convention in 2023"></div>
+        <div class="label"><span class="dot"></span>DANZ Barcelona · Branding</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-819x1024.jpg.webp" alt="The nume symbol in three dimensions, in clay colour, on a two-level plinth in window light"></div>
+        <div class="label"><span class="dot"></span>Derby Hotels Collection · Case study</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-1024x640.jpg.webp" alt="Mercedes-Benz E-Class — a Brand Agency project"></div>
+        <div class="label"><span class="dot"></span>NTT DATA · Case study</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-819x1024.jpg.webp" alt="Corn snacks falling from the hopper on the Tutichip production line"></div>
+        <div class="label"><span class="dot"></span>SYM España · Case study</div>
+      </a>
+
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1024x640.jpg.webp" alt="Pages of the Roca tapware catalogue on a table, seen from above"></div>
+        <div class="label"><span class="dot"></span>Grupo Motos Bordoy · Case study</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-1024x576.jpg.webp" alt="Mercedes-Benz Dreamer — a Brand Agency project"></div>
+        <div class="label"><span class="dot"></span>nume · Branding</div>
+      </a>
+      <div class="quote">
+        <p>We listen before we propose. A brand exists for the people who live it.</p>
+      </div>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-1024x683.jpg.webp" alt="QJ Motor Spain brand convention 2026 — a Brand Agency project"></div>
+        <div class="label"><span class="dot"></span>Mercedes-Benz E-Class launch</div>
+      </a>
+
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-1024x680.jpg.webp" alt="Visualisation: a bag of Leng-d’Or Original Tortilla Chips in a restaurant kitchen, next to a tray of baked nachos"></div>
+        <div class="label"><span class="dot"></span>Tutichip · Case study</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp" alt="QJ Motor — Press launch in Madrid"></div>
+        <div class="label"><span class="dot"></span>Roca · Case study</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco.jpg.webp" alt="Stop-motion for Pranarôm coconut oil"></div>
+        <div class="label"><span class="dot"></span>Mercedes-Benz Dreamer · Launch</div>
+      </a>
+      <div class="quote">
+        <p>Every decision becomes a system: consistent today, easy to apply tomorrow.</p>
+      </div>
+
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1024x768.jpg.webp" alt="The Summer Sound from the air at dusk, with the festoon lights on"></div>
+        <div class="label"><span class="dot"></span>De la Lola · Branding</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-576x1024.jpg.webp" alt="The SYM Maxsym TL 508 on the motorway, head-on and in motion"></div>
+        <div class="label"><span class="dot"></span>QJ Motor Spain brand convention 2026</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-819x1024.jpg.webp" alt="The red stage at Grupo Motos Bordoy’s “Desafío” convention in 2023"></div>
+        <div class="label"><span class="dot"></span>Tortilla Chips · Leng-d’Or · Branding</div>
+      </a>
+      <a href="#" class="card">
+        <div class="thumb"><img src="https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-819x1024.jpg.webp" alt="The nume symbol in three dimensions, in clay colour, on a two-level plinth in window light"></div>
+        <div class="label"><span class="dot"></span>Branding</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- disciplines -->
+<section class="disciplines">
+  <div class="wrap">
+    <div class="lede">
+      <h2>Four disciplines. One way of thinking.</h2>
+      <p>The discipline changes; the way of thinking stays the same.</p>
+    </div>
+
+    <div class="disc-grid">
+      <div class="disc">
+        <span class="num">01 — Branding</span>
+        <h3>Branding</h3>
+        <div class="media"><img src="https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1024x640.jpg.webp" alt="Pages of the Roca tapware catalogue on a table, seen from above"></div>
+        <p>Brands with a clear idea and a system that carries it through every touchpoint.</p>
+        <ul>
+          <li>Visual identity</li>
+          <li>Naming</li>
+          <li>Rebranding</li>
+          <li>Packaging</li>
+        </ul>
+        <a href="#" class="more">Branding showreel <span>↗</span></a>
+        <a href="#" class="more">Watch the showreel <span>↗</span></a>
+      </div>
+
+      <div class="disc">
+        <span class="num">02 — Events</span>
+        <h3>Events</h3>
+        <div class="media"><img src="https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp" alt="QJ Motor — Press launch in Madrid"></div>
+        <p>Concept, design and production to create unique experiences worthy of each brand.</p>
+        <ul>
+          <li>Conventions</li>
+          <li>Launches</li>
+          <li>Exhibition stands</li>
+        </ul>
+        <a href="#" class="more">QJ Motor — Press launch in Madrid <span>↗</span></a>
+      </div>
+
+      <div class="disc">
+        <span class="num">03 — Consulting</span>
+        <h3>Consulting</h3>
+        <p>Strategy, positioning and brand architecture to keep every decision aligned.</p>
+        <ul>
+          <li>Brand consulting</li>
+          <li>Artificial intelligence</li>
+        </ul>
+        <a href="#" class="more">All services <span>↗</span></a>
+      </div>
+
+      <div class="disc">
+        <span class="num">04 — Production</span>
+        <h3>Production</h3>
+        <p>From the screen to the people: a complete service of visual and experiential solutions.</p>
+        <ul>
+          <li>Branding and events</li>
+        </ul>
+        <a href="#" class="more">Let’s talk <span>↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- clients -->
+<section class="clients">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Brand Agency clients: Relationships built to last.</h2>
+      <span class="count">Clients</span>
+    </div>
+    <p class="intro">More than twenty-five years working with brands in automotive, consumer goods, hospitality, real estate, luxury, health and the public sector. The sector changes; the way we work does not.</p>
+    <div class="row">
+      <a href="#" class="pill">See all clients <span class="arrow">↗</span></a>
+      <span class="tag">Branding and events</span>
+    </div>
+  </div>
+</section>
+
+<!-- statement -->
+<section class="statement">
+  <div class="wrap">
+    <h2>From the screen to the people.</h2>
+    <p>A complete service of visual and experiential solutions for your company.</p>
+    <h2 style="margin-top:48px;">Mediterranean design, made in Barcelona.</h2>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="contact-sec">
+  <div class="wrap grid">
+    <div>
+      <h2>Let’s build something clear, useful and memorable.</h2>
+      <p class="lead">Tell us what you have in mind: a brand, an event or both. We reply with a first approach, not a catalogue.</p>
+      <div class="actions">
+        <a href="#" class="pill solid">Let’s talk <span class="arrow">↗</span></a>
+        <a href="#" class="pill">See the philosophy <span class="arrow">↗</span></a>
+      </div>
+    </div>
+    <div class="info">
+      <div class="block">
+        <h4>Studio</h4>
+        <a href="#">C/ Osi 10-12, local 2 · 08034 Barcelona</a>
+      </div>
+      <div class="block">
+        <h4>Address</h4>
+        <a href="#">C/ Osi 10-12, local 2 08034 Barcelona</a>
+      </div>
+      <div class="block">
+        <h4>Contact</h4>
+        <a href="tel:+34932090010">+34 932 090 010</a><br>
+        <a href="mailto:hello@Brand.agency">hello@Brand.agency</a>
+      </div>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="wrap footer-top">
+    <h2>L e t ’ s t a l k</h2>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+      <button>Cookie settings</button>
+      <a href="#" class="pill" style="padding:8px 16px;font-size:13px;">Keep browsing</a>
+      <a href="#" class="pill" style="padding:8px 16px;font-size:13px;">Skip</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© Brand Agency · Barcelona</span>
+    <span><a href="#">Cookie policy</a> · <a href="#">Privacy policy</a> · <a href="#">Legal notice</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
