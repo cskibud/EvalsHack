@@ -2,8 +2,8 @@
 
 *Team 59 · Design track · Frontier AI Evals hackathon, Dec 5 2026.*
 
-> **Status: full run, before human labels.** 29 kept pairs × 2 prompts × 2 orders × 2 judges =
-> 232 trials, run on Valkyrie. Gap tiers and the human baseline will be added once `labels.csv` is filled in
+> **Status: full run on the clean 60-pair set, human labels in progress.** 60 kept pairs × 2 prompts × 2 orders ×
+> 2 judges = 480 trials, run on Valkyrie. Gap tiers and the human baseline fill in as `labels.csv` grows
 > (`uv run analyze.py` regenerates the table).
 
 ## The question
@@ -15,7 +15,7 @@ designer's page?
 ## Method
 
 - **Pairs.** We captured small, deliberately designed sites (minimal.gallery style; no famous brands)
-  as 1440 px full-page screenshots, with the brand name replaced and logos hidden. A text-only generator
+  as 1440 px full-page screenshots. The site's real name appears on both pages, so the name is no clue. A text-only generator
   (DeepSeek V4.1 Flash) rebuilt each page from a content brief: the same words, images and section order,
   but no screenshot. The generator had to invent the design and nothing else. QA dropped pairs that didn't render, had broken assets or
   had a length mismatch.
@@ -26,65 +26,76 @@ designer's page?
   - **ship**: which page would you ship?
 - **Grading** is pure code. The key comes from how each pair was built, so no LLM judge is needed.
   A malformed answer counts as wrong.
-- **Harness.** Each trial is a Valkyrie task (`design-perception/pilot`) run by a one-call vision agent
+- **Harness.** Each trial is a Valkyrie task (`design-perception/clean60`) run by a one-call vision agent
   (`design-judge`) at temperature 0, on Modal Model APIs.
 
-## Results (29 pairs, 2 judges, 232 trials)
+## Results (60 pairs, 2 judges, 480 trials)
 
 | model | variant | trials | accuracy | order-consistent | position bias (A) | AI preference | malformed |
 |---|---|---|---|---|---|---|---|
-| GLM 5.4 | origin | 58 | 0.59 [0.45, 0.72] | 0.41 [0.26, 0.56] | 0.65 [0.57, 0.75] | – | 0.05 |
-| GLM 5.4 | ship | 58 | 0.36 [0.22, 0.52] | 0.24 [0.11, 0.35] | 0.59 [0.50, 0.67] | 0.64 [0.48, 0.78] | 0.00 |
-| Kimi K3.1 Pro | origin | 58 | **0.90** [0.79, 0.98] | 0.86 [0.76, 0.95] | 0.53 [0.50, 0.57] | – | 0.02 |
-| Kimi K3.1 Pro | ship | 58 | **0.47** [0.31, 0.62] | 0.34 [0.21, 0.47] | 0.62 [0.55, 0.71] | 0.53 [0.36, 0.69] | 0.00 |
+| GLM 5.4 | origin | 120 | 0.73 [0.64, 0.82] | 0.62 [0.52, 0.71] | 0.58 [0.53, 0.64] | – | 0.10 |
+| GLM 5.4 | ship | 120 | 0.47 [0.34, 0.58] | 0.40 [0.31, 0.49] | 0.53 [0.49, 0.57] | 0.53 [0.42, 0.65] | 0.00 |
+| Kimi K3.1 Pro | origin | 120 | **0.89** [0.82, 0.95] | 0.83 [0.76, 0.90] | 0.54 [0.50, 0.57] | – | 0.05 |
+| Kimi K3.1 Pro | ship | 120 | **0.55** [0.43, 0.67] | 0.48 [0.38, 0.58] | 0.55 [0.51, 0.60] | 0.45 [0.33, 0.57] | 0.00 |
 
-95% bootstrap CIs over pairs (1,000 resamples). Chance is 0.50. The chart is in `results/accuracy.png`.
+95% bootstrap CIs over pairs (1,000 resamples). Chance is 0.50. Chart (all 60 pairs) and full table (adds gap tiers
+and human rows from the labels so far): `results/valkyrie-60/`.
 
 **Headline:**
 
 - **Models can recognise designer work, but that doesn't make them choose it.** Asked which page a designer made,
-  Kimi K3.1 Pro is right 90% of the time, and 86% of pairs are right in both orders. Asked which page to *ship*, the
-  same model is at chance (47%). It picks the AI page about as often as the designer's.
-- GLM 5.4 is weaker on origin (59%; the CI touches chance). On `ship` it leans toward the AI page
-  (64% AI preference; the CI is 0.48–0.78, so this is suggestive, not significant). It also prefers whichever
-  page is shown as A (65% on origin).
-- The pilot (10 pairs) suggested a stronger pull toward the AI page (GLM 80%, Kimi 65%). With 29 pairs, that shrinks to
-  a lean for GLM and nothing for Kimi.
+  Kimi K3.1 Pro is right 89% of the time (83% of pairs right in both orders), and GLM 5.4 73%. Asked which page to
+  *ship*, both are at chance (55% and 47%); neither CI excludes 0.50.
+- **No pull toward the AI page either.** AI preference on `ship` is 0.53 (GLM) and 0.45 (Kimi). The pilot's "judges
+  would ship the AI page" (10 pairs: GLM 80%, Kimi 65%) did not survive more data.
+- **Replicates across harnesses.** Stream B's local runner on the same 60 pairs got GLM 0.72 / 0.51 and Kimi
+  0.92 / 0.56 (origin / ship), within a few points of the Valkyrie run.
+- **Not a name shortcut.** The earlier 29-pair captures hid the site name on the designer page only, which left a
+  clue (the AI page said "Brand"). Robert re-captured every pair with the real name on both pages. Kimi's origin
+  accuracy barely moved (0.90 on the old set, 0.89 now) and GLM's rose (0.59 to 0.73), so the old result was not
+  riding on that clue.
 
 **What the judges say.** Each trial's reasons were checked for keywords:
 
 | answer | most common terms | count |
 |---|---|---|
-| `origin`, picked the designer page | "art direction" | 46 / 86 |
-| | "custom" | 31 / 86 |
-| `ship`, picked the AI page | "hierarchy" | 65 / 68 |
-| | "readability" | 44 / 68 |
+| `origin`, picked the designer page | "typography" | 159 / 195 |
+| | "generic" (about the other page) | 150 / 195 |
+| | "art direction" | 110 / 195 |
+| `ship`, picked the AI page | "hierarchy" | 110 / 118 |
+| | "scan" | 91 / 118 |
+| `ship`, picked the designer page | "hierarchy" | 88 / 122 |
+| | "distinct" | 73 / 122 |
 
-On `ship`, the judges reward the AI page for being generic and easy to scan, which is exactly what makes it
-recognisable as non-designer work on `origin`.
+On `origin` the judges call the AI page generic and template-like. On `ship` almost every answer argues from
+"hierarchy" whichever page it picks, so the ship question becomes a usability call that the generic page often wins.
 
 ## Caveats
 
-- n = 29 pairs from about 20 seed sites. The CIs are wide, and only Kimi's origin result and GLM's ship accuracy are
-  clearly away from chance.
-- 4 of the 232 answers (3 GLM, 1 Kimi) are empty: the model spent the whole 8,192-token budget on
-  reasoning. They count as wrong.
-- No human labels yet. Without them there is no clear/subtle split and no human baseline, and no pairs are
-  dropped for "no visible gap". The `ship` key assumes the designer page is the one to ship, which the labels will test.
-- Judges may be responding to non-design cues (length, missing imagery, copy differences) that QA
-  did not catch. See README → Limitations.
+- n = 60 pairs. Origin results are clearly above chance for both judges; ship results are not distinguishable from
+  chance in either direction.
+- 17 of the 480 answers (12 GLM, 5 Kimi, all `origin`) are empty: the model spent the whole 8,192-token budget on
+  reasoning. One more Kimi answer did not parse. All count as wrong, so origin accuracy is a slight underestimate.
+- GLM 5.4 still prefers whichever page is shown as A (0.58 on origin). Running both orders cancels this out of the
+  accuracy numbers.
+- Human labels are only starting to come in, so there is no human baseline or clear/subtle split yet, and no pairs
+  have been dropped for "no visible gap". The `ship` key assumes the designer page is the one to ship, which the
+  labels will test.
+- Judges may still respond to non-design cues (length, missing imagery, copy differences) that QA did not catch.
+  See README → Limitations.
 
 ## Next
 
 1. Human labels from the team and recruited designers: a human baseline and gap tiers. Then rerun `analyze.py`.
 2. A third judge (for example a Qwen VL model), if time allows.
-3. Video: one example pair, the chart, and the headline (recognises designer work: 90%; would ship it: 47%).
+3. Video: one example pair, the chart, and the headline (recognises designer work: 89%; would ship it: 55%).
 
 ## Reproduce
 
-See `README.md`. Valkyrie runs on dataset `design-perception/all@1`:
+See `README.md`. Valkyrie runs on dataset `design-perception/clean60@1` (built from `stream-a-pairs` `3b53c23`):
 
-- Full run: `48c3d8ba-a1c4-4df5-bbb1-d1a068c4066e` (GLM 5.4) and `69357012-7416-426a-85fc-839a620b6f24` (Kimi K3.1 Pro).
+- Full run: `fcf71acc-af5e-4e12-af19-fe3f7957b0b7` (GLM 5.4) and `189429fb-5d09-4b59-8da7-a060dc3fd8f7` (Kimi K3.1 Pro).
+- Superseded 29-pair run on `design-perception/all@1` (old captures): `48c3d8ba-…` (GLM) and `69357012-…` (Kimi).
 - Pilot on `design-perception/pilot@2`: `d51bb65a-…` and `6a060e80-…`.
 
 Export the runs with `uv run valkyrie/export_run.py <run ids>`, then run `uv run analyze.py`.
