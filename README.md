@@ -29,14 +29,20 @@ The main questions are:
 ## Reproduce the results in one command
 
 ```bash
-uv run analyze.py --raw results/valkyrie-60/raw --out results/valkyrie-60
+sh reproduce.sh
 ```
 
-This rebuilds the tables in `WRITEUP.md` (`results/valkyrie-60/summary.md`) and the chart (`accuracy.png`) from the
-saved Valkyrie trials (60 pairs × 2 prompts × 2 orders × 2 judges = 480), `labels.csv` and `labeling/key.csv`.
-`uv run scripts/headline_chart.py` then redraws the headline chart (`headline.png`). Both need only [uv](https://docs.astral.sh/uv/): no API key and no model calls. `uv run analyze.py` with no flags
-does the same for Stream B's local run in `results/raw/`. To regenerate the trials themselves, see
-[Rerun every step](#rerun-every-step).
+This rebuilds every headline number from the saved Valkyrie trials (60 pairs × 2 prompts × 2 orders × 2 judges = 480),
+`labels.csv` (3 designers × 60 pairs) and `labeling/key.csv`. It needs only [uv](https://docs.astral.sh/uv/): no API key
+and no model calls. It writes, in `results/valkyrie-60/`:
+
+- `summary.md` / `summary.csv`: accuracy, order consistency, position bias, AI preference, Brier and malformed rate per
+  judge × question × gap tier, with 95% bootstrap CIs, plus the human baseline (`analyze.py`);
+- `validation.md`: reference answers vs designers, grader vs an independent reading and vs designer labels, and paired
+  model comparisons (`scripts/validate.py`);
+- `headline.png` and `accuracy.png`: the charts.
+
+To regenerate the trials themselves (needs `MODAL_MODEL_KEY` and a Valkyrie account), see [Rerun every step](#rerun-every-step).
 
 **Result:** Kimi K3.1 Pro picks the designer page 89% of the time (three human labellers: 88%), GLM 5.4 74%. Asked
 which page to ship, both are at chance (54% and 46%), rising to 75% and 69% only on pairs with a clear design gap. Details in [`WRITEUP.md`](WRITEUP.md).
