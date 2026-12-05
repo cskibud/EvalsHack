@@ -252,11 +252,11 @@ def sync_loop(interval: int, remote: str, branch: str) -> None:
                     continue
                 n = len(read_labels())
                 git("commit", "-q", "-m", f"labels: {n} rows from labelling game", "--", LABELS.name)
-            if git("push", remote, f"HEAD:{branch}", auth=True).returncode != 0:
+            if git("push", remote, f"HEAD:refs/heads/{branch}", auth=True).returncode != 0:
                 git("fetch", remote, branch, auth=True)
                 with LOCK:
                     git("rebase", "FETCH_HEAD")
-                r = git("push", remote, f"HEAD:{branch}", auth=True)
+                r = git("push", remote, f"HEAD:refs/heads/{branch}", auth=True)
                 if r.returncode != 0:
                     print("push failed:", r.stderr.strip()[-300:], flush=True)
                     continue
