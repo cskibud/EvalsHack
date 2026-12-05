@@ -4,12 +4,16 @@
   python labeling/game.py --port 8765    # then open http://localhost:8765
 
 Each pick (plus gap and main tell) is appended to labels.csv before the answer is revealed.
+With --sync N and GITHUB_PUSH_TOKEN set, labels.csv is committed and pushed every N seconds.
 The reveal also shows how the Valkyrie judges did on that pair (origin prompt, both orders).
 """
 import argparse
 import csv
 import json
+import os
+import subprocess
 import threading
+import time
 from collections import defaultdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -230,15 +234,52 @@ start();
 </script></body></html>"""
 
 
+def git(*args: str, auth: bool = False) -> subprocess.CompletedProcess:
+    env = dict(os.environ)
+    pre: list[str] = []
+    if auth:
+        env.update(GIT_CONFIG_GLOBAL="/dev/null", GIT_CONFIG_NOSYSTEM="1", GIT_TERMINAL_PROMPT="0")
+        pre = ["-c", 'credential.helper=!f(){ echo username=x-access-token; echo "password=$GITHUB_PUSH_TOKEN"; }; f']
+    return subprocess.run(["git", "-C", str(ROOT), *pre, *args], env=env, capture_output=True, text=True)
+
+
+def sync_loop(interval: int, remote: str, branch: str) -> None:
+    while True:
+        time.sleep(interval)
+        try:
+            with LOCK:
+                if git("diff", "--quiet", "--", LABELS.name).returncode == 0:
+                    continue
+                n = len(read_labels())
+                git("commit", "-q", "-m", f"labels: {n} rows from labelling game", "--", LABELS.name)
+            if git("push", remote, f"HEAD:{branch}", auth=True).returncode != 0:
+                git("fetch", remote, branch, auth=True)
+                with LOCK:
+                    git("rebase", "FETCH_HEAD")
+                r = git("push", remote, f"HEAD:{branch}", auth=True)
+                if r.returncode != 0:
+                    print("push failed:", r.stderr.strip()[-300:], flush=True)
+                    continue
+            print(f"synced {n} label rows", flush=True)
+        except Exception as e:  # keep serving even if a sync fails
+            print("sync error:", e, flush=True)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--host", default="0.0.0.0")
+    ap.add_argument("--sync", type=int, default=0, help="push labels.csv every N seconds (needs GITHUB_PUSH_TOKEN)")
+    ap.add_argument("--remote", default="https://github.com/cskibud/EvalsHack.git")
+    ap.add_argument("--branch", default="stream-c-valkyrie")
     a = ap.parse_args()
     Handler.key, Handler.models = load_key(), load_models()
     if not LABELS.exists():
         LABELS.write_text(",".join(COLUMNS) + "\n")
     print(f"{len(Handler.key)} pairs, judge data for {len(Handler.models)}; labels -> {LABELS}")
+    if a.sync and os.environ.get("GITHUB_PUSH_TOKEN"):
+        threading.Thread(target=sync_loop, args=(a.sync, a.remote, a.branch), daemon=True).start()
+        print(f"syncing labels.csv to {a.branch} every {a.sync}s")
     ThreadingHTTPServer((a.host, a.port), Handler).serve_forever()
 
 
