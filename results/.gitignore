@@ -1,2 +1,2 @@
-# raw runs are ignored by the root .gitignore; API error logs are local only
 errors/
+review/
