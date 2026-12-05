@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Show & Sell more furniture</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --ink: #14140f;
+    --muted: #5c5c52;
+    --line: #e4e2d8;
+    --bg: #fbfaf6;
+    --soft: #f2f0e8;
+    --accent: #1d3a2f;
+    --accent-soft: #e6ede7;
+    --blue: #2c5cff;
+    --radius: 16px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    width: 100%;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 40px; }
+  .skip {
+    position: absolute; left: -9999px; top: 0; background: var(--ink); color: #fff;
+    padding: 10px 18px; border-radius: 8px; z-index: 200;
+  }
+  .skip:focus { left: 20px; top: 20px; }
+
+  /* Announcement bar */
+  .announce {
+    background: var(--accent); color: #fff; font-size: 13.5px;
+  }
+  .announce .wrap {
+    display: flex; align-items: center; gap: 16px; padding-top: 11px; padding-bottom: 11px;
+  }
+  .announce .tag {
+    font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,.4); padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .announce a { text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+  .announce a.cta { margin-left: auto; text-decoration: none; font-weight: 600; }
+  .announce a.cta:hover { opacity: .8; }
+
+  /* Header */
+  header.site {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(251,250,246,.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; gap: 28px; padding: 16px 0; }
+  .logo { font-weight: 800; font-size: 22px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
+  .logo .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); display: inline-block; }
+  .nav .links { display: flex; gap: 4px; }
+  .nav .links a {
+    font-size: 14.5px; color: var(--muted); padding: 8px 12px; border-radius: 8px;
+  }
+  .nav .links a:hover { background: var(--soft); color: var(--ink); }
+  .nav .right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+  .nav .right a.small { font-size: 14.5px; color: var(--muted); padding: 8px 10px; }
+  .nav .right a.small:hover { color: var(--ink); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    font-size: 14.5px; font-weight: 600; padding: 10px 18px; border-radius: 10px;
+    border: 1px solid transparent; cursor: pointer; transition: .18s;
+  }
+  .btn-dark { background: var(--ink); color: #fff; }
+  .btn-dark:hover { background: #33332b; }
+  .btn-ghost { border-color: var(--line); background: #fff; color: var(--ink); }
+  .btn-ghost:hover { background: var(--soft); }
+
+  /* Hero */
+  .hero { padding: 76px 0 40px; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--accent);
+    background: var(--accent-soft); padding: 6px 12px; border-radius: 999px; margin-bottom: 22px;
+  }
+  h1 { font-size: 62px; line-height: 1.02; letter-spacing: -.035em; font-weight: 800; }
+  .hero p.lead { font-size: 19px; color: var(--muted); margin: 22px 0 30px; max-width: 540px; }
+  .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .btn-lg { padding: 14px 24px; font-size: 15.5px; border-radius: 12px; }
+  .trusted { margin-top: 34px; font-size: 13px; color: var(--muted); letter-spacing: .02em; }
+
+  .hero-visual { position: relative; height: 460px; }
+  .frame {
+    position: absolute; border-radius: 18px; overflow: hidden;
+    box-shadow: 0 18px 50px -18px rgba(20,20,15,.28);
+    border: 1px solid rgba(20,20,15,.06);
+    background: #fff;
+  }
+  .frame img { width: 100%; height: 100%; object-fit: cover; }
+  .frame.f1 { width: 62%; height: 74%; top: 0; left: 0; z-index: 3; }
+  .frame.f2 { width: 50%; height: 58%; right: 0; top: 12%; z-index: 2; }
+  .frame.f3 { width: 46%; height: 46%; left: 18%; bottom: 0; z-index: 4; }
+
+  /* Logos */
+  .logos { padding: 26px 0 20px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .logos-row {
+    display: grid; grid-template-columns: repeat(9, 1fr); align-items: center; gap: 28px;
+  }
+  .logos-row img { max-height: 34px; width: auto; margin: 0 auto; opacity: .72; filter: grayscale(1); transition: .2s; }
+  .logos-row img:hover { opacity: 1; filter: none; }
+
+  /* Feature cards (Studio / Catalog / AI Search / DAM) */
+  .features { padding: 84px 0; }
+  .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  .feature {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px 16px 22px; transition: .2s; display: flex; flex-direction: column;
+  }
+  .feature:hover { transform: translateY(-3px); box-shadow: 0 16px 40px -22px rgba(20,20,15,.35); }
+  .feature .thumb {
+    border-radius: 12px; overflow: hidden; aspect-ratio: 4/3; background: var(--soft); margin-bottom: 18px;
+  }
+  .feature .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .feature .label { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .feature .desc { font-size: 15px; color: var(--muted); }
+  .feature .go { margin-top: 14px; font-size: 14px; font-weight: 600; }
+
+  /* Stats */
+  .stats { padding: 20px 0 84px; }
+  .stats h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 34px; }
+  .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .stat {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 28px;
+  }
+  .stat .big { font-size: 44px; font-weight: 800; letter-spacing: -.03em; color: var(--accent); line-height: 1; }
+  .stat .cap { font-size: 15px; color: var(--muted); margin-top: 10px; }
+
+  /* Do more */
+  .domore { padding: 84px 0; background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .domore h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 40px; max-width: 620px; }
+  .domore-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+  .domore-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
+  .domore-card h3 { font-size: 21px; letter-spacing: -.02em; margin-bottom: 10px; }
+  .domore-card p { font-size: 15.5px; color: var(--muted); }
+
+  /* AI visibility */
+  .aivis { padding: 84px 0; }
+  .aivis-top { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 56px; }
+  .aivis-top h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 18px; }
+  .aivis-top p { font-size: 17px; color: var(--muted); }
+  .models { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+  .models span {
+    font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent);
+  }
+  .panel {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
+    box-shadow: 0 20px 50px -30px rgba(20,20,15,.3);
+  }
+  .panel .ptitle { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  .panel .prod { font-size: 20px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 4px; }
+  .panel .named { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+  .panel ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .panel li {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 14.5px; padding: 10px 14px; border-radius: 10px; background: var(--soft);
+  }
+  .panel li b { color: var(--accent); }
+  .panel li .none { color: #b03a2e; }
+
+  .aivis-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .aivis-col { border-top: 2px solid var(--ink); padding-top: 20px; }
+  .aivis-col h4 { font-size: 17px; letter-spacing: -.01em; margin-bottom: 8px; }
+  .aivis-col p { font-size: 15px; color: var(--muted); }
+  .aivis-link { margin-top: 34px; }
+
+  /* How it works */
+  .how { padding: 84px 0; background: var(--accent); color: #fff; }
+  .how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .how h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 20px; }
+  .how p { font-size: 17px; color: rgba(255,255,255,.78); margin-bottom: 30px; }
+  .how .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+  .how .btn-ghost:hover { background: rgba(255,255,255,.1); }
+  .how-visual {
+    aspect-ratio: 16/10; border-radius: var(--radius);
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .play {
+    width: 76px; height: 76px; border-radius: 50%; background: #fff; color: var(--accent);
+    display: flex; align-items: center; justify-content: center; font-size: 22px; padding-left: 5px;
+  }
+
+  /* Testimonial */
+  .quote { padding: 84px 0; }
+  .quote h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 34px; }
+  .quote-card {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 48px;
+    display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: end;
+  }
+  blockquote { font-size: 28px; line-height: 1.35; letter-spacing: -.02em; font-weight: 600; }
+  .quote-card .meta { font-size: 15px; color: var(--muted); margin-top: 20px; }
+  .quote-card a.read { font-size: 14.5px; font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Sell more */
+  .sell { padding: 84px 0; background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sell h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 14px; }
+  .sell > .wrap > p { font-size: 17px; color: var(--muted); margin-bottom: 38px; max-width: 620px; }
+  .sell-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .sell-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px;
+    font-size: 15px; font-weight: 600; display: flex; justify-content: space-between; align-items: center;
+  }
+  .sell-card:hover { border-color: var(--ink); }
+
+  /* FAQ */
+  .faq { padding: 84px 0; }
+  .faq h2 { font-size: 40px; letter-spacing: -.03em; margin-bottom: 8px; }
+  .faq > .wrap > p { font-size: 16px; color: var(--muted); margin-bottom: 34px; }
+  .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 840px; }
+  .faq-item { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; }
+  .faq-q { font-size: 17px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+  .faq-q span { color: var(--muted); font-weight: 400; }
+  .faq-a { font-size: 15.5px; color: var(--muted); margin-top: 12px; }
+  .faq-a a { text-decoration: underline; text-underline-offset: 2px; color: var(--ink); font-weight: 600; }
+
+  /* CTA */
+  .cta { padding: 90px 0; background: var(--ink); color: #fff; }
+  .cta-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: center; }
+  .cta h2 { font-size: 46px; letter-spacing: -.035em; margin-bottom: 18px; }
+  .cta p { font-size: 17px; color: rgba(255,255,255,.72); margin-bottom: 16px; }
+  .cta .actions { display: flex; gap: 16px; align-items: center; margin-top: 30px; }
+  .cta .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.3); }
+  .cta .btn-ghost:hover { background: rgba(255,255,255,.1); }
+  .cta .btn-light { background: #fff; color: var(--ink); }
+  .cta .btn-light:hover { background: #e9e7dd; }
+  .cta-side { border-left: 1px solid rgba(255,255,255,.18); padding-left: 40px; }
+  .cta-side .tagline { font-size: 15px; color: rgba(255,255,255,.7); }
+
+  /* Footer */
+  footer.site { padding: 64px 0 40px; background: var(--bg); border-top: 1px solid var(--line); }
+  .foot-top { display: grid; grid-template-columns: 2fr repeat(4, 1fr); gap: 32px; margin-bottom: 48px; }
+  .foot-col h4 { font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+  .foot-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .foot-col li { font-size: 14px; color: var(--muted); }
+  .foot-col li a:hover { color: var(--ink); }
+  .foot-brand .logo { margin-bottom: 14px; }
+  .foot-brand p { font-size: 14px; color: var(--muted); max-width: 280px; }
+  .foot-bottom {
+    border-top: 1px solid var(--line); padding-top: 24px;
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+  }
+  .foot-bottom .copy { font-size: 13px; color: var(--muted); }
+  .foot-bottom .spacer { margin-left: auto; }
+  .foot-bottom button, .foot-bottom a.small {
+    font-size: 13px; color: var(--muted); background: none; border: none; cursor: pointer; font-family: inherit;
+  }
+  .foot-bottom button:hover, .foot-bottom a.small:hover { color: var(--ink); }
+  .foot-bottom .demo-btn {
+    background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 10px; font-weight: 600;
+  }
+  .foot-bottom .demo-btn:hover { background: #33332b; color: #fff; }
+  .google-link { font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+  .google-link:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="announce">
+  <div class="wrap">
+    <span class="tag">News</span>
+    <span>Brand in The AI Journal: furniture retail has a discoverability problem, not a traffic problem</span>
+    <span style="opacity:.7">December 2, 2026</span>
+    <a href="#" class="cta">Read →</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="dot"></span>Brand</a>
+    <nav class="links">
+      <a href="#">Products</a>
+      <a href="#">Solutions</a>
+      <a href="#">Customers</a>
+      <a href="#">Resources</a>
+      <a href="#">EN</a>
+    </nav>
+    <div class="right">
+      <a href="#" class="small">Sign in</a>
+      <a href="#" class="btn btn-dark">Get started</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Agentic Catalog</span>
+        <h1>Show &amp; Sell more furniture</h1>
+        <p class="lead">An Agentic Catalog that turns supplier PDFs, spreadsheets and missing dimensions into product data, imagery and listings that sell.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-dark btn-lg">Start building your catalog</a>
+        </div>
+        <p class="trusted">Trusted by 100+ furniture teams</p>
+      </div>
+      <div class="hero-visual">
+        <div class="frame f1"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-1-blue.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+        <div class="frame f2"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-2-pink.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+        <div class="frame f3"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-4-orange.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <div class="wrap">
+      <div class="logos-row">
+        <img src="https://www.furnitureconnect.com/landing-v2/brands/brand-barker-dark.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="Barker and Stonehouse">
+        <img src="https://www.furnitureconnect.com/landing-v2/brands/brand-hartman.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="Hartman">
+        <img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fvida.png&w=384&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="VIDA">
+        <img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fnoir.png&w=640&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="NOIR">
+        <img src="https://www.furnitureconnect.com/landing-v2/brands/brand-gabriella-white.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="Gabriella White">
+        <img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fmaxfurn.png&w=384&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="Maxfurn">
+        <img src="https://www.furnitureconnect.com/landing-v2/brands/brand-hooker-dark.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="Hooker Furnishings">
+        <img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fbrand-x-rocker.png&w=1920&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="X Rocker">
+        <img src="https://www.furnitureconnect.com/landing-v2/brands/brand-big-furniture-warehouse.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt="Big Furniture Warehouse">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="wrap">
+      <div class="features-grid">
+        <a class="feature" href="#">
+          <div class="thumb"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-1-blue.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+          <div class="label">Studio</div>
+          <div class="desc">Photoreal product and room imagery, without the studio day.</div>
+        </a>
+        <a class="feature" href="#">
+          <div class="thumb"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-2-pink.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+          <div class="label">Catalog</div>
+          <div class="desc">Supplier files in, complete product records out.</div>
+        </a>
+        <a class="feature" href="#">
+          <div class="thumb"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-4-orange.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+          <div class="label">AI Search</div>
+          <div class="desc">See which products AI assistants recommend, and what to fix.</div>
+        </a>
+        <a class="feature" href="#">
+          <div class="thumb"><img src="https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-1-blue.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR" alt=""></div>
+          <div class="label">DAM</div>
+          <div class="desc">Every asset organized, connected and ready to share.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="wrap">
+      <h2>Faster launches. More sales</h2>
+      <div class="stats-grid">
+        <a class="stat" href="#">
+          <div class="big">+30%</div>
+          <div class="cap">Sales Conversions · Furnished with style</div>
+        </a>
+        <a class="stat" href="#">
+          <div class="big">~50%</div>
+          <div class="cap">Faster to Market · Bentincks</div>
+        </a>
+        <a class="stat" href="#">
+          <div class="big">10/10</div>
+          <div class="cap">Would Recommend · Furniture Box · Noir · Gabriella White · Hooker Furnishings</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DO MORE -->
+  <section class="domore">
+    <div class="wrap">
+      <h2>Do more with the products you already have</h2>
+      <div class="domore-grid">
+        <div class="domore-card">
+          <h3>1 . Product data becomes sales-ready</h3>
+          <p>Clean, enrich, and structure supplier information so every product has the data it needs to launch, list, quote, and sell.</p>
+        </div>
+        <div class="domore-card">
+          <h3>2 . Assets stay connected</h3>
+          <p>Keep images, room sets, specs, swatches, and sales materials tied to the products they support.</p>
+        </div>
+        <div class="domore-card">
+          <h3>3 . Imagery scales with the catalog</h3>
+          <p>Create product-accurate visuals, colorways, and room scenes without waiting on photoshoots or CGI.</p>
+        </div>
+        <div class="domore-card">
+          <h3>4 . Build quotes in minutes</h3>
+          <p>Turn trusted product information, pricing, and visuals into stronger quotes and proposals faster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI VISIBILITY -->
+  <section class="aivis">
+    <div class="wrap">
+      <div class="aivis-top">
+        <div>
+          <h2>Make your products win in AI answers</h2>
+          <p>Shoppers ask ChatGPT which bedside table to buy. See whether the answer names your products, and what to fix when it doesn't.</p>
+          <div class="models">
+            <span>ChatGPT</span>
+            <span>Claude</span>
+            <span>Gemini</span>
+            <span>Perplexity</span>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="ptitle">AI Visibility · Hill Country Bedside Table</div>
+          <div class="prod">Hill Country Bedside Table</div>
+          <div class="named">Named by three of four assistants</div>
+          <ul>
+            <li><span>ChatGPT</span><b>#1</b></li>
+            <li><span>Claude</span><b>#3</b></li>
+            <li><span>Gemini</span><b>#2</b></li>
+            <li><span>Perplexity</span><span class="none">Not named</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="aivis-cols">
+        <div class="aivis-col">
+          <h4>The questions shoppers ask</h4>
+          <p>Track the searches people really type, from a product by name to a price band, a city or a store you sell on.</p>
+        </div>
+        <div class="aivis-col">
+          <h4>Product by product</h4>
+          <p>See which products answers name, which they skip, and where they send people.</p>
+        </div>
+        <div class="aivis-col">
+          <h4>Fixed in your catalog</h4>
+          <p>See what each product is missing, then fill it in from the catalog that feeds every channel.</p>
+        </div>
+      </div>
+      <div class="aivis-link">
+        <a href="#" class="btn btn-ghost">See how it works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="wrap how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p>Brand is one connected platform for furniture product data, AI product imagery, digital assets and quotes, built for manufacturers, brands, retailers and distributors.</p>
+        <button class="btn btn-ghost">▶ Play video</button>
+      </div>
+      <div class="how-visual">
+        <div class="play">▶</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="quote">
+    <div class="wrap">
+      <h2>Loved by furniture teams</h2>
+      <div class="quote-card">
+        <div>
+          <blockquote>“Honestly, it's completely revolutionized my processes. I've gained about a month on my brochure design.”</blockquote>
+          <div class="meta">Michelle · Marketing Manager, Hartman</div>
+        </div>
+        <a href="#" class="read">Read full story →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELL MORE -->
+  <section class="sell">
+    <div class="wrap">
+      <h2>Sell more of the catalog</h2>
+      <p>From product photography and catalog management to getting your products named in AI answers.</p>
+      <div class="sell-grid">
+        <a href="#" class="sell-card">Learn more : Studio <span>→</span></a>
+        <a href="#" class="sell-card">Learn more : Catalog <span>→</span></a>
+        <a href="#" class="sell-card">Learn more : AI Search <span>→</span></a>
+        <a href="#" class="sell-card">Learn more : DAM <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="wrap">
+      <h2>Questions? Answered</h2>
+      <p>What furniture teams ask before they book a demo.</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q">What is Brand? <span>+</span></div>
+          <div class="faq-a">Brand is one connected platform for <a href="#">product data</a>, <a href="#">AI product imagery</a>, <a href="#">digital assets</a> and quotes, built for the furniture industry.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Who is Brand for? <span>+</span></div>
+          <div class="faq-a">For <a href="#">marketing and ecommerce teams</a>, <a href="#">design and product teams</a>, and <a href="#">sales and store teams</a> across manufacturers, brands, retailers and distributors.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How is Brand different from generic AI image tools? <span>+</span></div>
+          <div class="faq-a"><a href="#">See how we compare</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-grid">
+      <div>
+        <h2>Ready to show and sell?</h2>
+        <p>Give every team the product data, imagery and assets they need to launch faster, quote better and turn more of the catalog into revenue.</p>
+        <p>No slides. We stage one of your products live, at a time you pick.</p>
+        <div class="actions">
+          <a href="#" class="btn btn-light">Talk to sales</a>
+          <a href="#" class="btn btn-ghost">Or see pricing</a>
+        </div>
+      </div>
+      <div class="cta-side">
+        <p class="tagline">AI native studio, catalog and DAM for the furniture industry</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#" class="logo"><span class="dot"></span>Brand</a>
+        <p>AI native studio, catalog and DAM for the furniture industry</p>
+      </div>
+      <div class="foot-col">
+        <h4>Demos</h4>
+        <ul>
+          <li><a href="#">AI Studio</a></li>
+          <li><a href="#">Catalog</a></li>
+          <li><a href="#">AI Visibility</a></li>
+          <li><a href="#">DAM</a></li>
+          <li><a href="#">In-Store</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>By topic</h4>
+        <ul>
+          <li><a href="#">AI product imagery</a></li>
+          <li><a href="#">Product data</a></li>
+          <li><a href="#">Digital assets</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>By team</h4>
+        <ul>
+          <li><a href="#">Marketing &amp; ecommerce</a></li>
+          <li><a href="#">Design &amp; product</a></li>
+          <li><a href="#">Sales &amp; store</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Results</h4>
+        <ul>
+          <li><a href="#">Customers</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-top" style="grid-template-columns: 2fr repeat(4, 1fr); margin-bottom: 40px;">
+      <div class="foot-col">
+        <h4>Explore your options</h4>
+        <ul>
+          <li><a href="#">AI Studio</a></li>
+          <li><a href="#">Catalog</a></li>
+          <li><a href="#">AI Visibility</a></li>
+          <li><a href="#">DAM</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Resources</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Get help</h4>
+        <ul>
+          <li><a href="#">Sign in</a></li>
+          <li><a href="#">Get started</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 style="font-size:18px; margin-bottom:14px;">Company</h3>
+        <h4>Work with us</h4>
+        <ul>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>&nbsp;</h4>
+        <ul>
+          <li><a href="#" class="google-link">Add us as a preferred source on Google</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span class="copy">© 2026 Brand Limited. All rights reserved</span>
+      <span class="spacer"></span>
+      <button>Cookie settings</button>
+      <a href="#" class="demo-btn">Demo? Book your demo</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

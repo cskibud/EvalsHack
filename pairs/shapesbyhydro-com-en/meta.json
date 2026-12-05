@@ -1,0 +1,36 @@
+{
+  "pair_id": "shapesbyhydro-com-en",
+  "url": "https://www.shapesbyhydro.com/en/",
+  "page_type": "product",
+  "brand": "shapesbyhydro",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 8902,
+    "captured_height": 8000,
+    "blank_fraction": 0.15
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T12:52:09",
+    "usage": {
+      "prompt_tokens": 2179,
+      "total_tokens": 10988,
+      "completion_tokens": 8809,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 7284,
+    "captured_height": 7284,
+    "blank_fraction": 0.17
+  },
+  "length_ratio": 0.91,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Shapes by Hydro",
+  "brand_stripped": false
+}

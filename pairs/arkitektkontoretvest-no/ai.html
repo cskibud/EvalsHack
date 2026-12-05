@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Arkitektur</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --ink: #1a1a1a;
+    --muted: #6b6b6b;
+    --line: #dcdcdc;
+    --bg: #fbfbf9;
+    --accent: #1a1a1a;
+    --gap: 28px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 56px;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(251,251,249,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+  }
+
+  .logo {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .logo span { color: var(--muted); font-weight: 400; }
+
+  nav.top-nav {
+    display: flex;
+    gap: 34px;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+  }
+
+  nav.top-nav a {
+    position: relative;
+    padding: 4px 0;
+    color: var(--ink);
+  }
+
+  nav.top-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 1px;
+    background: var(--ink);
+    transition: width .25s ease;
+  }
+
+  nav.top-nav a:hover::after { width: 100%; }
+
+  /* ---------- Hero / featured grid ---------- */
+  .hero {
+    padding: 64px 0 20px;
+  }
+
+  .hero-title {
+    font-size: clamp(40px, 5vw, 72px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    max-width: 900px;
+    margin-bottom: 18px;
+  }
+
+  .hero-sub {
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 560px;
+    margin-bottom: 48px;
+  }
+
+  /* Featured project blocks */
+  .feature {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap);
+    margin-bottom: 56px;
+  }
+
+  .feature figure {
+    position: relative;
+    overflow: hidden;
+    background: #e8e8e4;
+  }
+
+  .feature img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    display: block;
+    transition: transform .8s cubic-bezier(.2,.7,.2,1);
+  }
+
+  .feature figure:hover img { transform: scale(1.03); }
+
+  .feature .caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-top: 14px;
+    font-size: 14px;
+  }
+
+  .feature .caption strong { font-weight: 600; }
+  .feature .caption .meta { color: var(--muted); }
+
+  /* ---------- Section label ---------- */
+  .section-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    margin-bottom: 32px;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ---------- Project grid ---------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap) var(--gap);
+    margin-bottom: 80px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+  }
+
+  .card .thumb {
+    overflow: hidden;
+    background: #e8e8e4;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 12px;
+  }
+
+  .card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .7s cubic-bezier(.2,.7,.2,1);
+  }
+
+  .card:hover .thumb img { transform: scale(1.04); }
+
+  .card .title {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .card .sub {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .card .year {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 8px;
+    letter-spacing: 0.06em;
+  }
+
+  /* ---------- Filter bar ---------- */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+
+  .filter-bar a {
+    font-size: 13px;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink);
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+  }
+
+  .filter-bar a:hover {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+
+  /* ---------- Index list ---------- */
+  .index-list {
+    columns: 2;
+    column-gap: 64px;
+    margin-bottom: 80px;
+    font-size: 14px;
+  }
+
+  .index-list a {
+    display: block;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+    break-inside: avoid;
+    color: var(--ink);
+  }
+
+  .index-list a:hover { color: var(--muted); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 40px 0 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  footer .foot-links { display: flex; gap: 26px; }
+
+  footer .foot-links a:hover { color: var(--ink); }
+
+  /* ---------- Responsive niceties ---------- */
+  @media (max-width: 1100px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .index-list { columns: 1; }
+  }
+
+  @media (max-width: 720px) {
+    .wrap { padding: 0 24px; }
+    .grid { grid-template-columns: 1fr; }
+    .feature img { height: 320px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a href="#" class="logo">Brand<span>.</span></a>
+    <nav class="top-nav">
+      <a href="#">Kontoret</a>
+      <a href="#">Folkene</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 class="hero-title">Arkitektur med rot i landskapet.</h1>
+    <p class="hero-sub">Brand er et arkitektkontor som arbeider med bolig, næring og offentlige bygg — fra konsept til ferdig bygg.</p>
+  </section>
+
+  <!-- Featured projects -->
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/11/ArkVest_Skeilunden-Photo_Einar_Aslaksen-00054-Pano_web.jpg" alt="Photo: Einar Aslaksen">
+    </figure>
+    <div class="caption">
+      <strong>Skeilunden 2004</strong>
+      <span class="meta">Sandnes · Enebolig</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/09/ArkVest_2024-Vigdalshytta-Photo_Einar_Aslaksen-09082_web.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Viglesdalen STF 2019</strong>
+      <span class="meta">Hjelmeland · Offentlig</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/08/ArkVest_Bryne_Molle-Photo_Einar_Aslaksen-04131_web-scaled.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Bryne Mølle 2002-2018</strong>
+      <span class="meta">Bryne · Kafé</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Villa Eikeveien 2021</strong>
+      <span class="meta">Sandnes · Enebolig</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Øksnevad Næringspark 2021</strong>
+      <span class="meta">Klepp · Industri</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/10/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01175_webV02.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Y-huset 2022</strong>
+      <span class="meta">Stavanger · Enebolig</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Vågen pumpestasjon 2019</strong>
+      <span class="meta">Sandnes · Offentlig</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/07/c_Arkitektkontoret_Vest-Line-Photo_Einar_Aslaksen-6045_webV02.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Line 2005</strong>
+      <span class="meta">Time · Enebolig</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Nygårdstunet 2021</strong>
+      <span class="meta">Sandnes · 3 eneboliger</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/05/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01088_webV02.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Refsnesskogen 2023</strong>
+      <span class="meta">Refsnes · Hytte</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Ullandhaug – BS5 2022</strong>
+      <span class="meta">Stavanger · Interiør</span>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure>
+      <img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/09/ArkVest_Vardal-Photo_Einar_Aslaksen-03101_web.jpg" alt="">
+    </figure>
+    <div class="caption">
+      <strong>Fritidsbolig Refsnes 2012</strong>
+      <span class="meta">Refsnes · Hytte</span>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <div class="section-label">
+    <span>Prosjekter</span>
+    <span>Filter</span>
+  </div>
+
+  <div class="filter-bar">
+    <a href="#">Alle</a>
+    <a href="#">Boligprosjekt</a>
+    <a href="#">Interiør</a>
+    <a href="#">Næring</a>
+    <a href="#">Offentlig</a>
+    <a href="#">Privat bolig</a>
+    <a href="#">Regulering</a>
+    <a href="#">Transformasjon</a>
+    <a href="#">Lukk</a>
+  </div>
+
+  <!-- Project cards -->
+  <div class="grid">
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/11/ArkVest_Skeilunden-Photo_Einar_Aslaksen-00054-Pano_web.jpg" alt="Skeilunden"></div>
+      <div class="title">Skeilunden</div>
+      <div class="sub">Sandnes · Enebolig</div>
+      <div class="year">2004</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/10/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01175_webV02.jpg" alt="Y-huset"></div>
+      <div class="title">Y-huset</div>
+      <div class="sub">Stavanger · Enebolig</div>
+      <div class="year">2022</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Biosynth"></div>
+      <div class="title">Biosynth</div>
+      <div class="sub">Foss-Eikeland · Næring</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/11/ArkVest_Skeilunden-Photo_Einar_Aslaksen-00054-Pano_web.jpg" alt="Skeilunden 2"></div>
+      <div class="title">Skeilunden 2</div>
+      <div class="sub">Sandnes · Enebolig</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/07/c_Arkitektkontoret_Vest-Line-Photo_Einar_Aslaksen-6045_webV02.jpg" alt="Løyningsveien"></div>
+      <div class="title">Løyningsveien</div>
+      <div class="sub">Egersund · Enebolig</div>
+      <div class="year">2003</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Nygårdstunet"></div>
+      <div class="title">Nygårdstunet</div>
+      <div class="sub">Sandnes · 3 eneboliger</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/08/ArkVest_Bryne_Molle-Photo_Einar_Aslaksen-04131_web-scaled.jpg" alt="Bryne Mølle"></div>
+      <div class="title">Bryne Mølle</div>
+      <div class="sub">Bryne · Kafé</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Studentboliger Gosenmyrå"></div>
+      <div class="title">Studentboliger Gosenmyrå</div>
+      <div class="sub">Stavanger · Offentlig</div>
+      <div class="year">2020</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/09/ArkVest_Vardal-Photo_Einar_Aslaksen-03101_web.jpg" alt="Refsnes"></div>
+      <div class="title">Refsnes</div>
+      <div class="sub">Refsnes · Hytte</div>
+      <div class="year">2011</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Øksnevad Næringspark"></div>
+      <div class="title">Øksnevad Næringspark</div>
+      <div class="sub">Klepp · Industri</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Godalen VGS Bygg E"></div>
+      <div class="title">Godalen VGS Bygg E</div>
+      <div class="sub">Godalen, Stavanger · Offentlig</div>
+      <div class="year">2023</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Vågen pumpestasjon"></div>
+      <div class="title">Vågen pumpestasjon</div>
+      <div class="sub">Sandnes · Offentlig</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/10/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01175_webV02.jpg" alt="Bjerkreimshallen"></div>
+      <div class="title">Bjerkreimshallen</div>
+      <div class="sub">Bjerkreim · Flerbrukshall</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Brand lokaler"></div>
+      <div class="title">Brand lokaler</div>
+      <div class="sub">Sandnes · Interiør</div>
+      <div class="year">2023</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Kvålevegen"></div>
+      <div class="title">Kvålevegen</div>
+      <div class="sub">Bryne · Enebolig</div>
+      <div class="year">2007</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Villa Hellestø"></div>
+      <div class="title">Villa Hellestø</div>
+      <div class="sub">Hellestø · Enebolig</div>
+      <div class="year">2016</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Ullandhaug – BS5"></div>
+      <div class="title">Ullandhaug – BS5</div>
+      <div class="sub">Stavanger · Interiør</div>
+      <div class="year">2022</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Villa Eikeveien"></div>
+      <div class="title">Villa Eikeveien</div>
+      <div class="sub">Sandnes · Enebolig</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/09/ArkVest_2024-Vigdalshytta-Photo_Einar_Aslaksen-09082_web.jpg" alt="Viglesdalen"></div>
+      <div class="title">Viglesdalen</div>
+      <div class="sub">Hjelmeland · Offentlig</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Vigdelveien"></div>
+      <div class="title">Vigdelveien</div>
+      <div class="sub">Hellestø · Enebolig</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/05/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01088_webV02.jpg" alt="Refsnesskogen"></div>
+      <div class="title">Refsnesskogen</div>
+      <div class="sub">Refsnes · Hytte</div>
+      <div class="year">2023</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/07/c_Arkitektkontoret_Vest-Line-Photo_Einar_Aslaksen-6045_webV02.jpg" alt="Line"></div>
+      <div class="title">Line</div>
+      <div class="sub">Time · Enebolig</div>
+      <div class="year">2005</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/09/ArkVest_Vardal-Photo_Einar_Aslaksen-03101_web.jpg" alt="Refsnes Wiig"></div>
+      <div class="title">Refsnes Wiig</div>
+      <div class="sub">Refsnes · Hytte</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Husabø ungdomsskole interiør"></div>
+      <div class="title">Husabø ungdomsskole interiør</div>
+      <div class="sub">Egersund · Interiør</div>
+      <div class="year">2024</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Lyse Blokk D"></div>
+      <div class="title">Lyse Blokk D</div>
+      <div class="sub">Stavanger · Interiør</div>
+      <div class="year">2022-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Lervigskvartalet – detaljprosjekt"></div>
+      <div class="title">Lervigskvartalet – detaljprosjekt</div>
+      <div class="sub">Stavanger · Barnehage</div>
+      <div class="year">2021-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Aase Gård"></div>
+      <div class="title">Aase Gård</div>
+      <div class="sub">Sandnes · Boligområde</div>
+      <div class="year">2025 -</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/05/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01088_webV02.jpg" alt="Stokkavik"></div>
+      <div class="title">Stokkavik</div>
+      <div class="sub">Sola · Boligområde</div>
+      <div class="year">2025 -</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Hetlandsgata"></div>
+      <div class="title">Hetlandsgata</div>
+      <div class="sub">Bryne · Boligblokk</div>
+      <div class="year">2024-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Husabø ungdomsskole"></div>
+      <div class="title">Husabø ungdomsskole</div>
+      <div class="sub">Egersund · Offentlig</div>
+      <div class="year">2024</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Lagård aktivitetssenter"></div>
+      <div class="title">Lagård aktivitetssenter</div>
+      <div class="sub">Egersund · Dagsenter</div>
+      <div class="year">2024</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/10/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01175_webV02.jpg" alt="Hinna Klubbhus og tribuneanlegg"></div>
+      <div class="title">Hinna Klubbhus og tribuneanlegg</div>
+      <div class="sub">Stavanger · Klubbhus</div>
+      <div class="year">2024</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Godalen Bygg F"></div>
+      <div class="title">Godalen Bygg F</div>
+      <div class="sub">Godalen, Stavanger · Interiør</div>
+      <div class="year">2024</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Kodlidalen rekkehus"></div>
+      <div class="title">Kodlidalen rekkehus</div>
+      <div class="sub">Ålgård - Sandnes · Boligprosjekt</div>
+      <div class="year">2024</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Vassbakk og stol"></div>
+      <div class="title">Vassbakk og stol</div>
+      <div class="sub">Gismarvik · Kontor</div>
+      <div class="year">2023-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Frelsesarmeen Egersund"></div>
+      <div class="title">Frelsesarmeen Egersund</div>
+      <div class="sub">Egersund · Rehabilitering</div>
+      <div class="year">2023</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Trallfa Bryne"></div>
+      <div class="title">Trallfa Bryne</div>
+      <div class="sub">Bryne · Boligområde</div>
+      <div class="year">2023</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Oremovegen"></div>
+      <div class="title">Oremovegen</div>
+      <div class="sub">Bjerkreim · Enebolig</div>
+      <div class="year">2023</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Kringsjå"></div>
+      <div class="title">Kringsjå</div>
+      <div class="sub">Bryne · Enebolig</div>
+      <div class="year">2022</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="BDO Tvillinggården"></div>
+      <div class="title">BDO Tvillinggården</div>
+      <div class="sub">Stavanger · Interiør</div>
+      <div class="year">2022</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Klepp avlastningsbolig og bofellesskap"></div>
+      <div class="title">Klepp avlastningsbolig og bofellesskap</div>
+      <div class="sub">Klepp · Interiør</div>
+      <div class="year">2022</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Hommersåk brygge"></div>
+      <div class="title">Hommersåk brygge</div>
+      <div class="sub">Hommersåk · Boligområde</div>
+      <div class="year">2021-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Bore surfesenter"></div>
+      <div class="title">Bore surfesenter</div>
+      <div class="sub">Time · Næring</div>
+      <div class="year">2021-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Gamle Hognestadvei"></div>
+      <div class="title">Gamle Hognestadvei</div>
+      <div class="sub">Bryne · Boligblokk</div>
+      <div class="year">2021-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Husmorskolen"></div>
+      <div class="title">Husmorskolen</div>
+      <div class="sub">Sandnes · Rehabilitering</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Hoveveien"></div>
+      <div class="title">Hoveveien</div>
+      <div class="sub">Sandnes · Bolig</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Rovik brygge"></div>
+      <div class="title">Rovik brygge</div>
+      <div class="sub">Sandnes · Boligblokk</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Biosynth Interiør"></div>
+      <div class="title">Biosynth Interiør</div>
+      <div class="sub">Foss-Eikeland · Interiør</div>
+      <div class="year">2021</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Peder Saxes gate"></div>
+      <div class="title">Peder Saxes gate</div>
+      <div class="sub">Stavanger · Boligblokker</div>
+      <div class="year">2020-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Eikeskog"></div>
+      <div class="title">Eikeskog</div>
+      <div class="sub">Sandnes · Privat bolig</div>
+      <div class="year">2020</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Brynegården"></div>
+      <div class="title">Brynegården</div>
+      <div class="sub">Bryne · Boligområde</div>
+      <div class="year">2019-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Midtfjell"></div>
+      <div class="title">Midtfjell</div>
+      <div class="sub">Ålgård · Boligområde</div>
+      <div class="year">2019-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Villa Mergelbakken"></div>
+      <div class="title">Villa Mergelbakken</div>
+      <div class="sub">Sandnes · Enebolig</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/09/ArkVest_Vardal-Photo_Einar_Aslaksen-03101_web.jpg" alt="Hadland"></div>
+      <div class="title">Hadland</div>
+      <div class="sub">Brusand · Hytte</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Måltidets hus"></div>
+      <div class="title">Måltidets hus</div>
+      <div class="sub">Stavanger · Kontor</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Sandskaret"></div>
+      <div class="title">Sandskaret</div>
+      <div class="sub">Sandnes · Enebolig</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Kleivane BK1"></div>
+      <div class="title">Kleivane BK1</div>
+      <div class="sub">Sandnes · Boligprosjekt</div>
+      <div class="year">2019</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Storgata Bryne"></div>
+      <div class="title">Storgata Bryne</div>
+      <div class="sub">Bryne · Boligblokk</div>
+      <div class="year">2018-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Jåttå vgs tilrettelagt avd."></div>
+      <div class="title">Jåttå vgs tilrettelagt avd.</div>
+      <div class="sub">Stavanger · Interiør</div>
+      <div class="year">2018</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="NAV Sandnes"></div>
+      <div class="title">NAV Sandnes</div>
+      <div class="sub">Sandnes · Kontor</div>
+      <div class="year">2018</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Stokkelandsvatnet Panorama"></div>
+      <div class="title">Stokkelandsvatnet Panorama</div>
+      <div class="sub">Ganddal · Bolig</div>
+      <div class="year">2017-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Brekkevegen Anda"></div>
+      <div class="title">Brekkevegen Anda</div>
+      <div class="sub">Kvernaland · Boligområde</div>
+      <div class="year">2017</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Mostun park"></div>
+      <div class="title">Mostun park</div>
+      <div class="sub">Sola · Boligblokk</div>
+      <div class="year">2016-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Langgata 74"></div>
+      <div class="title">Langgata 74</div>
+      <div class="sub">Sandnes · Barnehage</div>
+      <div class="year">2016</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Sandnes Sykehus"></div>
+      <div class="title">Sandnes Sykehus</div>
+      <div class="sub">Sandnes · Rehabilitering</div>
+      <div class="year">2016</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Buggeland barnehage"></div>
+      <div class="title">Buggeland barnehage</div>
+      <div class="sub">Sandnes · Barnehage</div>
+      <div class="year">2016</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Kvitlen"></div>
+      <div class="title">Kvitlen</div>
+      <div class="sub">Bjerkreim · Offentlig</div>
+      <div class="year">2015</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Hotell Sverre"></div>
+      <div class="title">Hotell Sverre</div>
+      <div class="sub">Sandnes · Hotell</div>
+      <div class="year">2015</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Nye Tou – Atelierhuset"></div>
+      <div class="title">Nye Tou – Atelierhuset</div>
+      <div class="sub">Stavanger · Ombygg</div>
+      <div class="year">2014</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Jåtunet"></div>
+      <div class="title">Jåtunet</div>
+      <div class="sub">Stavanger · Boligblokk</div>
+      <div class="year">2014</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Kanalsletta"></div>
+      <div class="title">Kanalsletta</div>
+      <div class="sub">Stavanger · Kontor</div>
+      <div class="year">2012</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Torjå"></div>
+      <div class="title">Torjå</div>
+      <div class="sub">Bryne · Boligblokk</div>
+      <div class="year">2012</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Dykjeltunet"></div>
+      <div class="title">Dykjeltunet</div>
+      <div class="sub">Stavanger · Boligfelt</div>
+      <div class="year">2011</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Fjellanger"></div>
+      <div class="title">Fjellanger</div>
+      <div class="sub">Bryne · Enebolig</div>
+      <div class="year">2010</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Tvillinggården"></div>
+      <div class="title">Tvillinggården</div>
+      <div class="sub">Stavanger · Kontor</div>
+      <div class="year">2010</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="AS Norske Shell"></div>
+      <div class="title">AS Norske Shell</div>
+      <div class="sub">Sola · Kontor</div>
+      <div class="year">2009</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg" alt="Hestnes"></div>
+      <div class="title">Hestnes</div>
+      <div class="sub">Egersund · Enebolig</div>
+      <div class="year">2008</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Trallfagården"></div>
+      <div class="title">Trallfagården</div>
+      <div class="sub">Stavanger · Administrasjon</div>
+      <div class="year">2008</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Jærbarnehagen"></div>
+      <div class="title">Jærbarnehagen</div>
+      <div class="sub">Time · Barnehage</div>
+      <div class="year">2007</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Egersund Musikk og Kulturskole"></div>
+      <div class="title">Egersund Musikk og Kulturskole</div>
+      <div class="sub">Egersund · Kultur</div>
+      <div class="year">2003</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Mån gård"></div>
+      <div class="title">Mån gård</div>
+      <div class="sub">Frafjord · Nybygg</div>
+      <div class="year">2003</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg" alt="Hytte Holmen Randøy"></div>
+      <div class="title">Hytte Holmen Randøy</div>
+      <div class="sub">Randøy · Rehabilitering</div>
+      <div class="year">2003</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg" alt="Grødem kirke"></div>
+      <div class="title">Grødem kirke</div>
+      <div class="sub">Randaberg · Kirke</div>
+      <div class="year">2003</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Tronsholen"></div>
+      <div class="title">Tronsholen</div>
+      <div class="sub">Sandnes · Boligområde</div>
+      <div class="year">2016-</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg" alt="Jofo"></div>
+      <div class="title">Jofo</div>
+      <div class="sub">Stavanger · Kontor</div>
+      <div class="year">2003</div>
+    </a>
+
+    <a class="card" href="#">
+      <div class="thumb"><img src="https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg" alt="Grødemtoppen"></div>
+      <div class="title">Grødemtoppen</div>
+      <div class="sub">Randaberg · Regulering</div>
+      <div class="year">2022-</div>
+    </a>
+
+  </div>
+
+  <!-- Full index -->
+  <div class="section-label">
+    <span>Indeks</span>
+    <span>Alle prosjekter</span>
+  </div>
+
+  <div class="index-list">
+    <a href="#">2004 Skeilunden Sandnes Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2022 Y-huset Stavanger Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2021 Biosynth Foss-Eikeland Næring</a>
+    <a href="#">2021 Skeilunden 2 Sandnes Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2003 Løyningsveien Egersund Enebolig</a>
+    <a href="#">2021 Nygårdstunet Sandnes 3 eneboliger Foto: Einar Aslaksen</a>
+    <a href="#">2021 Bryne Mølle Bryne Kafé Foto: Einar Aslaksen</a>
+    <a href="#">2020 Studentboliger Gosenmyrå Stavanger Offentlig Foto: Einar Aslaksen</a>
+    <a href="#">2011 Refsnes Refsnes Hytte Foto: Einar Aslaksen</a>
+    <a href="#">2021 Øksnevad Næringspark Klepp Industri Foto: Einar Aslaksen</a>
+    <a href="#">2023 Godalen VGS Bygg E Godalen, Stavanger Offentlig Foto: Einar Aslaksen</a>
+    <a href="#">2019 Vågen pumpestasjon Sandnes Offentlig Foto: Einar Aslaksen</a>
+    <a href="#">2021 Bjerkreimshallen Bjerkreim Flerbrukshall</a>
+    <a href="#">2023 Brand lokaler Sandnes Interiør Foto: Einar Aslaksen</a>
+    <a href="#">2007 Kvålevegen Bryne Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2016 Villa Hellestø Hellestø Enebolig</a>
+    <a href="#">2022 Ullandhaug – BS5 Stavanger Interiør Foto: Einar Aslaksen</a>
+    <a href="#">2021 Villa Eikeveien Sandnes Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2019 Viglesdalen Hjelmeland Offentlig Foto: Einar Aslaksen</a>
+    <a href="#">2021 Vigdelveien Hellestø Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2023 Refsnesskogen Refsnes Hytte Foto: Einar Aslaksen</a>
+    <a href="#">2005 Line Time Enebolig Foto: Einar Aslaksen</a>
+    <a href="#">2019 Refsnes Wiig Refsnes Hytte Foto: Einar Aslaksen</a>
+    <a href="#">2024 Husabø ungdomsskole interiør Egersund Interiør</a>
+    <a href="#">2022- Lyse Blokk D Stavanger Interiør</a>
+    <a href="#">2021- Lervigskvartalet – detaljprosjekt Stavanger Barnehage</a>
+    <a href="#">2025 - Aase Gård Sandnes Boligområde</a>
+    <a href="#">2025 - Stokkavik Sola Boligområde</a>
+    <a href="#">2024- Hetlandsgata Bryne Boligblokk</a>
+    <a href="#">2024 Husabø ungdomsskole Egersund Offentlig Foto: Einar Aslaksen</a>
+    <a href="#">2024 Lagård aktivitetssenter Egersund Dagsenter Foto: Einar Aslaksen</a>
+    <a href="#">2024 Hinna Klubbhus og tribuneanlegg Stavanger Klubbhus</a>
+    <a href="#">2024 Godalen Bygg F Godalen, Stavanger Interiør</a>
+    <a href="#">2024 Kodlidalen rekkehus Ålgård - Sandnes Boligprosjekt</a>
+    <a href="#">2023- Vassbakk og stol Gismarvik Kontor</a>
+    <a href="#">2023 Frelsesarmeen Egersund Rehabilitering Foto: Einar Aslaksen</a>
+  </div>
+
+</main>
+
+<footer class="wrap">
+  <span>© Brand Arkitekter</span>
+  <div class="foot-links">
+    <a href="#">Kontakt</a>
+    <a href="#">Grid</a>
+    <a href="#">Liste</a>
+  </div>
+</footer>
+
+</body>
+</html>

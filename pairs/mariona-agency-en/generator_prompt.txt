@@ -1,0 +1,115 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: About us, Philosophy, Methodology, Services, Case studies, Portfolio, Events, Clients, +34 932 090 010, hello@Brand.agency
+
+Content, in order (images are referenced as IMAGE n):
+link: Manage options
+link: Manage services
+link: Manage {vendor_count} vendors
+link: Read more about these purposes
+button: Accept
+button: Reject
+button: Settings
+button: Save choices
+link: Cookie policy
+link: Privacy policy
+link: Legal notice
+link: Skip to content
+link: Let’s talk
+h1: Brand Agency, strategic and creative agency in Barcelona: Mediterranean design for brands and events
+link: Clear Flow
+link: Human First
+p: Strategic and creative agency · Made in Barcelona
+p: ⁠ ⁠
+h2: Selected branding and events work
+link: Carolina Herrera · Caso
+link: Mango · Pride 2026 activation
+link: Pranarôm · Case study
+[IMAGE 0]
+link: DANZ Barcelona · Branding
+p: We take away noise and friction until the idea speaks for itself.
+link: Derby Hotels Collection · Case study
+link: NTT DATA · Case study
+[IMAGE 1]
+link: SYM España · Case study
+[IMAGE 2]
+link: Grupo Motos Bordoy · Case study
+[IMAGE 3]
+link: nume · Branding
+[IMAGE 4]
+p: We listen before we propose. A brand exists for the people who live it.
+link: Mercedes-Benz E-Class launch
+[IMAGE 5]
+link: Tutichip · Case study
+[IMAGE 6]
+link: Roca · Case study
+[IMAGE 7]
+link: Mercedes-Benz Dreamer · Launch
+[IMAGE 8]
+p: Every decision becomes a system: consistent today, easy to apply tomorrow.
+link: De la Lola · Branding
+link: QJ Motor Spain brand convention 2026
+[IMAGE 9]
+link: Tortilla Chips · Leng-d’Or · Branding
+[IMAGE 10]
+link: Branding
+h2: Four disciplines. One way of thinking.
+p: The discipline changes; the way of thinking stays the same.
+link: Branding showreel
+p: Brands with a clear idea and a system that carries it through every touchpoint.
+link: Visual identity
+link: Naming
+link: Rebranding
+link: Packaging
+link: Watch the showreel
+[IMAGE 11]
+link: QJ Motor — Press launch in Madrid
+p: Concept, design and production to create unique experiences worthy of each brand.
+link: Conventions
+link: Launches
+link: Exhibition stands
+link: Brand consulting
+link: Artificial intelligence
+link: All services
+h2: Brand Agency clients: Relationships built to last.
+p: More than twenty-five years working with brands in automotive, consumer goods, hospitality, real estate, luxury, health and the public sector. The sector changes; the way we work does not.
+link: See all clients
+p: Branding and events
+h2: From the screen to the people.
+p: A complete service of visual and experiential solutions for your company.
+h2: Mediterranean design, made in Barcelona.
+h2: Let’s build something clear, useful and memorable.
+p: Tell us what you have in mind: a brand, an event or both. We reply with a first approach, not a catalogue.
+link: C/ Osi 10-12, local 2 · 08034 Barcelona
+link: C/ Osi 10-12, local 2 08034 Barcelona
+link: Instagram
+link: LinkedIn
+link: Privacy
+link: Cookies
+button: Cookie settings
+h2: L e t ’ s t a l k
+link: See the philosophy
+button: Keep browsing
+button: Skip
+
+Images:
+IMAGE 0: https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco.jpg.webp  (alt: Stop-motion for Pranarôm coconut oil)
+IMAGE 1: https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1024x768.jpg.webp  (alt: The Summer Sound from the air at dusk, with the festoon lights on)
+IMAGE 2: https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-576x1024.jpg.webp  (alt: The SYM Maxsym TL 508 on the motorway, head-on and in motion)
+IMAGE 3: https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-819x1024.jpg.webp  (alt: The red stage at Grupo Motos Bordoy’s “Desafío” convention in 2023)
+IMAGE 4: https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-819x1024.jpg.webp  (alt: The nume symbol in three dimensions, in clay colour, on a two-level plinth in window light)
+IMAGE 5: https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-1024x640.jpg.webp  (alt: Mercedes-Benz E-Class — a Brand Agency project)
+IMAGE 6: https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-819x1024.jpg.webp  (alt: Corn snacks falling from the hopper on the Tutichip production line)
+IMAGE 7: https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1024x640.jpg.webp  (alt: Pages of the Roca tapware catalogue on a table, seen from above)
+IMAGE 8: https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-1024x576.jpg.webp  (alt: Mercedes-Benz Dreamer — a Brand Agency project)
+IMAGE 9: https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-1024x683.jpg.webp  (alt: QJ Motor Spain brand convention 2026 — a Brand Agency project)
+IMAGE 10: https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-1024x680.jpg.webp  (alt: Visualisation: a bag of Leng-d’Or Original Tortilla Chips in a restaurant kitchen, next to a tray of baked nachos)
+IMAGE 11: https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp  (alt: none)

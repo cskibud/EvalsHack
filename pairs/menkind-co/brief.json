@@ -1,0 +1,502 @@
+{
+  "pair_id": "menkind-co",
+  "page_type": "healthcare",
+  "brand_name": "Brand",
+  "navigation": [
+    "Kennis",
+    "Over Brand",
+    "Login"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "We waarderen uw privacy"
+    },
+    {
+      "type": "p",
+      "text": "We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies."
+    },
+    {
+      "type": "button",
+      "text": "Aanpassen"
+    },
+    {
+      "type": "button",
+      "text": "Accepteer alles"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "We gebruiken cookies om u te helpen efficiënt te navigeren en bepaalde functies uit te voeren. U vindt gedetailleerde informatie over alle cookies onder de relevante toestemmingscategorie hieronder."
+    },
+    {
+      "type": "button",
+      "text": "Noodzakelijk"
+    },
+    {
+      "type": "p",
+      "text": "Noodzakelijke cookies zijn cruciaal voor de basisfuncties van de website en zonder deze werkt de website niet op de beoogde manier.Deze cookies slaan geen persoonlijk identificeerbare gegevens op."
+    },
+    {
+      "type": "button",
+      "text": "Functioneel"
+    },
+    {
+      "type": "p",
+      "text": "Functionele cookies helpen bepaalde functionaliteiten uit te voeren, zoals het delen van de inhoud van de website op sociale mediaplatforms, het verzamelen van feedback en andere functies van derden."
+    },
+    {
+      "type": "button",
+      "text": "Analytics"
+    },
+    {
+      "type": "p",
+      "text": "Analytische cookies worden gebruikt om te begrijpen hoe bezoekers omgaan met de website. Deze cookies helpen informatie te verstrekken over de statistieken van het aantal bezoekers, het bouncepercentage, de verkeersbron, enz."
+    },
+    {
+      "type": "button",
+      "text": "Prestatie"
+    },
+    {
+      "type": "p",
+      "text": "Prestatiecookies worden gebruikt om de belangrijkste prestatie-indexen van de website te begrijpen en te analyseren, wat helpt bij het leveren van een betere gebruikerservaring voor de bezoekers."
+    },
+    {
+      "type": "button",
+      "text": "Advertentie"
+    },
+    {
+      "type": "p",
+      "text": "Advertentiecookies worden gebruikt om bezoekers gepersonaliseerde advertenties te bezorgen op basis van de eerder bezochte pagina's en om de effectiviteit van de advertentiecampagne te analyseren."
+    },
+    {
+      "type": "button",
+      "text": "Niet-gecategoriseerd"
+    },
+    {
+      "type": "p",
+      "text": "Andere niet-gecategoriseerde cookies zijn cookies die worden geanalyseerd en die nog niet in een categorie zijn ingedeeld."
+    },
+    {
+      "type": "button",
+      "text": "Bewaar mijn voorkeuren"
+    },
+    {
+      "type": "p",
+      "text": "Behandelingen"
+    },
+    {
+      "type": "p",
+      "text": "NL"
+    },
+    {
+      "type": "p",
+      "text": "ENG"
+    },
+    {
+      "type": "p",
+      "text": "online zorg"
+    },
+    {
+      "type": "p",
+      "text": "voor mannen"
+    },
+    {
+      "type": "h1",
+      "text": "Start een online intake, een Nederlandse arts beoordeelt je aanvraag en je medicatie wordt gratis en discreet thuisbezorgd. Niet geschikt? Geld terug."
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Gewichtsverlies"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Erectieproblemen"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Vroegtijdig klaarkomen"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "p",
+      "text": "Haarverlies"
+    },
+    {
+      "type": "p",
+      "text": "HOE WERKT HET"
+    },
+    {
+      "type": "p",
+      "text": "Starten"
+    },
+    {
+      "type": "p",
+      "text": "01"
+    },
+    {
+      "type": "h3",
+      "text": "Vul de online vragenlijst in"
+    },
+    {
+      "type": "p",
+      "text": "Beantwoord online in een paar minuten enkele vragen over je gezondheid en kies je voorkeursbehandeling."
+    },
+    {
+      "type": "p",
+      "text": "02"
+    },
+    {
+      "type": "h3",
+      "text": "Beoordeling door een arts"
+    },
+    {
+      "type": "p",
+      "text": "Een Nederlandse arts beoordeelt je situatie, stelt een persoonlijk behandelplan op inclusief (online) recept - vaak binnen 24-48 uur."
+    },
+    {
+      "type": "p",
+      "text": "03"
+    },
+    {
+      "type": "h3",
+      "text": "Discrete bezorging en doorlopende zorg"
+    },
+    {
+      "type": "p",
+      "text": "Je medicatie wordt snel, gratis en discreet thuisbezorgd door onze apotheek. Je arts blijft beschikbaar voor vragen en begeleiding."
+    },
+    {
+      "type": "p",
+      "text": "PERSOONLIJKE"
+    },
+    {
+      "type": "p",
+      "text": "BEHANDELINGEN"
+    },
+    {
+      "type": "p",
+      "text": "VOOR MANNEN"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Bereik een gezond gewicht met klinisch bewezen medicatie en een persoonlijk behandelplan."
+    },
+    {
+      "type": "link",
+      "text": "Toon meer"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Verbeter je seksleven met effectieve behandeling. Discreet thuisbezorgd, snel resultaat."
+    },
+    {
+      "type": "p",
+      "text": "Langer genieten van seks met medicatie. Eenvoudig te gebruiken en discreet geleverd."
+    },
+    {
+      "type": "p",
+      "text": "Stop haarverlies en stimuleer haargroei met medicatie op recept. Werkt bij 9 van de 10 mannen."
+    },
+    {
+      "type": "p",
+      "text": "VERTROUWD"
+    },
+    {
+      "type": "p",
+      "text": "DOOR MANNEN"
+    },
+    {
+      "type": "p",
+      "text": "ZOALS JIJ"
+    },
+    {
+      "type": "p",
+      "text": "Ik stond er echt versteld van hoe professioneel deze service is. Ik ben er enorm mee geholpen. Aanrader!"
+    },
+    {
+      "type": "p",
+      "text": "ERECTIEPROBLEMEN"
+    },
+    {
+      "type": "h3",
+      "text": "Otto"
+    },
+    {
+      "type": "p",
+      "text": "Hele proces was soepel. Goed voorgelicht, prettige communicatie, directe lijn met arts bij vragen."
+    },
+    {
+      "type": "p",
+      "text": "VROEGTIJDIG KLAARKOMEN"
+    },
+    {
+      "type": "h3",
+      "text": "Bas"
+    },
+    {
+      "type": "p",
+      "text": "Ik ben erg tevreden. Eindelijk iets dat werkt. Geen food noise meer in mijn hoofd!"
+    },
+    {
+      "type": "p",
+      "text": "GEWICHTSVERLIES"
+    },
+    {
+      "type": "h3",
+      "text": "Michiel"
+    },
+    {
+      "type": "p",
+      "text": "Werkt zoals beloofd. Je moet geduld hebben maar het is het waard. Fijn dat er altijd contact mogelijk is."
+    },
+    {
+      "type": "p",
+      "text": "HAARVERLIES"
+    },
+    {
+      "type": "h3",
+      "text": "Maarten"
+    },
+    {
+      "type": "p",
+      "text": "MEDISCHE"
+    },
+    {
+      "type": "p",
+      "text": "PROFESSIONALS"
+    },
+    {
+      "type": "h3",
+      "text": "Bibian Schäffer"
+    },
+    {
+      "type": "p",
+      "text": "Huisarts"
+    },
+    {
+      "type": "link",
+      "text": "BIG: 19925487901"
+    },
+    {
+      "type": "h3",
+      "text": "Romke Brada"
+    },
+    {
+      "type": "link",
+      "text": "BIG: 49922690801"
+    },
+    {
+      "type": "h3",
+      "text": "Carolien Linnemann"
+    },
+    {
+      "type": "p",
+      "text": "Leefstijlcoach"
+    },
+    {
+      "type": "h3",
+      "text": "Marieke Vinken"
+    },
+    {
+      "type": "p",
+      "text": "Apotheker"
+    },
+    {
+      "type": "link",
+      "text": "BIG: 09909199817"
+    },
+    {
+      "type": "p",
+      "text": "Mannengezondheid"
+    },
+    {
+      "type": "p",
+      "text": "uitgelegd"
+    },
+    {
+      "type": "p",
+      "text": "kennis"
+    },
+    {
+      "type": "p",
+      "text": "6 min"
+    },
+    {
+      "type": "h3",
+      "text": "Waarom mannen en vrouwen verschillend afvallen: wat je moet weten"
+    },
+    {
+      "type": "p",
+      "text": "Mannen en vrouwen vallen op verschillende manieren af. Hormonen, vetverdeling en stofwisseling spelen allemaal een rol."
+    },
+    {
+      "type": "p",
+      "text": "7 min"
+    },
+    {
+      "type": "h3",
+      "text": "Finasteride: alles wat je moet weten"
+    },
+    {
+      "type": "p",
+      "text": "Finasteride is een wetenschappelijk bewezen behandeling tegen mannelijk haarverlies die werkt door DHT te blokkeren - het hormoon dat haarzakjes laat krimpen1."
+    },
+    {
+      "type": "h3",
+      "text": "Wegovy: Alles over dit afslankmedicijn"
+    },
+    {
+      "type": "p",
+      "text": "Wegovy is een wekelijkse injectie voor gewichtsverlies met semaglutide als werkzame stof."
+    },
+    {
+      "type": "h3",
+      "text": "Generieke ED-medicatie: net zo effectief, maar goedkoper?"
+    },
+    {
+      "type": "p",
+      "text": "Generieke erectiemedicatie bevat exact dezelfde werkzame stof als merkproducten zoals Viagra en Cialis, maar is aanzienlijk goedkoper."
+    },
+    {
+      "type": "p",
+      "text": "5 min"
+    },
+    {
+      "type": "h3",
+      "text": "Te snel klaarkomen: wanneer is het een probleem?"
+    },
+    {
+      "type": "p",
+      "text": "Premature ejaculatie is een van de meest voorkomende seksuele klachten bij mannen – ongeveer 1 op de 3 mannen ervaart het.¹"
+    },
+    {
+      "type": "p",
+      "text": "KLAAR om"
+    },
+    {
+      "type": "p",
+      "text": "aan de slag"
+    },
+    {
+      "type": "p",
+      "text": "te gaan"
+    },
+    {
+      "type": "p",
+      "text": "Start de online intake voor jouw persoonlijke behandelplan."
+    },
+    {
+      "type": "h2",
+      "text": "Vragen? Bekijk onze FAQ voor antwoorden op veelgestelde vragen."
+    },
+    {
+      "type": "h3",
+      "text": "Hoe werkt het?"
+    },
+    {
+      "type": "p",
+      "text": "Brand is een online zorgplatform voor mannen. We bieden behandelingen voor erectieproblemen, vroegtijdig klaarkomen, haarverlies en gewichtsverlies. 100% online, maar altijd persoonlijk. Zo werkt het: Je vult online een vragenlijst in over je gezondheid – dat duurt ongeveer 5 minuten. Je kiest jouw voorkeursbehandeling, rond de betaling af en verifieert je ID. Zo kunnen de arts en partnerapotheek je aanvraag in behandeling nemen. Een Nederlandse arts bekijkt je antwoorden en stelt in de meeste gevallen binnen 24-48 uur een behandelplan op inclusief (online) recept. De keuze voor de medicatie wordt bepaald aan de hand van jouw voorkeur en de beslissing door een van onze artsen. Bij goedkeuring van je aanvraag wordt je medicatie binnen enkele werkdagen gratis en discreet door onze partnerapotheek thuisbezorgd. Je arts blijft beschikbaar via het platform voor vragen en aanpassingen aan je behandeling. Ben je niet geschikt voor behandeling? Dan krijg je het volledige bedrag terug."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kost het?"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn-cookieyes.com/assets/images/close.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/SvMLRewnVOP8MSEBRevgOhs9E.png?width=3712&height=4608",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/oiObVMqY4pTA4OapkmFhAMexHn0.png?width=1856&height=1484",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/VZsPBzvEH42ycR5scyChVMlUU.png?width=3712&height=4608",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/yJUWktDbksuaa4hV1iHqOfvw.png?width=4096&height=4096",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/EHpLq67oDvyBqmQO2iVybZR9OHc.png?width=5056&height=3392",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/mFN78WUAlfqQENvmw6j8LZSkIhk.png?width=4096&height=5373",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/GPWqntO0lZCYfRxMfkZ1gE2Pw.png?width=1567&height=1959",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/MH9WVwpj54D93nGBJ42L8Dv4.png?width=1571&height=1899",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/BBHBDUWhIm3LJS4yLxxMl7GHz9s.png?width=1800&height=2238",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/56iCfizgzEaC73FNfpZ2EN11w.png?width=4096&height=6144",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/f4XG7AK2VM5PTclVbqKuQkfUnVY.jpeg?width=2048&height=2148",
+      "alt": ""
+    }
+  ]
+}

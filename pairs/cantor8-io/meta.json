@@ -1,0 +1,14 @@
+{
+  "pair_id": "cantor8-io",
+  "url": "https://www.cantor8.io/",
+  "page_type": "crypto",
+  "brand": "cantor8",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 13825,
+    "captured_height": 8000,
+    "blank_fraction": 0.57
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

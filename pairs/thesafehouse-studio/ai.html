@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand.studio — Premium Domain For Sale</title>
+<style>
+  :root{
+    --bg:#0b0d10;
+    --surface:#12161b;
+    --surface-2:#171c23;
+    --border:#242b34;
+    --text:#e9edf2;
+    --muted:#98a2b0;
+    --accent:#6ee7b7;
+    --accent-2:#38bdf8;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,13,16,.82);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{
+    max-width:1120px;margin:0 auto;padding:18px 32px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    font-weight:700;font-size:18px;letter-spacing:-.02em;
+  }
+  .logo .dot{
+    width:10px;height:10px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    box-shadow:0 0 14px rgba(110,231,183,.6);
+  }
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{
+    color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;
+    transition:color .2s;
+  }
+  .nav-links a:hover{color:var(--text)}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:72px 0 64px;
+    overflow:hidden;
+    border-bottom:1px solid var(--border);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(700px 340px at 15% 0%, rgba(56,189,248,.14), transparent 60%),
+      radial-gradient(600px 320px at 85% 20%, rgba(110,231,183,.12), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
+  }
+  .eyebrow{list-style:none;display:flex;gap:10px;margin-bottom:22px}
+  .eyebrow li{
+    font-size:12.5px;font-weight:600;letter-spacing:.04em;
+    padding:6px 12px;border-radius:999px;
+    border:1px solid var(--border);
+    background:var(--surface);
+    color:var(--muted);
+  }
+  .eyebrow li:first-child{
+    color:#0b0d10;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    border-color:transparent;
+  }
+  h1{
+    font-size:64px;line-height:1.02;letter-spacing:-.04em;font-weight:800;
+    margin-bottom:18px;
+  }
+  h1 .accent{
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-sub{
+    font-size:19px;color:var(--text);font-weight:500;margin-bottom:6px;
+  }
+  .hero-meta{
+    font-size:14.5px;color:var(--muted);margin-bottom:22px;
+    display:flex;align-items:center;gap:8px;
+  }
+  .hero-meta .sep{width:4px;height:4px;border-radius:50%;background:var(--muted)}
+  .hero-desc{
+    font-size:16px;color:var(--muted);max-width:520px;margin-bottom:30px;
+  }
+
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:22px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    font-size:15.5px;font-weight:650;
+    padding:14px 26px;border-radius:12px;
+    text-decoration:none;cursor:pointer;border:1px solid transparent;
+    transition:transform .15s ease, box-shadow .2s ease, background .2s;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    color:#06121a;
+    box-shadow:0 8px 26px rgba(56,189,248,.25);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(56,189,248,.35)}
+  .btn-ghost{
+    background:var(--surface);color:var(--text);border-color:var(--border);
+  }
+  .btn-ghost:hover{background:var(--surface-2);transform:translateY(-2px)}
+
+  .chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+  .chips li{
+    font-size:13px;color:var(--muted);
+    padding:7px 13px;border-radius:8px;
+    background:var(--surface);border:1px solid var(--border);
+  }
+
+  /* hero image card */
+  .hero-media{
+    position:relative;border-radius:20px;overflow:hidden;
+    border:1px solid var(--border);
+    background:var(--surface);
+    box-shadow:0 30px 80px rgba(0,0,0,.5);
+    aspect-ratio:4/3;
+  }
+  .hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 55%,rgba(11,13,16,.55));
+    pointer-events:none;
+  }
+
+  /* ---------- LINKS ROW ---------- */
+  .links-row{
+    padding:26px 0;
+    border-bottom:1px solid var(--border);
+    background:var(--surface);
+  }
+  .links-row .wrap{
+    display:flex;flex-wrap:wrap;gap:12px 34px;align-items:center;justify-content:space-between;
+  }
+  .text-link{
+    color:var(--accent-2);text-decoration:none;font-size:14.5px;font-weight:500;
+    border-bottom:1px dashed rgba(56,189,248,.4);padding-bottom:1px;
+    transition:color .2s,border-color .2s;
+  }
+  .text-link:hover{color:var(--accent);border-color:var(--accent)}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:72px 0}
+  section + section{border-top:1px solid var(--border)}
+  h2{
+    font-size:34px;letter-spacing:-.03em;line-height:1.15;font-weight:750;
+    margin-bottom:12px;
+  }
+  .section-lead{color:var(--muted);font-size:16px;max-width:640px;margin-bottom:40px}
+
+  /* proof strip */
+  .proof{
+    display:flex;flex-wrap:wrap;gap:14px;align-items:center;
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);padding:18px 22px;margin-bottom:8px;
+  }
+  .proof p{font-size:14.5px;color:var(--muted);flex:1 1 320px}
+  .proof .btn{padding:10px 18px;font-size:14px}
+
+  /* cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:28px 24px;
+    transition:transform .2s ease, border-color .2s ease, background .2s;
+  }
+  .card:hover{transform:translateY(-4px);border-color:#33404e;background:var(--surface-2)}
+  .card-icon{
+    width:40px;height:40px;border-radius:11px;margin-bottom:18px;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,rgba(110,231,183,.18),rgba(56,189,248,.18));
+    border:1px solid rgba(110,231,183,.25);
+    font-size:18px;
+  }
+  .card h3{font-size:18px;letter-spacing:-.01em;margin-bottom:8px;font-weight:650}
+  .card p{font-size:14.5px;color:var(--muted)}
+
+  /* worth owning */
+  .split{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+  .split p.body{font-size:16px;color:var(--muted);margin-bottom:26px}
+  .uses{list-style:none;display:flex;flex-direction:column;gap:12px}
+  .uses li{
+    display:flex;align-items:center;gap:12px;
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:12px;padding:14px 18px;font-size:15px;color:var(--text);
+  }
+  .uses li::before{
+    content:"";flex:0 0 auto;width:8px;height:8px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    box-shadow:0 0 10px rgba(110,231,183,.55);
+  }
+  .aside-box{
+    background:linear-gradient(160deg,var(--surface-2),var(--surface));
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:26px;
+  }
+  .aside-box p{font-size:14.5px;color:var(--muted);margin-bottom:20px}
+
+  /* seo */
+  .seo-box{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:30px;
+    display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;
+  }
+  .seo-box p{font-size:15px;color:var(--muted);max-width:560px}
+
+  /* godaddy */
+  .godaddy{
+    background:
+      radial-gradient(600px 260px at 80% 0%, rgba(56,189,248,.10), transparent 60%),
+      var(--surface);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:44px;
+  }
+  .godaddy p{font-size:16px;color:var(--muted);max-width:760px}
+  .godaddy p + p{margin-top:16px}
+  .godaddy .btn{margin-top:26px}
+
+  footer{
+    border-top:1px solid var(--border);
+    padding:34px 0;
+    color:var(--muted);font-size:13.5px;
+  }
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+
+  @media (max-width: 980px){
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .cards{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    h1{font-size:46px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo"><span class="dot"></span>Brand</div>
+    <ul class="nav-links">
+      <li><a href="#top">Home</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:none">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <ul class="eyebrow">
+            <li>.studio</li>
+            <li>Brand.studio</li>
+          </ul>
+          <h1>Brand <span class="accent">.studio</span></h1>
+          <p class="hero-sub">12-character brandable .studio</p>
+          <p class="hero-meta">12 characters <span class="sep"></span> 3 years old</p>
+          <p class="hero-desc">A short, memorable, established domain ready to power your brand. Backed by 1 referring domains and 3 years of online authority.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#buy">Buy Brand.studio</a>
+          </div>
+
+          <ul class="chips">
+            <li>Afternic</li>
+            <li>GoDaddy checkout</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <img src="https://thesafehouse.studio/domain/thesafehouse.studio/virtua" alt="virtua">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS ROW -->
+  <div class="links-row">
+    <div class="wrap">
+      <a class="text-link" href="#">Not interested in buying this domain? Browse relevant content instead</a>
+      <a class="text-link" href="#">Sign in to view authority score</a>
+    </div>
+  </div>
+
+  <!-- PROOF -->
+  <section id="buy">
+    <div class="wrap">
+      <div class="proof">
+        <p>Established backlink profile with 1 unique referring domains.</p>
+        <button class="btn btn-ghost" type="button">View historical screenshot</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY WORTH IT -->
+  <section>
+    <div class="wrap">
+      <h2>Why Brand.studio is worth it</h2>
+      <p class="section-lead">Every claim below is backed by verified third-party data.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">◆</div>
+          <h3>Smart investment</h3>
+          <p>Premium .studio extension on a name that's instantly understandable — a defensible asset that holds value over time.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">↗</div>
+          <h3>Real traffic potential</h3>
+          <p>Demand signals indicate strong ranking potential out of the box.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">✦</div>
+          <h3>Brandable &amp; memorable</h3>
+          <p>Short, easy to say, easy to type — the foundation of any premium brand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORTH OWNING -->
+  <section>
+    <div class="wrap">
+      <h2>What makes Brand.studio worth owning</h2>
+      <div class="split" style="margin-top:28px">
+        <div>
+          <p class="body">Brand.studio is a descriptive 12-character name — carries its own meaning before anyone clicks. The .studio extension is a working STUDIO name with everything pre-indexed. For marketers running a paid-acquisition play looking to launch something distinctive, this is the kind of pickup that pays for itself the first time someone reads it out loud.</p>
+          <ul class="uses">
+            <li>Personal portfolio or agency</li>
+            <li>Niche content / affiliate site</li>
+            <li>Newsletter or community</li>
+          </ul>
+        </div>
+        <div class="aside-box">
+          <p>Built for founders, marketers, and creators who want a name that does the talking for them.</p>
+          <a class="btn btn-primary" href="#buy">Buy Brand.studio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO -->
+  <section>
+    <div class="wrap">
+      <h2>Full SEO &amp; authority breakdown</h2>
+      <p class="section-lead">Verified from public sources at the time of listing. Some advanced metrics require a free account.</p>
+
+      <div class="seo-box">
+        <p>Free account unlocks advanced SEO data, side-by-side comparisons, and price-drop alerts on domains you're watching.</p>
+        <a class="btn btn-ghost" href="#">Create free account</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GODADDY -->
+  <section>
+    <div class="wrap">
+      <h2>Why GoDaddy?</h2>
+      <div class="godaddy" style="margin-top:28px">
+        <p>As the world's largest domain registrar with over 20 million customers , GoDaddy manages more than 84 million domains , offering a robust platform with 24/7 customer support and a wide range of TLDs. Its user-friendly interface and comprehensive services, including hosting and website builders, make it ideal for businesses seeking an all-in-one solution.</p>
+        <p>Used by SEOs, marketers, and investors all over the world.</p>
+        <a class="btn btn-ghost" href="#">Share on X</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Brand.studio — Premium domain listing</span>
+    <span>Secure checkout via GoDaddy · Afternic</span>
+  </div>
+</footer>
+
+</body>
+</html>

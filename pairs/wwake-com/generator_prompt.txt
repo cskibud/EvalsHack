@@ -1,0 +1,352 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: Custom, Visit Us, Shop All, Jewelry, Gifts, Ceremonial, Personalize, About, Custom By Brand, Heirloom Resetting
+
+Content, in order (images are referenced as IMAGE n):
+button: Open customer support chat
+button: Cart [0]
+button: Menu
+button: Shop
+button: ← Jewelry
+button: ← Gifts
+button: ← Ceremonial
+button: ← Personalize
+button: ← Custom
+button: ← About
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+li: By Stone
+li: By Shape
+li: By Style
+p: Need help finding the right piece? Our Fine Jewelry Specialists are here to guide you with sizing, styling, and custom work to help you find what feels right.
+button: Search
+button: $ US
+li: Algeria د.ج
+li: Angola $
+li: Ascension Island £
+li: Benin Fr
+li: Botswana P
+li: Burkina Faso Fr
+li: Burundi Fr
+li: Cameroon CFA
+li: Cape Verde $
+li: Central African Republic CFA
+li: Chad CFA
+li: Comoros Fr
+li: Congo - Brazzaville CFA
+li: Congo - Kinshasa Fr
+li: Côte d’Ivoire Fr
+li: Djibouti Fdj
+li: Egypt ج.م
+li: Equatorial Guinea CFA
+li: Eritrea $
+li: Eswatini $
+li: Ethiopia Br
+li: French Southern Territories €
+li: Gabon CFA
+li: Gambia D
+li: Ghana $
+li: Guinea Fr
+li: Guinea-Bissau Fr
+li: Kenya KSh
+li: Lesotho $
+li: Liberia $
+li: Libya $
+li: Madagascar $
+li: Malawi MK
+li: Mali Fr
+li: Mauritania $
+li: Mauritius ₨
+li: Morocco د.م.
+li: Mozambique $
+li: Namibia $
+li: Niger Fr
+li: Nigeria ₦
+li: Rwanda FRw
+li: São Tomé & Príncipe Db
+li: Senegal Fr
+li: Seychelles $
+li: Sierra Leone Le
+li: Somalia $
+li: South Africa $
+li: South Sudan $
+li: St. Helena £
+li: Sudan $
+li: Tanzania Sh
+li: Togo Fr
+li: Tristan da Cunha £
+li: Tunisia $
+li: Uganda USh
+li: Western Sahara د.م.
+li: Zambia $
+li: Zimbabwe $
+li: Afghanistan ؋
+li: Azerbaijan ₼
+li: Bahrain $
+li: Bangladesh ৳
+li: Bhutan $
+li: British Indian Ocean Territory $
+li: Brunei $
+li: Cambodia ៛
+li: China ¥
+li: Christmas Island $
+li: Cocos (Keeling) Islands $
+li: Hong Kong SAR $
+li: India ₹
+li: Indonesia Rp
+li: Iraq $
+li: Israel ₪
+li: Japan ¥
+li: Jordan $
+li: Kazakhstan ₸
+li: Kuwait $
+li: Kyrgyzstan som
+li: Laos ₭
+li: Lebanon ل.ل
+li: Macao SAR P
+li: Malaysia RM
+li: Maldives MVR
+li: Mongolia ₮
+li: Myanmar (Burma) K
+li: Nepal Rs.
+li: Oman $
+li: Pakistan ₨
+li: Palestinian Territories ₪
+li: Philippines ₱
+li: Qatar ر.ق
+li: Russia $
+li: Saudi Arabia ر.س
+li: Singapore $
+li: South Korea ₩
+li: Sri Lanka ₨
+li: Taiwan $
+li: Tajikistan ЅМ
+li: Thailand ฿
+li: Turkmenistan $
+li: United Arab Emirates د.إ
+li: Uzbekistan so'm
+li: Vietnam ₫
+li: Yemen ﷼
+li: Åland Islands €
+li: Albania L
+li: Andorra €
+li: Armenia դր.
+li: Austria €
+li: Belarus $
+li: Belgium €
+li: Bosnia & Herzegovina КМ
+li: Bouvet Island $
+li: Bulgaria €
+li: Croatia €
+li: Cyprus €
+li: Czechia Kč
+li: Denmark kr.
+li: Estonia €
+li: Faroe Islands kr.
+li: Finland €
+li: France €
+li: Georgia $
+li: Germany €
+li: Gibraltar £
+li: Greece €
+li: Greenland kr.
+li: Guadeloupe €
+li: Guernsey £
+li: Hungary Ft
+li: Iceland kr
+li: Ireland €
+li: Isle of Man £
+li: Italy €
+li: Jersey $
+li: Kosovo €
+li: Latvia €
+li: Liechtenstein CHF
+li: Lithuania €
+li: Luxembourg €
+li: Malta €
+li: Mayotte €
+li: Moldova L
+li: Monaco €
+li: Montenegro €
+li: Netherlands €
+li: North Macedonia ден
+li: Norway $
+li: Poland zł
+li: Portugal €
+li: Réunion €
+li: Romania Lei
+li: San Marino €
+li: Serbia РСД
+li: Slovakia €
+li: Slovenia €
+li: Spain €
+li: Svalbard & Jan Mayen $
+li: Sweden kr
+li: Switzerland CHF
+li: Türkiye $
+li: Ukraine ₴
+li: United Kingdom £
+li: Vatican City €
+li: Canada $
+li: Mexico $
+li: United States $
+li: Anguilla $
+li: Antigua & Barbuda $
+li: Aruba ƒ
+li: Bahamas $
+li: Barbados $
+li: Belize $
+li: Bermuda $
+li: British Virgin Islands $
+li: Cayman Islands $
+li: Costa Rica ₡
+li: Curaçao ƒ
+li: Dominica $
+li: Dominican Republic $
+li: El Salvador $
+li: Grenada $
+li: Guatemala Q
+li: Haiti $
+li: Honduras L
+li: Jamaica $
+li: Martinique €
+li: Montserrat $
+li: Nicaragua C$
+li: Panama $
+li: Sint Maarten ƒ
+li: St. Barthélemy €
+li: St. Kitts & Nevis $
+li: St. Lucia $
+li: St. Martin €
+li: St. Pierre & Miquelon €
+li: St. Vincent & Grenadines $
+li: Trinidad & Tobago $
+li: Turks & Caicos Islands $
+li: U.S. Outlying Islands $
+li: Argentina $
+li: Bolivia Bs.
+li: Brazil $
+li: Caribbean Netherlands $
+li: Chile $
+li: Colombia $
+li: Ecuador $
+li: Falkland Islands £
+li: French Guiana €
+li: Guyana $
+li: Netherlands Antilles ƒ
+li: Paraguay ₲
+li: Peru S/
+li: South Georgia & South Sandwich Islands £
+li: Suriname $
+li: Uruguay $U
+li: Venezuela $
+li: Australia $
+li: Cook Islands $
+li: Fiji $
+li: French Polynesia Fr
+li: Heard & McDonald Islands $
+li: Kiribati $
+li: Nauru $
+li: New Caledonia Fr
+li: New Zealand $
+li: Niue $
+li: Norfolk Island $
+li: Papua New Guinea K
+li: Pitcairn Islands $
+li: Samoa T
+li: Solomon Islands $
+li: Timor-Leste $
+li: Tokelau $
+li: Tonga T$
+li: Tuvalu $
+li: Vanuatu Vt
+li: Wallis & Futuna Fr
+button: Reset
+button: Apply
+p: Your Cart is Empty
+link: Continue shopping
+link: View Cart
+link: Checkout
+h1: Gifts for an Evolving Story
+button: [ < ]
+button: [ > ]
+h2: Forms that anchor, elements that connect.
+link: Shop [93]
+p: To close the year, a special holiday gesture: six one-of-a-kind Tempo pendants to mark the year’s biggest moments, and new gemstone connectors to bring every milestone together. Singular gems framed in contrasting gold silhouettes offer windows into what comes next, while new links invite you to alter the rhythm of how you wear what you love.
+link: Shop One-of-a-Kind Gifts
+link: Browse Gift Guide
+h2: Rare Windows Into the New Year
+p: A one-of-a-kind pendant in the shape of an elongated blossom, set in recycled 14k yellow gold. It holds a generous, emerald-cut watermelon tourmaline that drifts from petal pink into a green so pale it reads nearly clear.
+p: A one-of-a-kind pendant showcasing an Australian opal rich with play-of-color, drifting in the light from pastel seafoam and warm peach tones to flashes of iridescent blue.
+p: A one-of-a-kind Tempo pendant shaped around a wide, step-cut green tourmaline, set in recycled 14k yellow gold. Tourmaline grows in long, parallel crystals, and this stone was cut to keep those lines intact, so it reads like a window of fine, straight light.
+p: A one-of-a-kind Tempo Pendant centered on a rich, Asscher-cut rhodolite garnet from a woman-led mining program in Tanzania, framed in a sculptural gold clover.
+p: A one-of-a-kind pendant set with a luminous, Asscher-cut sapphire from Sri Lanka, in Brand’s signature periwinkle blue. Precision-cut to maximize its brilliance, the stone holds an uncommon radiance, drawing light deep into the center and seeming to glow from within.
+p: A one-of-a-kind Tempo Pendant showcases a step-cut spessartite garnet the color of honey: semi-translucent, softly glowing, and made for those drawn to the unconventional.
+link: 1 Under $500 Shop [38]
+link: 2 Under $750 Shop [100]
+link: 3 Under $1000 Shop [128]
+link: 4 Under $1500 Shop [167]
+h2: Personal Connections
+p: Gifts that invite you to alter the rhythm of the jewelry you wear every day.
+button: 1.
+link: Aquamarine Pool Pendant
+button: 2.
+link: Sapphire Plinth Pendant
+button: 3.
+link: Princess Cut Tourmaline Swivel Connector
+button: 4.
+link: Gold Rolo Chain Necklace
+h2: Gifts to Hold Onto
+p: From small, meaningful gestures to extraordinary pieces, discover fine jewelry ready to give, made to wear, and designed to keep.
+link: One Of A Kind
+link: Asscher Cut Garnet Tempo Pendant
+link: Step Cut Garnet Tempo Pendant
+link: Step Cut Tourmaline Tempo Pendant
+link: Step Cut Watermelon Tourmaline Tempo Pendant
+link: Oval Opal Fan Tempo Pendant
+link: Asscher Cut Sapphire Tempo Pendant
+link: Moonstone and Sapphire Swivel Connector
+link: Emerald Cut Sapphire Connector
+link: Moonstone Connector
+link: Gold Charm Bail
+link: Last Chance
+link: Gold Tube Chain Necklace
+link: Oval Moonstone Drop Earring
+link: Sapphire and Aquamarine Drop Earring
+link: Opal Teardrop Earring
+link: Pearl Petal Earring
+link: Pearl Hitch Earring
+link: Pearl Trellis Earring
+link: Large Pearl Clover Stitch Earring
+
+Images:
+IMAGE 0: https://wwake.com/cdn/shop/files/preview_images/70a2770ce14148db84b2063402108c45.thumbnail.0000000000_small.jpg?v=1776084959  (alt: none)
+IMAGE 1: https://wwake.com/cdn/shop/files/wwake-holiday-gift-guide-MTO-luxury-gifts.jpg?crop=center&height=400&v=1791040335&width=320  (alt: New In)
+IMAGE 2: https://wwake.com/cdn/shop/files/pearl-petal-lariat-necklace-2_79623a45-e898-49d8-b3e0-949ae380c74b.jpg?crop=center&height=400&v=1776710168&width=320  (alt: Bestsellers)
+IMAGE 3: https://wwake.com/cdn/shop/files/052226_June_Main_WWAKE4091_1_1.jpg?crop=center&height=400&v=1786980575&width=320  (alt: Earrings)
+IMAGE 4: https://wwake.com/cdn/shop/files/wwake-august-oval-moonstone-dyad-signet-ring-portrait-01.jpg?crop=center&height=400&v=1786983724&width=320  (alt: Rings)
+IMAGE 5: https://wwake.com/cdn/shop/files/wwake-august-oval-moonstone-portal-locket-portrait-02_a7d29fbc-c56c-4b5c-bc7d-bba49eb64f03.jpg?crop=center&height=400&v=1787067571&width=320  (alt: Necklaces)
+IMAGE 6: https://wwake.com/cdn/shop/files/preview_images/d50036959137415d9ca2f8bbe87028d7.thumbnail.0000000000_small.jpg?v=1787077788  (alt: none)
+IMAGE 7: https://wwake.com/cdn/shop/files/wwake-pearl-petal-bracelet-03.jpg?crop=center&height=400&v=1783540535&width=320  (alt: Bracelets)
+IMAGE 8: https://wwake.com/cdn/shop/files/wwake-2026-RTS-Gift-Guide-10.jpg?crop=center&height=400&v=1793379564&width=320  (alt: Holiday Jewelry Gift Guide)
+IMAGE 9: https://wwake.com/cdn/shop/files/wwake-classic-gifts.jpg?crop=center&height=400&v=1791291853&width=320  (alt: Classic Brand Gifts)
+IMAGE 10: https://wwake.com/cdn/shop/files/wwake-2026-RTS-Gift-Guide-00.jpg?crop=center&height=400&v=1793379557&width=320  (alt: Ready to Ship Gifts)
+IMAGE 11: https://wwake.com/cdn/shop/files/wwake-holiday-gift-guide-MTO-birthstones.jpg?crop=center&height=400&v=1791040659&width=320  (alt: Birthstone Jewelry)

@@ -1,0 +1,98 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: type-foundry
+Navigation links: Browse Fonts →, Download Trials, Browse Fonts, Shop Goods, Sign In, Bespoke Work, Design Studio, Help Center, Instagram, Facebook
+
+Content, in order (images are referenced as IMAGE n):
+link: KOMETA
+h1: We make fonts that AI couldn’t invent.
+p: Singular. Expressive. Human.
+[IMAGE 0]
+[IMAGE 1]
+h2: KOMETA Attila 1.3 Update
+p: A complete set of italics, nine refined weights, and enhanced variable font support. Introducing the new Attila.
+link: View Update →
+h2: KOMETA Retail Collection.
+p: Fonts for your next project.
+li: Craftsman Antiquitatis
+li: Revitalized Superstition
+li: Legitimacy Glorification
+li: Cathédrale Phenomenon
+li: The Revival Michelangelo
+li: Spherulites Hieroglyphics
+li: Polytheistic Resemblance
+li: Cosmology Predecessors
+li: Aristocracy Neopaganism
+h2: Attila
+button: Buy from €80 →
+li: Frictionless Driveshafts
+li: Polysulfone Rolls-Royce
+li: Accelerator Wavelength
+li: Pressurizing Gasification
+li: Neodymium Spontaneity
+li: Switchgrass Deployment
+li: Metallurgists Hydrolysable
+li: Earthmoving Carburettors
+li: Electrostatic Biomethanol
+h2: Uniforma
+link: Discover Typefaces
+h3: Test fonts live.
+p: Type right in the browser, or request free trials to use in design software.
+link: Download Trials →
+link: View Typeface →
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+p: Work-in-progress typefaces, real-world usage and studio insights—follow the process behind an independent type foundry in motion.
+button: See More on Instagram
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+h2: Custom KOMETA typography.
+p: For uncommon projects.
+[IMAGE 10]
+[IMAGE 11]
+link: View Bespoke Work
+h3: Your questions.
+p: Visit our support center for answers to common questions about buying and using Brandfaces.
+link: Browse FAQs →
+h3: Your orders.
+p: Sign in to view your existing orders and download your licensed KOMETA fonts anytime.
+link: Manage Purchases →
+h3: New fonts. Fresh ideas. No spam.
+p: Direct to your inbox.
+p: Start exploring KOMETA trials today and stay updated on our latest font releases and tools.
+button: Send Link
+h2: Poster, specimens, apparel.
+p: KOMETA Editions.
+h3: KOMETA Tote
+h3: KOMETA Scarf
+h3: KOMETA T-shirt
+h3: Stabil Grotesk Specimen
+h3: Victor Specimen
+h3: Victor Narrow Specimen
+link: Explore Goods
+p: Fonts that AI couldn’t invent.
+
+Images:
+IMAGE 0: https://kometatype.com/cdn-cgi/image/w=5120/images/product/webp/attila-8.webp  (alt: Attila 1.3 Update)
+IMAGE 1: https://kometatype.com/cdn-cgi/image/w=5120/images/product/webp/attila-7.webp  (alt: Attila 1.3 Update)
+IMAGE 2: https://kometatype.com/cdn-cgi/image/w=1024/images/social/sans-serif-1.webp  (alt: Instagram Post Preview)
+IMAGE 3: https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/stabil-5.webp  (alt: Instagram Post Preview)
+IMAGE 4: https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/alfresco-1.webp  (alt: Instagram Post Preview)
+IMAGE 5: https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/victor-narrow-1.webp  (alt: Instagram Post Preview)
+IMAGE 6: https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/uniforma-2.webp  (alt: Instagram Post Preview)
+IMAGE 7: https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-1.webp  (alt: Follower Avatar)
+IMAGE 8: https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-2.webp  (alt: Follower Avatar)
+IMAGE 9: https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-3.webp  (alt: Follower Avatar)
+IMAGE 10: https://kometatype.com/cdn-cgi/image/w=2560/images/bespoke/tt-graphic-2.svg  (alt: Bespoke Project Preview)
+IMAGE 11: https://kometatype.com/cdn-cgi/image/w=2560/images/bespoke/tt-photo-2.webp  (alt: Bespoke Project Preview)

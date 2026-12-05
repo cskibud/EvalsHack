@@ -1,0 +1,14 @@
+{
+  "pair_id": "letsplayfight-com",
+  "url": "https://www.letsplayfight.com/",
+  "page_type": "agency",
+  "brand": "letsplayfight",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 7983,
+    "captured_height": 7983,
+    "blank_fraction": 0.66
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

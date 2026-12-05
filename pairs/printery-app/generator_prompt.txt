@@ -1,0 +1,113 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: app
+Navigation links: Brand, Solutions, Features, Templates, Help Center Learn the editor and find answers., Guides Follow a complete print design workflow., Figma plugin ↗, Log in
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+[IMAGE 0]
+h1: Design brochures, reports, and catalogs online.
+p: Brand is a browser-based publishing tool for designers and small marketing teams. Flow text across pages, reuse layouts, and export a PDF for your printer.
+link: Create a document
+link: Browse templates
+button: Import from Figma
+[IMAGE 1]
+h2: Your content. A format that fits.
+p: From a brand introduction to a detailed product range, build the pages your audience needs.
+h3: Bring your brand to every page.
+p: For designers, studios, and marketing teams
+p: Create company profiles, service brochures, and campaign booklets. Keep type, color, and recurring details consistent as the layout changes.
+li: Shared paragraph and object styles
+li: Parent pages for repeated elements
+li: Physical page sizes and bleed
+link: Preview the brochure template
+h3: Give long stories a clear structure.
+p: For report authors and design teams
+p: Lay out project reports, annual reviews, and editorial documents. Keep the body text connected when a paragraph grows or moves to another page.
+li: Linked text frames and columns
+li: Page numbers and a table of contents
+li: Tables that continue across pages
+link: Preview the report template
+h3: Turn product data into designed pages.
+p: For product marketers and growing brands
+p: Build catalogs and product sheets from a CSV. Map product details and images, review missing resources, then refine the generated document.
+li: CSV field and image mapping
+li: Reusable product layouts
+li: Editable output in a new document
+link: Explore the catalog maker
+h2: A complete publication. Connected from the start.
+p: Keep your content, page design, and print preparation in the same workspace, with controls built for documents that span more than one page.
+h3: Update the design. Keep the pages in step.
+p: Use facing pages, parent pages, page numbering, and named paragraph and object styles to carry a consistent design through your document.
+h3: Edit the whole story. Let the layout follow.
+p: Keep body text in an independent Story. Link frames across columns and pages, control paragraph styles, and find text that no longer fits.
+h3: Reuse the structure. Make each edition your own.
+p: Start with a template or generate a catalog from CSV data. Review font and image usage, then replace resources across the document.
+h3: Check the details before the print run.
+p: Set physical dimensions, bleed, crop marks, and RGB or CMYK output with an ICC profile. Preflight flags missing fonts, low-resolution images, and overset text.
+h3: See how the pieces work together.
+p: Three interactive illustrations of the workflow.
+p: Build a visual language with shared styles and parent pages. Update the system, keep the details.
+p: Edit one complete story. Link text frames and let your words continue across columns and pages.
+p: Find missing fonts, low-resolution images, and overset text before preparing your print PDF.
+h4: Made with intention.
+h4: Details that matter.
+h4: A place for everyday.
+button: Try a shared style change
+h4: A story that grows.
+p: Every good publication begins with an idea. Give it room to grow, and the words will find their place.
+p: A new paragraph is part of the same story, even when it continues on another page.
+p: The next chapter starts with a little more room to think.
+p: From the opening thought to the final sentence, your content stays connected.
+p: Keep shaping the layout. Keep the whole story.
+button: Add a paragraph +
+h4: Before you export
+button: Locate
+p: Illustrations explain the workflow. Open a document to use the editor.
+h2: Start a few pages ahead.
+p: These are the templates inside Brand. Preview a layout, then make a copy with your own content, images, and styles.
+[IMAGE 2]
+h3: Studio brochure
+p: Architectural projects, materials, services and a complete studio story.
+[IMAGE 3]
+h3: Annual report
+p: Strategy, performance, people and a clear financial summary.
+[IMAGE 4]
+h3: Product catalog
+p: A complete collection story with product details and editable specifications.
+link: Explore the English catalog kit ↗
+link: Learn how to create a catalog from CSV ↗
+link: Browse all templates
+h2: A straightforward way to publish.
+h3: Choose a starting point
+p: Begin with a blank document or an existing template. Set the page size and margins for your publication.
+h3: Shape the pages
+p: Add your text and images. Link the body text, apply shared styles, and build the layout across pages.
+link: Explore the features
+h3: Review and export
+p: Run preflight and resolve the reported issues. Export a PDF using the size, bleed, and color settings agreed with your printer.
+link: Read about print output
+h3: Already started in Figma?
+p: Brand offers print tools in Figma and on the web. Use Brand for Figma to prepare and export PDFs in Figma, or bring supported designs into Brand web for connected text, multi-page layout, and print output.
+link: From Figma to Brand web ↗
+h2: Before your first page.
+p: A browser-based workspace for designing and preparing your next publication.
+p: Brand is online desktop publishing software for designing brochures, reports, and product catalogs. It is built for designers, studios, and small marketing teams that need connected text, consistent page layouts, and PDF output in a browser.
+p: No. Brand web works independently in your browser. Create a document or start with a built-in template. If you already design in Figma, you can bring supported content over to continue your layout.
+p: Body text can live in an independent Story, connected to text frames across columns and pages. Edit the complete Story, apply paragraph styles, and use text flow to place the content. Preflight reports overset text that still needs room.
+p: Export your spreadsheet as a CSV, then map its fields and images in Brand. Review the preview and any missing resources before generating a new, editable catalog. Each generation creates an independent document, so existing manual edits stay in their original document.
+p: Brand supports RGB and CMYK PDF output, physical page dimensions, bleed, crop marks, and ICC profiles. Match these settings to your printer's requirements and review preflight findings before export. PDF/X-4:2010 export is available; its delivery record separately states whether independent full-standard validation was performed.
+
+Images:
+IMAGE 0: https://www.printery.app/brand/printery-mark.svg  (alt: none)
+IMAGE 1: https://www.printery.app/images/homepage/ofform-workspace-en-20261013-1600.webp  (alt: OFFORM product catalog in the English Brand editor, showing the collection index and Orbit Vase pages, page settings, and the current zoom and page-navigation controls.)
+IMAGE 2: https://www.printery.app/templates/jian-studio/cover.webp  (alt: JIAN STUDIO architecture and interiors brochure cover)
+IMAGE 3: https://www.printery.app/templates/northline/cover.webp  (alt: NORTHLINE annual review cover in midnight blue and coral)
+IMAGE 4: https://www.printery.app/templates/ofform/cover.webp  (alt: OFFORM object collection catalog cover)

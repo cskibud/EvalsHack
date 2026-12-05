@@ -1,0 +1,497 @@
+{
+  "pair_id": "shapesbyhydro-com-en",
+  "page_type": "product",
+  "brand_name": "Brand",
+  "navigation": [
+    "Design",
+    "Knowledge",
+    "Industries",
+    "CONTACT",
+    "NEWSLETTER",
+    "SEARCH"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Consent"
+    },
+    {
+      "type": "link",
+      "text": "Details"
+    },
+    {
+      "type": "link",
+      "text": "[#IABV2SETTINGS#]"
+    },
+    {
+      "type": "link",
+      "text": "About"
+    },
+    {
+      "type": "button",
+      "text": "Show more"
+    },
+    {
+      "type": "link",
+      "text": "Show details"
+    },
+    {
+      "type": "button",
+      "text": "Necessary 18"
+    },
+    {
+      "type": "link",
+      "text": "Azure 3"
+    },
+    {
+      "type": "link",
+      "text": "Learn more about this provider"
+    },
+    {
+      "type": "link",
+      "text": "Cloudflare 1"
+    },
+    {
+      "type": "link",
+      "text": "Cookiebot 1"
+    },
+    {
+      "type": "link",
+      "text": "Google 3"
+    },
+    {
+      "type": "p",
+      "text": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization."
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn 2"
+    },
+    {
+      "type": "link",
+      "text": "Vimeo 1"
+    },
+    {
+      "type": "link",
+      "text": "linkedin.com vimeo.com 2"
+    },
+    {
+      "type": "link",
+      "text": "www.Brand.com 5"
+    },
+    {
+      "type": "button",
+      "text": "Preferences 1"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn 1"
+    },
+    {
+      "type": "button",
+      "text": "Statistics 6"
+    },
+    {
+      "type": "link",
+      "text": "Azure 1"
+    },
+    {
+      "type": "link",
+      "text": "Google 2"
+    },
+    {
+      "type": "link",
+      "text": "Siteimprove 2"
+    },
+    {
+      "type": "button",
+      "text": "Marketing 20"
+    },
+    {
+      "type": "link",
+      "text": "Meta Platforms, Inc. 3"
+    },
+    {
+      "type": "link",
+      "text": "Vimeo 7"
+    },
+    {
+      "type": "link",
+      "text": "YouTube 10"
+    },
+    {
+      "type": "button",
+      "text": "Unclassified 0"
+    },
+    {
+      "type": "p",
+      "text": "We do not use cookies of this type."
+    },
+    {
+      "type": "link",
+      "text": "Cross-domain consent [#BULK_CONSENT_DOMAINS_COUNT#]"
+    },
+    {
+      "type": "link",
+      "text": "Cookiebot"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PURPOSES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_FEATURES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PARTNERS#]"
+    },
+    {
+      "type": "button",
+      "text": "Deny"
+    },
+    {
+      "type": "button",
+      "text": "Allow selection"
+    },
+    {
+      "type": "button",
+      "text": "Customize"
+    },
+    {
+      "type": "button",
+      "text": "Allow all"
+    },
+    {
+      "type": "link",
+      "text": "Skip to content ↘"
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "ALL THINGS ALUMINIUM BY HYDRO"
+    },
+    {
+      "type": "link",
+      "text": "Why I made an aluminium object with no function"
+    },
+    {
+      "type": "li",
+      "text": "Daniel Rybakken"
+    },
+    {
+      "type": "li",
+      "text": "Nov 26, 2026"
+    },
+    {
+      "type": "li",
+      "text": "Editorial contributor"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h2",
+      "text": "LATEST ARTICLES"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Keiji Takeuchi"
+    },
+    {
+      "type": "link",
+      "text": "How one aluminium profile grew into a family of outdoor furniture"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Martin Lynch"
+    },
+    {
+      "type": "link",
+      "text": "Aluminium's untapped role in the global copper shortage"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Sam Szaroz and Michael Flanagan"
+    },
+    {
+      "type": "link",
+      "text": "The aluminium engineering behind the Las Vegas Sphere and a giant guitar"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Janni Vepsäläinen"
+    },
+    {
+      "type": "link",
+      "text": "Why we made the Aalto vase seven meters tall"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Will Hamer"
+    },
+    {
+      "type": "link",
+      "text": "How aluminium is reducing the severity of head-on collisions between cars and trucks"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Peter Junek"
+    },
+    {
+      "type": "link",
+      "text": "Why I designed the world’s first aluminium velodrome"
+    },
+    {
+      "type": "h2",
+      "text": "Learn from our 1,000 engineers about how aluminium can push product innovation forward."
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "SIGNUP NOW"
+    },
+    {
+      "type": "h2",
+      "text": "Popular right now"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Jonas Sunde"
+    },
+    {
+      "type": "link",
+      "text": "How to avoid galvanic corrosion when joining aluminium to copper busbars"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Freddy Leijon"
+    },
+    {
+      "type": "link",
+      "text": "Here are the best aluminum alloys for bending: a complete guide"
+    },
+    {
+      "type": "p",
+      "text": "Susanne Koch"
+    },
+    {
+      "type": "link",
+      "text": "A quick guide to understanding aluminum temper designations"
+    },
+    {
+      "type": "p",
+      "text": "Shilpa Kumari"
+    },
+    {
+      "type": "link",
+      "text": "Does aluminium rust? Understanding aluminium corrosion"
+    },
+    {
+      "type": "p",
+      "text": "Arjan Bouvy"
+    },
+    {
+      "type": "link",
+      "text": "Galvanic corrosion in aluminum: how to prevent and protect against it"
+    },
+    {
+      "type": "p",
+      "text": "Duncan Pitchford"
+    },
+    {
+      "type": "link",
+      "text": "Why keeping scrap aluminium home for recycling is good business"
+    },
+    {
+      "type": "p",
+      "text": "EXPLORE HOW MATERIAL AND DESIGN ARE CONNECTED."
+    },
+    {
+      "type": "p",
+      "text": "Christian Eide Lodgaard"
+    },
+    {
+      "type": "link",
+      "text": "Using old aluminium in new ways to replace chrome in seating solutions"
+    },
+    {
+      "type": "p",
+      "text": "John Tree"
+    },
+    {
+      "type": "link",
+      "text": "How working with aluminium has helped me grow as a designer"
+    },
+    {
+      "type": "p",
+      "text": "Max Lamb"
+    },
+    {
+      "type": "link",
+      "text": "How aluminium led me to rethink my approach to design"
+    },
+    {
+      "type": "p",
+      "text": "LEARN ABOUT HOW THE MANUFACTURING PROCESS CAN SHAPE THE PRODUCT AND THE AND THE ECONOMICS IN YOUR PROJECTOR"
+    },
+    {
+      "type": "p",
+      "text": "Frode Paulsen"
+    },
+    {
+      "type": "link",
+      "text": "A complete guide to mechanical calibration for tight tolerances in aluminium extrusions"
+    },
+    {
+      "type": "link",
+      "text": "How surface treatment is improving the contact performance of aluminium busbars"
+    },
+    {
+      "type": "p",
+      "text": "Explore the Extrusion Design Manual"
+    },
+    {
+      "type": "h2",
+      "text": "Design Manual by Hydro"
+    },
+    {
+      "type": "p",
+      "text": "Make your design better, using more than our 50 years of knowledge, experience and expertise about all things aluminium. All in one place."
+    },
+    {
+      "type": "link",
+      "text": "EXPLORE"
+    },
+    {
+      "type": "p",
+      "text": "HOW ALUMINIUM IS SHAPING INDUSTRIES"
+    },
+    {
+      "type": "link",
+      "text": "ABOUT SHAPES"
+    },
+    {
+      "type": "link",
+      "text": "PRIVACY POLICY"
+    },
+    {
+      "type": "link",
+      "text": "WEBSITE COOKIES"
+    },
+    {
+      "type": "link",
+      "text": "LEGAL STATEMENT"
+    },
+    {
+      "type": "link",
+      "text": "INSTAGRAM"
+    },
+    {
+      "type": "link",
+      "text": "FACEBOOK"
+    },
+    {
+      "type": "link",
+      "text": "LINKEDIN"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.shapesbyhydro.com/ShapesV2/img/shapes-symbol.svg?v=K_8ZFqvWKg5dXFHdM0gbA5ZLVItMM0ie_YRYhkawA3g",
+      "alt": "Brand.com"
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/ShapesV2/img/shapes-wordmark.svg?v=6LaIALEp5lHrlMjp_LjKBxkLYVtpwn10eYCGBNVYK2I",
+      "alt": "Brand.com"
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/c74a7f4a2b12491883880793f456675f/daniel-rybakken-fields-1.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": "Fields by Daniel Rybakken"
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/9fc999a249b44012805eb8ecefbdc53f/keiji-takeuchi-profil-1.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/29873816338c4c70a34f600ae3a31f3c/copperminearizona_forweb.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/a7a2ef46f77d4e2da02db4f94d804b77/spherevegas01.jpg?quality=85&width=573&height=716&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/d7731bdbcfcf492991b2eb245765b77a/iittala-aalto-pavilion-3-atlas-woo.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/5cedc32374b540609ab9e2bc3bb0f7d6/fups.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/bd8d9f66c54b462d99ae318f289b96ba/drone-overflight-velodrome-looking-west.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/globalassets/shapes/design-thinking/1stool2bench-magnus-nordstrand1.jpg?quality=85&width=992&height=854&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": "One stool and Two bench by Martin Høgh Olsen (Photo: Magnus Nordstrand)"
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/3ee3aece434444ef98744ac6e3a32ca2/joining-aluminium-to-copper-busbars.jpg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    },
+    {
+      "src": "https://www.shapesbyhydro.com/contentassets/8f53b70f05314d1cb4e9ab2ed68f535a/here-are-the-best-aluminium-alloys-for-bending.jpeg?quality=85&width=992&height=1240&rmode=crop&rsampler=bicubic&rxy=0.5,0.5&compand=true",
+      "alt": ""
+    }
+  ]
+}

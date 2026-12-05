@@ -1,0 +1,411 @@
+{
+  "pair_id": "printery-app",
+  "page_type": "app",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand",
+    "Solutions",
+    "Features",
+    "Templates",
+    "Help Center Learn the editor and find answers.",
+    "Guides Follow a complete print design workflow.",
+    "Figma plugin ↗",
+    "Log in"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Design brochures, reports, and catalogs online."
+    },
+    {
+      "type": "p",
+      "text": "Brand is a browser-based publishing tool for designers and small marketing teams. Flow text across pages, reuse layouts, and export a PDF for your printer."
+    },
+    {
+      "type": "link",
+      "text": "Create a document"
+    },
+    {
+      "type": "link",
+      "text": "Browse templates"
+    },
+    {
+      "type": "button",
+      "text": "Import from Figma"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h2",
+      "text": "Your content. A format that fits."
+    },
+    {
+      "type": "p",
+      "text": "From a brand introduction to a detailed product range, build the pages your audience needs."
+    },
+    {
+      "type": "h3",
+      "text": "Bring your brand to every page."
+    },
+    {
+      "type": "p",
+      "text": "For designers, studios, and marketing teams"
+    },
+    {
+      "type": "p",
+      "text": "Create company profiles, service brochures, and campaign booklets. Keep type, color, and recurring details consistent as the layout changes."
+    },
+    {
+      "type": "li",
+      "text": "Shared paragraph and object styles"
+    },
+    {
+      "type": "li",
+      "text": "Parent pages for repeated elements"
+    },
+    {
+      "type": "li",
+      "text": "Physical page sizes and bleed"
+    },
+    {
+      "type": "link",
+      "text": "Preview the brochure template"
+    },
+    {
+      "type": "h3",
+      "text": "Give long stories a clear structure."
+    },
+    {
+      "type": "p",
+      "text": "For report authors and design teams"
+    },
+    {
+      "type": "p",
+      "text": "Lay out project reports, annual reviews, and editorial documents. Keep the body text connected when a paragraph grows or moves to another page."
+    },
+    {
+      "type": "li",
+      "text": "Linked text frames and columns"
+    },
+    {
+      "type": "li",
+      "text": "Page numbers and a table of contents"
+    },
+    {
+      "type": "li",
+      "text": "Tables that continue across pages"
+    },
+    {
+      "type": "link",
+      "text": "Preview the report template"
+    },
+    {
+      "type": "h3",
+      "text": "Turn product data into designed pages."
+    },
+    {
+      "type": "p",
+      "text": "For product marketers and growing brands"
+    },
+    {
+      "type": "p",
+      "text": "Build catalogs and product sheets from a CSV. Map product details and images, review missing resources, then refine the generated document."
+    },
+    {
+      "type": "li",
+      "text": "CSV field and image mapping"
+    },
+    {
+      "type": "li",
+      "text": "Reusable product layouts"
+    },
+    {
+      "type": "li",
+      "text": "Editable output in a new document"
+    },
+    {
+      "type": "link",
+      "text": "Explore the catalog maker"
+    },
+    {
+      "type": "h2",
+      "text": "A complete publication. Connected from the start."
+    },
+    {
+      "type": "p",
+      "text": "Keep your content, page design, and print preparation in the same workspace, with controls built for documents that span more than one page."
+    },
+    {
+      "type": "h3",
+      "text": "Update the design. Keep the pages in step."
+    },
+    {
+      "type": "p",
+      "text": "Use facing pages, parent pages, page numbering, and named paragraph and object styles to carry a consistent design through your document."
+    },
+    {
+      "type": "h3",
+      "text": "Edit the whole story. Let the layout follow."
+    },
+    {
+      "type": "p",
+      "text": "Keep body text in an independent Story. Link frames across columns and pages, control paragraph styles, and find text that no longer fits."
+    },
+    {
+      "type": "h3",
+      "text": "Reuse the structure. Make each edition your own."
+    },
+    {
+      "type": "p",
+      "text": "Start with a template or generate a catalog from CSV data. Review font and image usage, then replace resources across the document."
+    },
+    {
+      "type": "h3",
+      "text": "Check the details before the print run."
+    },
+    {
+      "type": "p",
+      "text": "Set physical dimensions, bleed, crop marks, and RGB or CMYK output with an ICC profile. Preflight flags missing fonts, low-resolution images, and overset text."
+    },
+    {
+      "type": "h3",
+      "text": "See how the pieces work together."
+    },
+    {
+      "type": "p",
+      "text": "Three interactive illustrations of the workflow."
+    },
+    {
+      "type": "p",
+      "text": "Build a visual language with shared styles and parent pages. Update the system, keep the details."
+    },
+    {
+      "type": "p",
+      "text": "Edit one complete story. Link text frames and let your words continue across columns and pages."
+    },
+    {
+      "type": "p",
+      "text": "Find missing fonts, low-resolution images, and overset text before preparing your print PDF."
+    },
+    {
+      "type": "h4",
+      "text": "Made with intention."
+    },
+    {
+      "type": "h4",
+      "text": "Details that matter."
+    },
+    {
+      "type": "h4",
+      "text": "A place for everyday."
+    },
+    {
+      "type": "button",
+      "text": "Try a shared style change"
+    },
+    {
+      "type": "h4",
+      "text": "A story that grows."
+    },
+    {
+      "type": "p",
+      "text": "Every good publication begins with an idea. Give it room to grow, and the words will find their place."
+    },
+    {
+      "type": "p",
+      "text": "A new paragraph is part of the same story, even when it continues on another page."
+    },
+    {
+      "type": "p",
+      "text": "The next chapter starts with a little more room to think."
+    },
+    {
+      "type": "p",
+      "text": "From the opening thought to the final sentence, your content stays connected."
+    },
+    {
+      "type": "p",
+      "text": "Keep shaping the layout. Keep the whole story."
+    },
+    {
+      "type": "button",
+      "text": "Add a paragraph +"
+    },
+    {
+      "type": "h4",
+      "text": "Before you export"
+    },
+    {
+      "type": "button",
+      "text": "Locate"
+    },
+    {
+      "type": "p",
+      "text": "Illustrations explain the workflow. Open a document to use the editor."
+    },
+    {
+      "type": "h2",
+      "text": "Start a few pages ahead."
+    },
+    {
+      "type": "p",
+      "text": "These are the templates inside Brand. Preview a layout, then make a copy with your own content, images, and styles."
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h3",
+      "text": "Studio brochure"
+    },
+    {
+      "type": "p",
+      "text": "Architectural projects, materials, services and a complete studio story."
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h3",
+      "text": "Annual report"
+    },
+    {
+      "type": "p",
+      "text": "Strategy, performance, people and a clear financial summary."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "h3",
+      "text": "Product catalog"
+    },
+    {
+      "type": "p",
+      "text": "A complete collection story with product details and editable specifications."
+    },
+    {
+      "type": "link",
+      "text": "Explore the English catalog kit ↗"
+    },
+    {
+      "type": "link",
+      "text": "Learn how to create a catalog from CSV ↗"
+    },
+    {
+      "type": "link",
+      "text": "Browse all templates"
+    },
+    {
+      "type": "h2",
+      "text": "A straightforward way to publish."
+    },
+    {
+      "type": "h3",
+      "text": "Choose a starting point"
+    },
+    {
+      "type": "p",
+      "text": "Begin with a blank document or an existing template. Set the page size and margins for your publication."
+    },
+    {
+      "type": "h3",
+      "text": "Shape the pages"
+    },
+    {
+      "type": "p",
+      "text": "Add your text and images. Link the body text, apply shared styles, and build the layout across pages."
+    },
+    {
+      "type": "link",
+      "text": "Explore the features"
+    },
+    {
+      "type": "h3",
+      "text": "Review and export"
+    },
+    {
+      "type": "p",
+      "text": "Run preflight and resolve the reported issues. Export a PDF using the size, bleed, and color settings agreed with your printer."
+    },
+    {
+      "type": "link",
+      "text": "Read about print output"
+    },
+    {
+      "type": "h3",
+      "text": "Already started in Figma?"
+    },
+    {
+      "type": "p",
+      "text": "Brand offers print tools in Figma and on the web. Use Brand for Figma to prepare and export PDFs in Figma, or bring supported designs into Brand web for connected text, multi-page layout, and print output."
+    },
+    {
+      "type": "link",
+      "text": "From Figma to Brand web ↗"
+    },
+    {
+      "type": "h2",
+      "text": "Before your first page."
+    },
+    {
+      "type": "p",
+      "text": "A browser-based workspace for designing and preparing your next publication."
+    },
+    {
+      "type": "p",
+      "text": "Brand is online desktop publishing software for designing brochures, reports, and product catalogs. It is built for designers, studios, and small marketing teams that need connected text, consistent page layouts, and PDF output in a browser."
+    },
+    {
+      "type": "p",
+      "text": "No. Brand web works independently in your browser. Create a document or start with a built-in template. If you already design in Figma, you can bring supported content over to continue your layout."
+    },
+    {
+      "type": "p",
+      "text": "Body text can live in an independent Story, connected to text frames across columns and pages. Edit the complete Story, apply paragraph styles, and use text flow to place the content. Preflight reports overset text that still needs room."
+    },
+    {
+      "type": "p",
+      "text": "Export your spreadsheet as a CSV, then map its fields and images in Brand. Review the preview and any missing resources before generating a new, editable catalog. Each generation creates an independent document, so existing manual edits stay in their original document."
+    },
+    {
+      "type": "p",
+      "text": "Brand supports RGB and CMYK PDF output, physical page dimensions, bleed, crop marks, and ICC profiles. Match these settings to your printer's requirements and review preflight findings before export. PDF/X-4:2010 export is available; its delivery record separately states whether independent full-standard validation was performed."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.printery.app/brand/printery-mark.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.printery.app/images/homepage/ofform-workspace-en-20261013-1600.webp",
+      "alt": "OFFORM product catalog in the English Brand editor, showing the collection index and Orbit Vase pages, page settings, and the current zoom and page-navigation controls."
+    },
+    {
+      "src": "https://www.printery.app/templates/jian-studio/cover.webp",
+      "alt": "JIAN STUDIO architecture and interiors brochure cover"
+    },
+    {
+      "src": "https://www.printery.app/templates/northline/cover.webp",
+      "alt": "NORTHLINE annual review cover in midnight blue and coral"
+    },
+    {
+      "src": "https://www.printery.app/templates/ofform/cover.webp",
+      "alt": "OFFORM object collection catalog cover"
+    }
+  ]
+}

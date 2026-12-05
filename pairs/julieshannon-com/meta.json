@@ -1,0 +1,34 @@
+{
+  "pair_id": "julieshannon-com",
+  "url": "https://julieshannon.com/",
+  "page_type": "personal",
+  "brand": "julieshannon",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 8956,
+    "captured_height": 8000,
+    "blank_fraction": 0.47
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T12:56:42",
+    "usage": {
+      "prompt_tokens": 1124,
+      "total_tokens": 6646,
+      "completion_tokens": 5522,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4530,
+    "captured_height": 4530,
+    "blank_fraction": 0.35
+  },
+  "length_ratio": 0.57,
+  "kept": false,
+  "qa_notes": "original mostly blank; length ratio 0.57"
+}

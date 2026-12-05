@@ -1,0 +1,14 @@
+{
+  "pair_id": "gianlucaboccia-me",
+  "url": "https://www.gianlucaboccia.me/",
+  "page_type": "portfolio",
+  "brand": "gianlucaboccia",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 52222,
+    "captured_height": 8000,
+    "blank_fraction": 0.89
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

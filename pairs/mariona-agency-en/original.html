@@ -1,0 +1,874 @@
+<!DOCTYPE html><html lang="en-GB" class=""><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1F2322">
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-LKTRGCSQ1Y&amp;cx=c&amp;gtm=4e6c21"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=AW-11158493819&amp;cx=c&amp;gtm=4e6c21"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-3D9XJQJP36&amp;cx=c&amp;gtm=4e6c21"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-NCNG8HRS"></script><script>
+/* Zoom de ficha: si se llega desde una ficha visual, la transición la hace el
+   navegador (View Transitions) y no hay cortinilla. Cualquier otra navegación
+   conserva la cortinilla y descarta la transición por defecto. */
+(function () {
+  try {
+    window.addEventListener('pagereveal', function (e) {
+      var vt = sessionStorage.getItem('ma-vt');
+      sessionStorage.removeItem('ma-vt');
+      if (!e.viewTransition) return;
+      if (vt) { document.documentElement.classList.add('vt'); }
+      else { e.viewTransition.skipTransition(); }
+    });
+  } catch (err) {}
+})();
+</script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="nvvO6E64e2b-0RfmLt4PeNfmzlGc5d7sMrp5WOUPde4">
+<script id="ma-consent-gtm">
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function () {
+  function st(ok) { return ok ? 'granted' : 'denied'; }
+  function has(list, cat) { return !!list && list.indexOf(cat) > -1; }
+  function wipe(re) {
+    var h = location.hostname.replace(/^www\./, '');
+    document.cookie.split('; ').forEach(function (c) {
+      var n = c.split('=')[0];
+      if (re.test(n)) {
+        document.cookie = n + '=; Max-Age=0; path=/';
+        document.cookie = n + '=; Max-Age=0; path=/; domain=.' + h;
+      }
+    });
+  }
+  function send(cats) {
+    var s = has(cats, 'statistics'), m = has(cats, 'marketing'), p = has(cats, 'preferences');
+    gtag('consent', 'update', {
+      analytics_storage: st(s),
+      ad_storage: st(m),
+      ad_user_data: st(m),
+      ad_personalization: st(m),
+      personalization_storage: st(p)
+    });
+    if (!s) { wipe(/^_ga($|_)/); }
+    if (!m) { wipe(/^_gcl_/); }
+  }
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    personalization_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  gtag('set', 'ads_data_redaction', true);
+  var saved = [];
+  ['statistics', 'marketing', 'preferences'].forEach(function (c) {
+    var v = document.cookie.match('(?:^|; )cmplz_' + c + '=([^;]*)');
+    if (v && v[1] === 'allow') { saved.push(c); }
+  });
+  if (saved.length) { send(saved); }
+  document.addEventListener('cmplz_fire_categories', function (e) {
+    send(e && e.detail ? e.detail.categories : []);
+  });
+  document.addEventListener('cmplz_revoke', function () { send([]); });
+})();
+(function (w, d) {
+  var done = false;
+  function load() {
+    if (done) { return; }
+    done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(w,d,'script','dataLayer','GTM-NCNG8HRS');
+    (function(d,i){var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtag/js?id='+i;d.head.appendChild(j);gtag('js',new Date());gtag('config',i);})(d,'G-LKTRGCSQ1Y');
+  }
+  w.maMedicionCargar = load;
+  if (/[?&](gclid|gbraid|wbraid|utm_[a-z]+)=/.test(w.location.search)) { load(); return; }
+  function later() {
+    setTimeout(function () {
+      if ('requestIdleCallback' in w) { w.requestIdleCallback(load, { timeout: 2000 }); } else { load(); }
+    }, 3500);
+  }
+  if (d.readyState === 'complete') { later(); } else { w.addEventListener('load', later); }
+  w.addEventListener('pointerdown', load, { once: true, passive: true });
+  w.addEventListener('keydown', load, { once: true, passive: true });
+})(window, document);
+</script>
+		
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.7 (Yoast SEO v28.7) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>Mediterranean design for brands and events | Mariona Agency</title><link rel="preload" data-rocket-preload="" as="image" href="https://mariona.agency/wp-content/uploads/2026/10/clip-apertura-2026-j-poster.jpg.webp" fetchpriority="high">
+	<meta name="description" content="Strategic and creative agency, made in Barcelona. We bring order to your brand and turn it into experiences that flow: branding, communication and events.">
+	<link rel="canonical" href="https://mariona.agency/en/">
+	<meta property="og:locale" content="en_GB">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Home">
+	<meta property="og:description" content="Strategic and creative agency, made in Barcelona. We bring order to your brand and turn it into experiences that flow: branding, communication and events.">
+	<meta property="og:url" content="https://mariona.agency/en/">
+	<meta property="og:site_name" content="Mariona Agency">
+	<meta property="article:publisher" content="https://www.facebook.com/marionaangency/">
+	<meta property="article:modified_time" content="2026-10-29T07:36:00+00:00">
+	<meta property="og:image" content="https://mariona.agency/wp-content/uploads/2026/07/marionaagency-oficinas-02.jpg">
+	<meta property="og:image:width" content="1672">
+	<meta property="og:image:height" content="941">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta name="twitter:card" content="summary_large_image">
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://mariona.agency/en/","url":"https://mariona.agency/en/","name":"Mediterranean design for brands and events | Mariona Agency","isPartOf":{"@id":"https://mariona.agency/en/#website"},"about":{"@id":"https://mariona.agency/en/#organization"},"primaryImageOfPage":{"@id":"https://mariona.agency/en/#primaryimage"},"image":{"@id":"https://mariona.agency/en/#primaryimage"},"thumbnailUrl":"https://mariona.agency/wp-content/uploads/2026/07/marionaagency-oficinas-02.jpg","datePublished":"2026-07-02T19:01:33+00:00","dateModified":"2026-10-29T07:36:00+00:00","description":"Strategic and creative agency, made in Barcelona. We bring order to your brand and turn it into experiences that flow: branding, communication and events.","breadcrumb":{"@id":"https://mariona.agency/en/#breadcrumb"},"inLanguage":"en-GB","potentialAction":[{"@type":"ReadAction","target":["https://mariona.agency/en/"]}]},{"@type":"ImageObject","inLanguage":"en-GB","@id":"https://mariona.agency/en/#primaryimage","url":"https://mariona.agency/wp-content/uploads/2026/07/marionaagency-oficinas-02.jpg","contentUrl":"https://mariona.agency/wp-content/uploads/2026/07/marionaagency-oficinas-02.jpg","width":1672,"height":941},{"@type":"BreadcrumbList","@id":"https://mariona.agency/en/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://mariona.agency/en/#website","url":"https://mariona.agency/en/","name":"Mariona Agency","description":"Strategic and creative agency. Mediterranean design, made in Barcelona.","publisher":{"@id":"https://mariona.agency/en/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://mariona.agency/en/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-GB","alternateName":"MarionaAgency"},{"@type":["Organization","ProfessionalService"],"@id":"https://mariona.agency/en/#organization","name":"Mariona Agency","alternateName":["MarionaAgency","Mariona Design","MarionaDesign"],"url":"https://mariona.agency/en/","logo":{"@type":"ImageObject","inLanguage":"en-GB","@id":"https://mariona.agency/en/#/schema/logo/image/","url":"https://mariona.agency/wp-content/uploads/2026/07/LogoRRSSMarionaAgency2.0.jpg","contentUrl":"https://mariona.agency/wp-content/uploads/2026/07/LogoRRSSMarionaAgency2.0.jpg","width":1024,"height":1024,"caption":"Mariona Agency"},"image":{"@id":"https://mariona.agency/en/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/marionaangency/","https://www.linkedin.com/company/marionaagency","https://www.instagram.com/marionaagency/","https://www.behance.net/MarionaAgency","https://vimeo.com/marionaagency","https://www.pinterest.com/marionaagency/","https://maps.google.com/maps?cid=17234689774952103860"],"legalName":"Grup Masmac S.L.","description":"Strategic and creative agency. Mediterranean design, made in Barcelona: branding, communication and corporate events, from strategy to production.","foundingDate":"1998","email":"hello@mariona.agency","telephone":"+34932090010","address":{"@type":"PostalAddress","streetAddress":"Carrer d'Osi 10-12, local 2","addressLocality":"Barcelona","postalCode":"08034","addressRegion":"Barcelona","addressCountry":"ES"},"hasMap":"https://maps.google.com/maps?cid=17234689774952103860","geo":{"@type":"GeoCoordinates","latitude":41.3945807,"longitude":2.1236045},"areaServed":[{"@type":"City","name":"Barcelona"},{"@type":"Country","name":"Spain"}],"knowsAbout":["Branding","Naming","Visual identity","Corporate events","Event production","Communication","Web design","Packaging","Editorial design"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"09:00","closes":"15:00"}],"contactPoint":[{"@type":"ContactPoint","telephone":"+34932090010","email":"hello@mariona.agency","contactType":"sales","areaServed":"ES","availableLanguage":["es","ca","en"]}]}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel="preload" href="https://mariona.agency/wp-content/themes/mariona2028/assets/fonts/Nh-25xthin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="dns-prefetch" href="//www.googletagmanager.com">
+<link rel="alternate" hreflang="es" href="https://mariona.agency/">
+<link rel="alternate" hreflang="en" href="https://mariona.agency/en/">
+<link rel="alternate" hreflang="x-default" href="https://mariona.agency/">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://mariona.agency/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmariona.agency%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://mariona.agency/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmariona.agency%2F&amp;format=xml">
+<link rel="stylesheet" id="ma28-base-css" href="https://mariona.agency/wp-content/themes/mariona2028/style.css?ver=1790251809" media="all">
+<link rel="stylesheet" id="ma-home-frase-css" href="https://mariona.agency/wp-content/themes/mariona2028/home-frase.css?ver=1790251809" media="all">
+<link rel="stylesheet" id="ma28-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma28.css?ver=1790532431" media="all">
+<style id="ma28-inline-css">
+.fz-leg .fz-cfg{-webkit-appearance:none;appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;letter-spacing:inherit;color:var(--ink);opacity:.8;cursor:pointer;transition:opacity .25s}.fz-leg .fz-cfg:hover{opacity:1}.fz-leg .fz-cfg:focus-visible{outline:2px solid var(--ink);outline-offset:3px;opacity:1}
+/*# sourceURL=ma28-inline-css */
+</style>
+<link rel="stylesheet" id="ma-home-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-home.css?ver=1790707996" media="all">
+<style id="ma-home-inline-css">
+@media (max-width:760px){.hc-m:has(>.hc-im.is-v){aspect-ratio:4/5}}
+/*# sourceURL=ma-home-inline-css */
+</style>
+<link rel="stylesheet" id="ma-home6-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-home6.css?ver=1792481258" media="all">
+<link rel="stylesheet" id="ma-home-pantalla-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-home-pantalla.css?ver=1793259076" media="all">
+<link rel="stylesheet" id="ma-home-c-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-home-c.css?ver=1793259281" media="all">
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" id="cmplz-general-css" href="https://mariona.agency/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1792344030" media="all">
+<link rel="stylesheet" id="ma-scramble-css" href="https://mariona.agency/wp-content/themes/mariona2028/scramble.css?ver=1790251809" media="all">
+<link rel="stylesheet" id="ma-menu-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/menu-v2.css?ver=1791136471" media="all">
+<link rel="stylesheet" id="ma-hablamos-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-hablamos.css?ver=1791482983" media="all">
+<link rel="stylesheet" id="ma-huevo-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-huevo.css?ver=1791527226" media="all">
+<link rel="stylesheet" id="ma-centro-css" href="https://mariona.agency/wp-content/themes/mariona2028/assets/css/ma-centro.css?ver=1793266783" media="all">
+<link rel="stylesheet" id="cmplz-banner-1-optin-css" href="https://mariona.agency/wp-content/uploads/complianz/css/banner-1-optin.css?ver=1792344360" media="all">
+<link rel="https://api.w.org/" href="https://mariona.agency/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://mariona.agency/wp-json/wp/v2/pages/6"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://mariona.agency/xmlrpc.php?rsd">
+<link rel="shortlink" href="https://mariona.agency/">
+<meta name="generator" content="Site Kit by Google 1.193.0">			<style>.cmplz-hidden {
+					display: none !important;
+				}</style>
+				<link rel="icon" href="https://mariona.agency/wp-content/uploads/2026/09/favicon-mariona-agency-150x150.png.webp" sizes="32x32">
+<link rel="icon" href="https://mariona.agency/wp-content/uploads/2026/09/favicon-mariona-agency-300x300.png.webp" sizes="192x192">
+<link rel="apple-touch-icon" href="https://mariona.agency/wp-content/uploads/2026/09/favicon-mariona-agency-300x300.png.webp">
+<meta name="msapplication-TileImage" content="https://mariona.agency/wp-content/uploads/2026/09/favicon-mariona-agency-300x300.png">
+<style>
+/* Cortinilla entre secciones: un solo mecanismo por fase (animación al entrar,
+   transición al salir). Véase main.js. */
+@keyframes ma-curtain-up{from{transform:translateY(0)}to{transform:translateY(-102%)}}
+html.boot .ma-curtain{animation:ma-curtain-up .5s var(--ease-sheet) .04s both}
+body.curtain-exit .ma-curtain{animation:none;transition:transform .34s var(--ease-sheet)}
+html.vt .ma-curtain{display:none!important}
+@media (prefers-reduced-motion:reduce){
+  html.boot .ma-curtain{animation:none;transform:translateY(-102%)}
+  body.curtain-exit .ma-curtain{transition:none}
+}
+</style>
+<link rel="stylesheet" id="contact-form-7-css" href="https://mariona.agency/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.3" media="all">
+
+<meta name="generator" content="WP Rocket 3.23.5.1" data-wpr-features="wpr_oci wpr_cache_webp"><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LKTRGCSQ1Y"></script></head>
+<body data-cmplz="1" class="home wp-singular page-template-default page page-id-6 wp-theme-mariona2028 ma-en ma-c ma28 mn2 ma-home-c ma-home28 ma-home6 cmplz-functional cmplz-eu cmplz-optin"><div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner banner-1 banner-a optin cmplz-bottom-left cmplz-categories-type-view-preferences cmplz-show" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Privacy and cookies</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Close dialog">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optin">We use technical cookies, which the site needs in order to work, and, with your permission, Google cookies to analyse visits and measure how effective our campaigns are. You can accept them, reject them or choose which ones you allow, and change your mind at any time.</div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Technical</span>
+					<span class="cmplz-always-active">
+						<span class="cmplz-banner-checkbox"> <input type="checkbox" id="cmplz-functional-optin" data-category="cmplz_functional" class="cmplz-consent-checkbox cmplz-functional" size="40" value="1"> <label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Technical</span></label> </span> Always active					</span>
+					<button class="cmplz-category-toggle" aria-expanded="false" aria-controls="cmplz-desc-functional-1-optin" aria-labelledby="cmplz-title-functional-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"></path></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden="">
+					<span class="cmplz-description-functional">Essential for the site to work and to remember your choice about cookies. They cannot be switched off.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Preferences</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox" id="cmplz-preferences-optin" data-category="cmplz_preferences" class="cmplz-consent-checkbox cmplz-preferences" size="40" value="1">
+						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Preferences</span></label>
+					</span>
+					<button class="cmplz-category-toggle" aria-expanded="false" aria-controls="cmplz-desc-preferences-1-optin" aria-labelledby="cmplz-title-preferences-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"></path></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden="">
+					<span class="cmplz-description-preferences">They remember your browsing preferences.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Analytics</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox" id="cmplz-statistics-optin" data-category="cmplz_statistics" class="cmplz-consent-checkbox cmplz-statistics" size="40" value="1">
+						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Analytics</span></label>
+					</span>
+					<button class="cmplz-category-toggle" aria-expanded="false" aria-controls="cmplz-desc-statistics-1-optin" aria-labelledby="cmplz-title-statistics-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"></path></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden="">
+					<span class="cmplz-description-statistics">They tell us, in aggregate, how the site is used: which pages are visited and where visitors come from (Google Analytics).</span>
+					<span class="cmplz-description-statistics-anonymous">The technical storage or access used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance by your internet service provider or additional records from a third party, information stored or retrieved for this purpose alone cannot be used to identify you.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Advertising</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox" id="cmplz-marketing-optin" data-category="cmplz_marketing" class="cmplz-consent-checkbox cmplz-marketing" size="40" value="1">
+						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Advertising</span></label>
+					</span>
+					<button class="cmplz-category-toggle" aria-expanded="false" aria-controls="cmplz-desc-marketing-1-optin" aria-labelledby="cmplz-title-marketing-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"></path></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden="">
+					<span class="cmplz-description-marketing">They allow Google Ads to measure which campaigns generate enquiries and to personalise the ads you see on other websites.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="https://mariona.agency/en/cookie-policy/#cmplz-manage-consent-container" data-relative_url="#cmplz-manage-consent-container">Manage options</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="https://mariona.agency/en/cookie-policy/#cmplz-cookies-overview" data-relative_url="#cmplz-cookies-overview">Manage services</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="https://mariona.agency/en/cookie-policy/#cmplz-tcf-wrapper" data-relative_url="#cmplz-tcf-wrapper">Manage {vendor_count} vendors</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="Read more about TCF purposes on Cookie Database">Read more about these purposes</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Accept</button>
+		<button class="cmplz-btn cmplz-deny">Reject</button>
+		<button class="cmplz-btn cmplz-view-preferences">Settings</button>
+		<button class="cmplz-btn cmplz-save-preferences">Save choices</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="https://mariona.agency/en/cookie-policy/#cmplz-manage-consent-container" data-relative_url="#cmplz-manage-consent-container">Settings</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="https://mariona.agency/en/cookie-policy/" data-relative_url="">Cookie policy</a></li>
+			<li><a class="cmplz-link privacy-statement" href="https://mariona.agency/en/privacy-policy/" data-relative_url="">Privacy policy</a></li>
+			<li><a class="cmplz-link impressum" href="https://mariona.agency/en/legal-notice/" data-relative_url="">Legal notice</a></li>
+		</ul>
+			</div>
+</div>
+</div>
+<script>document.documentElement.classList.add('boot');</script>
+<div class="ma-curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="ma-shell">
+  <div class="ma-row">
+        <button class="ma-burger" aria-label="Open menu" aria-expanded="false" aria-controls="ma-menu"><span></span><span></span></button>
+    <a class="ma-logo" href="https://mariona.agency/en/" aria-label="Mariona Agency, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275.4 37.19" aria-hidden="true"><path d="M16.68,18.4v9.71s-4.76,0-4.76,0v-10.02c-.04-2.53-1.48-3.94-3.35-3.94-1.95,0-3.82,1.13-3.82,4.25v9.71s-4.76,0-4.76,0V9.9s4.76,0,4.76,0v2.69c1.01-2.22,3.51-3.04,5.22-3.04,2.88.16,4.79,1.17,5.81,3.39,1.72-3,4.29-3.43,5.73-3.43,4.41,0,7.02,2.85,7.02,8.19v10.41s-4.72,0-4.72,0v-9.9c0-2.61-1.48-4.05-3.43-4.05-2.14,0-3.7,1.48-3.7,4.25Z"></path><path d="M45.34,25.77c-1.17,1.87-3.86,2.69-5.65,2.69-4.79,0-9.28-3.66-9.28-9.47,0-5.85,4.48-9.47,9.28-9.47,1.64,0,4.33.62,5.65,2.65v-2.26s4.76,0,4.76,0v18.21s-4.76,0-4.76,0v-2.34ZM40.35,23.9c2.57,0,4.99-1.79,4.99-4.91,0-3.16-2.49-4.91-4.99-4.91-2.61,0-5.03,1.95-5.03,4.91,0,2.92,2.42,4.91,5.03,4.91Z"></path><path d="M58.08,28.11h-4.76s0-18.21,0-18.21h4.76s0,4.29,0,4.29c.94-3.31,3.08-4.68,5.15-4.68,1.29,0,2.26.27,3,.66l-.82,4.29c-1.13-.51-2.3-.51-2.77-.51-3.24,0-4.56,2.88-4.56,7.72v6.43Z"></path><path d="M71.14,0c1.64,0,3,1.25,3,2.85,0,1.64-1.36,2.88-3,2.88-1.68,0-3.08-1.25-3.08-2.88S69.47,0,71.14,0ZM73.48,28.11h-4.72s0-18.21,0-18.21h4.72s0,18.21,0,18.21Z"></path><path d="M75.58,18.95c0-5.73,4.29-9.43,9.47-9.43,5.15,0,9.47,3.7,9.47,9.43,0,5.73-4.33,9.51-9.47,9.51-5.18,0-9.47-3.78-9.47-9.51ZM89.81,18.95c0-2.88-2.14-4.76-4.76-4.76-2.61,0-4.76,1.87-4.76,4.76,0,2.96,2.14,4.87,4.76,4.87,2.61,0,4.76-1.91,4.76-4.87Z"></path><path d="M101.39,28.11h-4.76s0-18.21,0-18.21h4.76s0,2.69,0,2.69c1.01-1.95,3.31-3.08,5.42-3.08,4.25,0,6.78,2.69,6.78,7.84v10.76c-.78,0-4.02,0-4.76,0v-9.9c0-2.65-1.4-4.05-3.47-4.05-2.14,0-3.98,1.09-3.98,4.25v9.71Z"></path><path d="M130.39,25.77c-1.17,1.87-3.86,2.69-5.65,2.69-4.8,0-9.28-3.66-9.28-9.47,0-5.85,4.48-9.47,9.28-9.47,1.64,0,4.33.62,5.65,2.65v-2.26s4.76,0,4.76,0v18.21s-4.76,0-4.76,0v-2.34ZM125.4,23.9c2.57,0,4.99-1.79,4.99-4.91,0-3.16-2.49-4.91-4.99-4.91-2.61,0-5.03,1.95-5.03,4.91,0,2.92,2.42,4.91,5.03,4.91Z"></path><path d="M174.32,28.11h-2.61s0-3.12,0-3.12c-1.36,2.3-4.21,3.51-6.86,3.51-5.19,0-9.32-3.78-9.32-9.55,0-5.77,4.13-9.43,9.32-9.43,2.65,0,5.5,1.09,6.86,3.39v-3s2.61,0,2.61,0v18.21ZM164.85,25.88c3.7,0,6.86-2.46,6.86-6.94,0-4.48-3.59-6.82-6.86-6.82-3.78,0-6.7,2.65-6.7,6.82,0,4.05,2.92,6.94,6.7,6.94Z"></path><path d="M181.26,31.38c1.33,2.22,3.47,3.24,5.61,3.24,4.21,0,7.17-2.38,7.13-9.82-1.21,2.38-4.21,3.7-6.86,3.7-5.19,0-9.32-3.66-9.32-9.43,0-5.77,4.13-9.55,9.32-9.55,2.65,0,5.5,1.21,6.86,3.51v-3.12s2.61,0,2.61,0v15.32c0,8.93-4.02,11.97-9.75,11.97-3,0-6-1.4-7.84-4.52l2.22-1.29ZM187.15,25.88c3.27,0,6.86-2.34,6.86-6.82,0-4.48-3.16-6.94-6.86-6.94-3.78,0-6.7,2.88-6.7,6.94,0,4.17,2.92,6.82,6.7,6.82Z"></path><path d="M200.09,18.95c0-5.77,4.02-9.43,9.2-9.43,5.18,0,8.93,3.66,8.93,9.43,0,.39,0,.86-.04,1.21h-15.44c.47,3.55,3.16,5.77,6.55,5.77,2.46,0,4.56-1.17,5.69-3.16.78.19,1.79.39,2.61.58-1.48,3.24-4.64,5.15-8.3,5.15-5.19,0-9.2-3.78-9.2-9.55ZM215.56,17.74c-.51-3.47-2.92-5.65-6.28-5.65-3.39,0-6.04,2.18-6.55,5.65h12.83Z"></path><path d="M224.1,28.11h-2.61s0-18.21,0-18.21h2.61s0,3,0,3c1.13-2.38,3.94-3.39,6.04-3.39,4.44,0,7.06,3.04,7.02,7.99v10.6s-2.61,0-2.61,0v-10.6c0-3.35-1.6-5.42-4.41-5.42-2.88,0-6.04,1.64-6.04,6.08v9.94Z"></path><path d="M256.53,26c-1.72,1.6-4.05,2.49-6.59,2.49-5.18,0-9.51-3.78-9.51-9.55,0-5.77,4.33-9.43,9.51-9.43,2.53,0,4.83.9,6.55,2.46l-1.83,1.83c-1.25-1.09-2.92-1.72-4.72-1.72-3.78,0-6.94,2.65-6.94,6.86,0,4.21,3.16,6.98,6.94,6.98,1.79,0,3.47-.62,4.72-1.75l1.87,1.83Z"></path><path d="M261.41,36.92l3.63-8.85-7.48-18.17h2.73s6.16,14.81,6.16,14.81l6.2-14.81h2.77s-11.31,27.02-11.31,27.02h-2.69Z"></path><rect x="145.77" y="2.68" width="1.04" height="32.65"></rect></svg></a>
+        <a class="ma-pill" href="#contacto" aria-haspopup="dialog" aria-controls="ma-hablamos" aria-expanded="false"><span class="scr-w">Let’s talk</span></a>
+  </div>
+    <nav class="ma-inner" id="ma-menu" aria-hidden="true" aria-label="Main menu">
+    <ul class="ma-nav">
+              <li style="--i:0">
+          <a class="ma-n" href="https://mariona.agency/en/about/">About us</a>
+        </li>
+              <li style="--i:1">
+          <a class="ma-n" href="https://mariona.agency/en/clear-flow-human-first/">Philosophy</a>
+        </li>
+              <li style="--i:2">
+          <a class="ma-n" href="https://mariona.agency/en/methodology/">Methodology</a>
+        </li>
+              <li style="--i:3">
+          <a class="ma-n" href="https://mariona.agency/en/services/">Services</a>
+        </li>
+              <li style="--i:4">
+          <a class="ma-n" href="https://mariona.agency/en/case-studies/">Case studies</a>
+        </li>
+              <li style="--i:5">
+          <a class="ma-n" href="https://mariona.agency/en/work/">Portfolio</a>
+        </li>
+              <li style="--i:6">
+          <a class="ma-n" href="https://mariona.agency/en/events/">Events</a>
+        </li>
+              <li style="--i:7">
+          <a class="ma-n" href="https://mariona.agency/en/clients/">Clients</a>
+        </li>
+          </ul>
+    <div class="ma-menu-meta">
+      <div class="l">
+        <span>C/ Osi 10-12 · 08034 Barcelona</span>
+        <a href="tel:+34932090010">+34 932 090 010</a>
+        <a href="mailto:hello@mariona.agency">hello@mariona.agency</a>
+        <a class="ma-lang" href="https://mariona.agency/" hreflang="es" lang="es">Español</a>
+      </div>
+      <a class="ma-cta" href="#contacto"><span class="scr-w">Let’s talk</span></a>
+    </div>
+  </nav>
+  </div>
+
+<main id="main">
+
+<section class="hv is-js" aria-label="Clear Flow and Human First" style="--dy: 49.6px; --sc: 1.0000; --pe: 0.0000; --ws: 1.0600;">
+	<h1 class="sr">Mariona Agency, strategic and creative agency in Barcelona: Mediterranean design for brands and events</h1>
+	<div class="hv-pin">
+		<p class="hv-w" style="">
+			<a class="hv-l" href="https://mariona.agency/en/clear-flow-human-first/#clear-flow"><span class="hv-t" style="font-size: 332.45px; transform: translate3d(69.6px, 116.2px, 0px);">Clear</span> <span class="hv-t" style="font-size: 332.45px; transform: translate3d(772.4px, 116.2px, 0px);">Flow</span></a>
+			<a class="hv-l" href="https://mariona.agency/en/clear-flow-human-first/#human-first"><span class="hv-t" style="font-size: 297.89px; transform: translate3d(61.4px, 564.7px, 0px);">Human</span> <span class="hv-t" style="font-size: 297.89px; transform: translate3d(920.2px, 564.7px, 0px);">First</span></a>
+		</p>
+		<div class="hv-card">
+			<video class="hv-v" muted="" loop="" playsinline="" preload="auto" poster="https://mariona.agency/wp-content/uploads/ma28-bucles/clip-apertura-2026-poster.jpg" aria-hidden="true" data-clips="[{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/ma28-bucles\/clip-apertura-2026.mp4&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/ma28-bucles\/clip-apertura-2026-movil.mp4&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/ma28-bucles\/clip-apertura-2026-poster.jpg&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-i.mp4&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-i-movil.mp4&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-i-poster.jpg.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-j.mp4&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-j-movil.mp4&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-j-poster.jpg.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-k.mp4&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-k-movil.mp4&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/clip-apertura-2026-k-poster.jpg.webp&quot;}]">
+				<source src="https://mariona.agency/wp-content/uploads/ma28-bucles/clip-apertura-2026-movil.mp4" type="video/mp4" media="(max-width: 760px) and (orientation: portrait)">
+				<source src="https://mariona.agency/wp-content/uploads/ma28-bucles/clip-apertura-2026.mp4" type="video/mp4">
+			</video>
+						<script id="ma28h-clip">(function(){var v=document.querySelector('.hv-v'),c,k,s;try{c=JSON.parse(v.getAttribute('data-clips'));}catch(e){return;}if(!c||c.length<2){return;}k=c[Math.floor(Math.random()*c.length)];s=v.querySelectorAll('source');if(s.length<2){return;}s[0].src=k.m;s[1].src=k.v;v.poster=k.p;})();</script>
+					</div>
+	</div>
+	<noscript><style>.hv,.hz{height:auto}.hv-pin,.hz-pin{position:relative;height:auto;overflow:visible}.hv-card{position:relative;height:100svh;transform:none;clip-path:none}.hv-w{position:relative;inset:auto;display:block;width:min(90%,1280px);margin:0 auto;padding:60px 0 20px;transform:none}.hv-l{display:block;pointer-events:auto}.hv-t{position:static;font-size:min(13vw,190px)}.hz-f{position:relative;height:100svh;transform:none;clip-path:none}.hq-l{opacity:1}</style></noscript>
+</section>
+
+<section class="hs">
+	<div class="wrap hs-in">
+		<p class="hs-k"><svg class="hs-mk" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 79.78 68.29" aria-hidden="true"><path d="M34.89,32.88v20.3h-9.95v-20.95c-.08-5.3-3.1-8.23-7.01-8.23s-7.99,2.36-7.99,8.89v20.3H0V15.11h9.95v5.63c2.12-4.65,7.34-6.36,10.93-6.36,6.03.33,10.03,2.45,12.15,7.09,3.59-6.28,8.97-7.17,11.98-7.17,9.21,0,14.68,5.95,14.68,17.12v21.77h-9.87v-20.71c0-5.46-3.1-8.48-7.18-8.48-4.48,0-7.74,3.1-7.74,8.89Z"></path><rect class="bar" x="77.61" y="0" width="2.17" height="68.29"></rect></svg><span>Strategic and creative agency · Made in Barcelona</span></p>
+		<h2 class="sr">About us</h2>
+		<p class="frase-t hs-t"><span class="w" style="width: 113.13px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 186.07px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 161.88px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 144.38px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 192.68px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 119.47px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 64.47px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 114.21px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 126.88px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 126.52px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 31.54px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 114.47px;"><span class="d"></span><span class="s"></span></span> <b><span class="w" style="width: 404.18px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 123.58px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 133.66px;"><span class="d"></span><span class="s"></span></span></b>⁠<span class="w" style="width: 9.47px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 296.5px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 228.13px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 216.33px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 126.88px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 517.75px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 226.07px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 80.19px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 127.5px;"><span class="d"></span><span class="s"></span></span> <b><span class="w" style="width: 160.27px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 63.49px;"><span class="d"></span><span class="s"></span></span> <span class="w" style="width: 147.32px;"><span class="d"></span><span class="s"></span></span></b>⁠<span class="w" style="width: 8.75px;"><span class="d"></span><span class="s"></span></span></p>
+		<a class="lk hs-lk" href="https://mariona.agency/en/about/">About us</a><div class="cfx-w"><button class="cfx" type="button" role="switch" aria-checked="false" aria-haspopup="dialog" aria-controls="cfx-egg" aria-label="Clear Flow: what it means"><span class="cfx-trk"><span class="cfx-kn"></span></span><span class="cfx-lb">Clear Flow</span></button></div>
+	</div>
+</section>
+
+<section class="hc" aria-labelledby="hc-t">
+	<h2 class="sr" id="hc-t">Selected branding and events work</h2>
+	<div class="hc-f" style="--hch:3860">
+					<a class="hc-i is-n" href="https://mariona.agency/casos/carolina-herrera/" data-vt="" data-k="0.1" style="--x:34%;--y:0%;--w:58%;--ar:16/10">
+				<span class="hc-c">Carolina Herrera · Caso</span>
+				<figure class="hc-m"><video class="hc-im hc-v" muted="" loop="" playsinline="" preload="none" poster="https://mariona.agency/wp-content/uploads/2026/09/ch-caso-home-bucle-poster-v2-1024x640.jpg.webp" data-src="https://mariona.agency/wp-content/uploads/ma28-bucles/ev-ch-academy-seminar-2026-pelicula-v2.mp4" aria-label="Carolina Herrera Academy Seminar 2026"></video><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/10/ch-logotipo.svg);--bw:231;--bh:14.76"></span></span></figure>
+			</a>
+							<a class="hc-i is-m" href="https://mariona.agency/en/work/mango-pride-2026/" data-vt="" data-k="0.05" style="--x:4%;--y:1.813%;--w:26%;--ar:4/5">
+				<span class="hc-c">Mango · Pride 2026 activation</span>
+				<figure class="hc-m"><video class="hc-im hc-v" muted="" loop="" playsinline="" preload="none" poster="https://mariona.agency/wp-content/uploads/2026/09/mango-pride-2026-telas-perspectiva-1024x683.jpg.webp" data-src="https://mariona.agency/wp-content/uploads/ma28-bucles/ev-mango-pride-2026-telas-movimiento.mp4" aria-label="Mango · Pride 2026 activation"></video><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/10/cliente-mango.svg);--bw:131.3;--bh:22.1"></span></span></figure>
+			</a>
+							<a class="hc-i is-n" href="https://mariona.agency/en/case-studies/pranarom/" data-vt="" data-k="0.12" style="--x:0%;--y:15.26%;--w:34%;--ar:4/5">
+				<span class="hc-c">Pranarôm · Case study</span>
+				<figure class="hc-m"><img width="900" height="900" src="https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco.jpg.webp" class="hc-im" alt="Stop-motion for Pranarôm coconut oil" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, 38vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco.jpg.webp 900w,https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco-300x300.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco-150x150.jpg.webp 150w,https://mariona.agency/wp-content/uploads/2026/09/pranarom-caso-stop-motion-coco-768x768.jpg.webp 768w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-pranarom-flat.svg);--bw:108.4;--bh:25.2"></span></span></figure>
+			</a>
+					<a class="hc-i is-m is-r" href="https://mariona.agency/en/work/danz-barcelona/" data-vt="" data-k="0.05" style="--x:58%;--y:14.508%;--w:42%;--ar:4/3">
+				<span class="hc-c">DANZ Barcelona · Branding</span>
+				<figure class="hc-m"><img width="819" height="1024" src="https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1-819x1024.jpg.webp" class="hc-im is-v" alt="Visualisation: a DANZ Barcelona shopfront with the logo in graphite metal on travertine" loading="lazy" decoding="async" sizes="(max-width: 760px) 67vw, 38vw" srcset="https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1-819x1024.jpg.webp 819w,https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1-240x300.jpg.webp 240w,https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1-768x960.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1-1229x1536.jpg.webp 1229w,https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1-1638x2048.jpg.webp 1638w,https://mariona.agency/wp-content/uploads/2026/10/danz-fachada-4x5-1.jpg.webp 2048w"></figure>
+			</a>
+						<div class="hc-q" style="--x:37.5%;--y:17.141%;--w:19%" data-rv="">
+					<b>Clear Flow</b>
+					<p>We take away noise and friction until the idea speaks for itself.</p>
+				</div>
+							<a class="hc-i is-f" href="https://mariona.agency/en/case-studies/derby-hotels-collection/" data-vt="" data-k="-0.07" style="--x:37%;--y:23.151%;--w:19%;--ar:1/1">
+				<span class="hc-c">Derby Hotels Collection · Case study</span>
+				<figure class="hc-m"><img width="1024" height="576" src="https://mariona.agency/wp-content/uploads/2026/09/dh-invitacion-eclipse-azotea-1024x576.jpg.webp" class="hc-im" alt="Visualisation: the La Terraza del Claris 2026 invitation, with the ring and logo in gold foil, on the parapet of a Barcelona rooftop with the setting sun behind it" loading="lazy" decoding="async" sizes="(max-width: 760px) 69vw, 30vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/dh-invitacion-eclipse-azotea-1024x576.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/09/dh-invitacion-eclipse-azotea-300x169.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/09/dh-invitacion-eclipse-azotea-768x432.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/dh-invitacion-eclipse-azotea-1536x864.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/09/dh-invitacion-eclipse-azotea-2048x1152.jpg.webp 2048w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-derby-hotels.svg);--bw:127;--bh:26.2"></span></span></figure>
+			</a>
+					<a class="hc-i is-n is-r" href="https://mariona.agency/en/case-studies/ntt-data/" data-vt="" data-k="0.14" style="--x:56%;--y:30.281%;--w:44%;--ar:3/2">
+				<span class="hc-c">NTT DATA · Case study</span>
+				<figure class="hc-m"><img width="1024" height="768" src="https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1024x768.jpg.webp" class="hc-im" alt="The Summer Sound from the air at dusk, with the festoon lights on" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, 40vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1024x768.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-300x225.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-768x576.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-1536x1152.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/09/ntt-caso-summer-2154-anochece-2048x1536.jpg.webp 2048w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-ntt-data.svg);--bw:116.3;--bh:23.8"></span></span></figure>
+			</a>
+					<a class="hc-i is-m" href="https://mariona.agency/en/case-studies/sym/" data-vt="" data-k="0.05" style="--x:4%;--y:32.538%;--w:29%;--ar:4/5">
+				<span class="hc-c">SYM España · Case study</span>
+				<figure class="hc-m"><img width="576" height="1024" src="https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-576x1024.jpg.webp" class="hc-im is-v" alt="The SYM Maxsym TL 508 on the motorway, head-on and in motion" loading="lazy" decoding="async" sizes="(max-width: 760px) 67vw, 26vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-576x1024.jpg.webp 576w,https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-169x300.jpg.webp 169w,https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-768x1365.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-864x1536.jpg.webp 864w,https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil-1152x2048.jpg.webp 1152w,https://mariona.agency/wp-content/uploads/2026/09/sym-caso-maxsym-tl-508-autopista-movil.jpg.webp 1350w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-sym.svg);--bw:70.1;--bh:30.9"></span></span></figure>
+			</a>
+					<a class="hc-i is-f is-r" href="https://mariona.agency/en/case-studies/grupo-motos-bordoy/" data-vt="" data-k="-0.06" style="--x:35%;--y:37.42%;--w:19%;--ar:4/5">
+				<span class="hc-c">Grupo Motos Bordoy · Case study</span>
+				<figure class="hc-m"><img width="819" height="1024" src="https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-819x1024.jpg.webp" class="hc-im is-v" alt="The red stage at Grupo Motos Bordoy’s “Desafío” convention in 2023" loading="lazy" decoding="async" sizes="(max-width: 760px) 52vw, 17vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-819x1024.jpg.webp 819w,https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-240x300.jpg.webp 240w,https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-768x960.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1-1229x1536.jpg.webp 1229w,https://mariona.agency/wp-content/uploads/2026/09/bd-caso-imagen-4x5-1.jpg.webp 1600w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-grupo-motos-bordoy.svg);--bw:134.3;--bh:28.2"></span></span></figure>
+			</a>
+					<a class="hc-i is-m" href="https://mariona.agency/en/work/nume/" data-vt="" data-k="0.06" style="--x:70%;--y:44.558%;--w:27%;--ar:1/1">
+				<span class="hc-c">nume · Branding</span>
+				<figure class="hc-m"><img width="819" height="1024" src="https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-819x1024.jpg.webp" class="hc-im is-v" alt="The nume symbol in three dimensions, in clay colour, on a two-level plinth in window light" loading="lazy" decoding="async" sizes="(max-width: 760px) 67vw, 24vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-819x1024.jpg.webp 819w,https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-240x300.jpg.webp 240w,https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-768x960.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen-1229x1536.jpg.webp 1229w,https://mariona.agency/wp-content/uploads/2026/09/nume-simbolo-volumen.jpg.webp 1600w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/10/v5-logo-nume.png);--bw:83.2;--bh:27.9"></span></span></figure>
+			</a>
+						<div class="hc-q" style="--x:40%;--y:49.44%;--w:26%" data-rv="">
+					<b>Human First</b>
+					<p>We listen before we propose. A brand exists for the people who live it.</p>
+				</div>
+							<a class="hc-i is-n is-r" href="https://mariona.agency/en/work/mercedes-benz-e-class-launch/" data-vt="" data-k="0.13" style="--x:0%;--y:50.192%;--w:36%;--ar:16/10">
+				<span class="hc-c">Mercedes-Benz E-Class launch</span>
+				<figure class="hc-m"><img width="1024" height="640" src="https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-1024x640.jpg.webp" class="hc-im" alt="Mercedes-Benz E-Class — a Mariona Agency project" loading="lazy" decoding="async" sizes="(max-width: 760px) 108vw, 32vw" srcset="https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-1024x640.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-300x188.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-768x480.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-1536x960.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/07/claseehilton01-scaled-1-2048x1280.jpg.webp 2048w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-mercedes-benz.svg);--bw:54;--bh:54"></span></span></figure>
+			</a>
+					<a class="hc-i is-f" href="https://mariona.agency/en/case-studies/tutichip/" data-vt="" data-k="-0.06" style="--x:72%;--y:56.578%;--w:24%;--ar:4/5">
+				<span class="hc-c">Tutichip · Case study</span>
+				<figure class="hc-m"><img width="819" height="1024" src="https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-819x1024.jpg.webp" class="hc-im is-v" alt="Corn snacks falling from the hopper on the Tutichip production line" loading="lazy" decoding="async" sizes="(max-width: 760px) 52vw, 22vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-819x1024.jpg.webp 819w,https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-240x300.jpg.webp 240w,https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1-768x960.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/tt-caso-produccion-4x5-1.jpg.webp 1131w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-tutichip.svg);--bw:84.6;--bh:45.4"></span></span></figure>
+			</a>
+					<a class="hc-i is-n is-l is-r" href="https://mariona.agency/en/case-studies/roca/" data-vt="" data-k="0.12" style="--x:30%;--y:59.588%;--w:40%;--ar:4/3">
+				<span class="hc-c">Roca · Case study</span>
+				<figure class="hc-m"><img width="1024" height="640" src="https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1024x640.jpg.webp" class="hc-im" alt="Pages of the Roca tapware catalogue on a table, seen from above" loading="lazy" decoding="async" sizes="(max-width: 760px) 108vw, 43vw" srcset="https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1024x640.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-300x188.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-768x480.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-1536x960.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/09/rc-caso-paginas-2048x1280.jpg.webp 2048w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/cliente-roca.svg);--bw:74.9;--bh:33.4"></span></span></figure>
+			</a>
+					<a class="hc-i is-m is-l" href="https://mariona.agency/en/work/mercedes-benz-dreamer/" data-vt="" data-k="0.05" style="--x:2%;--y:68.599%;--w:26%;--ar:4/5">
+				<span class="hc-c">Mercedes-Benz Dreamer · Launch</span>
+				<figure class="hc-m"><img width="1024" height="576" src="https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-1024x576.jpg.webp" class="hc-im" alt="Mercedes-Benz Dreamer — a Mariona Agency project" loading="lazy" decoding="async" sizes="(max-width: 760px) 89vw, 52vw" srcset="https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-1024x576.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-300x169.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-768x432.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018-1536x864.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/07/Mercedes-Benz_Dreamer_MarionaAgency_018.jpg.webp 1920w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-mercedes-benz.svg);--bw:54;--bh:54"></span></span></figure>
+			</a>
+						<div class="hc-q is-l" style="--x:72%;--y:70.103%;--w:24%" data-rv="">
+					<b>System by Design</b>
+					<p>Every decision becomes a system: consistent today, easy to apply tomorrow.</p>
+				</div>
+							<a class="hc-i is-m is-l is-r" href="https://mariona.agency/en/work/de-la-lola/" data-vt="" data-k="0.07" style="--x:40%;--y:74.609%;--w:32%;--ar:1/1">
+				<span class="hc-c">De la Lola · Branding</span>
+				<figure class="hc-m"><video class="hc-im hc-v" muted="" loop="" playsinline="" preload="none" poster="https://mariona.agency/wp-content/uploads/2026/07/de-la-lola-lata-oli-groc-1024x576.jpg.webp" data-src="https://mariona.agency/wp-content/uploads/2026/07/de-la-lola-lata-oli-groc.mp4" aria-label="De la Lola"></video></figure>
+			</a>
+					<a class="hc-i is-n is-l" href="https://mariona.agency/en/work/qj-motor-spain-brand-convention-2026/" data-vt="" data-k="0.12" style="--x:58%;--y:87.048%;--w:36%;--ar:3/2">
+				<span class="hc-c">QJ Motor Spain brand convention 2026</span>
+				<figure class="hc-m"><img width="1024" height="683" src="https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-1024x683.jpg.webp" class="hc-im" alt="QJ Motor Spain brand convention 2026 — a Mariona Agency project" loading="lazy" decoding="async" sizes="(max-width: 760px) 101vw, 32vw" srcset="https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-1024x683.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-300x200.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-768x512.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8-1536x1024.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/07/Convencion-QJ-Motor-2026-By-MarionaAgency-8.jpg.webp 1920w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-qj-motor.svg);--bw:65;--bh:34.4"></span></span></figure>
+			</a>
+					<a class="hc-i is-m is-l is-r" href="https://mariona.agency/en/work/tortilla-chips-leng-dor/" data-vt="" data-k="0.05" style="--x:6%;--y:82.902%;--w:28%;--ar:4/5">
+				<span class="hc-c">Tortilla Chips · Leng-d’Or · Branding</span>
+				<figure class="hc-m"><img width="1024" height="680" src="https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-1024x680.jpg.webp" class="hc-im" alt="Visualisation: a bag of Leng-d’Or Original Tortilla Chips in a restaurant kitchen, next to a tray of baked nachos" loading="lazy" decoding="async" sizes="(max-width: 760px) 76vw, 47vw" style="object-position:62% 50%" srcset="https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-1024x680.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-300x199.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-768x510.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina-1536x1020.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/09/tortilla-chips-leng-dor-bolsa-cocina.jpg.webp 2048w"><span class="hc-o" aria-hidden="true"><span class="hc-lg" style="--lg:url(https://mariona.agency/wp-content/uploads/2026/07/cliente-lengdor.svg);--bw:86.8;--bh:29"></span></span></figure>
+			</a>
+						<div class="hc-q hc-end hc-tres is-l" style="--x:0%;--y:96.58%;--w:100%" data-rv="">
+			<a class="lk" href="https://mariona.agency/en/work/">Branding</a>
+			<a class="lk" href="https://mariona.agency/en/events/">Events</a>
+			<a class="lk" href="https://mariona.agency/en/case-studies/">Case studies</a>
+		</div>
+	</div>
+</section>
+
+<section class="hn" aria-labelledby="hn-t"><div class="wrap"><div class="hn-h"><h2 class="hn-t" id="hn-t" data-rv="">Four disciplines. <span>One way of thinking.</span></h2><p class="hn-p" data-rv="">The discipline changes; the way of thinking stays the same.</p></div><nav class="hn-g is-js is-off" aria-label="Disciplines"><a class="hn-c" style="--i:0" href="https://mariona.agency/en/services/branding/"><svg class="hn-v nv-b" viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g class="nb-g"><path class="nl nf nd" pathLength="1" style="--t:0s" d="M16 107H224"></path><path class="nl nf nd" pathLength="1" style="--t:.12s" d="M16 57H224"></path><path class="nl nff nd" pathLength="1" style="--t:.24s" d="M62 38V126"></path><path class="nl nff nd" pathLength="1" style="--t:.3s" d="M120 38V126"></path><path class="nl nff nd" pathLength="1" style="--t:.36s" d="M178 38V126"></path></g><circle class="nl nb-c" style="--j:0" cx="62" cy="82" r="25"></circle><rect class="nl nb-s" style="--j:1" x="95" y="57" width="50" height="50"></rect><path class="nl nb-t" style="--j:2" d="M178 57L203 107H153Z"></path></svg><span class="hn-w">Branding</span><span class="hn-s">Giving what makes you relevant a form of its own.</span><span class="hn-a" aria-hidden="true">→</span></a><a class="hn-c" style="--i:1" href="https://mariona.agency/en/services/corporate-events/"><svg class="hn-v nv-e" viewBox="0 0 240 150" aria-hidden="true" focusable="false"><rect class="ne-f" x="63.5" y="24.5" width="113" height="31" rx="2"></rect><path class="nl nd" pathLength="1" style="--t:0s" d="M64 22H176A3 3 0 0 1 179 25V55A3 3 0 0 1 176 58H64A3 3 0 0 1 61 55V25A3 3 0 0 1 64 22Z"></path><path class="nl nf nd" pathLength="1" style="--t:.4s" d="M36 68H204"></path><g class="ne-d"><circle cx="64.0" cy="77.0" r="2.3" style="--k:0;--q:6.00"></circle><circle cx="78.0" cy="79.2" r="2.3" style="--k:0;--q:4.50"></circle><circle cx="92.0" cy="80.8" r="2.3" style="--k:0;--q:3.00"></circle><circle cx="106.0" cy="81.7" r="2.3" style="--k:0;--q:1.50"></circle><circle cx="120.0" cy="82.0" r="2.3" style="--k:0;--q:0.00"></circle><circle cx="134.0" cy="81.7" r="2.3" style="--k:0;--q:1.50"></circle><circle cx="148.0" cy="80.8" r="2.3" style="--k:0;--q:3.00"></circle><circle cx="162.0" cy="79.2" r="2.3" style="--k:0;--q:4.50"></circle><circle cx="176.0" cy="77.0" r="2.3" style="--k:0;--q:6.00"></circle><circle cx="48.0" cy="89.0" r="2.3" style="--k:1;--q:6.00"></circle><circle cx="62.4" cy="91.5" r="2.3" style="--k:1;--q:4.80"></circle><circle cx="76.8" cy="93.5" r="2.3" style="--k:1;--q:3.60"></circle><circle cx="91.2" cy="94.9" r="2.3" style="--k:1;--q:2.40"></circle><circle cx="105.6" cy="95.7" r="2.3" style="--k:1;--q:1.20"></circle><circle cx="120.0" cy="96.0" r="2.3" style="--k:1;--q:0.00"></circle><circle cx="134.4" cy="95.7" r="2.3" style="--k:1;--q:1.20"></circle><circle cx="148.8" cy="94.9" r="2.3" style="--k:1;--q:2.40"></circle><circle cx="163.2" cy="93.5" r="2.3" style="--k:1;--q:3.60"></circle><circle cx="177.6" cy="91.5" r="2.3" style="--k:1;--q:4.80"></circle><circle cx="192.0" cy="89.0" r="2.3" style="--k:1;--q:6.00"></circle><circle cx="32.0" cy="101.0" r="2.3" style="--k:2;--q:6.00"></circle><circle cx="46.7" cy="103.8" r="2.3" style="--k:2;--q:5.00"></circle><circle cx="61.3" cy="106.0" r="2.3" style="--k:2;--q:4.00"></circle><circle cx="76.0" cy="107.8" r="2.3" style="--k:2;--q:3.00"></circle><circle cx="90.7" cy="109.0" r="2.3" style="--k:2;--q:2.00"></circle><circle cx="105.3" cy="109.8" r="2.3" style="--k:2;--q:1.00"></circle><circle cx="120.0" cy="110.0" r="2.3" style="--k:2;--q:0.00"></circle><circle cx="134.7" cy="109.8" r="2.3" style="--k:2;--q:1.00"></circle><circle cx="149.3" cy="109.0" r="2.3" style="--k:2;--q:2.00"></circle><circle cx="164.0" cy="107.8" r="2.3" style="--k:2;--q:3.00"></circle><circle cx="178.7" cy="106.0" r="2.3" style="--k:2;--q:4.00"></circle><circle cx="193.3" cy="103.8" r="2.3" style="--k:2;--q:5.00"></circle><circle cx="208.0" cy="101.0" r="2.3" style="--k:2;--q:6.00"></circle><circle cx="16.0" cy="113.0" r="2.3" style="--k:3;--q:6.00"></circle><circle cx="30.9" cy="115.9" r="2.3" style="--k:3;--q:5.14"></circle><circle cx="45.7" cy="118.4" r="2.3" style="--k:3;--q:4.29"></circle><circle cx="60.6" cy="120.4" r="2.3" style="--k:3;--q:3.43"></circle><circle cx="75.4" cy="122.0" r="2.3" style="--k:3;--q:2.57"></circle><circle cx="90.3" cy="123.1" r="2.3" style="--k:3;--q:1.71"></circle><circle cx="105.1" cy="123.8" r="2.3" style="--k:3;--q:0.86"></circle><circle cx="120.0" cy="124.0" r="2.3" style="--k:3;--q:0.00"></circle><circle cx="134.9" cy="123.8" r="2.3" style="--k:3;--q:0.86"></circle><circle cx="149.7" cy="123.1" r="2.3" style="--k:3;--q:1.71"></circle><circle cx="164.6" cy="122.0" r="2.3" style="--k:3;--q:2.57"></circle><circle cx="179.4" cy="120.4" r="2.3" style="--k:3;--q:3.43"></circle><circle cx="194.3" cy="118.4" r="2.3" style="--k:3;--q:4.29"></circle><circle cx="209.1" cy="115.9" r="2.3" style="--k:3;--q:5.14"></circle><circle cx="224.0" cy="113.0" r="2.3" style="--k:3;--q:6.00"></circle></g></svg><span class="hn-w">Events</span><span class="hn-s">Turning an intention into a shared experience.</span><span class="hn-a" aria-hidden="true">→</span></a><a class="hn-c" style="--i:2" href="https://mariona.agency/en/services/brand-consulting/"><svg class="hn-v nv-c" viewBox="0 0 240 150" aria-hidden="true" focusable="false"><path class="nl nf nd" pathLength="1" style="--t:0s;--j:0" d="M16 32C50 26 64 60 94 70S118 78 126 78"></path><path class="nl nf nd" pathLength="1" style="--t:0s;--j:1" d="M16 84C36 64 54 102 80 90S112 76 126 78"></path><path class="nl nf nd" pathLength="1" style="--t:0s;--j:2" d="M16 128C50 132 64 102 92 90S116 80 126 78"></path><path class="nl nc-m nd" pathLength="1" style="--t:.95s" d="M126 78H208"></path><path class="nl nd" pathLength="1" style="--t:1.35s" d="M199 70.5L208 78L199 85.5"></path><circle class="nc-n" cx="126" cy="78" r="2.4"></circle><circle class="nc-o" cx="126" cy="78" r="4.6"></circle></svg><span class="hn-w">Consulting</span><span class="hn-s">Finding the direction that lets you move forward.</span><span class="hn-a" aria-hidden="true">→</span></a><a class="hn-c" style="--i:3" href="https://mariona.agency/en/services/artificial-intelligence/"><svg class="hn-v nv-i" viewBox="0 0 240 150" aria-hidden="true" focusable="false"><path class="nl nff nd" pathLength="1" style="--t:1.05s" d="M120 25L189.3 50L189.3 100L120 125L50.7 100L50.7 50Z"></path><path class="nl nf nd" pathLength="1" style="--t:1.45s;--j:0" d="M120.0 25.0L156.0 8.0"></path><path class="nl nf nd" pathLength="1" style="--t:1.45s;--j:1" d="M189.3 50.0L226.0 26.0"></path><path class="nl nf nd" pathLength="1" style="--t:1.45s;--j:2" d="M189.3 100.0L226.0 124.0"></path><path class="nl nf nd" pathLength="1" style="--t:1.45s;--j:3" d="M120.0 125.0L84.0 142.0"></path><path class="nl nf nd" pathLength="1" style="--t:1.45s;--j:4" d="M50.7 100.0L14.0 124.0"></path><path class="nl nf nd" pathLength="1" style="--t:1.45s;--j:5" d="M50.7 50.0L14.0 26.0"></path><path class="nl ni-l nd" pathLength="1" style="--t:.3s;--j:0" d="M120 75L120.0 25.0"></path><path class="nl ni-l nd" pathLength="1" style="--t:.3s;--j:1" d="M120 75L189.3 50.0"></path><path class="nl ni-l nd" pathLength="1" style="--t:.3s;--j:2" d="M120 75L189.3 100.0"></path><path class="nl ni-l nd" pathLength="1" style="--t:.3s;--j:3" d="M120 75L120.0 125.0"></path><path class="nl ni-l nd" pathLength="1" style="--t:.3s;--j:4" d="M120 75L50.7 100.0"></path><path class="nl ni-l nd" pathLength="1" style="--t:.3s;--j:5" d="M120 75L50.7 50.0"></path><circle class="ni-p" cx="120" cy="75" r="2.2" style="--j:0;--x:0.0px;--y:-50.0px"></circle><circle class="ni-p" cx="120" cy="75" r="2.2" style="--j:1;--x:69.3px;--y:-25.0px"></circle><circle class="ni-p" cx="120" cy="75" r="2.2" style="--j:2;--x:69.3px;--y:25.0px"></circle><circle class="ni-p" cx="120" cy="75" r="2.2" style="--j:3;--x:0.0px;--y:50.0px"></circle><circle class="ni-p" cx="120" cy="75" r="2.2" style="--j:4;--x:-69.3px;--y:25.0px"></circle><circle class="ni-p" cx="120" cy="75" r="2.2" style="--j:5;--x:-69.3px;--y:-25.0px"></circle><circle class="ni-s" cx="156.0" cy="8.0" r="2" style="--j:0"></circle><circle class="ni-s" cx="226.0" cy="26.0" r="2" style="--j:1"></circle><circle class="ni-s" cx="226.0" cy="124.0" r="2" style="--j:2"></circle><circle class="ni-s" cx="84.0" cy="142.0" r="2" style="--j:3"></circle><circle class="ni-s" cx="14.0" cy="124.0" r="2" style="--j:4"></circle><circle class="ni-s" cx="14.0" cy="26.0" r="2" style="--j:5"></circle><circle class="nl ni-n" cx="120.0" cy="25.0" r="3.6" style="--j:0"></circle><circle class="nl ni-n" cx="189.3" cy="50.0" r="3.6" style="--j:1"></circle><circle class="nl ni-n" cx="189.3" cy="100.0" r="3.6" style="--j:2"></circle><circle class="nl ni-n" cx="120.0" cy="125.0" r="3.6" style="--j:3"></circle><circle class="nl ni-n" cx="50.7" cy="100.0" r="3.6" style="--j:4"></circle><circle class="nl ni-n" cx="50.7" cy="50.0" r="3.6" style="--j:5"></circle><circle class="ni-r" cx="120" cy="75" r="6"></circle><circle class="ni-c" cx="120" cy="75" r="6"></circle></svg><span class="hn-w">Artificial intelligence</span><span class="hn-s">New possibilities in the service of a good idea.</span><span class="hn-a" aria-hidden="true">→</span></a></nav></div></section>
+<div class="hd-stack" style="--hqfs: 306.00px;">
+		<section class="hq hq-b" aria-labelledby="hq-b-t">
+		<div class="hq-m" data-reel="v" data-items="[{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-1-v2.mp4&quot;,&quot;t&quot;:&quot;Branding showreel&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/reel\/&quot;,&quot;r&quot;:1,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-1.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-1-v2-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-1-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-2-v2.mp4&quot;,&quot;t&quot;:&quot;Branding showreel&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/reel\/&quot;,&quot;r&quot;:1,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-2.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-2-v2-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-2-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-3-v2.mp4&quot;,&quot;t&quot;:&quot;Branding showreel&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/reel\/&quot;,&quot;r&quot;:1,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-3.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-3-v2-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/reel-branding-home-3-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/camarasa-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Camarasa&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/camarasa\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/camarasa-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/camarasa-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/camarasa-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/hotel-aiguaclara-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Hotel Aiguaclara&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/hotel-aiguaclara\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/hotel-aiguaclara-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/hotel-aiguaclara-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/hotel-aiguaclara-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sand-farcit-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Sand Farcit&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/sand-farcit\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sand-farcit-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sand-farcit-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sand-farcit-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-azul-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Azul Rooftop Barceloneta&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/restaurante-azul\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-azul-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-azul-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-azul-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/taberna-milgritos-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Milagrito's&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/taberna-milgritos\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/taberna-milgritos-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/taberna-milgritos-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/taberna-milgritos-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sugoi-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Sugoi&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/sugoi\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sugoi-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sugoi-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/sugoi-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/alba-granados-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Alba Granados&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/alba-granados\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/alba-granados-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/alba-granados-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/alba-granados-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/moosby-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Moosby&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/moosby\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/moosby-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/moosby-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/moosby-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/instituto-trius-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Instituto Trius&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/instituto-trius\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/instituto-trius-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/instituto-trius-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/instituto-trius-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/the-butler-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;The Butler&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/the-butler\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/the-butler-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/the-butler-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/the-butler-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-catalina-casa-de-comidas-y-mas-sevilla-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Catalina&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/restaurante-catalina-casa-de-comidas-y-mas-sevilla\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-catalina-casa-de-comidas-y-mas-sevilla-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-catalina-casa-de-comidas-y-mas-sevilla-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/restaurante-catalina-casa-de-comidas-y-mas-sevilla-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/torre-de-collserola-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Torre de Collserola&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/trabajos\/torre-de-collserola\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/torre-de-collserola-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/torre-de-collserola-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/torre-de-collserola-identidad-en-movimiento-movil.webp&quot;},{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/tortilla-chips-leng-dor-identidad-en-movimiento.mp4&quot;,&quot;t&quot;:&quot;Tortilla Chips \u00b7 Leng-d\u2019Or&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/tortilla-chips-leng-dor\/&quot;,&quot;p&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/tortilla-chips-leng-dor-identidad-en-movimiento.webp&quot;,&quot;m&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/tortilla-chips-leng-dor-identidad-en-movimiento-movil.mp4&quot;,&quot;pm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/09\/tortilla-chips-leng-dor-identidad-en-movimiento-movil.webp&quot;}]" aria-hidden="true">
+							<video class="hq-l is-on" muted="" playsinline="" preload="none" poster="https://mariona.agency/wp-content/uploads/2026/09/reel-branding-home-1.webp" loop=""></video>
+				<video class="hq-l" muted="" playsinline="" preload="none" loop=""></video>
+					</div>
+		<div class="hq-x">
+							<a class="hq-cap" href="https://mariona.agency/en/reel/"><span>Branding showreel</span></a>
+						<div class="hq-d">
+				<p class="hq-p">Brands with a clear idea and a system that carries it through every touchpoint.</p>
+									<ul class="hq-s">
+													<li><a href="https://mariona.agency/en/services/visual-identity/">Visual identity</a></li>
+													<li><a href="https://mariona.agency/en/services/naming/">Naming</a></li>
+													<li><a href="https://mariona.agency/en/services/rebranding/">Rebranding</a></li>
+													<li><a href="https://mariona.agency/en/services/packaging/">Packaging</a></li>
+											</ul>
+								<div class="hq-act">
+										<a class="hq-sr" href="https://mariona.agency/en/reel/#branding" data-sr="1116357740" data-sr-p="https://mariona.agency/wp-content/uploads/2026/09/reel-branding-mariona-agency.jpg.webp" data-sr-t="Branding showreel" aria-haspopup="dialog"><span class="hq-sr-i" aria-hidden="true"></span>Watch the showreel</a>
+										<a class="hq-go" href="https://mariona.agency/en/services/branding/" aria-label="Branding: see the service"><span aria-hidden="true">→</span></a>
+				</div>
+			</div>
+			<h2 class="hq-w" id="hq-b-t"><a href="https://mariona.agency/en/services/branding/">Branding</a></h2>
+					</div>
+	</section>
+		<section class="hq hq-e" aria-labelledby="hq-e-t">
+		<div class="hq-m" data-reel="i" data-items="[{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_16-1024x576.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_16.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_16-300x169.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_16-1024x576.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_16-768x432.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_16-1536x864.webp 1536w&quot;,&quot;t&quot;:&quot;NTT DATA Summer Sound Barcelona&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/ntt-data-summer-sound-barcelona\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1-1024x640.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1.jpg.webp 2560w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1-300x188.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1-1024x640.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1-768x480.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1-1536x960.jpg.webp 1536w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/glccoupe01a-scaled-1-2048x1280.jpg.webp 2048w&quot;,&quot;t&quot;:&quot;Mercedes-Benz GLC Coup\u00e9 launch&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/mercedes-benz-glc-coupe-launch\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-MotosBordoy-2026-By-MarionaAgency-2-1-1024x684.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-MotosBordoy-2026-By-MarionaAgency-2-1.jpg.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-MotosBordoy-2026-By-MarionaAgency-2-1-300x200.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-MotosBordoy-2026-By-MarionaAgency-2-1-1024x684.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-MotosBordoy-2026-By-MarionaAgency-2-1-768x513.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-MotosBordoy-2026-By-MarionaAgency-2-1-1536x1026.jpg.webp 1536w&quot;,&quot;t&quot;:&quot;Grupo Motos Bordoy convention 2026&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/grupo-motos-bordoy-convention-2026\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_07-1024x576.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_07.jpg.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_07-300x169.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_07-1024x576.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_07-768x432.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_07-1536x864.jpg.webp 1536w&quot;,&quot;t&quot;:&quot;Mercedes-AMG SL official launch \u2013 El Born&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/mercedes-amg-sl-launch-el-born\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1-1024x640.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1.jpg.webp 2560w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1-300x188.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1-1024x640.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1-768x480.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1-1536x960.jpg.webp 1536w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/BMW_Flotas2018_10-scaled-1-2048x1280.jpg.webp 2048w&quot;,&quot;t&quot;:&quot;New BMW X2 and X4 launch at BMW Barcelona Premium&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/new-bmw-x2-and-x4-launch-bmw-barcelona-premium\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-QJ-Motor-2026-By-MarionaAgency-22-1024x683.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-QJ-Motor-2026-By-MarionaAgency-22.jpg.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-QJ-Motor-2026-By-MarionaAgency-22-300x200.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-QJ-Motor-2026-By-MarionaAgency-22-1024x683.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-QJ-Motor-2026-By-MarionaAgency-22-768x512.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/Convencion-QJ-Motor-2026-By-MarionaAgency-22-1536x1024.jpg.webp 1536w&quot;,&quot;t&quot;:&quot;QJ Motor Spain brand convention 2026&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/qj-motor-spain-brand-convention-2026\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1-1024x640.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1.jpg.webp 2560w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1-300x188.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1-1024x640.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1-768x480.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1-1536x960.jpg.webp 1536w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola10-scaled-1-2048x1280.jpg.webp 2048w&quot;,&quot;t&quot;:&quot;Torre de Collserola 25th anniversary&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/torre-de-collserola-25th-anniversary\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTData_MWC2025_02_opt-1024x576.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTData_MWC2025_02_opt.jpg.webp 1672w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTData_MWC2025_02_opt-300x169.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTData_MWC2025_02_opt-1024x576.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTData_MWC2025_02_opt-768x432.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTData_MWC2025_02_opt-1536x864.jpg.webp 1536w&quot;,&quot;t&quot;:&quot;NTT DATA \u00b7 MWC 2025&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/ntt-data-mwc-2025\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_12-1024x576.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_12.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_12-300x169.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_12-1024x576.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_12-768x432.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/NTTDATA_SummerSound_2023_12-1536x864.webp 1536w&quot;,&quot;t&quot;:&quot;NTT DATA Summer Sound Barcelona&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/ntt-data-summer-sound-barcelona\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_08-1024x576.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_08.jpg.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_08-300x169.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_08-1024x576.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_08-768x432.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/PresentacionMercedes-AMG_SL_Barcelona_08-1536x864.jpg.webp 1536w&quot;,&quot;t&quot;:&quot;Mercedes-AMG SL official launch \u2013 El Born&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/mercedes-amg-sl-launch-el-born\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/QJMOTOR_PrensaMadrid_01.jpg.webp 1920w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/QJMOTOR_PrensaMadrid_01-300x169.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/QJMOTOR_PrensaMadrid_01-768x432.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/QJMOTOR_PrensaMadrid_01-1536x864.jpg.webp 1536w&quot;,&quot;t&quot;:&quot;QJ Motor \u2014 Press launch in Madrid&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/qj-motor-press-launch-madrid\/&quot;},{&quot;s&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1-1024x640.jpg.webp&quot;,&quot;ss&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1.jpg.webp 2560w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1-300x188.jpg.webp 300w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1-1024x640.jpg.webp 1024w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1-768x480.jpg.webp 768w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1-1536x960.jpg.webp 1536w, https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/torredecollserola08-scaled-1-2048x1280.jpg.webp 2048w&quot;,&quot;t&quot;:&quot;Torre de Collserola 25th anniversary&quot;,&quot;u&quot;:&quot;https:\/\/mariona.agency\/en\/work\/torre-de-collserola-25th-anniversary\/&quot;}]" aria-hidden="true">
+							<img class="hq-l is-on" alt="" decoding="async" loading="lazy" sizes="100vw" src="https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp" srcset="https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01.jpg.webp 1920w, https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-300x169.jpg.webp 300w, https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp 1024w, https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-768x432.jpg.webp 768w, https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1536x864.jpg.webp 1536w" data-u="https://mariona.agency/wp-content/uploads/2026/07/QJMOTOR_PrensaMadrid_01-1024x576.jpg.webp" style="--kx: -1.27%; --ky: -1.10%;">
+				<img class="hq-l" alt="" decoding="async" sizes="100vw">
+					</div>
+		<div class="hq-x">
+							<a class="hq-cap" href="https://mariona.agency/en/work/qj-motor-press-launch-madrid/"><span>QJ Motor — Press launch in Madrid</span></a>
+						<div class="hq-d">
+				<p class="hq-p">Concept, design and production to create unique experiences worthy of each brand.</p>
+									<ul class="hq-s">
+													<li><a href="https://mariona.agency/en/services/conventions/">Conventions</a></li>
+													<li><a href="https://mariona.agency/en/services/product-launches/">Launches</a></li>
+													<li><a href="https://mariona.agency/en/services/exhibition-stands/">Exhibition stands</a></li>
+											</ul>
+								<div class="hq-act">
+										<a class="hq-sr" href="https://mariona.agency/en/reel/#eventos" data-sr="1100249197" data-sr-p="https://mariona.agency/wp-content/uploads/2026/09/reel-eventos-poster.jpg.webp" data-sr-t="Events showreel" aria-haspopup="dialog"><span class="hq-sr-i" aria-hidden="true"></span>Watch the showreel</a>
+										<a class="hq-go" href="https://mariona.agency/en/services/corporate-events/" aria-label="Events: see the service"><span aria-hidden="true">→</span></a>
+				</div>
+			</div>
+			<h2 class="hq-w" id="hq-e-t"><a href="https://mariona.agency/en/services/corporate-events/">Events</a></h2>
+							<p class="hq-more">
+					<a href="https://mariona.agency/en/services/brand-consulting/">Brand consulting</a>
+					<a href="https://mariona.agency/en/services/artificial-intelligence/">Artificial intelligence</a>
+					<a href="https://mariona.agency/en/services/">All services</a>
+				</p>
+					</div>
+	</section>
+	
+	<section class="hk" aria-labelledby="hk-t">
+		<div class="wrap hk-h">
+			<h2 class="hk-t" id="hk-t" data-rv=""><span class="sr">Mariona Agency clients: </span>Relationships <span class="t2">built to last.</span></h2>
+			<div class="hk-r" data-rv="">
+				<p>More than twenty-five years working with brands in automotive, consumer goods, hospitality, real estate, luxury, health and the public sector. The sector changes; the way we work does not.</p>
+				<a class="lk" href="https://mariona.agency/en/clients/">See all clients</a>
+			</div>
+		</div>
+					<div class="hk-sky">
+				<canvas class="hk-cv" role="img" aria-label="Logos of Mariona Agency clients, including Mercedes-Benz, Carolina Herrera, RACC, NTT DATA, Puig, BMW, Roca, IWC Schaffhausen, Generalitat de Catalunya, SYM, Cinco Jotas and Volkswagen." width="1440" height="702"></canvas>
+				<script type="application/json" id="hk-data">[{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-3capital.svg","r":1.031,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-3kcoliving.svg","r":1.63,"bh":44.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-adam-foods.svg","r":2.484,"bh":30.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-ajuntamentbarcelona.svg","r":4.926,"bh":24.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-albagranados.svg","r":1.274,"bh":53.7},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-amelie.svg","r":3.261,"bh":36.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-anticipa.svg","r":3.038,"bh":31.3},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-autobeltran.svg","r":6.892,"bh":18.5},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-barraalta.svg","r":1.58,"bh":44.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-benelli.svg","r":4.396,"bh":21.7},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-bmw.svg","r":4.804,"bh":27.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-boehringer.svg","r":3.309,"bh":30.7},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-camarasa.svg","r":4.804,"bh":25.5},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-carolinaherera.svg","r":11.7,"bh":17},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-carpier.svg","r":1.009,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-casatejada.svg","r":2.76,"bh":33.8},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-cbre.svg","r":4.032,"bh":22.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-cincojotas.svg","r":4.334,"bh":29.9},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-caixabank.svg","r":10.148,"bh":19.6},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-derby-hotels.svg","r":4.847,"bh":26.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-ebro.svg","r":4.155,"bh":25.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-ferrer.svg","r":1.518,"bh":50.8},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-generalitatdecatalunya.svg","r":3.966,"bh":26.3},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-grup-soteras.svg","r":0.813,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-grupo-motos-bordoy.svg","r":4.762,"bh":28.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-haier.svg","r":3.242,"bh":26.9},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-holapisos.svg","r":1.977,"bh":34.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-husqvarna.svg","r":3.882,"bh":27.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-indianmotorcycle.svg","r":2.853,"bh":30.7},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-iwc.svg","r":2.625,"bh":38.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-kove.svg","r":5.624,"bh":20.5},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-lacer.svg","r":0.982,"bh":49},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-lengdor.svg","r":2.993,"bh":29},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-macbor.svg","r":5.439,"bh":21.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-mercedes-benz.svg","r":1,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-morbidelli.svg","r":4.19,"bh":29.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-mv-augusta.svg","r":1.573,"bh":53.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-niu.svg","r":2.948,"bh":30.6},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-ntt-data.svg","r":4.887,"bh":23.8},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-osborne.svg","r":7.382,"bh":17},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-pardo.svg","r":4.191,"bh":29.9},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-pranarom.svg","r":4.302,"bh":25.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-puig.svg","r":1.059,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-qj-motor.svg","r":1.89,"bh":34.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-quadis.svg","r":5.208,"bh":21.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-racc.svg","r":1,"bh":53.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-roca.svg","r":2.243,"bh":33.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-salcosta.svg","r":1.611,"bh":42.7},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-sandrodesii.svg","r":6.54,"bh":20.2},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-smart.svg","r":0.739,"bh":49.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-sym.svg","r":2.269,"bh":30.9},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-torre-de-collserola.svg","r":0.422,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-tutichip.svg","r":1.863,"bh":45.4},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-vanguard.svg","r":2.953,"bh":27.8},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/2026\/07\/cliente-vencafesa.svg","r":3.547,"bh":30.9},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-viteamins.svg","r":1.359,"bh":54},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-volkswagen.svg","r":1,"bh":51.1},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-weber.svg","r":2.582,"bh":28.7},{"u":"https:\/\/mariona.agency\/wp-content\/uploads\/cliente-yasuni.svg","r":3.439,"bh":25.5}]</script>
+			</div>
+			</section>
+
+		<section class="hp is-js" aria-labelledby="hp-t" data-hp="{&quot;v&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sym-1600.mp4&quot;,&quot;vm&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sym-960.mp4&quot;,&quot;i&quot;:[[1024,&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sala-2400-1024x683.jpg.webp&quot;],[1536,&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sala-2400-1536x1024.jpg.webp&quot;],[2048,&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sala-2400-2048x1365.jpg.webp&quot;],[2400,&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sala-2400.jpg.webp&quot;]],&quot;b&quot;:&quot;https:\/\/mariona.agency\/wp-content\/uploads\/2026\/10\/ma-pantalla-sala-desenfoque.jpg.webp&quot;,&quot;pw&quot;:2400,&quot;ph&quot;:1600,&quot;s&quot;:[829,489,752,326],&quot;op&quot;:[0.5,0.42],&quot;opm&quot;:[0.5,0.42],&quot;m&quot;:[1.55,0.42],&quot;dk&quot;:0.86}">
+		<div class="hp-o">
+			<p class="hp-k" data-rv="">Branding and events</p>
+			<h2 class="hp-t" id="hp-t" data-rv="">From the screen <span class="t2">to the people.</span></h2>
+		</div>
+		<div class="hp-pin">
+			<canvas class="hp-cv" aria-hidden="true"></canvas>
+			<div class="hp-in">
+				<figure class="hp-fr">
+					<img width="2400" height="1600" src="https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400.jpg.webp" class="attachment-full size-full" alt="The room for SYM España’s 20th anniversary, with the LED screen on and the chairs set out" sizes="(max-width: 760px) 90vw, 1120px" loading="lazy" decoding="async" srcset="https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400.jpg.webp 2400w,https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400-300x200.jpg.webp 300w,https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400-1024x683.jpg.webp 1024w,https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400-768x512.jpg.webp 768w,https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400-1536x1024.jpg.webp 1536w,https://mariona.agency/wp-content/uploads/2026/10/ma-pantalla-sala-2400-2048x1365.jpg.webp 2048w">				</figure>
+				<div class="hp-x">
+					<p class="hp-p">A complete service of visual and experiential solutions for your company.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	</div>
+
+<section class="hz" aria-labelledby="hz-t" style="--zs: 0.5000; --zp: 0.0000;">
+	<div class="hz-pin">
+		<div class="hz-f">
+			<img width="1672" height="941" src="https://mariona.agency/wp-content/uploads/2026/05/marionaagency-oficinas-02.jpg.webp" class="hz-im p02 is-on" alt="Mariona Agency’s studio in Barcelona" sizes="(orientation: portrait) 178vh, 100vw" loading="lazy" decoding="async"><img width="1672" height="941" src="https://mariona.agency/wp-content/uploads/2026/05/marionaagency-oficinas-01.jpg.webp" class="hz-im p01" alt="Reception and work area at the Mariona Agency studio" sizes="(orientation: portrait) 178vh, 100vw" loading="lazy" decoding="async"><img width="1672" height="941" src="https://mariona.agency/wp-content/uploads/2026/05/marionaagency-oficinas-03.jpg.webp" class="hz-im p03" alt="Work area and meeting room at the Mariona Agency studio" sizes="(orientation: portrait) 178vh, 100vw" loading="lazy" decoding="async"><img width="1672" height="941" src="https://mariona.agency/wp-content/uploads/2026/05/marionaagency-oficinas-04.jpg.webp" class="hz-im p04" alt="Meeting rooms at the Mariona Agency studio" sizes="(orientation: portrait) 178vh, 100vw" loading="lazy" decoding="async">			<div class="hz-x">
+				<h2 class="hz-t" id="hz-t" style="--hzfs: 162.00px;"><span class="hz-l1" style="">Mediterranean design,</span> <span class="hz-l2" style="">made in Barcelona.</span></h2>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<footer class="ma-foot" id="contacto">
+  <div class="wrap">
+    <div class="fc">
+      <div class="fc-l">
+        <p class="eyebrow" data-rv="">Let’s talk</p>
+        <h2 class="fc-t" data-rv="">Let’s build something clear, useful and memorable.</h2>
+        <p class="fc-s" data-rv="">Tell us what you have in mind: a brand, an event or both. We reply with a first approach, not a catalogue.</p>
+        <ul class="fc-d" data-rv="">
+          <li><span>Phone</span><a href="tel:+34932090010">+34 932 090 010</a></li>
+          <li><span>Email</span><a href="mailto:hello@mariona.agency">hello@mariona.agency</a></li>
+          <li><span>Studio</span><a href="https://maps.google.com/maps?cid=17234689774952103860" target="_blank" rel="noopener">C/ Osi 10-12, local 2 · 08034 Barcelona</a></li>
+        </ul>
+      </div>
+              <div class="fc-r" data-rv="">
+          
+<div class="wpcf7 js" id="wpcf7-f2820-o1" lang="en-GB" dir="ltr" data-wpcf7-id="2820">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/en/#wpcf7-f2820-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="2820"><input type="hidden" name="_wpcf7_version" value="6.2.3"><input type="hidden" name="_wpcf7_locale" value="es_ES"><input type="hidden" name="ma_lang" value="en"><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f2820-o1"><input type="hidden" name="_wpcf7_container_post" value="0"><input type="hidden" name="_wpcf7_posted_data_hash" value="">
+</fieldset>
+<div class="ctf-grid">
+	<p><span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Name*" value="" type="text" name="your-name"></span>
+	</p>
+	<p><span class="wpcf7-form-control-wrap" data-name="your-company"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text" aria-invalid="false" placeholder="Company" value="" type="text" name="your-company"></span>
+	</p>
+	<p><span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Email*" value="" type="email" name="your-email"></span>
+	</p>
+	<p><span class="wpcf7-form-control-wrap" data-name="your-phone"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-tel wpcf7-text wpcf7-validates-as-tel" aria-invalid="false" placeholder="Phone" value="" type="tel" name="your-phone"></span>
+	</p>
+	<p class="ctf-full"><span class="wpcf7-form-control-wrap" data-name="your-message"><textarea cols="40" rows="4" maxlength="2000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" placeholder="Message" name="your-message"></textarea></span>
+	</p>
+	<p class="ctf-full ctf-priv"><span class="wpcf7-form-control-wrap" data-name="privacidad"><span class="wpcf7-form-control wpcf7-acceptance"><span class="wpcf7-list-item"><label><input type="checkbox" name="privacidad" value="1" aria-invalid="false"><span class="wpcf7-list-item-label">I have read and accept the <a href="/en/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a></span></label></span></span></span>
+	</p>
+	<p class="ctf-full"></p><div class="cf7-cf-turnstile" style="margin-top: 0px; margin-bottom: -15px;"> <div id="cf-turnstile-cf7-2121260412" class="cf-turnstile" data-sitekey="0x4AAAAAAC1o_zPzxdlyIyjW" data-theme="light" data-language="auto" data-size="normal" data-retry="auto" data-retry-interval="1000" data-refresh-expired="auto" data-refresh-timeout="auto" data-action="contact-form-7" data-callback="turnstileCF7Callback" data-appearance="always"></div> <br class="cf-turnstile-br cf-turnstile-br-cf7-2121260412"> </div><br><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Send" disabled=""><span class="wpcf7-spinner"></span>
+	<p></p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+<input type="hidden" name="ma_origen" value="{&quot;ref&quot;:&quot;&quot;,&quot;land&quot;:&quot;/en/&quot;}"></form>
+</div>
+        </div>
+          </div>
+  </div>
+
+  <div class="fz fz-js">
+    <div class="wrap">
+            <div class="fz-cols">
+        <nav class="fz-col" aria-label="Mariona Agency">
+          <span class="fz-k">Mariona Agency</span>
+                                              <a href="https://mariona.agency/en/about/">About us</a>
+                                  <a href="https://mariona.agency/en/clear-flow-human-first/">Philosophy</a>
+                                  <a href="https://mariona.agency/en/methodology/">Methodology</a>
+                                  <a href="https://mariona.agency/en/services/">Services</a>
+                                  <a href="https://mariona.agency/en/case-studies/">Case studies</a>
+                                  <a href="https://mariona.agency/en/work/">Portfolio</a>
+                                  <a href="https://mariona.agency/en/events/">Events</a>
+                                  <a href="https://mariona.agency/en/clients/">Clients</a>
+                  </nav>
+        <nav class="fz-col" aria-label="Services">
+          <span class="fz-k">Services</span>
+                      <a href="https://mariona.agency/en/services/branding/">Branding</a>
+                      <a href="https://mariona.agency/en/services/corporate-events/">Events</a>
+                      <a href="https://mariona.agency/en/services/brand-consulting/">Consulting</a>
+                      <a href="https://mariona.agency/en/services/artificial-intelligence/">AI</a>
+                    <a href="https://mariona.agency/en/services/#todos">All services</a>
+        </nav>
+        <div class="fz-col">
+          <span class="fz-k">Studio</span>
+          <a href="https://maps.google.com/maps?cid=17234689774952103860" target="_blank" rel="noopener">C/ Osi 10-12, local 2<br>08034 Barcelona</a>
+        </div>
+        <div class="fz-col">
+          <span class="fz-k">Follow us</span>
+          <a href="https://www.instagram.com/marionaagency/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://es.linkedin.com/company/marionaagency" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <a class="fz-logo" href="https://mariona.agency/en/" aria-label="Mariona Agency, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275.4 37.19" aria-hidden="true"><path d="M16.68,18.4v9.71s-4.76,0-4.76,0v-10.02c-.04-2.53-1.48-3.94-3.35-3.94-1.95,0-3.82,1.13-3.82,4.25v9.71s-4.76,0-4.76,0V9.9s4.76,0,4.76,0v2.69c1.01-2.22,3.51-3.04,5.22-3.04,2.88.16,4.79,1.17,5.81,3.39,1.72-3,4.29-3.43,5.73-3.43,4.41,0,7.02,2.85,7.02,8.19v10.41s-4.72,0-4.72,0v-9.9c0-2.61-1.48-4.05-3.43-4.05-2.14,0-3.7,1.48-3.7,4.25Z"></path><path d="M45.34,25.77c-1.17,1.87-3.86,2.69-5.65,2.69-4.79,0-9.28-3.66-9.28-9.47,0-5.85,4.48-9.47,9.28-9.47,1.64,0,4.33.62,5.65,2.65v-2.26s4.76,0,4.76,0v18.21s-4.76,0-4.76,0v-2.34ZM40.35,23.9c2.57,0,4.99-1.79,4.99-4.91,0-3.16-2.49-4.91-4.99-4.91-2.61,0-5.03,1.95-5.03,4.91,0,2.92,2.42,4.91,5.03,4.91Z"></path><path d="M58.08,28.11h-4.76s0-18.21,0-18.21h4.76s0,4.29,0,4.29c.94-3.31,3.08-4.68,5.15-4.68,1.29,0,2.26.27,3,.66l-.82,4.29c-1.13-.51-2.3-.51-2.77-.51-3.24,0-4.56,2.88-4.56,7.72v6.43Z"></path><path d="M71.14,0c1.64,0,3,1.25,3,2.85,0,1.64-1.36,2.88-3,2.88-1.68,0-3.08-1.25-3.08-2.88S69.47,0,71.14,0ZM73.48,28.11h-4.72s0-18.21,0-18.21h4.72s0,18.21,0,18.21Z"></path><path d="M75.58,18.95c0-5.73,4.29-9.43,9.47-9.43,5.15,0,9.47,3.7,9.47,9.43,0,5.73-4.33,9.51-9.47,9.51-5.18,0-9.47-3.78-9.47-9.51ZM89.81,18.95c0-2.88-2.14-4.76-4.76-4.76-2.61,0-4.76,1.87-4.76,4.76,0,2.96,2.14,4.87,4.76,4.87,2.61,0,4.76-1.91,4.76-4.87Z"></path><path d="M101.39,28.11h-4.76s0-18.21,0-18.21h4.76s0,2.69,0,2.69c1.01-1.95,3.31-3.08,5.42-3.08,4.25,0,6.78,2.69,6.78,7.84v10.76c-.78,0-4.02,0-4.76,0v-9.9c0-2.65-1.4-4.05-3.47-4.05-2.14,0-3.98,1.09-3.98,4.25v9.71Z"></path><path d="M130.39,25.77c-1.17,1.87-3.86,2.69-5.65,2.69-4.8,0-9.28-3.66-9.28-9.47,0-5.85,4.48-9.47,9.28-9.47,1.64,0,4.33.62,5.65,2.65v-2.26s4.76,0,4.76,0v18.21s-4.76,0-4.76,0v-2.34ZM125.4,23.9c2.57,0,4.99-1.79,4.99-4.91,0-3.16-2.49-4.91-4.99-4.91-2.61,0-5.03,1.95-5.03,4.91,0,2.92,2.42,4.91,5.03,4.91Z"></path><path d="M174.32,28.11h-2.61s0-3.12,0-3.12c-1.36,2.3-4.21,3.51-6.86,3.51-5.19,0-9.32-3.78-9.32-9.55,0-5.77,4.13-9.43,9.32-9.43,2.65,0,5.5,1.09,6.86,3.39v-3s2.61,0,2.61,0v18.21ZM164.85,25.88c3.7,0,6.86-2.46,6.86-6.94,0-4.48-3.59-6.82-6.86-6.82-3.78,0-6.7,2.65-6.7,6.82,0,4.05,2.92,6.94,6.7,6.94Z"></path><path d="M181.26,31.38c1.33,2.22,3.47,3.24,5.61,3.24,4.21,0,7.17-2.38,7.13-9.82-1.21,2.38-4.21,3.7-6.86,3.7-5.19,0-9.32-3.66-9.32-9.43,0-5.77,4.13-9.55,9.32-9.55,2.65,0,5.5,1.21,6.86,3.51v-3.12s2.61,0,2.61,0v15.32c0,8.93-4.02,11.97-9.75,11.97-3,0-6-1.4-7.84-4.52l2.22-1.29ZM187.15,25.88c3.27,0,6.86-2.34,6.86-6.82,0-4.48-3.16-6.94-6.86-6.94-3.78,0-6.7,2.88-6.7,6.94,0,4.17,2.92,6.82,6.7,6.82Z"></path><path d="M200.09,18.95c0-5.77,4.02-9.43,9.2-9.43,5.18,0,8.93,3.66,8.93,9.43,0,.39,0,.86-.04,1.21h-15.44c.47,3.55,3.16,5.77,6.55,5.77,2.46,0,4.56-1.17,5.69-3.16.78.19,1.79.39,2.61.58-1.48,3.24-4.64,5.15-8.3,5.15-5.19,0-9.2-3.78-9.2-9.55ZM215.56,17.74c-.51-3.47-2.92-5.65-6.28-5.65-3.39,0-6.04,2.18-6.55,5.65h12.83Z"></path><path d="M224.1,28.11h-2.61s0-18.21,0-18.21h2.61s0,3,0,3c1.13-2.38,3.94-3.39,6.04-3.39,4.44,0,7.06,3.04,7.02,7.99v10.6s-2.61,0-2.61,0v-10.6c0-3.35-1.6-5.42-4.41-5.42-2.88,0-6.04,1.64-6.04,6.08v9.94Z"></path><path d="M256.53,26c-1.72,1.6-4.05,2.49-6.59,2.49-5.18,0-9.51-3.78-9.51-9.55,0-5.77,4.33-9.43,9.51-9.43,2.53,0,4.83.9,6.55,2.46l-1.83,1.83c-1.25-1.09-2.92-1.72-4.72-1.72-3.78,0-6.94,2.65-6.94,6.86,0,4.21,3.16,6.98,6.94,6.98,1.79,0,3.47-.62,4.72-1.75l1.87,1.83Z"></path><path d="M261.41,36.92l3.63-8.85-7.48-18.17h2.73s6.16,14.81,6.16,14.81l6.2-14.81h2.77s-11.31,27.02-11.31,27.02h-2.69Z"></path><rect x="145.77" y="2.68" width="1.04" height="32.65"></rect></svg></a>
+            <div class="fz-fine">
+        <span>© 2026 Mariona Agency · Strategic and creative agency · Mediterranean design, made in Barcelona</span>
+        <span class="fz-leg"><a href="https://mariona.agency/en/legal-notice/">Legal notice</a><a href="https://mariona.agency/en/privacy-policy/">Privacy</a><a href="https://mariona.agency/en/cookie-policy/">Cookies</a><button type="button" class="cmplz-manage-consent fz-cfg">Cookie settings</button><a class="ma-lang" href="https://mariona.agency/" hreflang="es" lang="es">Español</a></span>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var z = document.querySelector('.fz'); if (!z) return;
+    var r = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (r || !('IntersectionObserver' in window)) { z.classList.add('in'); return; }
+    z.classList.add('fz-js');
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { z.classList.add('in'); io.disconnect(); }
+    }, { threshold: 0.35 });
+    io.observe(z.querySelector('.fz-logo') || z);
+  })();
+  </script>
+  </footer>
+
+<div class="mh" id="ma-hablamos" role="dialog" aria-modal="true" aria-labelledby="mh-t">
+  <div class="mh-box" aria-hidden="true">
+    <svg class="mh-spin" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" fill="none" stroke="rgba(31,35,34,.22)" stroke-width="2.2"></circle><path d="M13 3a10 10 0 0 1 10 10" fill="none" stroke="#1F2322" stroke-width="2.2" stroke-linecap="round"></path></svg>
+    <div class="mh-done"><span class="mh-ck"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="mh-tick" d="M2.5 7.4l2.9 2.8 6-6.4" stroke-dasharray="14" stroke-dashoffset="14"></path></svg></span><span>Received. We’ll be in touch soon.</span></div>
+  </div>
+  <div class="mh-in">
+    <div class="mh-w">
+      <div class="mh-top">
+        <span class="mh-k mh-rv">Mariona Agency · Barcelona</span>
+        <button type="button" class="mh-x mh-rv" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"></path></svg></button>
+      </div>
+      <h2 class="mh-t" id="mh-t" aria-label="Let’s talk"><span aria-hidden="true">L</span><span aria-hidden="true">e</span><span aria-hidden="true">t</span><span aria-hidden="true">’</span><span aria-hidden="true">s</span><span aria-hidden="true"> </span><span aria-hidden="true">t</span><span aria-hidden="true">a</span><span aria-hidden="true">l</span><span aria-hidden="true">k</span></h2>
+      <div class="mh-g">
+        <div class="mh-l">
+          <p class="mh-s mh-rv">Tell us what you have in mind: a brand, an event or both. We reply with a first approach, not a catalogue.</p>
+          <ul class="mh-d mh-rv">
+            <li><span>Phone</span><a href="tel:+34932090010">+34 932 090 010</a></li>
+            <li><span>Email</span><a href="mailto:hello@mariona.agency">hello@mariona.agency</a></li>
+          </ul>
+        </div>
+        <div class="mh-r">
+          <fieldset class="mh-chips mh-rv">
+            <legend>What you have in mind</legend>
+            <label><input type="radio" name="mh-tipo" value="Branding"><span>Branding</span></label>
+            <label><input type="radio" name="mh-tipo" value="Events"><span>Events</span></label>
+            <label><input type="radio" name="mh-tipo" value="Branding and events"><span>Both</span></label>
+          </fieldset>
+          
+<div class="wpcf7 js" id="wpcf7-f2820-o2" lang="en-GB" dir="ltr" data-wpcf7-id="2820">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/en/#wpcf7-f2820-o2" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="2820"><input type="hidden" name="_wpcf7_version" value="6.2.3"><input type="hidden" name="_wpcf7_locale" value="es_ES"><input type="hidden" name="ma_lang" value="en"><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f2820-o2"><input type="hidden" name="_wpcf7_container_post" value="0"><input type="hidden" name="_wpcf7_posted_data_hash" value="">
+</fieldset>
+<div class="ctf-grid">
+	<p><span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Name*" value="" type="text" name="your-name"></span>
+	</p>
+	<p><span class="wpcf7-form-control-wrap" data-name="your-company"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text" aria-invalid="false" placeholder="Company" value="" type="text" name="your-company"></span>
+	</p>
+	<p><span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Email*" value="" type="email" name="your-email"></span>
+	</p>
+	<p><span class="wpcf7-form-control-wrap" data-name="your-phone"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-tel wpcf7-text wpcf7-validates-as-tel" aria-invalid="false" placeholder="Phone" value="" type="tel" name="your-phone"></span>
+	</p>
+	<p class="ctf-full"><span class="wpcf7-form-control-wrap" data-name="your-message"><textarea cols="40" rows="4" maxlength="2000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" placeholder="Message" name="your-message"></textarea></span>
+	</p>
+	<p class="ctf-full ctf-priv"><span class="wpcf7-form-control-wrap" data-name="privacidad"><span class="wpcf7-form-control wpcf7-acceptance"><span class="wpcf7-list-item"><label><input type="checkbox" name="privacidad" value="1" aria-invalid="false"><span class="wpcf7-list-item-label">I have read and accept the <a href="/en/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a></span></label></span></span></span>
+	</p>
+	<p class="ctf-full"></p><div class="cf7-cf-turnstile" style="margin-top: 0px; margin-bottom: -15px;"> <div id="cf-turnstile-cf7-1153054549" class="cf-turnstile" data-sitekey="0x4AAAAAAC1o_zPzxdlyIyjW" data-theme="light" data-language="auto" data-size="normal" data-retry="auto" data-retry-interval="1000" data-refresh-expired="auto" data-refresh-timeout="auto" data-action="contact-form-7" data-callback="turnstileCF7Callback" data-appearance="always"></div> <br class="cf-turnstile-br cf-turnstile-br-cf7-1153054549"> </div><br><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Send" disabled=""><span class="wpcf7-spinner"></span>
+	<p></p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+<input type="hidden" name="ma_origen" value="{&quot;ref&quot;:&quot;&quot;,&quot;land&quot;:&quot;/en/&quot;}"></form>
+</div>
+          <p class="mh-err" role="alert"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+		<script id="ma-origen">
+(function () {
+  var K = 'ma_org', ss, mem = '';
+  try { ss = window.sessionStorage; } catch (e) { ss = null; }
+  function ok() { return /(?:^|; )cmplz_(?:statistics|marketing)=allow/.test(document.cookie); }
+  function read() { try { return ss ? (ss.getItem(K) || '') : ''; } catch (e) { return ''; } }
+  function keep() { if (mem && ss && ok()) { try { ss.setItem(K, mem); } catch (e) {} } }
+  function drop() { try { if (ss) { ss.removeItem(K); } } catch (e) {} }
+  try {
+    var q = new URLSearchParams(location.search), o = {}, clic = false;
+    ['gclid', 'gbraid', 'wbraid', 'gad_source', 'gad_campaignid', 'msclkid', 'fbclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+      var v = q.get(k);
+      if (v) { o[k] = v.slice(0, 200); clic = true; }
+    });
+    if (clic || !(ok() && read())) {
+      o.ref = (document.referrer || '').slice(0, 300);
+      o.land = (location.pathname + location.search).slice(0, 500);
+      mem = JSON.stringify(o);
+      keep();
+    }
+  } catch (e) {}
+  function val() { return (ok() && read()) || mem || ''; }
+  function tag(f) {
+    if (!f || f.tagName !== 'FORM') return;
+    var i = f.querySelector('input[name="ma_origen"]');
+    if (!i) { i = document.createElement('input'); i.type = 'hidden'; i.name = 'ma_origen'; f.appendChild(i); }
+    i.value = val();
+  }
+  function all() { [].forEach.call(document.querySelectorAll('form'), tag); }
+  if (document.readyState !== 'loading') { all(); } else { document.addEventListener('DOMContentLoaded', all); }
+  document.addEventListener('submit', function (e) { tag(e.target); }, true);
+  document.addEventListener('cmplz_fire_categories', function () { if (ok()) { keep(); } else { drop(); } });
+  document.addEventListener('cmplz_revoke', drop);
+})();
+</script>
+		<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/mariona2028/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-manage-consent manage-consent-1 cmplz-dismissed" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Cookies</button>
+
+</div><script id="ma-home-frase-js" src="https://mariona.agency/wp-content/themes/mariona2028/assets/js/home-frase.js?ver=1790251809"></script>
+<script id="ma-home-js" src="https://mariona.agency/wp-content/themes/mariona2028/assets/js/ma-home.js?ver=1790800462"></script>
+<script id="ma-home-v-js" src="https://mariona.agency/wp-content/themes/mariona2028/assets/js/ma-home-v.js?ver=1790578861"></script>
+<script id="ma-home6-js" src="https://mariona.agency/wp-content/uploads/ma-idioma/js/themes/mariona2028/assets/js/ma-home6.js?ver=b73f830da444"></script>
+<script id="ma-home-pantalla-js" src="https://mariona.agency/wp-content/themes/mariona2028/assets/js/ma-home-pantalla.js?ver=1793259077"></script>
+<script id="ma-home-c-js" src="https://mariona.agency/wp-content/themes/mariona2028/assets/js/ma-home-c.js?ver=1793259078"></script>
+<script id="ma28-main-js" src="https://mariona.agency/wp-content/uploads/ma-idioma/js/themes/mariona2028/assets/js/main.js?ver=2d0fe65d577a"></script>
+<script id="ma-scramble-js" src="https://mariona.agency/wp-content/themes/mariona2028/assets/js/scramble.js?ver=1790251809"></script>
+<script id="ma28-app-js" src="https://mariona.agency/wp-content/uploads/ma-idioma/js/themes/mariona2028/assets/js/ma28.js?ver=6030e572bea9"></script>
+<script id="ma-hablamos-js" src="https://mariona.agency/wp-content/uploads/ma-idioma/js/themes/mariona2028/assets/js/ma-hablamos.js?ver=76fc10dc2b42"></script><div class="mh-fly" aria-hidden="true"><span>L</span><span>e</span><span>t</span><span>’</span><span>s</span><span> </span><span>t</span><span>a</span><span>l</span><span>k</span></div>
+<script id="ma-huevo-js" src="https://mariona.agency/wp-content/uploads/ma-idioma/js/themes/mariona2028/assets/js/ma-huevo.js?ver=0e5ad2a830fc"></script><div id="cfx-egg" role="dialog" aria-modal="true" aria-label="Clear Flow and Human First"><div class="ce-wm" aria-hidden="true"><span>C</span><span>o</span><span>m</span><span>p</span><span>l</span><span>e</span><span>j</span><span>i</span><span>d</span><span>a</span><span>d</span></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-blk" aria-hidden="true"></div><div class="ce-bar" aria-hidden="true"></div><div class="ce-shape"><span class="ce-lcf">Clear Flow</span><span class="ce-lhf">Human First</span></div><svg class="ce-iris" aria-hidden="true"></svg><div class="ce-cf2" aria-hidden="true">Clear Flow</div><div class="ce-sub"><div class="ce-si">Remove whatever creates friction.</div></div><div class="ce-sub"><div class="ce-si">When everything flows, people can focus on what really matters.</div></div><div class="ce-sub"><div class="ce-si">Start every decision from how people experience it.</div></div><div class="ce-sub"><div class="ce-si">Automate the mechanical to humanise what matters.</div></div><div class="ce-vb">We listen</div><div class="ce-vb">We stay close</div><div class="ce-vb">We act with judgement</div><a class="ce-cta ce-a" href="/en/clear-flow-human-first/">See the philosophy</a><button class="ce-cta ce-b" type="button">Keep browsing</button><button class="ce-skip" type="button">Skip</button><div class="ce-meas" aria-hidden="true"><span>C</span><span>o</span><span>m</span><span>p</span><span>l</span><span>e</span><span>j</span><span>i</span><span>d</span><span>a</span><span>d</span></div></div>
+<script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"18","version":"7.5.6","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https:\/\/mariona.agency\/wp-json\/complianz\/v1\/","locale":"lang=en&locale=en_GB","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"38","cookie_path":"\/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"https:\/\/mariona.agency\/wp-content\/uploads\/complianz\/css\/banner-{banner_id}-{type}.css?v=18","page_links":{"eu":{"cookie-statement":{"title":"Cookie policy","url":"https:\/\/mariona.agency\/en\/cookie-policy\/"},"privacy-statement":{"title":"Privacy policy","url":"https:\/\/mariona.agency\/en\/privacy-policy\/"},"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}},"us":{"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}},"uk":{"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}},"ca":{"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}},"au":{"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}},"za":{"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}},"br":{"impressum":{"title":"Legal notice","url":"https:\/\/mariona.agency\/en\/legal-notice\/"}}},"tm_categories":"1","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<script defer="" id="cmplz-cookiebanner-js" src="https://mariona.agency/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1792344030"></script>
+<script data-cfasync="false" id="cfturnstile-js-before">
+(function(w,d){var q=w.cfturnstileQueue=w.cfturnstileQueue||[];if(w.cfturnstileRender)return;var ready=false,hooked=false,ticks=0,timer=null;var cbs=["callback","error-callback","expired-callback","timeout-callback","unsupported-callback","before-interactive-callback","after-interactive-callback"];function opts(e){var p={};for(var i=0;i<cbs.length;i++){(function(n){var v=e.getAttribute("data-"+n);if(!v)return;p[n]=function(){var f=w[v];if(typeof f==="function")return f.apply(w,arguments);};})(cbs[i]);}return p;}w.cfturnstileOpts=function(e){if(typeof e==="string")e=d.querySelector(e);return e&&e.getAttribute?opts(e):{};};function one(id){var n="cf-turnstile"+id,e=d.getElementById(n);if(e&&e.cfturnstileQueued){e=null;var l=d.querySelectorAll(".cf-turnstile");for(var i=0;i<l.length;i++){if(l[i].id===n&&!l[i].cfturnstileQueued){e=l[i];break;}}}if(!e)return false;if(!e.firstElementChild){try{w.turnstile.render(e,opts(e));}catch(_){return false;}}e.cfturnstileQueued=1;return true;}function drain(){if(!ready)return;for(var i=q.length-1;i>=0;i--){if(one(q[i]))q.splice(i,1);}if(q.length&&!hooked&&d.readyState==="loading"){hooked=true;d.addEventListener("DOMContentLoaded",function(){hooked=false;drain();});}}function watch(){timer=null;if(!q.length)return;if(!ready&&w.turnstile&&typeof w.turnstile.render==="function")ready=true;drain();if(q.length&&++ticks<170)timer=setTimeout(watch,ticks<20?100:2000);}w.cfturnstileRender=function(){drain();if(q.length&&!timer)timer=setTimeout(watch,100);};w.cfturnstileOnload=function(){ready=true;w.cfturnstileRender();};w.cfturnstileRender();})(window,document);
+(function(w,d){if(w.cfturnstileRefresh)return;w.cfturnstileRefresh=1;var F="input[name=cf-turnstile-response]",S="form.checkout, form.woocommerce-checkout, form.wc-block-checkout__form",u=false;function go(){u=true;}w.addEventListener("pagehide",go);w.addEventListener("beforeunload",go);d.addEventListener("submit",function(e){var f=e.target,s=[];if(!f||!f.querySelectorAll)return;try{if(S&&f.matches&&f.matches(S))return;}catch(_){}f.querySelectorAll(".cf-turnstile").forEach(function(el){var i=el.querySelector(F);if(i&&i.value)s.push([el,i.value]);});if(!s.length)return;setTimeout(function(){if(u||!w.turnstile||d.querySelector("#wfls-prompt-overlay,#wfls-token,#fls_2fa_form,.fls_2fs"))return;s.forEach(function(x){var i=x[0].querySelector(F);if(i&&i.value===x[1]){try{w.turnstile.reset(x[0]);}catch(_){}}});},2000);},true);})(window,document);
+//# sourceURL=cfturnstile-js-before
+</script>
+<script data-wp-strategy="defer" id="cfturnstile-js" data-ma-src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&amp;onload=cfturnstileOnload"></script>
+<script data-cfasync="false" id="cfturnstile-js-after">
+function turnstileCF7Callback() {
+    document.querySelectorAll('.wpcf7-submit').forEach(function(el) {
+        el.style.pointerEvents = 'auto';
+        el.style.opacity = '1';
+    });
+	}
+function turnstileCF7Callback() {
+    document.querySelectorAll('.wpcf7-submit').forEach(function(el) {
+        el.style.pointerEvents = 'auto';
+        el.style.opacity = '1';
+    });
+	}
+//# sourceURL=cfturnstile-js-after
+</script>
+<script data-cfasync="false" id="cfturnstile-render-js-after">
+(window.cfturnstileQueue=window.cfturnstileQueue||[]).push("-cf7-2121260412");if(window.cfturnstileRender)window.cfturnstileRender();
+(window.cfturnstileQueue=window.cfturnstileQueue||[]).push("-cf7-1153054549");if(window.cfturnstileRender)window.cfturnstileRender();
+//# sourceURL=cfturnstile-render-js-after
+</script>
+<script id="wp-hooks-js" src="https://mariona.agency/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://mariona.agency/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://mariona.agency/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.3"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/mariona.agency\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://mariona.agency/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.3"></script>
+<script id="ma-medicion">
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  var ga4 = 'G-LKTRGCSQ1Y';
+  document.addEventListener('wpcf7mailsent', function (e) {
+    var d = (e && e.detail) || {};
+    window.dataLayer.push({
+      event: 'form_submit',
+      form_id: String(d.contactFormId || ''),
+      form_page: location.pathname
+    });
+    if (typeof gtag === 'function') {
+      gtag('event', 'generate_lead', { send_to: ga4, form_id: String(d.contactFormId || ''), form_page: location.pathname });
+    }
+    if (typeof window.maMedicionCargar === 'function') { window.maMedicionCargar(); }
+  }, false);
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"], a[href^="mailto:"]') : null;
+    if (!a || typeof gtag !== 'function') { return; }
+    gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'clic_telefono' : 'clic_correo', { send_to: ga4, link_page: location.pathname });
+  }, true);
+})();
+</script>
+		<script id="ma-turnstile-diferido" data-cfasync="false">
+(function (w, d) {
+  var s = d.querySelector('script[data-ma-src]');
+  if (!s) { return; }
+  var done = false;
+  function go() {
+    if (done) { return; }
+    done = true;
+    var n = d.createElement('script');
+    n.src = s.getAttribute('data-ma-src');
+    n.async = true;
+    n.setAttribute('data-cfasync', 'false');
+    d.head.appendChild(n);
+  }
+  var t = d.querySelectorAll('.cf-turnstile');
+  if (!t.length) { return; }
+  if ('IntersectionObserver' in w) {
+    var io = new IntersectionObserver(function (es) {
+      for (var i = 0; i < es.length; i++) {
+        if (es[i].isIntersecting) { io.disconnect(); go(); return; }
+      }
+    }, { rootMargin: '800px 0px' });
+    for (var j = 0; j < t.length; j++) { io.observe(t[j]); }
+  } else {
+    go();
+  }
+  d.addEventListener('focusin', function (e) {
+    if (e.target && e.target.closest && e.target.closest('form')) { go(); }
+  });
+})(window, document);
+</script>
+		
+
+
+<script type="text/javascript" id="" charset="">document.addEventListener("wpcf7mailsent",function(a){window.dataLayer.push({event:"cf7submission",formId:a.detail.contactFormId,response:a.detail.inputs})});</script></body></html>

@@ -1,0 +1,481 @@
+{
+  "pair_id": "furnitureconnect-com",
+  "page_type": "startup",
+  "brand_name": "Brand",
+  "navigation": [
+    "Skip to main content",
+    "News",
+    "Pricing",
+    "Sign in",
+    "Get started",
+    "AI Studio",
+    "Catalog",
+    "AI Visibility",
+    "DAM",
+    "In-Store"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "News Brand in The AI Journal: furniture retail has a discoverability problem, not a traffic problem December 2, 2026 Read"
+    },
+    {
+      "type": "button",
+      "text": "Products"
+    },
+    {
+      "type": "button",
+      "text": "Solutions"
+    },
+    {
+      "type": "button",
+      "text": "Customers"
+    },
+    {
+      "type": "button",
+      "text": "Resources"
+    },
+    {
+      "type": "button",
+      "text": "EN"
+    },
+    {
+      "type": "h1",
+      "text": "Show & Sell more furniture"
+    },
+    {
+      "type": "p",
+      "text": "An Agentic Catalog that turns supplier PDFs, spreadsheets and missing dimensions into product data, imagery and listings that sell."
+    },
+    {
+      "type": "link",
+      "text": "Start building your catalog"
+    },
+    {
+      "type": "p",
+      "text": "Trusted by 100+ furniture teams"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "link",
+      "text": "Studio Studio Photoreal product and room imagery, without the studio day."
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "Catalog Catalog Supplier files in, complete product records out."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "link",
+      "text": "AI Search AI Search See which products AI assistants recommend, and what to fix."
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "DAM DAM Every asset organized, connected and ready to share."
+    },
+    {
+      "type": "h2",
+      "text": "Faster launches. More sales"
+    },
+    {
+      "type": "link",
+      "text": "Sales Conversions +30% Furnished with style"
+    },
+    {
+      "type": "link",
+      "text": "Faster to Market ~50% Bentincks"
+    },
+    {
+      "type": "link",
+      "text": "Would Recommend 10/10 Furniture Box · Noir · Gabriella White · Hooker Furnishings"
+    },
+    {
+      "type": "h2",
+      "text": "Do more with the products you already have"
+    },
+    {
+      "type": "h3",
+      "text": "1 . Product data becomes sales-ready"
+    },
+    {
+      "type": "p",
+      "text": "Clean, enrich, and structure supplier information so every product has the data it needs to launch, list, quote, and sell."
+    },
+    {
+      "type": "h3",
+      "text": "2 . Assets stay connected"
+    },
+    {
+      "type": "p",
+      "text": "Keep images, room sets, specs, swatches, and sales materials tied to the products they support."
+    },
+    {
+      "type": "h3",
+      "text": "3 . Imagery scales with the catalog"
+    },
+    {
+      "type": "p",
+      "text": "Create product-accurate visuals, colorways, and room scenes without waiting on photoshoots or CGI."
+    },
+    {
+      "type": "h3",
+      "text": "4 . Build quotes in minutes"
+    },
+    {
+      "type": "p",
+      "text": "Turn trusted product information, pricing, and visuals into stronger quotes and proposals faster."
+    },
+    {
+      "type": "p",
+      "text": "AI Visibility checks ChatGPT, Claude, Gemini and Perplexity."
+    },
+    {
+      "type": "li",
+      "text": "ChatGPT"
+    },
+    {
+      "type": "li",
+      "text": "Claude"
+    },
+    {
+      "type": "li",
+      "text": "Gemini"
+    },
+    {
+      "type": "li",
+      "text": "Perplexity"
+    },
+    {
+      "type": "h2",
+      "text": "Make your products win in AI answers"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers ask ChatGPT which bedside table to buy. See whether the answer names your products, and what to fix when it doesn't."
+    },
+    {
+      "type": "p",
+      "text": "The questions shoppers ask"
+    },
+    {
+      "type": "p",
+      "text": "Track the searches people really type, from a product by name to a price band, a city or a store you sell on."
+    },
+    {
+      "type": "p",
+      "text": "Product by product"
+    },
+    {
+      "type": "p",
+      "text": "See which products answers name, which they skip, and where they send people."
+    },
+    {
+      "type": "p",
+      "text": "Fixed in your catalog"
+    },
+    {
+      "type": "p",
+      "text": "See what each product is missing, then fill it in from the catalog that feeds every channel."
+    },
+    {
+      "type": "link",
+      "text": "See how it works"
+    },
+    {
+      "type": "p",
+      "text": "Hill Country Bedside Table"
+    },
+    {
+      "type": "p",
+      "text": "Named by three of four assistants"
+    },
+    {
+      "type": "li",
+      "text": "ChatGPT #1"
+    },
+    {
+      "type": "li",
+      "text": "Claude #3"
+    },
+    {
+      "type": "li",
+      "text": "Gemini #2"
+    },
+    {
+      "type": "li",
+      "text": "Perplexity Not named"
+    },
+    {
+      "type": "h2",
+      "text": "How it works"
+    },
+    {
+      "type": "p",
+      "text": "Brand is one connected platform for furniture product data, AI product imagery, digital assets and quotes, built for manufacturers, brands, retailers and distributors."
+    },
+    {
+      "type": "button",
+      "text": "Play video"
+    },
+    {
+      "type": "h2",
+      "text": "Loved by furniture teams"
+    },
+    {
+      "type": "blockquote",
+      "text": "“Honestly, it's completely revolutionized my processes. I've gained about a month on my brochure design.”"
+    },
+    {
+      "type": "p",
+      "text": "Michelle · Marketing Manager, Hartman"
+    },
+    {
+      "type": "link",
+      "text": "Read full story"
+    },
+    {
+      "type": "h2",
+      "text": "Sell more of the catalog"
+    },
+    {
+      "type": "p",
+      "text": "From product photography and catalog management to getting your products named in AI answers."
+    },
+    {
+      "type": "link",
+      "text": "Learn more : Studio"
+    },
+    {
+      "type": "link",
+      "text": "Learn more : Catalog"
+    },
+    {
+      "type": "link",
+      "text": "Learn more : AI Search"
+    },
+    {
+      "type": "link",
+      "text": "Learn more : DAM"
+    },
+    {
+      "type": "h2",
+      "text": "Questions? Answered"
+    },
+    {
+      "type": "p",
+      "text": "What furniture teams ask before they book a demo."
+    },
+    {
+      "type": "button",
+      "text": "What is Brand?"
+    },
+    {
+      "type": "link",
+      "text": "product data"
+    },
+    {
+      "type": "link",
+      "text": "AI product imagery"
+    },
+    {
+      "type": "link",
+      "text": "digital assets"
+    },
+    {
+      "type": "button",
+      "text": "Who is Brand for?"
+    },
+    {
+      "type": "link",
+      "text": "marketing and ecommerce teams"
+    },
+    {
+      "type": "link",
+      "text": "design and product teams"
+    },
+    {
+      "type": "link",
+      "text": "sales and store teams"
+    },
+    {
+      "type": "button",
+      "text": "How is Brand different from generic AI image tools?"
+    },
+    {
+      "type": "link",
+      "text": "See how we compare"
+    },
+    {
+      "type": "h2",
+      "text": "Ready to show and sell?"
+    },
+    {
+      "type": "p",
+      "text": "Give every team the product data, imagery and assets they need to launch faster, quote better and turn more of the catalog into revenue."
+    },
+    {
+      "type": "p",
+      "text": "No slides. We stage one of your products live, at a time you pick."
+    },
+    {
+      "type": "link",
+      "text": "Talk to sales"
+    },
+    {
+      "type": "link",
+      "text": "Or see pricing"
+    },
+    {
+      "type": "p",
+      "text": "AI native studio, catalog and DAM for the furniture industry"
+    },
+    {
+      "type": "h4",
+      "text": "Demos"
+    },
+    {
+      "type": "h4",
+      "text": "By topic"
+    },
+    {
+      "type": "h4",
+      "text": "By team"
+    },
+    {
+      "type": "h4",
+      "text": "Results"
+    },
+    {
+      "type": "h4",
+      "text": "Explore your options"
+    },
+    {
+      "type": "h4",
+      "text": "Learn"
+    },
+    {
+      "type": "h4",
+      "text": "Get help"
+    },
+    {
+      "type": "h3",
+      "text": "Company"
+    },
+    {
+      "type": "h4",
+      "text": "Work with us"
+    },
+    {
+      "type": "link",
+      "text": "Add us as a preferred source on Google"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand Limited. All rights reserved"
+    },
+    {
+      "type": "button",
+      "text": "Cookie settings"
+    },
+    {
+      "type": "button",
+      "text": "Demo? Book your demo"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.furnitureconnect.com/landing-v2/brands/brand-barker-dark.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "Barker and Stonehouse"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/landing-v2/brands/brand-hartman.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "Hartman"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fvida.png&w=384&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "VIDA"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fnoir.png&w=640&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "NOIR"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/landing-v2/brands/brand-gabriella-white.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "Gabriella White"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fmaxfurn.png&w=384&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "Maxfurn"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/landing-v2/brands/brand-hooker-dark.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "Hooker Furnishings"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fbrands%2Fbrand-x-rocker.png&w=1920&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "X Rocker"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/landing-v2/brands/brand-big-furniture-warehouse.svg?dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": "Big Furniture Warehouse"
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-1-blue.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": ""
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-2-pink.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": ""
+    },
+    {
+      "src": "https://www.furnitureconnect.com/_next/image?url=%2Flanding-v2%2Fhero-frame-4-orange.png&w=1080&q=75&dpl=dpl_FEyfDzLqn33iPR1iBJ1mageh9uLR",
+      "alt": ""
+    }
+  ]
+}

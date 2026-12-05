@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Games</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --bg: #0d0f14;
+    --panel: #151922;
+    --panel-2: #1b2029;
+    --text: #f2f4f8;
+    --muted: #8b93a3;
+    --accent: #6ee7b7;
+    --border: #232935;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 120px 0 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -260px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 900px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(110,231,183,0.16), transparent 65%);
+    pointer-events: none;
+  }
+
+  .hero h1 {
+    font-size: 68px;
+    font-weight: 700;
+    letter-spacing: -2.5px;
+    line-height: 1.05;
+    position: relative;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(120deg, var(--accent), #7dd3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* ---------- Section headers ---------- */
+  .section-title {
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  /* ---------- Game list ---------- */
+  .games {
+    padding: 20px 0 40px;
+  }
+
+  .game-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .game-row:first-child { padding-top: 0; }
+
+  .game-name {
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: -0.8px;
+  }
+
+  .game-thumb {
+    width: 300px;
+    height: 170px;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: var(--panel);
+    border: 1px solid var(--border);
+  }
+
+  .game-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .game-thumb:hover img { transform: scale(1.04); }
+
+  .game-row.no-img {
+    justify-content: flex-start;
+  }
+
+  /* ---------- CTA row ---------- */
+  .cta {
+    padding: 70px 0;
+    text-align: center;
+  }
+
+  .cta .game-name {
+    font-size: 40px;
+    background: linear-gradient(120deg, var(--accent), #7dd3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* ---------- About ---------- */
+  .about {
+    padding: 60px 0 90px;
+    border-top: 1px solid var(--border);
+  }
+
+  .about p {
+    max-width: 760px;
+    font-size: 20px;
+    line-height: 1.65;
+    color: #c9cfdb;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 70px 0 50px;
+    background: var(--panel);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.4fr;
+    gap: 40px;
+  }
+
+  .footer-col h3 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  .footer-col a {
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+  }
+
+  .footer-col a:hover { color: var(--accent); }
+
+  .footer-brand {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+  }
+
+  .footer-brand-sub {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 260px;
+  }
+
+  .copyright {
+    margin-top: 60px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Dead simple, <span>deliberately designed.</span></h1>
+    </div>
+  </header>
+
+  <main class="games">
+    <div class="wrap">
+
+      <div class="game-row no-img">
+        <div class="game-name">Poker</div>
+      </div>
+
+      <div class="game-row no-img">
+        <div class="game-name">Blackjack</div>
+      </div>
+
+      <div class="cta">
+        <div class="game-name">What should we make next?</div>
+      </div>
+
+      <div class="game-row">
+        <div class="game-name">Solitaire</div>
+        <div class="game-thumb">
+          <img src="https://offsuit.app/_next/image?url=%2Fimages%2Fsolitaire.png&w=3840&q=75" alt="Solitaire">
+        </div>
+      </div>
+
+      <div class="game-row">
+        <div class="game-name">Baccarat</div>
+        <div class="game-thumb">
+          <img src="https://offsuit.app/_next/image?url=%2Fimages%2Fbaccarat.png&w=3840&q=75" alt="Baccarat">
+        </div>
+      </div>
+
+      <div class="game-row">
+        <div class="game-name">Roulette</div>
+        <div class="game-thumb">
+          <img src="https://offsuit.app/_next/image?url=%2Fimages%2Froulette.png&w=3840&q=75" alt="Roulette">
+        </div>
+      </div>
+
+      <div class="game-row">
+        <div class="game-name">Slots</div>
+        <div class="game-thumb">
+          <img src="https://offsuit.app/_next/image?url=%2Fimages%2Fslots.png&w=3840&q=75" alt="Slots">
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <section class="about">
+    <div class="wrap">
+      <p>Brand Games is a small team of designers and developers who love card games, but hate scams. We care deeply about building experiences that are as thoughtful as they are fun.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+
+        <div class="footer-col">
+          <div class="footer-brand">Brand Games</div>
+          <div class="footer-brand-sub">Thoughtful card games, built with care.</div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Games</h3>
+          <a href="#">Poker</a>
+          <a href="#">Blackjack</a>
+          <a href="#">Solitaire</a>
+          <a href="#">Baccarat</a>
+          <a href="#">Roulette</a>
+          <a href="#">Slots</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Company</h3>
+          <a href="#">About</a>
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <a href="#">Email</a>
+          <a href="#">Discord</a>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Reddit</a>
+        </div>
+
+      </div>
+
+      <div class="copyright">© 2026 Brand Games, Inc.</div>
+    </div>
+  </footer>
+
+</body>
+</html>

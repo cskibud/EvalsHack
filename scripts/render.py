@@ -14,13 +14,36 @@ from playwright.sync_api import sync_playwright
 from common import PAIRS, VIEWPORT, read_json, screenshot_page, write_json
 
 
+# The generator only saw "Brand"; put the site's real name back so both sides match.
+SET_NAME_JS = """
+(name) => {
+  if (!name) return;
+  // The brief turned "Diffusion Studio" into "Brand Studio", so a plain swap would give
+  // "Diffusion Studio Studio". Swallow name words that already sit next to "Brand".
+  const esc = s => s.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');
+  const words = name.split(/\\s+/).filter(Boolean);
+  const tail = words.slice(1).map(w => '(?:\\\\s+' + esc(w) + ')?').join('');
+  const head = words.slice(0, -1).map(w => '(?:' + esc(w) + '\\\\s+)?').join('');
+  const re = new RegExp(head + '\\\\bBrand\\\\b' + tail + '(?:\\\\s+' + esc(name) + '\\\\b)?', 'gi');
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let n; while ((n = walker.nextNode())) {
+    if (/\\bBrand\\b/i.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(re, name);
+  }
+  document.title = name;
+}
+"""
+
+
 def render(pid: str) -> dict:
     d = PAIRS / pid
+    meta = read_json(d / "meta.json")
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport=VIEWPORT, device_scale_factor=1)
         page.goto((d / "ai.html").resolve().as_uri(), wait_until="networkidle", timeout=60_000)
         page.wait_for_timeout(1000)
+        if not meta.get("brand_stripped", True):
+            page.evaluate(SET_NAME_JS, meta.get("display_name") or "")
         size = screenshot_page(page, d / "ai.png")
         browser.close()
     meta = read_json(d / "meta.json")

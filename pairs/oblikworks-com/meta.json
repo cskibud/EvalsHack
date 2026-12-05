@@ -1,0 +1,14 @@
+{
+  "pair_id": "oblikworks-com",
+  "url": "https://oblikworks.com/",
+  "page_type": "agency",
+  "brand": "oblik",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 3719,
+    "captured_height": 3719,
+    "blank_fraction": 0.75
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

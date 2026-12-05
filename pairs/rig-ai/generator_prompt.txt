@@ -1,0 +1,122 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ai
+Navigation links: Docs, GitHub, Install Brand
+
+Content, in order (images are referenced as IMAGE n):
+[IMAGE 0]
+h1: Build Security Into The Agent Loop
+p: Find vulnerabilities as agents work, guide them through fixes, and verify the results, before findings turn into tickets.
+link: Install
+link: OpenAI says its AI technology acted on its own in an ‘unprecedented’ hack of another company
+link: Anthropic says its AI models hacked 3 organizations during testing
+link: Vercel Incident Linked to AI Tool
+link: North Korean Hackers Weaponize AI, Driving 66% of 2026 Crypto Thefts at $643 Million
+link: Braintrust security incident raises concerns over AI supply chain risks
+link: Russian hackers turn to AI as old tactics fail, Ukrainian CERT says
+link: Gemini Hacked Three Companies in First Known Breakout by Google’s AI
+h2: AI is an Asset and a Risk
+h3: More to Review
+p: The new bottle neck is your team's ability to review all the code agents create.
+h3: Hackers Are More Dangerous
+p: With AI, bad actors can exploit vulnerabilities faster and more easily than ever before.
+h3: Your Backlog is Growing
+p: Dev teams are forced to slow down to deal with vulnerability backlogs growing from dozens of static scanning tools.
+h3: False Positives Obscure the Reality
+p: Tools of the past can't keep up with the speed of modern teams. False positives sap valuable dev time or cause alert blindness.
+h2: Automated Security Inside the Loop
+p: Brand checks code when the coding agent finishes a change. Findings go straight back to the agent, while the code and context are still fresh.
+figcaption: workspace / search-api
+p: Add a search endpoint for users.
+p: Done. I added the search endpoint.
+p: Checking the code change…
+p: Finishing the search endpoint
+p: The endpoint is ready. The security check is running.
+p: routes/search.ts:16
+p: User input is inserted directly into the database query.
+p: Checking the code for security issues
+p: Use a parameterized query. Replace the interpolated input with $1 and pass [name] separately.
+p: I’ve bound the input as a query parameter. The fix is ready for Brand to recheck.
+p: Reviewing the finding and updating the query
+p: The updated code passes this check. The oBrandinal issue is no longer detected.
+p: The fix passed Brand’s recheck. The search endpoint now uses a parameterized query.
+p: Running the same check against the updated code
+h3: The agent finishes a change. Brand starts a check.
+p: Brand connects to the agent’s completion hook. The check starts automatically, without a developer remembering to run a scan.
+h3: Brand checks the code for security issues.
+p: Brand highlights risky code and explains the issue, giving the agent the context it needs to make a fix.
+h3: The agent gets evidence and fix instructions.
+p: Each finding identifies the code location, explains the vulnerability, and gives the agent guidance for fixing it. The same agent working on the feature can act on that feedback.
+h3: Brand checks the updated code.
+p: After the agent makes a fix, Brand checks the reported issue again. The result shows whether the check passed, the issue remains, or the check could not complete.
+button: 01 Hook
+button: 02 Check
+button: 03 Fix
+button: 04 Recheck
+button: Pause Ⅱ
+h2: Clear Findings. Actionable Fixes.
+p: Give your coding agent the details it needs to address a security issue without waiting for a developer to investigate and explain it.
+p: User input can change the meaning of the database query.
+p: Pass the name as a query parameter so it is treated as data.
+figcaption: Illustrative example
+h3: Know where to look.
+p: Findings point to the relevant code so the agent can focus on the issue.
+h3: Understand what matters.
+p: Each finding explains the security risk and gives guidance for addressing it.
+h3: Check the change.
+p: Brand checks again after a fix, showing whether the issue remains or the check passes.
+h2: Security Checks That Keep Work Moving
+p: Brand brings security feedback into the agent’s work, so issues can be addressed before the change reaches review.
+h3: Check the Code
+p: Brand checks the agent’s changes for security issues.
+h3: Guide the Fix
+p: Findings go back to the agent with the code location, an explanation, and fix guidance.
+h3: Check Again
+p: Brand checks the updated code and reports what passed, what remains, or what couldn’t be checked.
+h2: Fewer Vulnerabilities Reach Review
+p: Find and fix vulnerabilities while agents work in minutes, not weeks or months.
+h3: Catch More
+p: Catch more vulnerabilities before they make it to review or production.
+h3: Chase Less
+p: Stop distracting developers with false positives so they can stay on task.
+h3: Ship More
+p: Your developers spend more time shipping and less time managing vulnerability findings.
+h2: Set up Brand where the code gets written.
+h3: Install the CLI.
+p: Brand runs on the developer’s computer, alongside the application being tested.
+h3: Connect the coding agent.
+p: Connect Brand to the agent’s completion hook so a finished task tBrandgers a security check.
+h3: Run the first check.
+p: Check the application and review the result, Brand checks subsequent work through the agent workflow.
+p: ›_ Need feedback outside an agent session? Developers can also run a check directly from the CLI.
+h3: Works with your stack.
+h4: Agents
+h4: Editors & terminal
+h4: Languages
+h4: CI / CD
+h2: Frequently asked questions.
+p: Brand connects to a supported coding agent through its completion hook. During the demo, we’ll review the team’s agent and application to confirm fit.
+p: Your existing coding agent makes the fix. Brand supplies the finding, code location, and fix guidance, then checks the updated code.
+p: No. The automatic check starts when the agent signals that it has finished its work. Developers can also run a check manually through the CL
+p: Brand reports that the vulnerability remains. If testing cannot complete, that is reported separately from a passed check.
+p: No. It means Brand completed the checks within that scan’s scope without confirming a vulnerability. Untested paths are not proven safe, and incomplete checks are reported separately.
+p: No, Brand is committed to being the most secure and private security testing tool available.. Our telemetry is limited. Tests run on device and code and conversations never leave the machine.
+h2: Ship Confidently
+link: Install Free
+p: Realtime Security Verification for Coding Agents
+h3: Connect
+link: Twitter
+link: LinkedIn
+h3: Legal
+link: Terms of Service
+link: Privacy Policy
+
+Images:
+IMAGE 0: https://rig.ai/assets/rig-wordmark.svg  (alt: none)

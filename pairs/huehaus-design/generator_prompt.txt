@@ -1,0 +1,103 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+h3: Home
+h3: Studio
+h3: Works
+h3: Pricing
+h3: Store
+h3: Career
+h3: Contact
+p: Socials
+p: Behance
+p: Instagram
+p: Email
+p: hello@Brand.design
+p: Menu
+p: Hue - the Emotion
+p: Haus - the structure
+p: B r a n d i n g & w e b d e s i g n s t u d i o
+p: V a n c o u v e r , C a n a d a
+p: H u e , V i e t n a m
+p: W o r k i n g w o r l d w i d e
+h2: Y o u b r i n g t h e v i s i o n . W e g i v e i t a f a c e , a v o i c e , a n d a f u t u r e t h e w o r l d c a n ’ t i g n o r e .
+p: about
+h4: Brand is a small studio with big intentions, crafting heart-grabbing work for hard-working companies worldwide. Built on one belief: every company deserves to be taken seriously. From your first day to your biggest milestone, we pour our heart and soul into everything we design so your brand looks ready to become the next big thing.
+[IMAGE 0]
+p: services 01
+p: Your 24/7 salesperson
+h1: W e b s i t e
+p: Framer solutions built to grow alongside your business, giving you a powerful online presence without the technical complexity.
+p: 01
+p: Services
+h4: No-code design &
+h4: development in Framer
+p: 02
+p: Time
+h4: 3 - 6 weeks delivery
+p: 03
+p: Starting @ 4k
+h4: See pricing
+[IMAGE 1]
+p: services 02
+p: Your visual identity
+h1: B r a n d i n g
+p: Memorable first impression for the right audience that reflects the quality of your offering and the ambitions of your company.
+h4: Brand Strategy
+h4: Visual Identity
+h4: Narrative & Brand Voice Development
+h4: Digital Design
+h4: Brand Positioning
+h4: Copywriting
+h4: Visual Storytelling
+h4: Campaign
+h4: Packaging Design
+h4: 4 weeks delivery
+p: Starting @ 1.5k
+p: ( s e r i o u s l y )
+h1: G o o d
+h1: W o r k s
+p: Website Design - branding - graphics
+h3: Pagoda
+[IMAGE 2]
+h3: Mosaic
+[IMAGE 3]
+p: Brand Identity
+h3: Maison Annam
+p: Comming Soon
+p: Website Design
+h3: Futures + Fringes
+h4: Discover our projects
+[IMAGE 4]
+p: Professional design that makes you look established and credible from day one.
+[IMAGE 5]
+p: Hidden in every business is something competitors can't copy. A unique perspective. An unexpected strength. A contrarian belief. We find it and make it your visual signature.
+[IMAGE 6]
+p: We value transparency, especially when it comes to pricing. Our packages are straightforward, offering fixed rates tailored to your needs. No hidden fees, no surprises.
+[IMAGE 7]
+p: Our clients see an average 472% return on investment within just 3 months. Close more clients & grow business with highly optimized design, tailored to drive purchases and engagement.
+h2: H a v e a s e a t
+h2: R e a d y t o b u i l d s o m e t h i n g g r e a t ?
+[IMAGE 8]
+p: Design by Brand
+
+Images:
+IMAGE 0: https://framerusercontent.com/images/SZgMuweedt4W0R6AnZ8Cjwzob3A.jpg?width=5760&height=720  (alt: none)
+IMAGE 1: https://framerusercontent.com/images/SOS9AP7HyKVYNlx5QC1OrrvCskk.jpg?width=5760&height=720  (alt: none)
+IMAGE 2: https://iili.io/qIF1PIe.png  (alt: none)
+IMAGE 3: https://iili.io/CEfhNig.png  (alt: none)
+IMAGE 4: https://framerusercontent.com/images/3RSTkXSmakPyzpZYwWRKbFlX9w.png?width=2752&height=294  (alt: none)
+IMAGE 5: https://framerusercontent.com/images/ErTmZ7ixKvvzSdfrpewflkfeknI.jpg?width=2752&height=294  (alt: none)
+IMAGE 6: https://framerusercontent.com/images/GrcH0Z12bFiDWLmTl5RU2FCStE.jpg?width=2752&height=294  (alt: none)
+IMAGE 7: https://framerusercontent.com/images/DO0TEbjLgqi7LtyI00LsjTxIQE.jpg?width=2752&height=294  (alt: none)
+IMAGE 8: https://framerusercontent.com/images/hBXjjOOkSkkZ4g5V9mc7HYQLlE.jpg?width=4320&height=1080  (alt: none)

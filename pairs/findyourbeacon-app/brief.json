@@ -1,0 +1,248 @@
+{
+  "pair_id": "findyourbeacon-app",
+  "page_type": "tools",
+  "brand_name": "Brand",
+  "navigation": [
+    "How it works",
+    "Dashboard",
+    "Features",
+    "Log in",
+    "Get your date"
+  ],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "Find your financial independence date."
+    },
+    {
+      "type": "p",
+      "text": "A transparent FI date based on the assumptions you choose. Adjust your inputs, compare scenarios, and see how each choice shapes your path."
+    },
+    {
+      "type": "p",
+      "text": "Create a private dashboard in ~2 minutes. No advisor access required. Private by design—your inputs aren’t shared with an advisor or broker."
+    },
+    {
+      "type": "h2",
+      "text": "Three inputs. One clear plan."
+    },
+    {
+      "type": "h3",
+      "text": "Set your starting point."
+    },
+    {
+      "type": "p",
+      "text": "Enter the assets you can invest, your annual spending, and the amount you save. Every input stays visible."
+    },
+    {
+      "type": "h3",
+      "text": "Choose your assumptions."
+    },
+    {
+      "type": "p",
+      "text": "Adjust returns and withdrawal rate, then compare the paths they create without hiding the math."
+    },
+    {
+      "type": "h3",
+      "text": "See your next move."
+    },
+    {
+      "type": "p",
+      "text": "Get your FI date, the number behind it, and a plan you can revisit as your life and portfolio change."
+    },
+    {
+      "type": "h2",
+      "text": "Enter your details. Receive your date."
+    },
+    {
+      "type": "p",
+      "text": "Adjust assumptions and compare scenarios. The model recalculates instantly, with every input and result visible."
+    },
+    {
+      "type": "p",
+      "text": "Illustrative only—not financial advice. This model assumes constant nominal returns and reflects the inputs you choose."
+    },
+    {
+      "type": "p",
+      "text": "Built for the whole plan"
+    },
+    {
+      "type": "h2",
+      "text": "Go beyond your FI date."
+    },
+    {
+      "type": "p",
+      "text": "Track the trend, test the choices in front of you, and see how your retirement income could work over time."
+    },
+    {
+      "type": "p",
+      "text": "Scenario planner"
+    },
+    {
+      "type": "h3",
+      "text": "Test the choices in front of you."
+    },
+    {
+      "type": "p",
+      "text": "Compare a baseline with the decisions you are considering—from saving more to retiring sooner—without losing sight of your original plan."
+    },
+    {
+      "type": "p",
+      "text": "Net worth history"
+    },
+    {
+      "type": "h3",
+      "text": "See your progress take shape."
+    },
+    {
+      "type": "p",
+      "text": "Log account snapshots and follow the assets, liabilities, and long-term trend behind your number."
+    },
+    {
+      "type": "p",
+      "text": "Withdrawal runway"
+    },
+    {
+      "type": "h3",
+      "text": "Model retirement beyond day one."
+    },
+    {
+      "type": "p",
+      "text": "See projected withdrawals, portfolio value, and retirement cash flow over time—not just the date you first reach financial independence."
+    },
+    {
+      "type": "p",
+      "text": "Government benefits"
+    },
+    {
+      "type": "h3",
+      "text": "Include the full retirement picture."
+    },
+    {
+      "type": "p",
+      "text": "Bring Beacon's country estimate for government retirement benefits into your FI calculation and retirement cash-flow view."
+    },
+    {
+      "type": "p",
+      "text": "Retire by…"
+    },
+    {
+      "type": "h3",
+      "text": "Turn a target date into a saving plan."
+    },
+    {
+      "type": "p",
+      "text": "Choose the age or date that matters to you, then see the monthly saving it could take to get there."
+    },
+    {
+      "type": "p",
+      "text": "Illustrative planning tools only. Government-benefit estimates are not financial advice or a guarantee of future benefits."
+    },
+    {
+      "type": "h2",
+      "text": "The numbers that matter to people who've earned them"
+    },
+    {
+      "type": "p",
+      "text": "Beacon users are serious about their money. They've built real wealth and they want to know what it means. These are the results they see when they use Beacon."
+    },
+    {
+      "type": "p",
+      "text": "- Alicia Brown"
+    },
+    {
+      "type": "p",
+      "text": "2X Canadian Olympian"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Years earlier than expected"
+    },
+    {
+      "type": "p",
+      "text": "Average surprise when users see their actual number. Based on surveyed Beacon users."
+    },
+    {
+      "type": "p",
+      "text": "Transparent calculations"
+    },
+    {
+      "type": "p",
+      "text": "Every assumption visible, every number traceable."
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "FAQ"
+    },
+    {
+      "type": "h2",
+      "text": "Clear answers before you model your date."
+    },
+    {
+      "type": "link",
+      "text": "private net worth tracker with no bank sync"
+    },
+    {
+      "type": "p",
+      "text": "No. Beacon is a deterministic modeling and record-keeping tool. It is not financial, investment, tax, legal, or retirement planning advice."
+    },
+    {
+      "type": "p",
+      "text": "Beacon is for people who want to manually track investable assets, test financial independence assumptions, and understand how savings, spending, returns, and withdrawal rate affect a projected FI date."
+    },
+    {
+      "type": "p",
+      "text": "Beacon calculates an FI target by dividing annual spending by the withdrawal rate, then projects current investable assets plus ongoing savings at the expected return until that target is reached."
+    },
+    {
+      "type": "p",
+      "text": "Investable assets are assets that can realistically support future spending, such as cash, taxable investments, retirement accounts, and other liquid or income-producing investments."
+    },
+    {
+      "type": "h2",
+      "text": "Replace uncertainty with a date."
+    },
+    {
+      "type": "link",
+      "text": "About"
+    },
+    {
+      "type": "link",
+      "text": "Blog"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service"
+    },
+    {
+      "type": "link",
+      "text": "Contact Us"
+    },
+    {
+      "type": "link",
+      "text": "Beacon on LinkedIn"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://findyourbeacon.app/images/Beacon-Stat-1.png",
+      "alt": "Screenshot of the Beacon dashboard showing transparent calculations"
+    },
+    {
+      "src": "https://findyourbeacon.app/images/Beacon-Stat-2.png",
+      "alt": "Screenshot of the Beacon dashboard showing transparent calculations"
+    }
+  ]
+}

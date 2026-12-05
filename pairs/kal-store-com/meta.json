@@ -1,0 +1,36 @@
+{
+  "pair_id": "kal-store-com",
+  "url": "https://kal-store.com/",
+  "page_type": "ecommerce",
+  "brand": "kal-store",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 8267,
+    "captured_height": 8000,
+    "blank_fraction": 0.22
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:21:41",
+    "usage": {
+      "prompt_tokens": 1328,
+      "total_tokens": 8490,
+      "completion_tokens": 7162,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 5786,
+    "captured_height": 5786,
+    "blank_fraction": 0.27
+  },
+  "length_ratio": 0.72,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Kalstore®",
+  "brand_stripped": false
+}

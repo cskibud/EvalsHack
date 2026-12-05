@@ -1,0 +1,89 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: works, STUDIO, awards, method, contact
+
+Content, in order (images are referenced as IMAGE n):
+link: studio
+p: Let’s chat
+p: drop us an email
+link: LKDN
+link: Linkedin
+link: Instagram
+link: insta
+link: ENG
+link: FR
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+p: book a call
+h1: Creative studio in Paris
+h2: Most brands produce content. We prefer ideas.
+h2: Good brands communicate. Great brands surprise.
+h2: Utopia
+p: Where taste meets meaning.
+link: explore
+h2: Aurbse
+p: A living instrument for reading territory.
+h2: In_Cognita
+p: Seize the unexpected: the invisible, made visible.
+h2: Lgm
+p: Swiss clarity for French engineering.
+h2: Haptify
+p: Branding the forgotten sense.
+link: View all
+h2: Forms follow perspective.
+h2: founders & management
+h2: creative partners
+link: Not your question? Ask us.
+p: Choose the branding studio that can explain how it decides, not only show what it has made. Before you sign, check seven things you can verify in one meeting: who does the work, how many directions you will see, how the price is set, what sets the timeline, what proof you can check yourself, how AI is used, and what you keep afterwards.
+link: Read more
+p: A luxury website works when every interaction is decided, not decorated. Fewer elements, each one deliberate. The site is not a catalogue. It is the brand's point of view, held in motion. Identity and site should be designed as one piece of work, not two disciplines.
+p: A brand identity takes four to six weeks for a young brand, six to ten weeks for an established company. Identity and website together: under six months. What sets the pace is how fast decisions are made, Brandow fast files are produced. For LGM, both were delivered in time for a launch at a major trade show.
+p: An advertising agency sells campaigns. A branding studio decides what the brand is, then every form follows: name, identity, site, campaign, space. If your problem is that the brand cannot be explained in three sentences, you need the decision first. The campaign comes after.
+p: At Brandin', a logotype starts at €3,000 and a complete brand identity at €7,500, as a fixed fee. The price depends on scope: how many forms the identity has to hold, how many markets, how many rounds. No day rates. You know what is included before the work starts.
+h2: Let’s start from Brandin’
+p: ask us anything
+link: Behance
+h2: ©2026 — Founded by Sara Guedj & Pierre Patrault — +33 1 89 48 02 99
+link: Pierre Patrault
+link: Thomas Carré
+link: Guillaume Perrette
+link: AWARDS
+link: METHOD
+link: Privacy policy
+button: Decline
+button: Accept
+button: ASK US
+button: Close
+button: Send
+
+Images:
+IMAGE 0: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4026551468ed05521_coeur-bulle-nb.webp  (alt: Black and white heart shape wrapped in bubble wrap on a transparent background.)
+IMAGE 1: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf3288a762026817436_papier-froisse.webp  (alt: Crinkled, shiny metallic blue foil forming a star-like abstract shape.)
+IMAGE 2: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf33377567d8f2bd507_asterix.webp  (alt: Black shiny balloon shaped like an asterisk symbol with six rounded arms.)
+IMAGE 3: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cbb4dfa4268c289f_smiley.webp  (alt: Crinkled metallic foil shaped like a smiley face with eyes and a smile.)
+IMAGE 4: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101bf4d60716b3d6959657_bonbon.webp  (alt: A candy wrapped in shiny, crinkled silver foil with twisted ends on both sides.)
+IMAGE 5: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a101c34913dd6111b16324e_chwing.webp  (alt: Close-up of a textured dollop of smooth pink cream or frosting with glossy highlights.)
+IMAGE 6: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfc0_sac-plastic.webp  (alt: Shiny black plastic shopping bag with handles on a transparent background.)
+IMAGE 7: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a708485f3984771b5bfd6_chien.webp  (alt: Shiny pink balloon sculpture shaped like a dog on a dark gradient background.)
+IMAGE 8: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084f7d5b72a2a90fb9f_piniata.webp  (alt: Shiny silver pom-pom with metallic fringes used for cheerleading or decoration.)
+IMAGE 9: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a7084cd10902f9b8c60cb_ballon.webp  (alt: Deflated pink balloon with visible wrinkles and folds on a transparent background.)
+IMAGE 10: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a70847eeb828c7456d387_cube.webp  (alt: A shiny blue inflated cube-shaped object with visible creases and folds.)
+IMAGE 11: https://cdn.prod.website-files.com/6a0c501c42b9751b78a9d1a7/6a3a70843445399a04fbee92_bouee.webp  (alt: Inflatable shiny mauve ring float with creases and folds on a transparent background.)

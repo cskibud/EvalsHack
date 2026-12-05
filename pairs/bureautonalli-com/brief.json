@@ -1,0 +1,152 @@
+{
+  "pair_id": "bureautonalli-com",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "EN",
+    "FR",
+    "P r o j e c t s",
+    "I n s i g h t s",
+    "S t u d i o"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Let’s Talk"
+    },
+    {
+      "type": "p",
+      "text": "Who We Are"
+    },
+    {
+      "type": "h1",
+      "text": "Independent creative CGI studio in Paris. Creative direction and visual storytelling rooted in intention. A dialogue between form, light, and meaning…"
+    },
+    {
+      "type": "p",
+      "text": "Our Expertise"
+    },
+    {
+      "type": "p",
+      "text": "Campaign Strategy & Creative Direction"
+    },
+    {
+      "type": "p",
+      "text": "Visual Content & Short Film"
+    },
+    {
+      "type": "p",
+      "text": "Object & Spatial Design"
+    },
+    {
+      "type": "p",
+      "text": "AI-powered Creation & Innovation"
+    },
+    {
+      "type": "p",
+      "text": "YSL Beauty"
+    },
+    {
+      "type": "p",
+      "text": "Libre Berry Crush Digital Capsule"
+    },
+    {
+      "type": "p",
+      "text": "2026"
+    },
+    {
+      "type": "p",
+      "text": "View"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Miu Miu"
+    },
+    {
+      "type": "p",
+      "text": "Miutine Digital Capsule"
+    },
+    {
+      "type": "p",
+      "text": "2025"
+    },
+    {
+      "type": "p",
+      "text": "Ralph Lauren"
+    },
+    {
+      "type": "p",
+      "text": "Polo 67 Digital Campaign"
+    },
+    {
+      "type": "p",
+      "text": "Louis Vuitton"
+    },
+    {
+      "type": "p",
+      "text": "High Jewellery CGI Exploration"
+    },
+    {
+      "type": "p",
+      "text": "Vanilla Couture Product Development"
+    },
+    {
+      "type": "p",
+      "text": "AZZARO"
+    },
+    {
+      "type": "p",
+      "text": "Elixir Campaign"
+    },
+    {
+      "type": "p",
+      "text": "BALENCIAGA"
+    },
+    {
+      "type": "p",
+      "text": "Production for E-commerce"
+    },
+    {
+      "type": "p",
+      "text": "2024"
+    },
+    {
+      "type": "p",
+      "text": "L'Oréal"
+    },
+    {
+      "type": "p",
+      "text": "Absolut Repair Molecular Oil FOOH"
+    },
+    {
+      "type": "p",
+      "text": "Paris"
+    },
+    {
+      "type": "link",
+      "text": "Legal Mentions"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy and Personal Data"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/Eok26RFxs6HcyLAymjZNbM3Ywc.png?width=752&height=78",
+      "alt": "Brand"
+    },
+    {
+      "src": "https://framerusercontent.com/images/8ffkKdHpwMQoCDsTGmPfmYUicac.svg?width=14&height=14",
+      "alt": ""
+    }
+  ]
+}

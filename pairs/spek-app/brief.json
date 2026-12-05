@@ -1,0 +1,601 @@
+{
+  "pair_id": "spek-app",
+  "page_type": "startup",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand",
+    "Product",
+    "Customers",
+    "Pricing",
+    "Changelog",
+    "Talk to sales",
+    "Sign in",
+    "Ranking analytics",
+    "Marketing teams",
+    "Vs Sensor Tower"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "link",
+      "text": "See what’s new in Brand Changelog"
+    },
+    {
+      "type": "h1",
+      "text": "Grow your app with self-learning marketing agents with Codex with C o d e x C h a t G P T C l a u d e C l a u d e C o d e G r o k B o t M u s e O p e n A I d o t s O p e n C l a w H e r m e s A g e n t"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "link",
+      "text": "Get started"
+    },
+    {
+      "type": "button",
+      "text": "ASO Update"
+    },
+    {
+      "type": "button",
+      "text": "Where are installs up?"
+    },
+    {
+      "type": "button",
+      "text": "Which terms dropped out?"
+    },
+    {
+      "type": "button",
+      "text": "Which terms are missing?"
+    },
+    {
+      "type": "button",
+      "text": "Show me Headspace ads"
+    },
+    {
+      "type": "button",
+      "text": "Fastest 🇺🇸 US growth"
+    },
+    {
+      "type": "button",
+      "text": "Fastest campaign payback"
+    },
+    {
+      "type": "button",
+      "text": "Which headlines repeat?"
+    },
+    {
+      "type": "button",
+      "text": "App Store ads by country"
+    },
+    {
+      "type": "button",
+      "text": "Who runs Instagram ads?"
+    },
+    {
+      "type": "button",
+      "text": "Where is CPI rising?"
+    },
+    {
+      "type": "button",
+      "text": "Revenue per download"
+    },
+    {
+      "type": "p",
+      "text": "What would you like me to help you improve?"
+    },
+    {
+      "type": "p",
+      "text": "Which sleep keyword should we prioritize in the 🇺🇸 US ?"
+    },
+    {
+      "type": "p",
+      "text": "I’d replace “relaxation” with “bedtime stories” in the 🇺🇸 US keyword field. The search fits Calm’s narrated Sleep Stories, but Calm slipped from #8 to #13 for it this week."
+    },
+    {
+      "type": "button",
+      "text": "Suggestions 14"
+    },
+    {
+      "type": "button",
+      "text": "Good 21"
+    },
+    {
+      "type": "button",
+      "text": "All countries"
+    },
+    {
+      "type": "h2",
+      "text": "Name 3"
+    },
+    {
+      "type": "h2",
+      "text": "Subtitle 1"
+    },
+    {
+      "type": "h2",
+      "text": "Keywords 10"
+    },
+    {
+      "type": "h3",
+      "text": "Needs attention"
+    },
+    {
+      "type": "h3",
+      "text": "Opportunities"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "blockquote",
+      "text": "Brand turned hours of manual research into a system that keeps learning & pushing our growth forward."
+    },
+    {
+      "type": "figcaption",
+      "text": "Murat Odemis Founder, UNIVENN"
+    },
+    {
+      "type": "h2",
+      "text": "You needed a marketing structure to scale, so we built Brand"
+    },
+    {
+      "type": "p",
+      "text": "Every app founder has that spreadsheet of keywords, competitor ads and revenue estimates. Now you can just ask."
+    },
+    {
+      "type": "li",
+      "text": "sleep meditation +5"
+    },
+    {
+      "type": "li",
+      "text": "meditation +3"
+    },
+    {
+      "type": "li",
+      "text": "guided meditation +4"
+    },
+    {
+      "type": "li",
+      "text": "sleep stories +3"
+    },
+    {
+      "type": "li",
+      "text": "deep sleep +6"
+    },
+    {
+      "type": "li",
+      "text": "body scan +2"
+    },
+    {
+      "type": "li",
+      "text": "rain sounds +4"
+    },
+    {
+      "type": "li",
+      "text": "box breathing +3"
+    },
+    {
+      "type": "li",
+      "text": "white noise +2"
+    },
+    {
+      "type": "li",
+      "text": "sleep sounds +2"
+    },
+    {
+      "type": "h2",
+      "text": "Research your app and its competitors"
+    },
+    {
+      "type": "h3",
+      "text": "Clay"
+    },
+    {
+      "type": "p",
+      "text": "Marketing"
+    },
+    {
+      "type": "li",
+      "text": "How should our ad open?"
+    },
+    {
+      "type": "li",
+      "text": "Which collage terms fit?"
+    },
+    {
+      "type": "p",
+      "text": "Research"
+    },
+    {
+      "type": "li",
+      "text": "How do our templates rank?"
+    },
+    {
+      "type": "li",
+      "text": "Where do creators get stuck?"
+    },
+    {
+      "type": "li",
+      "text": "How do rivals pitch templates?"
+    },
+    {
+      "type": "h3",
+      "text": "Aesthetic"
+    },
+    {
+      "type": "li",
+      "text": "Which theme should lead?"
+    },
+    {
+      "type": "li",
+      "text": "How do people find icons?"
+    },
+    {
+      "type": "li",
+      "text": "Which screenshot gets a tap?"
+    },
+    {
+      "type": "li",
+      "text": "Is widget setup too long?"
+    },
+    {
+      "type": "li",
+      "text": "Where do rival widgets rank?"
+    },
+    {
+      "type": "li",
+      "text": "What belongs in a paid pack?"
+    },
+    {
+      "type": "li",
+      "text": "What do reviewers want?"
+    },
+    {
+      "type": "h3",
+      "text": "Whisper"
+    },
+    {
+      "type": "li",
+      "text": "Is our store pitch clear?"
+    },
+    {
+      "type": "li",
+      "text": "What pairs with “voice memo”?"
+    },
+    {
+      "type": "li",
+      "text": "How do accents affect accuracy?"
+    },
+    {
+      "type": "li",
+      "text": "Can a rival rank for dictation?"
+    },
+    {
+      "type": "h3",
+      "text": "Kompanion"
+    },
+    {
+      "type": "li",
+      "text": "How do we pitch a challenge?"
+    },
+    {
+      "type": "li",
+      "text": "How do people find meal plans?"
+    },
+    {
+      "type": "li",
+      "text": "When do streaks break?"
+    },
+    {
+      "type": "li",
+      "text": "Which reminder time works?"
+    },
+    {
+      "type": "li",
+      "text": "Is our listing easy to find?"
+    },
+    {
+      "type": "li",
+      "text": "What do rival plans promise?"
+    },
+    {
+      "type": "h2",
+      "text": "Recently shipped"
+    },
+    {
+      "type": "link",
+      "text": "Your next market, already selected"
+    },
+    {
+      "type": "p",
+      "text": "Generate suggestions now starts with markets you haven't researched yet. Markets you've already worked on are marked Reviewed, so you can expand your reach without accidentally repeating the last run."
+    },
+    {
+      "type": "link",
+      "text": "New languages, more ways in"
+    },
+    {
+      "type": "p",
+      "text": "An English listing shouldn't limit the markets you explore. Brand now offers better support for discovering keyword opportunities in other languages."
+    },
+    {
+      "type": "link",
+      "text": "A clearer path into new markets"
+    },
+    {
+      "type": "p",
+      "text": "Localized drafts now have a clearer place in the Editor. Languages with prepared suggestions are marked Suggestions waiting, even before the localization is open in App Store Connect."
+    },
+    {
+      "type": "link",
+      "text": "Set your competitive context"
+    },
+    {
+      "type": "p",
+      "text": "Competitor setup now starts with a focused search. Find the apps that matter to your category and choose the rivals you want the Agent to research."
+    },
+    {
+      "type": "link",
+      "text": "Less pinch, more progress"
+    },
+    {
+      "type": "p",
+      "text": "Keyword research and proposal review fit smaller screens more naturally. Keyword tables become stacked cards, country labels sit above their changes, and section tabs scroll without crowding the page actions."
+    },
+    {
+      "type": "link",
+      "text": "Every keyword decision, in context"
+    },
+    {
+      "type": "p",
+      "text": "The Needs attention view now groups keywords by market. Open a removal to inspect the affected phrases alongside rank, estimated volume, relevance, and chance."
+    },
+    {
+      "type": "link",
+      "text": "Cleaner signals, clearer trends"
+    },
+    {
+      "type": "p",
+      "text": "A day that's still collecting observations should not look like a sudden drop. Analytics now leaves incomplete days out of the trend instead of treating missing observations as lost visibility."
+    },
+    {
+      "type": "link",
+      "text": "Your listing has a memory"
+    },
+    {
+      "type": "p",
+      "text": "Listing history now keeps an archive of the App Store versions Brand has observed. Older updates remain on your timeline even after they leave App Store Connect's available version history."
+    },
+    {
+      "type": "link",
+      "text": "Meet Analytics"
+    },
+    {
+      "type": "p",
+      "text": "A dedicated view of your app's App Store search visibility. Follow tracked keyword rankings, compare competitor share of voice, and explore how the picture changes from one country to another."
+    },
+    {
+      "type": "link",
+      "text": "Your brand, your boundaries"
+    },
+    {
+      "type": "p",
+      "text": "Keyword suggestions now better respect your brand preferences across markets, with fewer unwanted competitor names in proposed listing text."
+    },
+    {
+      "type": "link",
+      "text": "Research each market in its own language"
+    },
+    {
+      "type": "p",
+      "text": "The Agent writes for the country you are shipping to, not a translated copy of the US listing. You choose which markets go into a run; the rest stay out of that draft."
+    },
+    {
+      "type": "link",
+      "text": "Accept or reject one keyword at a time"
+    },
+    {
+      "type": "p",
+      "text": "Each chip shows the current word next to the proposed one. Tap a chip for Target and Related, then keep or drop that change without touching the rest of the field."
+    },
+    {
+      "type": "h2",
+      "text": "Your next stage of growth starts with Brand"
+    },
+    {
+      "type": "h2",
+      "text": "AI Agents"
+    },
+    {
+      "type": "li",
+      "text": "ChatGPT"
+    },
+    {
+      "type": "li",
+      "text": "OpenAI dots"
+    },
+    {
+      "type": "li",
+      "text": "Claude"
+    },
+    {
+      "type": "li",
+      "text": "Claude Duet"
+    },
+    {
+      "type": "li",
+      "text": "Claude Cowork"
+    },
+    {
+      "type": "li",
+      "text": "Claude Code"
+    },
+    {
+      "type": "li",
+      "text": "Codex"
+    },
+    {
+      "type": "li",
+      "text": "Cursor"
+    },
+    {
+      "type": "li",
+      "text": "Gemini"
+    },
+    {
+      "type": "li",
+      "text": "OpenClaw"
+    },
+    {
+      "type": "li",
+      "text": "Hermes Agent"
+    },
+    {
+      "type": "li",
+      "text": "Grok Bot"
+    },
+    {
+      "type": "li",
+      "text": "Grok Build"
+    },
+    {
+      "type": "li",
+      "text": "DeepSeek"
+    },
+    {
+      "type": "li",
+      "text": "Kimi K3"
+    },
+    {
+      "type": "li",
+      "text": "Muse"
+    },
+    {
+      "type": "li",
+      "text": "Manus"
+    },
+    {
+      "type": "li",
+      "text": "Cue"
+    },
+    {
+      "type": "li",
+      "text": "Perplexity Computer"
+    },
+    {
+      "type": "li",
+      "text": "Paperclip"
+    },
+    {
+      "type": "h2",
+      "text": "Use cases"
+    },
+    {
+      "type": "h2",
+      "text": "Alternatives"
+    },
+    {
+      "type": "h2",
+      "text": "Reports"
+    },
+    {
+      "type": "h2",
+      "text": "Connect"
+    },
+    {
+      "type": "h2",
+      "text": "Resources"
+    },
+    {
+      "type": "h2",
+      "text": "Company"
+    },
+    {
+      "type": "h2",
+      "text": "Legal"
+    },
+    {
+      "type": "p",
+      "text": "Self-learning marketing agents"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://spek.app/brand-marks/codex.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/chatgpt.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/claude.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/claude-code.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/grok-bot.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/muse.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/openai-dots.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/openclaw.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/brand-marks/hermes-agent.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    },
+    {
+      "src": "https://spek.app/marketing/landing2/dock/grok.svg?dpl=dpl_BoE6KfymYUG34HzwSvNnPudxZ54N",
+      "alt": ""
+    }
+  ]
+}

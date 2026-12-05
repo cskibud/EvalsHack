@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Human-AI Collaboration & Workflows</title>
+<style>
+  :root{
+    --ink:#141414;
+    --muted:#6b6b6b;
+    --line:#e6e6e6;
+    --bg:#fafaf8;
+    --card:#ffffff;
+    --accent:#1f5eff;
+    --accent-soft:#eef2ff;
+    --ok:#0f8a52;
+    --warn:#b45309;
+    --radius:14px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    font-size:16px;
+  }
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
+
+  /* NAV */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,250,248,.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex;align-items:center;gap:28px;
+    height:68px;
+  }
+  .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;margin-right:auto}
+  .logo span{color:var(--accent)}
+  nav a.navlink{font-size:14.5px;color:var(--muted);font-weight:500;transition:color .15s}
+  nav a.navlink:hover{color:var(--ink)}
+  .nav-cta{
+    font-size:14px;font-weight:600;color:#fff;background:var(--ink);
+    padding:9px 18px;border-radius:999px;transition:opacity .15s;
+  }
+  .nav-cta:hover{opacity:.85}
+  .menu-btn{
+    font-size:14px;font-weight:600;background:#fff;border:1px solid var(--line);
+    padding:9px 16px;border-radius:999px;cursor:pointer;color:var(--ink);
+  }
+
+  /* HERO */
+  .hero{padding:96px 0 64px}
+  .hero h1{
+    font-size:56px;line-height:1.06;letter-spacing:-.03em;font-weight:700;
+    max-width:900px;
+  }
+  .hero p{
+    font-size:19px;color:var(--muted);max-width:640px;margin-top:26px;
+  }
+  .hero-actions{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:15px;font-weight:600;padding:13px 24px;border-radius:999px;
+    cursor:pointer;border:1px solid transparent;transition:all .15s;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#1749d6}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:#c9c9c9}
+  .btn-sm{padding:8px 15px;font-size:13.5px}
+  .btn-pause{background:#fff;border-color:var(--line);color:var(--muted);font-weight:500}
+
+  .toggle-row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+
+  /* SECTION HEADINGS */
+  section{padding:72px 0}
+  .eyebrow{
+    font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:14px;
+  }
+  h2{
+    font-size:38px;line-height:1.12;letter-spacing:-.025em;font-weight:700;max-width:760px;
+  }
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+  .link-arrow{
+    font-size:15px;font-weight:600;color:var(--accent);display:inline-flex;align-items:center;gap:6px;
+  }
+  .link-arrow:hover{text-decoration:underline}
+
+  /* PATTERN CARDS */
+  .pattern{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;margin-bottom:22px;
+    box-shadow:0 1px 2px rgba(0,0,0,.03);
+  }
+  .pattern-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+  .pattern-top .link-arrow{font-size:14px}
+  .badge{
+    display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;padding:5px 11px;border-radius:999px;
+    background:var(--accent-soft);color:var(--accent);
+  }
+  .badge.gray{background:#f1f1ef;color:var(--muted)}
+  .badge.ok{background:#e8f5ee;color:var(--ok)}
+  .badge.warn{background:#fef3e2;color:var(--warn)}
+
+  /* UI MOCK */
+  .ui{
+    background:#fbfbfa;border:1px solid var(--line);border-radius:12px;padding:22px;
+    font-size:14.5px;
+  }
+  .ui + .ui{margin-top:16px}
+  .ui .note{color:var(--muted);font-size:13.5px}
+  .ui .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line)}
+  .ui .row:last-child{border-bottom:none}
+  .ui .row .k{color:var(--muted);font-size:13.5px}
+  .ui .row .v{font-weight:600;text-align:right}
+  .ui .row .v .src{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+  .ui ul.checks li{padding:6px 0;font-size:14px}
+  .ui ul.checks li::before{content:"";display:inline-block;width:0}
+  .ui .talk li{padding:7px 0;border-bottom:1px solid #f0f0ee;font-size:14.5px}
+  .ui .talk li:last-child{border-bottom:none}
+  .ui .field{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .ui .field:last-child{border-bottom:none}
+  .ui .field .k{color:var(--muted)}
+  .ui .field .v{font-weight:600}
+  .ui .field .v .src{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+  .ui .actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .ui .draft{
+    background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:8px;
+    font-size:14.5px;line-height:1.6;
+  }
+  .ui .draft mark{background:#fff3b0;padding:1px 3px;border-radius:3px}
+  .ui .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .chip{
+    font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:var(--muted);cursor:pointer;
+  }
+  .chip.active{background:var(--accent-soft);border-color:#c9d6ff;color:var(--accent)}
+  .status-ok{color:var(--ok);font-weight:600;font-size:13.5px;margin-top:12px;display:flex;align-items:center;gap:6px}
+  .status-warn{color:var(--warn);font-weight:600;font-size:13.5px;margin-top:12px;display:flex;align-items:center;gap:6px}
+  .progress li{
+    display:flex;align-items:center;gap:10px;padding:9px 0;font-size:14px;color:var(--muted);
+  }
+  .progress li .dot{
+    width:18px;height:18px;border-radius:50%;border:2px solid var(--line);
+    flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:11px;
+  }
+  .progress li.done .dot{background:var(--ok);border-color:var(--ok);color:#fff}
+  .progress li.done{color:var(--ink)}
+  .progress li.active .dot{border-color:var(--accent)}
+  .progress li.active{color:var(--ink);font-weight:600}
+  .big-answer{font-size:17px;font-weight:600;margin-top:14px}
+  .big-answer span{color:var(--accent)}
+  .quote{
+    border-left:3px solid var(--accent);padding:10px 16px;background:#fff;
+    border-radius:0 8px 8px 0;font-size:14.5px;color:var(--ink);margin-top:8px;
+  }
+  .quote .cite{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+  .confidence{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#e8f5ee;color:var(--ok)}
+  .confidence.mid{background:#fef3e2;color:var(--warn)}
+  .scan{
+    background:#fff;border:1px dashed #d9d9d5;border-radius:10px;padding:16px;margin-top:12px;font-size:13.5px;
+  }
+  .scan .label{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-bottom:8px}
+  .friction{
+    background:#fff8ef;border:1px solid #f5dcb8;border-radius:10px;padding:16px;font-size:14px;margin-top:14px;
+  }
+  .friction .why{font-size:13px;color:var(--muted);margin-top:6px}
+  .rec{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px;font-size:14px}
+  .rec .rec-line{font-weight:600;margin-bottom:8px}
+  .rec .note{font-size:13px;color:var(--muted)}
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;font-size:14px}
+  .step .step-h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:10px}
+  .step .val{font-weight:600;margin-bottom:6px}
+  .step .diff{font-size:13px;color:var(--warn)}
+  .step .actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .expect{
+    background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:12px;font-size:14px;
+  }
+  .expect .h{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:10px}
+  .expect ul li{padding:5px 0;font-size:13.5px}
+  .expect ul li .sym{display:inline-block;width:18px;font-weight:700}
+  .sym-ok{color:var(--ok)}
+  .sym-warn{color:var(--warn)}
+  .sym-role{color:var(--accent)}
+  .inline-check{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--warn);font-weight:600;background:#fef3e2;padding:3px 9px;border-radius:999px;margin-left:6px}
+  .date-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .date-row:last-child{border-bottom:none}
+  .date-row .k{color:var(--muted)}
+  .date-row .v{font-weight:600}
+  .date-row .v.corrected{color:var(--ok)}
+  .recalc{
+    background:#eef2ff;border:1px solid #c9d6ff;border-radius:10px;padding:14px;margin-top:14px;font-size:13.5px;
+  }
+  .recalc .actions{display:flex;gap:8px;margin-top:10px}
+  .lock{font-size:12px;font-weight:700;color:var(--warn);background:#fef3e2;padding:3px 9px;border-radius:999px}
+  .tasktable{width:100%;border-collapse:collapse;font-size:14px}
+  .tasktable th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);padding:10px 8px;border-bottom:1px solid var(--line)}
+  .tasktable td{padding:12px 8px;border-bottom:1px solid #f0f0ee}
+  .tasktable td:last-child{text-align:center}
+  .tasktable .ai{color:var(--muted)}
+  .tasktable .both{color:var(--accent);font-weight:600}
+  .tasktable .you{color:var(--ink);font-weight:700}
+  .evidence li{padding:6px 0;font-size:14px}
+  .evidence li .sym{color:var(--ok);font-weight:700;margin-right:6px}
+  .q-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;font-size:15px;margin-top:8px}
+  .q-box .q{font-weight:600;margin-bottom:10px}
+  .q-box .hint{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+  .q-box ul li{padding:6px 0;font-size:14px}
+  .q-box ul li .sym{display:inline-block;width:18px;font-weight:700}
+  .caption{font-size:13px;color:var(--muted);margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .caption .sep{color:#cfcfcb}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:48px 0;margin-top:40px;background:#fff}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .foot .links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot a:hover{color:var(--ink)}
+  .foot .logo{font-size:17px;color:var(--ink)}
+
+  @media (max-width:900px){
+    .hero h1{font-size:40px}
+    h2{font-size:30px}
+    .steps{grid-template-columns:1fr}
+    nav .navlink{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#" class="logo">Brand<span>.</span></a>
+      <a href="#" class="navlink">Brand</a>
+      <a href="#patterns" class="navlink">Problems</a>
+      <a href="#patterns" class="navlink">Patterns</a>
+      <a href="#knowledge" class="navlink">Knowledge</a>
+      <a href="#help" class="navlink">How I help</a>
+      <a href="#" class="navlink">PL</a>
+      <a href="#" class="navlink">Log in</a>
+      <button class="menu-btn">Menu</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Design human‑AI collaboration &amp; workflows that drive real AI adoption</h1>
+      <p>Most AI rollouts stall after the training. Brand gives your team proven patterns, diagnostic tools and audits to make AI part of everyday work.</p>
+      <div class="hero-actions">
+        <a href="#patterns" class="btn btn-primary">See the patterns</a>
+      </div>
+      <div class="toggle-row">
+        <button class="btn btn-ghost btn-sm">Without the pattern</button>
+        <button class="btn btn-primary btn-sm">With the pattern</button>
+        <button class="btn btn-pause btn-sm">❚❚ Pause</button>
+      </div>
+      <div style="margin-top:18px">
+        <a href="#patterns" class="link-arrow">See the pattern →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE -->
+  <section id="knowledge">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Behavioral knowledge</div>
+          <h2>Behavioral knowledge, shown in the interface</h2>
+        </div>
+        <a href="#patterns" class="link-arrow">All patterns →</a>
+      </div>
+
+      <!-- Pattern C1 -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C1 · Triage</span>
+          <a href="#patterns" class="link-arrow">With the pattern C1 →</a>
+        </div>
+        <div class="ui">
+          <p class="note">ⓘ I will read 6 tickets. Nothing will be sent or changed.</p>
+          <p style="font-weight:600;margin-top:14px">Summary of 6 overnight tickets:</p>
+          <ul class="checks" style="margin-top:6px">
+            <li>2 urgent: payment outage ( #4830 ), VIP complaint ( #4826 )</li>
+            <li>3 routine: address change ( #4824 ), invoice ( #4825 ), delivery status ( #4827 )</li>
+            <li>1 to clarify: missing order number ( #4829 )</li>
+          </ul>
+        </div>
+        <div class="caption">
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C2 -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C2 · Complaint handling</span>
+          <a href="#patterns" class="link-arrow">With the pattern C2 →</a>
+        </div>
+        <div class="ui">
+          <p style="font-weight:600">The parcel arrived damaged. Photos and the waybill are attached. What now?</p>
+          <ul class="checks" style="margin-top:10px">
+            <li>✓ Photos: damaged box and product</li>
+            <li>✓ Waybill: delivered on Nov 22</li>
+            <li>? Not checked: stock availability</li>
+          </ul>
+          <p class="note" style="margin-top:14px">This is the customer's third complaint this year. The last two were about deliveries from the Poznań warehouse.</p>
+          <p style="font-weight:600;margin-top:14px">Talking points:</p>
+          <ul class="talk" style="margin-top:6px">
+            <li>Third complaint this year, each time shipped from Poznań</li>
+            <li>Done: 2 product replacements, the last on Oct 12</li>
+            <li>To offer: deliveries from another warehouse</li>
+            <li>To agree: whether the order from Nov 28 is also at risk</li>
+          </ul>
+          <p class="note" style="margin-top:14px">You lead the call. Paste what you agreed, and I'll update the case.</p>
+          <div class="quote">
+            §7. For each day of delay, the Supplier will pay a contractual penalty of 0.5% of the order value.
+          </div>
+        </div>
+        <div class="caption">
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C3 -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C3 · Order intake</span>
+          <a href="#patterns" class="link-arrow">With the pattern C3 →</a>
+        </div>
+        <div class="ui">
+          <p class="note">Email from: Lipowa Ltd. “Hello, please send 120 K40 boxes, delivery to the Poznań warehouse as usual.”</p>
+          <p style="font-weight:600;margin-top:12px">AI filled 4 of 5 fields · 1 to complete</p>
+          <div style="margin-top:8px">
+            <div class="field"><span class="k">Customer</span><span class="v">Lipowa Ltd.<span class="src">from email</span></span></div>
+            <div class="field"><span class="k">Product</span><span class="v">Box K40<span class="src">from email</span></span></div>
+            <div class="field"><span class="k">Quantity</span><span class="v">120 pcs<span class="src">from email</span></span></div>
+            <div class="field"><span class="k">Deliver to</span><span class="v">Poznań warehouse, 4 Składowa St.<span class="src">from customer history</span></span></div>
+            <div class="field"><span class="k">Delivery date</span><span class="v">12/05/2026 <span class="badge ok" style="margin-left:6px">✓ filled in by you</span></span></div>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary btn-sm">Create order</button>
+            <button class="btn btn-ghost btn-sm">Discard</button>
+          </div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C3 reply -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C3 · Reply drafting</span>
+          <a href="#patterns" class="link-arrow">With the pattern C3 →</a>
+        </div>
+        <div class="ui">
+          <p class="note">Reply to complaint #4821 draft · you are editing</p>
+          <div class="draft">
+            Dear Customer,<br><br>
+            we hereby kindly inform you that, further to your previous correspondence, we confirm the acceptance of the complaint <mark>we confirm that we have received your complaint</mark> . We will reply within 14 days.
+          </div>
+          <div class="toolbar">
+            <span class="chip">✦ Simplify</span>
+            <span class="chip">Shorten</span>
+            <span class="chip">Change tone ▾</span>
+            <span class="chip active">Apply</span>
+            <span class="chip">Edit</span>
+            <span class="chip">Discard</span>
+          </div>
+          <div class="status-ok">✓ Selected passage changed <a href="#" style="color:var(--muted);font-weight:500;margin-left:8px">Undo</a></div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>AI built into the object</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C4 -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C4 · Contract search</span>
+          <a href="#patterns" class="link-arrow">With the pattern C4 →</a>
+        </div>
+        <div class="ui">
+          <ul class="progress">
+            <li class="done"><span class="dot">✓</span>Searching 248 contracts</li>
+            <li class="done"><span class="dot">✓</span>Selecting contracts with a late-delivery penalty</li>
+            <li class="active"><span class="dot"></span>Comparing penalty amounts</li>
+          </ul>
+          <p class="big-answer" style="margin-top:14px">Found 12 contracts with a late-delivery penalty.</p>
+          <p style="margin-top:10px">Done. In 12 contracts, penalties range from 0.1% to 1% of the value per day. Highest: Brzozowa, §11.</p>
+          <ul class="checks" style="margin-top:12px">
+            <li>✓ Searched 248 contracts from 2022–2026</li>
+            <li>? No 2024 amendment found for contract 3/2024. Check the archive.</li>
+          </ul>
+        </div>
+        <div class="caption">
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C4 bulk actions -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C4 · Bulk actions</span>
+          <a href="#patterns" class="link-arrow">With the pattern C4 →</a>
+        </div>
+        <div class="ui">
+          <div style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px">
+            <p style="font-weight:600">Bigger impact: messages will reach customers</p>
+            <ul class="checks" style="margin-top:10px">
+              <li>1 Close 26 resolved tickets</li>
+              <li>2 Notify 12 customers about closing <span class="note">Bigger impact: messages will reach customers</span></li>
+              <li>3 Add a note to 38 cases</li>
+            </ul>
+            <div class="actions">
+              <button class="btn btn-primary btn-sm">Send</button>
+              <button class="btn btn-ghost btn-sm">Drafts only</button>
+            </div>
+          </div>
+        </div>
+        <div class="caption">
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C5 invoice -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C5 · Invoice reading</span>
+          <a href="#patterns" class="link-arrow">With the pattern C5 →</a>
+        </div>
+        <div class="ui">
+          <p style="font-weight:600">Invoice INV/2026/0912</p>
+          <p class="note">Lipowa Ltd. · PDF scan, 1 page</p>
+          <div style="margin-top:12px">
+            <div class="row"><span class="k">Vendor</span><span class="v">Lipowa Ltd. <span class="confidence">High confidence</span></span></div>
+            <div class="row"><span class="k">Gross amount</span><span class="v">PLN 12,480.00 <span class="confidence">High confidence</span></span></div>
+            <div class="row"><span class="k">Due date</span><span class="v">12/14/2026 <span class="badge ok">✓ checked by you</span></span></div>
+          </div>
+          <p class="status-warn">Date read from a low-quality scan. Check it in the document.</p>
+          <div class="scan">
+            <div class="label">Show in scan</div>
+            Scan excerpt · top right corner<br>
+            <strong>Due date: 12/14/2026</strong>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary btn-sm">Approve for payment</button>
+          </div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>Confidence signal</span><span class="sep">·</span>
+          <span>Calibrated trust</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C5 claim -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C5 · Claim review</span>
+          <a href="#patterns" class="link-arrow">With the pattern C5 →</a>
+        </div>
+        <div class="ui">
+          <p style="font-weight:600">Claim 2026/4471 · water damage in an apartment</p>
+          <p class="note">Claim: PLN 18,400 · customer since 2015</p>
+          <div class="friction">
+            You see this because the amount is over PLN 10,000 and AI is not sure about the date of the incident.
+            <div class="why">1. What date of the incident is in the customer's statement? <a href="#" class="link-arrow">Open statement</a> 03/12/2026</div>
+            <div class="why" style="margin-top:8px">2. What would have to be true for the denial to be wrong?<br>The date in the policy is different<br>The incident is covered</div>
+          </div>
+          <div class="rec">
+            <div class="rec-line">AI recommendation: deny payout.</div>
+            <div class="note">Note: the date in the statement (Mar 12) differs from the date in the report (Mar 21). The decision goes to a random quality review, whatever you choose.</div>
+            <div class="actions">
+              <button class="btn btn-primary btn-sm">Approve payout</button>
+              <button class="btn btn-ghost btn-sm">Approve denial</button>
+            </div>
+          </div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>Targeted friction</span><span class="sep">·</span>
+          <span>Calibrated trust</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C6 expectation -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C6 · Expectation setting</span>
+          <a href="#patterns" class="link-arrow">With the pattern C6 →</a>
+        </div>
+        <div class="ui">
+          <div class="expect">
+            <div class="h">Before you start</div>
+            <p class="note">1 minute to read · you'll see this only once</p>
+            <ul style="margin-top:10px">
+              <li><span class="sym sym-ok">✓</span>Does well: summarizes long contracts, finds similar clauses</li>
+              <li><span class="sym sym-warn">!</span>Can be wrong: dates from scans, amounts in tables</li>
+              <li><span class="sym sym-role">◎</span>Your role: you check the marked places, you decide what goes to the customer</li>
+            </ul>
+            <p style="margin-top:12px">I'll mark places where I may be wrong as “to check”.</p>
+          </div>
+          <div style="margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px">
+            <div class="date-row"><span class="k">Notice period ends</span><span class="v">11/14/2026 <span class="inline-check">To check: date read from a scan</span></span></div>
+            <a href="#" class="link-arrow" style="margin-top:10px;display:inline-block">Open source</a>
+          </div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>Expectation setting</span><span class="sep">·</span>
+          <span>Errors and recovery</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C6 correction -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C6 · Correction</span>
+          <a href="#patterns" class="link-arrow">With the pattern C6 →</a>
+        </div>
+        <div class="ui">
+          <p style="font-weight:600">Service contract 22/2026</p>
+          <p class="note">Schedule prepared by AI · to check</p>
+          <div style="margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px">
+            <div class="date-row"><span class="k">Signing</span><span class="v">11/01/2026</span></div>
+            <div class="date-row"><span class="k">Payment due</span><span class="v">12/14/2026 <span class="badge ok">✓ corrected by you</span></span></div>
+            <div class="date-row"><span class="k">Review</span><span class="v corrected">03/14/2027 <span class="badge ok">✓ recalculated with your consent</span></span></div>
+          </div>
+          <div class="recalc">
+            This change affects 1 date: Review 02/14/2027 → 03/14/2027.
+            <div class="actions">
+              <button class="btn btn-primary btn-sm">Recalculate</button>
+              <button class="btn btn-ghost btn-sm">Keep as is</button>
+            </div>
+          </div>
+          <div class="status-ok">✓ Payment date changed and review recalculated. <a href="#" style="color:var(--muted);font-weight:500;margin-left:8px">Undo</a></div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>Easy correction with visible effect</span><span class="sep">·</span>
+          <span>Errors and recovery</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C7 task split -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C7 · Task split</span>
+          <a href="#patterns" class="link-arrow">With the pattern C7 →</a>
+        </div>
+        <div class="ui">
+          <table class="tasktable">
+            <thead>
+              <tr><th>Task</th><th style="text-align:center">AI</th><th style="text-align:center">AI + You</th><th style="text-align:center">You</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Sorting tickets</td><td class="ai" style="text-align:center">●</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+              <tr><td>Reply drafts for customers</td><td style="text-align:center"></td><td class="both" style="text-align:center">●</td><td style="text-align:center"></td></tr>
+              <tr><td>Refund decision <span class="lock">🔒 Always you: the decision affects the customer's money</span></td><td style="text-align:center"></td><td style="text-align:center"></td><td class="you" style="text-align:center">●</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="caption">
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C8 you first -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C8 · You first</span>
+          <a href="#patterns" class="link-arrow">With the pattern C8 →</a>
+        </div>
+        <div class="ui">
+          <p style="font-weight:600">Claim 2026/5120 · car repair</p>
+          <p class="note">Documents: policy, 4 photos, workshop estimate</p>
+          <div class="steps" style="margin-top:14px">
+            <div class="step">
+              <div class="step-h">Step 1 of 2 · Your assessment first</div>
+              <div class="val">Is the claim justified?</div>
+              <ul class="evidence" style="margin-top:6px">
+                <li>✓ Policy: water damage covered, limit PLN 20,000</li>
+                <li>✓ 3 photos of the damage</li>
+                <li>✓ Customer statement of 03/12/2026</li>
+              </ul>
+              <div class="actions">
+                <span class="chip active">Justified</span>
+                <span class="chip">Partly</span>
+                <span class="chip">Not justified</span>
+                <span class="chip">I don't know</span>
+              </div>
+              <p class="note" style="margin-top:12px">No repair invoice; photos of the damage are there. The AI assessment will appear after yours, so it doesn't sway you.</p>
+              <div class="actions"><button class="btn btn-primary btn-sm">Save assessment</button></div>
+            </div>
+            <div class="step">
+              <div class="step-h">Step 2 of 2 · AI assessment, prepared independently of yours</div>
+              <div class="val">Justified · based on: damage photos, policy</div>
+              <div class="diff">Difference: AI doesn't account for the missing invoice. Check the documents.</div>
+              <div class="actions">
+                <button class="btn btn-primary btn-sm">Approve partial payout</button>
+                <button class="btn btn-ghost btn-sm">Approve full payout</button>
+                <button class="btn btn-ghost btn-sm">Send back for documents</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="caption">
+          <span>See it in motion</span><span class="sep">·</span>
+          <span>You first</span><span class="sep">·</span>
+          <span>Critical thinking</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+      <!-- Pattern C9 socratic -->
+      <div class="pattern">
+        <div class="pattern-top">
+          <span class="badge">C9 · Socratic check</span>
+          <a href="#patterns" class="link-arrow">With the pattern C9 →</a>
+        </div>
+        <div class="ui">
+          <div class="q-box">
+            <div class="q">Before I answer: what is worth looking at in clause 7?</div>
+            <div class="hint">Look at the deadlines and what happens if they're missed.</div>
+            <ul>
+              <li><span class="sym sym-ok">✓</span>Good: the notice period in 7.2 is only 14 days.</li>
+              <li><span class="sym sym-warn">?</span>Missing: the contractual penalty in 7.3, 1% of the value per day.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="caption">
+          <span>Task-shaped output</span><span class="sep">·</span>
+          <span>Beyond chat</span><span class="sep">·</span>
+          <span>For clients</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW I HELP -->
+  <section id="help">
+    <div class="wrap">
+      <div class="eyebrow">How I help</div>
+      <h2>From stalled pilots to everyday adoption.</h2>
+      <p style="color:var(--muted);max-width:640px;margin-top:18px;font-size:17px">Diagnostic tools, audits and a library of proven patterns — so your team knows exactly where AI helps, where it doesn't, and who stays in charge.</p>
+      <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap">
+        <a href="#patterns" class="btn btn-primary">See the patterns</a>
+        <a href="#" class="btn btn-ghost">Book an audit</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a href="#" class="logo">Brand<span style="color:var(--accent)">.</span></a>
+      <div class="links">
+        <a href="#">Brand</a>
+        <a href="#patterns">Problems</a>
+        <a href="#patterns">Patterns</a>
+        <a href="#knowledge">Knowledge</a>
+        <a href="#help">How I help</a>
+        <a href="#">PL</a>
+        <a href="#">Log in</a>
+      </div>
+      <div>© 2026 Brand</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

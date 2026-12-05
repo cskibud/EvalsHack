@@ -1,0 +1,36 @@
+{
+  "pair_id": "agronomywork-shop",
+  "url": "https://agronomywork.shop/",
+  "page_type": "ecommerce",
+  "brand": "agronomywork",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 9425,
+    "captured_height": 8000,
+    "blank_fraction": 0.11
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:16:04",
+    "usage": {
+      "prompt_tokens": 1490,
+      "total_tokens": 5851,
+      "completion_tokens": 4361,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 7592,
+    "captured_height": 7592,
+    "blank_fraction": 0.2
+  },
+  "length_ratio": 0.95,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Agronomy Workshop",
+  "brand_stripped": false
+}

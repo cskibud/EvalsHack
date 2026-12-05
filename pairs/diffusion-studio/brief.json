@@ -1,0 +1,488 @@
+{
+  "pair_id": "diffusion-studio",
+  "page_type": "ai",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand Studio",
+    "Pricing",
+    "Changelog",
+    "GitHub",
+    "Download"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Open menu"
+    },
+    {
+      "type": "h1",
+      "text": "Turn your agent into a video editor."
+    },
+    {
+      "type": "p",
+      "text": "Every edit is written to a real codebase that coding agents can read, write, and render."
+    },
+    {
+      "type": "link",
+      "text": "Download for macOS"
+    },
+    {
+      "type": "link",
+      "text": "Download for Windows"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Folks onboarded from"
+    },
+    {
+      "type": "li",
+      "text": "ElevenLabs"
+    },
+    {
+      "type": "li",
+      "text": "Warner Bros. Discovery"
+    },
+    {
+      "type": "li",
+      "text": "Ramp"
+    },
+    {
+      "type": "li",
+      "text": "Microsoft"
+    },
+    {
+      "type": "li",
+      "text": "Canva"
+    },
+    {
+      "type": "li",
+      "text": "fal"
+    },
+    {
+      "type": "li",
+      "text": "Lovable"
+    },
+    {
+      "type": "li",
+      "text": "Shopify"
+    },
+    {
+      "type": "h2",
+      "text": "Professional video editor built for agents."
+    },
+    {
+      "type": "p",
+      "text": "Analyze, design, edit, generate, and transcribe. Your agent can do all of it, and so can you."
+    },
+    {
+      "type": "link",
+      "text": "View on GitHub"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h2",
+      "text": "Open source, and open to any way you work."
+    },
+    {
+      "type": "p",
+      "text": "Work in your browser, on your desktop, or straight from the terminal. Or don't do any of it yourself. Just ask your agent."
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h2",
+      "text": "Explore on a canvas. Sequence on a timeline."
+    },
+    {
+      "type": "p",
+      "text": "Start with an infinite canvas, then edit on the timeline. Everything stays connected, so you can organize and iterate without losing visual context."
+    },
+    {
+      "type": "link",
+      "text": "Get Started"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "h2",
+      "text": "From raw assets to export, without switching tools."
+    },
+    {
+      "type": "p",
+      "text": "From import to export, everything lives in one workspace, build scenes, edit on the timeline, and stay focused on the work."
+    },
+    {
+      "type": "link",
+      "text": "View pricing"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h2",
+      "text": "Edit video the way you design."
+    },
+    {
+      "type": "p",
+      "text": "Editing was overdue for a rethink. We rebuilt it around the way modern design tools work. Familiar, intuitive, and capable."
+    },
+    {
+      "type": "h3",
+      "text": "Precise property control"
+    },
+    {
+      "type": "p",
+      "text": "Adjust timing, position, scale, and layout from a single inspector."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h3",
+      "text": "Effects and audio built in"
+    },
+    {
+      "type": "p",
+      "text": "Stack visual effects, mix audio, and apply filters without leaving the editor."
+    },
+    {
+      "type": "h3",
+      "text": "Craft the feel"
+    },
+    {
+      "type": "p",
+      "text": "Bezier curves, spring easing, and motion presets. Every move, intentional."
+    },
+    {
+      "type": "h2",
+      "text": "Built for creative speed."
+    },
+    {
+      "type": "p",
+      "text": "Your ideas shouldn't wait. From first frame to final export, nothing gets in the way."
+    },
+    {
+      "type": "p",
+      "text": "All in one"
+    },
+    {
+      "type": "p",
+      "text": "Tool for everything"
+    },
+    {
+      "type": "p",
+      "text": "Design, edit, animate, export"
+    },
+    {
+      "type": "p",
+      "text": "<120ms"
+    },
+    {
+      "type": "p",
+      "text": "Canvas response"
+    },
+    {
+      "type": "p",
+      "text": "Pan, zoom, and scrub"
+    },
+    {
+      "type": "p",
+      "text": "4K"
+    },
+    {
+      "type": "p",
+      "text": "Playback and export"
+    },
+    {
+      "type": "p",
+      "text": "No proxies, no waiting"
+    },
+    {
+      "type": "p",
+      "text": "100K+"
+    },
+    {
+      "type": "p",
+      "text": "Creators and counting"
+    },
+    {
+      "type": "p",
+      "text": "Across the globe"
+    },
+    {
+      "type": "h2",
+      "text": "Brand Studio for your desktop"
+    },
+    {
+      "type": "p",
+      "text": "The full editor on your desktop. Point your coding agent at your footage and it can watch, cut, and build right inside it."
+    },
+    {
+      "type": "h2",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "button",
+      "text": "What is Brand Studio?"
+    },
+    {
+      "type": "p",
+      "text": "Brand Studio is a professional AI video editor built for agents and humans. Edit videos yourself, ask your agent to do it for you, or work together on the same project."
+    },
+    {
+      "type": "p",
+      "text": "Everything lives on an infinite canvas with a design tool interface, while HTML, WebGL, 3D, and shaders let scenes go beyond traditional video editing."
+    },
+    {
+      "type": "button",
+      "text": "What can my agent do in Brand Studio?"
+    },
+    {
+      "type": "p",
+      "text": "Your agent can analyze footage, make edits, create and animate scenes and compositions, build motion graphics, generate video, images, audio and SFX, transcribe, localize, add captions, and export. Ask for a change, give it a complete production brief, or keep iterating together from start to finish."
+    },
+    {
+      "type": "button",
+      "text": "Can I edit what my agent creates?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. Everything your agent creates stays fully editable. You can change anything it does, and your agent can continue from anything you change."
+    },
+    {
+      "type": "button",
+      "text": "Which coding agents work with Brand Studio?"
+    },
+    {
+      "type": "p",
+      "text": "Brand Studio works with Claude Code, Codex, Cursor, VS Code with Copilot, Antigravity, Gemini CLI, and Devin (Windsurf). You can also connect other agents that support MCP."
+    },
+    {
+      "type": "p",
+      "text": "To get started, install the macOS or Windows app and connect your agent in Settings , under MCP & CLI . Then ask your agent to create or edit a video."
+    },
+    {
+      "type": "link",
+      "text": "Get started"
+    },
+    {
+      "type": "button",
+      "text": "How does Brand Studio work for teams?"
+    },
+    {
+      "type": "p",
+      "text": "The infinite canvas can hold hundreds of scenes, formats, languages, versions, and videos in one project. For teams, that means managing entire video productions and campaigns in one place, while agents produce and update variations without repeating the same work. Because compositions are TSX, teams can also keep reusable components and compositions in GitHub as a shared source of truth for consistent, on-brand video production."
+    },
+    {
+      "type": "button",
+      "text": "Do I need to install anything?"
+    },
+    {
+      "type": "link",
+      "text": "install the desktop app for macOS or Windows"
+    },
+    {
+      "type": "button",
+      "text": "Does Brand Studio work on Mac and Windows?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. The desktop app is available for macOS and Windows."
+    },
+    {
+      "type": "p",
+      "text": "Requirements:"
+    },
+    {
+      "type": "li",
+      "text": "macOS 12+ with an M1 chip or later"
+    },
+    {
+      "type": "li",
+      "text": "Windows x64"
+    },
+    {
+      "type": "p",
+      "text": "The web version works on Windows, macOS, and Linux across desktop browsers. Chrome is recommended for the best experience."
+    },
+    {
+      "type": "p",
+      "text": "Editing with AI agents is currently available only in the desktop app."
+    },
+    {
+      "type": "link",
+      "text": "Download the desktop app"
+    },
+    {
+      "type": "button",
+      "text": "Is Brand Studio free?"
+    },
+    {
+      "type": "link",
+      "text": "See pricing"
+    },
+    {
+      "type": "button",
+      "text": "Is Brand Studio open source?"
+    },
+    {
+      "type": "h2",
+      "text": "Try it now."
+    },
+    {
+      "type": "button",
+      "text": "Homebrew (macOS)"
+    },
+    {
+      "type": "button",
+      "text": "NPX (Skill)"
+    },
+    {
+      "type": "p",
+      "text": "Reimagining video editing for the web, built for speed and creativity in San Francisco, CA."
+    },
+    {
+      "type": "p",
+      "text": "Product"
+    },
+    {
+      "type": "link",
+      "text": "Home"
+    },
+    {
+      "type": "p",
+      "text": "Developers"
+    },
+    {
+      "type": "link",
+      "text": "Open source"
+    },
+    {
+      "type": "link",
+      "text": "Skills"
+    },
+    {
+      "type": "p",
+      "text": "Resources"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Terms and Conditions"
+    },
+    {
+      "type": "link",
+      "text": "Legacy Editor"
+    },
+    {
+      "type": "p",
+      "text": "Company"
+    },
+    {
+      "type": "link",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "Y Combinator"
+    },
+    {
+      "type": "link",
+      "text": "Crunchbase"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand Studio Inc. All rights reserved."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.diffusion.studio/_astro/hero-space-poster.D0vvOUUY_20WBUl.webp",
+      "alt": "A macOS dock holding Brand Studio alongside the coding agents it works with, floating in space above the curve of a planet at sunrise."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/editor-overview-poster.B7WedBNa_Z2gc48Y.webp",
+      "alt": "The Brand Studio editor playing back \"A Little Farther\", a spaceflight documentary created and edited in Brand Studio: the scene preview at the center, an asset browser on the left with footage folders grouped by camera and source, a multitrack timeline of captions, video, and audio below, and a properties inspector on the right showing the selected clip's design properties."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/use-cases-poster.CGKwPbHi_Z1VM8SL.webp",
+      "alt": "A camera move across Brand Studio, passing the asset browser and the multitrack timeline before settling on an agent session working through an edit."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/editor-assets-bg-dark.1HxzurFu_Z12U7br.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/editor-assets-light.CbRLkX34_grCB.webp",
+      "alt": "Brand Studio canvas view with an asset panel and two scenes arranged spatially on the infinite canvas."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/editor-assets-dark.BGq5NATw_Z2gHOQT.webp",
+      "alt": "Brand Studio canvas view with an asset panel and two scenes arranged spatially on the infinite canvas."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/generate-with-ai-light-bg.DMlH9YlO_FrWsB.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/generate-with-ai-dark-bg.B0pqffs6_1snwif.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/generate-with-ai-light.sk_GdN66_Z2nNck3.webp",
+      "alt": "Brand Studio AI generation panel with reference images, a scene composition prompt, and model settings."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/generate-with-ai-dark.FfJ7mhb4_1DA5S0.webp",
+      "alt": "Brand Studio AI generation panel with reference images, a scene composition prompt, and model settings."
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/feature-card-01-light.SKDZ85K5_Z1hMHPI.webp",
+      "alt": "Editor panel showing time, transform, layout, and appearance controls"
+    },
+    {
+      "src": "https://www.diffusion.studio/_astro/feature-card-01-dark.G_QgB_bY_2cbuX1.webp",
+      "alt": "Editor panel showing time, transform, layout, and appearance controls"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Craft-led Design Studio</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f4f1ea;
+    --muted:#6b6660;
+    --line:#d8d3c8;
+    --accent:#1a1a1a;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    width:100%;
+  }
+
+  .wrap{
+    max-width:1440px;
+    margin:0 auto;
+    padding:0 80px;
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    padding:56px 0 40px;
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    border-bottom:1px solid var(--line);
+  }
+
+  .wordmark{
+    font-size:26px;
+    font-weight:700;
+    letter-spacing:-0.03em;
+    text-transform:lowercase;
+  }
+  .wordmark span{color:var(--muted);font-weight:400;}
+
+  .tagline{
+    font-size:13px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---------- Intro ---------- */
+  .intro{
+    padding:96px 0 80px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:start;
+  }
+
+  .intro p{
+    font-size:26px;
+    line-height:1.4;
+    letter-spacing:-0.015em;
+  }
+
+  .intro p.lead{
+    font-size:40px;
+    line-height:1.18;
+    letter-spacing:-0.03em;
+    font-weight:500;
+  }
+
+  .intro .right p{
+    font-size:19px;
+    color:var(--muted);
+    line-height:1.6;
+    margin-bottom:32px;
+  }
+
+  .intro .right p:last-of-type{margin-bottom:40px;}
+
+  a.mail{
+    display:inline-block;
+    font-size:22px;
+    color:var(--ink);
+    text-decoration:none;
+    border-bottom:2px solid var(--ink);
+    padding-bottom:4px;
+    letter-spacing:-0.01em;
+    transition:opacity .2s ease;
+  }
+  a.mail:hover{opacity:.55;}
+
+  /* ---------- Section headings ---------- */
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    border-top:1px solid var(--line);
+    padding-top:28px;
+    margin-bottom:48px;
+  }
+
+  h2{
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .count{
+    font-size:13px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---------- Past Engagements ---------- */
+  .engagements{
+    padding:24px 0 96px;
+  }
+
+  .engagements ul{
+    list-style:none;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:0 64px;
+  }
+
+  .engagements li{
+    font-size:20px;
+    letter-spacing:-0.01em;
+    padding:18px 0;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    color:var(--ink);
+  }
+
+  .engagements li span{
+    font-size:13px;
+    color:var(--muted);
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+  }
+
+  /* ---------- Select Projects ---------- */
+  .projects{
+    padding:24px 0 100px;
+  }
+
+  .project-card{
+    position:relative;
+    overflow:hidden;
+    background:#e6e2d8;
+    border-radius:4px;
+  }
+
+  .project-card img{
+    width:100%;
+    height:auto;
+    display:block;
+    transition:transform .8s cubic-bezier(.2,.7,.2,1);
+  }
+
+  .project-card:hover img{transform:scale(1.02);}
+
+  .project-meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding-top:20px;
+  }
+
+  .project-meta h3{
+    font-size:22px;
+    font-weight:500;
+    letter-spacing:-0.02em;
+  }
+
+  .project-meta p{
+    font-size:13px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---------- Team ---------- */
+  .team{
+    padding:96px 0 0;
+    border-top:1px solid var(--line);
+  }
+
+  .team-intro{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:start;
+    padding-bottom:72px;
+  }
+
+  .team-intro h3{
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+    padding-top:8px;
+  }
+
+  .team-intro p{
+    font-size:26px;
+    line-height:1.42;
+    letter-spacing:-0.015em;
+  }
+
+  .team-intro .right p{margin-bottom:36px;}
+
+  .team-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:56px 40px;
+  }
+
+  .member{
+    display:flex;
+    flex-direction:column;
+  }
+
+  .member .photo{
+    overflow:hidden;
+    background:#e6e2d8;
+    border-radius:4px;
+    aspect-ratio:4/5;
+  }
+
+  .member .photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    filter:grayscale(8%);
+    transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .4s ease;
+  }
+
+  .member:hover .photo img{
+    transform:scale(1.03);
+    filter:grayscale(0%);
+  }
+
+  .member p{
+    margin-top:16px;
+    font-size:15px;
+    letter-spacing:0.02em;
+    color:var(--ink);
+  }
+
+  .member p em{
+    font-style:normal;
+    color:var(--muted);
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    margin-top:110px;
+    border-top:1px solid var(--line);
+    padding:56px 0 72px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:40px;
+  }
+
+  footer .brand-foot{
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:-0.03em;
+    text-transform:lowercase;
+  }
+
+  footer .brand-foot span{
+    display:block;
+    font-size:13px;
+    font-weight:400;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-top:10px;
+  }
+
+  footer nav{
+    display:flex;
+    gap:40px;
+  }
+
+  footer nav a{
+    color:var(--ink);
+    text-decoration:none;
+    font-size:15px;
+    letter-spacing:0.02em;
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+    transition:border-color .2s ease,opacity .2s ease;
+  }
+
+  footer nav a:hover{
+    border-color:var(--ink);
+  }
+
+  @media (max-width:900px){
+    .wrap{padding:0 32px;}
+    .intro,.team-intro{grid-template-columns:1fr;gap:40px;}
+    .engagements ul{grid-template-columns:1fr;}
+    .team-grid{grid-template-columns:1fr 1fr;}
+    footer{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="wrap">
+
+    <header>
+      <div class="wordmark">Brand<span>.</span></div>
+      <div class="tagline">Craft-led design studio</div>
+    </header>
+
+    <section class="intro">
+      <div class="left">
+        <p class="lead">Brand is a craft-led design studio that specializes in 0→1 brand and product design. You pull us in when you need to build tempo and momentum.</p>
+      </div>
+      <div class="right">
+        <p>Led by vbahk and dpark, our team embeds within your founding team to create inspiration, find clarity in ambiguity, and walk alongside you as you build your vision.</p>
+        <a class="mail" href="mailto:hello@Brand.design">hello@Brand.design</a>
+      </div>
+    </section>
+
+    <section class="engagements">
+      <div class="section-head">
+        <h2>Past Engagements</h2>
+        <span class="count">Selected 2021 — 2024</span>
+      </div>
+      <ul>
+        <li>Cloudflare <span>Brand</span></li>
+        <li>Linear <span>Product</span></li>
+        <li>Notion <span>Brand</span></li>
+        <li>Ramp <span>Product</span></li>
+        <li>Vercel <span>Brand</span></li>
+        <li>Arc <span>Product</span></li>
+        <li>Figma <span>Brand</span></li>
+        <li>Stripe <span>Product</span></li>
+        <li>Retool <span>Brand</span></li>
+      </ul>
+    </section>
+
+    <section class="projects">
+      <div class="section-head">
+        <h2>Select Projects</h2>
+        <span class="count">01 / 01</span>
+      </div>
+      <div class="project-card">
+        <img src="https://www.otherkind.design/projects/cloudflare/cloudflare1.png" alt="Cloudflare">
+      </div>
+      <div class="project-meta">
+        <h3>Cloudflare</h3>
+        <p>Brand &amp; Product</p>
+      </div>
+    </section>
+
+    <section class="team">
+      <div class="team-intro">
+        <h3>Team</h3>
+        <div class="right">
+          <p>We exist to create a sanctuary for creativity. We want to inspire ourselves and everyone who collaborates with us. Aside from that, we also exist to have fun. Everyone internally and externally should enjoy the process of design.</p>
+          <a class="mail" href="mailto:jobs@Brand.design">jobs@Brand.design</a>
+        </div>
+      </div>
+
+      <div class="team-grid">
+        <div class="member">
+          <div class="photo">
+            <img src="https://www.otherkind.design/projects/otherkind/vanessa.webp" alt="Vanessa">
+          </div>
+          <p>Vanessa — <em>Cofounder</em></p>
+        </div>
+        <div class="member">
+          <div class="photo">
+            <img src="https://www.otherkind.design/projects/otherkind/dpark.webp" alt="Dpark">
+          </div>
+          <p>Dpark — <em>Cofounder</em></p>
+        </div>
+        <div class="member">
+          <div class="photo">
+            <img src="https://www.otherkind.design/projects/otherkind/kelly.webp" alt="Kelly">
+          </div>
+          <p>Kelly — <em>Product Design</em></p>
+        </div>
+        <div class="member">
+          <div class="photo">
+            <img src="https://www.otherkind.design/projects/otherkind/ivan.jpg" alt="Ivan">
+          </div>
+          <p>Ivan — <em>Product Design</em></p>
+        </div>
+        <div class="member">
+          <div class="photo">
+            <img src="https://www.otherkind.design/projects/otherkind/bean.webp" alt="Bean">
+          </div>
+          <p>Bean — <em>Design Dog</em></p>
+        </div>
+        <div class="member">
+          <div class="photo">
+            <img src="https://www.otherkind.design/projects/otherkind/join.webp" alt="Join Brand">
+          </div>
+          <p>Join the team</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="brand-foot">
+        Brand<span>Craft-led design studio</span>
+      </div>
+      <nav>
+        <a href="mailto:hello@Brand.design">Contact</a>
+        <a href="#" target="_blank" rel="noopener">Twitter</a>
+        <a href="#" target="_blank" rel="noopener">Photobook</a>
+      </nav>
+    </footer>
+
+  </div>
+
+</body>
+</html>

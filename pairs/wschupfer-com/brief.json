@@ -1,0 +1,69 @@
+{
+  "pair_id": "wschupfer-com",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "News",
+    "About",
+    "Production",
+    "Contact",
+    "Instagram",
+    "Photographers",
+    "Directors",
+    "Directors / DP's",
+    "Stylists",
+    "Casting Director"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Artists"
+    },
+    {
+      "type": "button",
+      "text": "New York"
+    },
+    {
+      "type": "button",
+      "text": "Back"
+    },
+    {
+      "type": "button",
+      "text": "Back to top"
+    },
+    {
+      "type": "button",
+      "text": "Submit"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "link",
+      "text": "Careers"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Site Credits"
+    },
+    {
+      "type": "button",
+      "text": "Previous"
+    },
+    {
+      "type": "button",
+      "text": "Next"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://wschupfer.com/wp-content/plugins/wpforms/assets/images/submit-spin.svg",
+      "alt": "Loading"
+    }
+  ]
+}

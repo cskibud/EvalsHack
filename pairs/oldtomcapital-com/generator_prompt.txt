@@ -1,0 +1,65 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: finance
+Navigation links: Firm, Platform, Portfolio, Insights, InVEST WITH US, Contact
+
+Content, in order (images are referenced as IMAGE n):
+link: Invest with us
+h1: Golf's
+h1: Institutional
+[IMAGE 0]
+p: A specialist firm consolidating the business of the game.
+link: Explore the Platform
+link: INVEST with us
+h2: The Opportunity in Plain Sight
+p: Golf has never been stronger or more under-institutionalized. Participation is growing faster than ownership, infrastructure, and capital can adapt.
+p: Thousands of family-run courses, media platforms, and service operators remain fragmented, constrained by succession risk, limited technology, and undercapitalization.
+p: Brand was built for this moment. We consolidate proven assets, professionalize core systems, and own the next phase of value creation.
+link: Explore Insights
+p: More annual participation than most major U.S. sports
+p: New entrants continue to expand the player base
+p: Demand exceeds available supply nationwide
+p: Nearly half the U.S. population touches the game
+link: NGF
+[IMAGE 1]
+h2: A Platform Built to Compound
+p: Brand operates as a connected system of five engines working as one. Each engine strengthens another, turning capital into capability and capability into lasting value.
+link: Explore The Platform
+h2: Select Portfolio
+p: Capital deployed across venture, credit, and buyout, from seed investments to strategic acquisitions.
+link: Explore Portfolio
+h3: TMRW Sports
+h3: Harnessing technology for modern sports.
+[IMAGE 2]
+h3: Blue Jeans Golf
+h3: The category leader in Golf Lite.
+[IMAGE 3]
+h3: TerraRad
+h3: Smarter irrigation for better golf.
+[IMAGE 4]
+h2: Golf’s Future Has an Owner.
+p: Brand partners with those shaping golf’s next decade: investors, operators, and creators aligned by equity, performance, and permanence.
+link: invest with us
+link: PLATFORM
+link: PORTFOLIO
+link: INVEST WITH US
+link: CONTACT
+link: Privacy Policy
+link: Transparency & Disclosure
+link: Investor Login
+link: Linkedin
+link: Site Credit
+
+Images:
+IMAGE 0: https://cdn.prod.website-files.com/692f6996175e9df491ecc745/6949c08ef66c7d5180da85e4_Old-Tom-Capital-Home-Hero.avif  (alt: none)
+IMAGE 1: https://cdn.prod.website-files.com/692f6996175e9df491ecc745/6949c07b0d32b5f1c9633341_Old-Tom-Capital-Home-Ball.avif  (alt: none)
+IMAGE 2: https://cdn.prod.website-files.com/692f92e2dbaedce51c191d89/6941f4f5669e8eb30317e04a_OTC-Portfolio-TMRW.avif  (alt: none)
+IMAGE 3: https://cdn.prod.website-files.com/692f92e2dbaedce51c191d89/6941f46e9ef0343157a2fe98_OTC-PORTFOLIO-BLUEJEANSGOLF.avif  (alt: none)
+IMAGE 4: https://cdn.prod.website-files.com/692f92e2dbaedce51c191d89/6941f4eb6c09f91a168eca04_OTC-Portfolio-Terra-Rad.avif  (alt: none)

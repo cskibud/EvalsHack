@@ -1,0 +1,1270 @@
+<!DOCTYPE html><html lang="en" data-theme="light dark" class="lenis has-custom-cursor"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <style id="dm-app-boot">
+        .page-transition-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9000;
+            background-color: #161616;
+            pointer-events: none;
+            transform: scaleY(0);
+            transform-origin: bottom center;
+            will-change: transform;
+        }
+
+        html.is-page-transitioning .page-transition-overlay {
+            transform: scaleY(1);
+            transform-origin: top center;
+        }
+
+        .solari-title {
+            opacity: 1;
+            visibility: visible;
+            min-height: 1lh;
+        }
+
+        .split-line:not(.is-split-line-ready) {
+            opacity: 0;
+        }
+
+        .split-line.is-split-line-ready {
+            opacity: 1;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .split-line {
+                opacity: 1;
+            }
+        }
+    </style>
+    <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-Zx8ijUQvi289DhK2tX/VDWxlUZSZu+HvV2ONyCK8kej9PeTMflozlh2lTMpxeTav"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-MB62EEMYTX&amp;cx=c&amp;gtm=4e6c21"></script><script src="https://connect.facebook.net/signals/config/3734017056739615?v=2.9.442&amp;r=stable&amp;domain=dontmatter.eu&amp;hme=c97a47f1e76c62dde8dda24b5deedf53964e725149daf3171ca373767bd2e783&amp;ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C285%2C284%2C283%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C336%2C337%2C338%2C335%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C352%2C354%2C375%2C257%2C239%2C70%2C240%2C238%2C378%2C369%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KZLG3S89"></script><script>
+        (function () {
+            try {
+                if (sessionStorage.getItem('dm-page-transition-active')) {
+                    document.documentElement.classList.add('is-page-transitioning');
+                }
+            } catch (e) { /* ignore */ }
+        })();
+    </script>
+
+        <title>DontMatter | Web Design, Development &amp; Digital Marketing</title>
+
+            <!--The Meta--><link rel="canonical" href="https://www.dontmatter.eu">
+<meta name="description" content="DontMatter: digital agency στη Θεσσαλονίκη για custom web design &amp; development, digital platforms, branding και performance marketing.">
+<meta property="og:title" content="DontMatter | Web Design, Development &amp; Digital Marketing">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.dontmatter.eu">
+<meta property="og:image" content="https://dontmatter.eu/uploads/logos/2PleeWTJtQKtggGSXiE4w7NrBd2W9VEayjKNSfxg.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:description" content="DontMatter: digital agency στη Θεσσαλονίκη για custom web design &amp; development, digital platforms, branding και performance marketing.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DontMatter | Web Design, Development &amp; Digital Marketing">
+<meta name="twitter:description" content="DontMatter: digital agency στη Θεσσαλονίκη για custom web design &amp; development, digital platforms, branding και performance marketing.">
+<meta name="twitter:image" content="https://dontmatter.eu/uploads/logos/2PleeWTJtQKtggGSXiE4w7NrBd2W9VEayjKNSfxg.png">
+<!--End of Meta--><link rel="alternate" hreflang="el" href="https://www.dontmatter.gr">
+<link rel="alternate" hreflang="en" href="https://www.dontmatter.eu">
+<link rel="alternate" hreflang="x-default" href="https://www.dontmatter.gr">
+<meta name="robots" content="noindex, follow">
+
+                <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-KZLG3S89');</script>
+        <!-- End Google Tag Manager -->
+    
+    
+    <meta name="csrf-token" content="owwV3mrGHl1jQSWm31pZ0rQTVw1Xz0uzCrQUMnt3">
+    <meta name="caffeinated" content="false">
+
+    <link rel="icon" type="image/png" href="/_dontmatter/favicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/_dontmatter/favicon/favicon.svg">
+<link rel="shortcut icon" href="/_dontmatter/favicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/_dontmatter/favicon/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="DontMatter">
+
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://www.dontmatter.gr/#organization","name":"DontMatter","url":"https://www.dontmatter.gr","description":"DontMatter is a digital agency based in Thessaloniki, Greece. We specialize in custom web design and development, digital platforms and portals, e-commerce, branding and visual identity, performance marketing, social media content, and hosting and technical support.","email":"info@dontmatter.gr","telephone":"+302313008705","address":{"@type":"PostalAddress","streetAddress":"Cosmos Offices, Agiou Georgiou 5","addressLocality":"Thermi","addressRegion":"Thessaloniki","postalCode":"57001","addressCountry":"GR"},"areaServed":[{"@type":"Country","name":"Greece"}],"logo":{"@type":"ImageObject","url":"https://www.dontmatter.gr/uploads/logos/2PleeWTJtQKtggGSXiE4w7NrBd2W9VEayjKNSfxg.png"},"sameAs":["https://www.facebook.com/dontmatter.dc","https://www.instagram.com/dontmatter.dc/","https://www.linkedin.com/company/dontmatter/"]},{"@type":"WebSite","@id":"https://www.dontmatter.gr/#website","url":"https://www.dontmatter.gr","name":"DontMatter","publisher":{"@id":"https://www.dontmatter.gr/#organization"},"inLanguage":"el"},{"@type":"ItemList","@id":"https://dontmatter.eu#articles","name":"Blog","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"DontMatter Is Now an Official Laravel Partner","url":"https://www.dontmatter.gr/blog/dontmatter-laravel-partner"},{"@type":"ListItem","position":2,"name":"AI-Built Websites: Why a Demo Isn't Ready for Production","url":"https://www.dontmatter.gr/blog/ai-built-websites-production-ready"},{"@type":"ListItem","position":3,"name":"The Details We Don't Notice: How Micro-interactions Build Trust","url":"https://www.dontmatter.gr/blog/micro-interactions-user-trust"},{"@type":"ListItem","position":4,"name":"Matomo Analytics vs GA4: Your Data, in Europe, Yours","url":"https://www.dontmatter.gr/blog/matomo-vs-ga4-eu-hosted-analytics"},{"@type":"ListItem","position":5,"name":"The Strategic Value of Newsletters in Modern Marketing","url":"https://www.dontmatter.gr/blog/newsletter-strategic-value-marketing"},{"@type":"ListItem","position":6,"name":"Do You Still Need Sass? How Modern CSS Made Preprocessors Redundant","url":"https://www.dontmatter.gr/blog/do-you-still-need-sass-how-modern-css-made-preprocessors-redundant"}]}]}</script>
+
+            
+    
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', "3734017056739615");
+        fbq('track', 'PageView', {}, {eventID: "eb0c46de-5693-44b5-8ac1-57b764a3aa5d"});
+        window.__fbPageViewEventId = "eb0c46de-5693-44b5-8ac1-57b764a3aa5d";
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=3734017056739615&ev=PageView&noscript=1"
+        />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <link rel="stylesheet" href="https://dontmatter.eu/build/assets/app-V33FbAYV.css"><script type="module" src="https://dontmatter.eu/build/assets/app-B-TNlZyE.js"></script>
+                <link rel="preload" as="image" href="//cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=132&amp;fm=webp&amp;q=82" type="image/webp" fetchpriority="high">
+        <link rel="stylesheet" href="https://dontmatter.eu/build/assets/vendor-swiper-vGUScjdh.css"><link rel="stylesheet" href="https://dontmatter.eu/build/assets/homepage-hEz6m3YF.css"><script type="module" src="https://dontmatter.eu/build/assets/homepage-Bu-slApL.js"></script>
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6LduIZYtAAAAAHSVXdg-8rAA1ZQVhMO6lAWOtx_S" async="" defer=""></script></head>
+
+<body>
+             <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZLG3S89"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+                                                
+    
+    <div class="custom-cursor" style="--s: 0; opacity: 0;"></div>
+<header class="header">
+    <div class="container">
+        <div class="wrap">
+            <div class="wrap-left">
+                <div class="logo">
+                                        <a href="/" aria-label="DontMatter – home">
+                        <span class="sr-only">DontMatter – home</span>
+                        <svg role="img" aria-label="DontMatter" focusable="false" width="233" height="28" viewBox="0 0 233 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_90_169)">
+<path d="M224.531 5.79078L215.793 28H218.745L227.483 5.79078H224.531Z" fill="currentColor"></path>
+<path d="M230.048 5.79078L221.31 28H224.257L233 5.79078H230.048Z" fill="currentColor"></path>
+<path d="M8.73799 0L0 22.2092H2.95179L11.6898 0H8.73799Z" fill="currentColor"></path>
+<path d="M14.2545 0L5.51221 22.2092H8.464L17.2063 0H14.2545Z" fill="currentColor"></path>
+<path d="M27.5833 19.8879C29.4178 19.8879 30.8003 19.2716 31.7306 18.0434C32.6609 16.8152 33.1217 15.0721 33.1217 12.8267V9.39102C33.1217 7.14139 32.6565 5.40247 31.7306 4.17425C30.8003 2.94604 29.4178 2.32982 27.5833 2.32982H24.0751V19.8963H27.5833V19.8879ZM21.3232 0H27.7137C30.5133 0 32.6 0.932771 33.9738 2.79831C35.3518 4.66385 36.0387 7.43262 36.0387 11.1046C36.0387 14.7766 35.3518 17.5412 33.9738 19.4109C32.5957 21.2765 30.509 22.2092 27.7137 22.2092H21.3232V0Z" fill="currentColor"></path>
+<path d="M46.0679 20.3943C47.533 20.3943 48.7111 19.968 49.6066 19.1197C50.5021 18.2713 50.9499 16.9545 50.9499 15.1734V12.8182C50.9499 11.0371 50.5021 9.72023 49.6066 8.87187C48.7111 8.02352 47.5286 7.59723 46.0679 7.59723C44.6073 7.59723 43.4248 8.02352 42.5293 8.87187C41.6337 9.72023 41.186 11.0371 41.186 12.8182V15.1734C41.186 16.9545 41.6337 18.2713 42.5293 19.1197C43.4248 19.968 44.6029 20.3943 46.0679 20.3943ZM46.0679 22.5933C44.8898 22.5933 43.8247 22.3907 42.8727 21.9897C41.9206 21.5888 41.1121 21.0106 40.4469 20.2551C39.7818 19.5038 39.2732 18.6005 38.921 17.5496C38.5733 16.4986 38.395 15.3169 38.395 14C38.395 12.6831 38.5689 11.5309 38.921 10.4673C39.2688 9.4079 39.7774 8.50045 40.4469 7.74495C41.1121 6.99367 41.9206 6.41544 42.8727 6.01025C43.8247 5.60928 44.8898 5.40669 46.0679 5.40669C47.246 5.40669 48.3111 5.60928 49.2632 6.01025C50.2152 6.41544 51.0238 6.99367 51.6889 7.74495C52.3541 8.49623 52.8627 9.40368 53.2148 10.4673C53.5626 11.5267 53.7408 12.7042 53.7408 14C53.7408 15.2957 53.567 16.4986 53.2148 17.5496C52.867 18.6005 52.3584 19.4995 51.6889 20.2551C51.0238 21.0106 50.2152 21.5846 49.2632 21.9897C48.3111 22.3907 47.246 22.5933 46.0679 22.5933Z" fill="currentColor"></path>
+<path d="M57.4751 22.2092V5.79078H60.0965V8.46247H60.2269C60.4008 8.0615 60.6181 7.6732 60.8833 7.30178C61.1441 6.93036 61.4658 6.60537 61.8484 6.33102C62.231 6.05668 62.6831 5.83298 63.2091 5.66415C63.7351 5.49533 64.3437 5.41091 65.0436 5.41091C66.813 5.41091 68.2345 5.95538 69.3039 7.04854C70.3734 8.14169 70.9081 9.68646 70.9081 11.6786V22.2092H68.2867V12.1218C68.2867 10.615 67.9476 9.49653 67.2694 8.76636C66.5913 8.03618 65.6001 7.66898 64.2872 7.66898C63.7612 7.66898 63.2482 7.73229 62.7483 7.85891C62.244 7.98553 61.7962 8.17546 61.405 8.43292C61.0137 8.68616 60.6964 9.01538 60.4529 9.42056C60.2138 9.82575 60.0921 10.29 60.0921 10.8218V22.2134H57.4707L57.4751 22.2092Z" fill="currentColor"></path>
+<path d="M93.1051 22.2092C91.814 22.2092 90.8706 21.8589 90.2707 21.1625C89.6708 20.4619 89.3708 19.5629 89.3708 18.4655V7.98975H83.7324V5.795H87.9275C88.497 5.795 88.8926 5.68526 89.123 5.46156C89.3534 5.23787 89.4665 4.85378 89.4665 4.30087V0H91.9879V5.79078H99.6912V7.98553H91.9879V20.0145H99.6912V22.2092H93.1051Z" fill="currentColor"></path>
+<path d="M209.307 5.79078V16.9292V23.9608H209.047L204.23 12.5354L199.413 23.9608H199.148V16.9292V5.79078H196.626V28H200.035L204.065 18.1996H204.26L208.295 28H211.833V5.79078H209.307Z" fill="currentColor"></path>
+<path d="M168.704 5.79078C169.995 5.79078 170.939 6.14109 171.539 6.8375C172.139 7.53814 172.439 8.43714 172.439 9.53452V20.0103H178.077V22.205H173.882C173.312 22.205 172.917 22.3147 172.686 22.5384C172.456 22.7621 172.343 23.1462 172.343 23.6991V27.9958H169.822V22.205H162.118V20.0103H169.822V7.98131H162.118V5.78655H168.704V5.79078Z" fill="currentColor"></path>
+<path d="M151.763 5.79078C153.054 5.79078 153.997 6.14109 154.597 6.8375C155.197 7.53814 155.497 8.43714 155.497 9.53452V20.0103H161.135V22.205H156.94C156.371 22.205 155.975 22.3147 155.745 22.5384C155.514 22.7621 155.401 23.1462 155.401 23.6991V27.9958H152.876V22.205H145.172V20.0103H152.876V7.98131H145.172V5.78655H151.758L151.763 5.79078Z" fill="currentColor"></path>
+<path d="M136.521 20.4914C137.243 20.4914 137.908 20.3648 138.521 20.1115C139.134 19.8583 139.664 19.508 140.112 19.0606C140.56 18.6132 140.908 18.0898 141.16 17.4863C141.412 16.8827 141.538 16.2201 141.538 15.4983V15.2746H131.835V15.625C131.835 16.3467 131.948 17.0051 132.178 17.596C132.409 18.1911 132.726 18.7061 133.13 19.1408C133.535 19.5755 134.026 19.909 134.604 20.1453C135.182 20.3774 135.821 20.4956 136.521 20.4956M136.356 5.41091C137.578 5.41091 138.678 5.61351 139.651 6.01447C140.625 6.41544 141.455 6.99367 142.142 7.74917C142.829 8.50045 143.36 9.40368 143.733 10.4546C144.103 11.5056 144.29 12.6747 144.29 13.9705C144.29 15.2662 144.099 16.4733 143.716 17.5327C143.333 18.5921 142.803 19.4995 142.125 20.2551C141.447 21.0063 140.634 21.5846 139.682 21.9897C138.73 22.3907 137.678 22.5933 136.517 22.5933C135.356 22.5933 134.348 22.3907 133.422 21.9897C132.491 21.5846 131.7 21.0317 131.044 20.3184C130.387 19.6093 129.887 18.7652 129.535 17.7902C129.188 16.8152 129.009 15.7431 129.009 14.5782V13.3711H141.529V12.6072C141.529 11.8854 141.408 11.2186 141.169 10.6024C140.929 9.98613 140.586 9.45855 140.138 9.01116C139.69 8.56376 139.143 8.22189 138.499 7.97709C137.856 7.73229 137.139 7.60989 136.352 7.60989C135.217 7.60989 134.235 7.86313 133.4 8.37383C132.57 8.88453 131.935 9.58095 131.5 10.4757L129.566 9.20109C130.07 8.09949 130.905 7.19204 132.074 6.47875C133.244 5.76967 134.669 5.41091 136.352 5.41091" fill="currentColor"></path>
+<path d="M126.753 7.98553H121.806V20.0145H126.753V22.2092H119.18V18.073H119.015C118.667 19.3645 118.006 20.3817 117.032 21.1118C116.059 21.842 114.82 22.2092 113.311 22.2092H110.951V19.6642H114.129C115.637 19.6642 116.854 19.2421 117.785 18.3937C118.715 17.5496 119.176 16.4353 119.176 15.0636V7.98553H112.62V5.79078H126.744V7.98553H126.753Z" fill="currentColor"></path>
+<path d="M78.6116 10.0199H81.233V3.74374C81.233 2.64215 80.933 1.74314 80.3331 1.04673C79.7332 0.350317 78.7898 0 77.4987 0H70.9126V2.19475H78.6159V10.0199H78.6116Z" fill="currentColor"></path>
+<path d="M186.48 7.64787C185.889 7.64787 185.332 7.72385 184.806 7.87157C184.28 8.01929 183.824 8.23877 183.428 8.52578C183.033 8.81278 182.724 9.1631 182.494 9.57673C182.263 9.99035 182.15 10.4757 182.15 11.0286V16.9545C182.15 17.5074 182.263 17.9885 182.494 18.4022C182.724 18.8158 183.033 19.1661 183.428 19.4531C183.824 19.7401 184.28 19.9596 184.806 20.1073C185.332 20.255 185.889 20.331 186.48 20.331C188.01 20.331 189.197 19.8794 190.04 18.9762C190.884 18.073 191.305 16.8785 191.305 15.3928V12.5903C191.305 11.1046 190.884 9.91016 190.04 9.00693C189.197 8.10371 188.01 7.65209 186.48 7.65209M182.15 8.44136H182.281C183.376 6.40277 185.115 5.38137 187.497 5.38137C189.575 5.38137 191.201 6.13687 192.371 7.64365C193.54 9.15044 194.127 11.265 194.127 13.9831C194.127 16.7012 193.54 18.8158 192.371 20.3226C191.201 21.8294 189.575 22.5849 187.497 22.5849C185.111 22.5849 183.372 21.5635 182.281 19.5249H182.15V22.2008H179.524V5.76545H182.15V8.44136Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_90_169">
+<rect width="233" height="28" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+                    </a>
+                </div>
+            </div>
+            <div class="wrap-right">
+                <div class="wrap-time">
+                    <span id="clock">13:57:26 (GMT-5)</span>
+                </div>
+                <div class="wrap-lang">
+                    <a href="https://www.dontmatter.eu" class="lang-ctab hover-anim  active " hreflang="en" aria-current="page" data-hover-anim-init="1" aria-label="English"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">E</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">g</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">h</div></div></a>
+                        <a href="https://www.dontmatter.gr" class="lang-ctab hover-anim " hreflang="el" data-hover-anim-init="1" aria-label="Greek"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">G</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">k</div></div></a>
+                    </div> 
+                <div class="wrap-start">
+                    <button type="button" class="start-ctab hover-anim" id="startProjectTrigger" data-hover-anim-init="1" aria-label="Start a
+                        project"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">S</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">p</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">j</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div></div></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</header>
+
+<div class="bottom-nav">
+    <div class="bottom-nav__container" data-active-nav="main">
+        <div class="bottom-nav__progress" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate3d(0px, 0px, 0px) scale(0, 1);"></div>
+
+        <button type="button" id="bn-toggle" class="bottom-nav__toggle" aria-label="Menu" aria-hidden="true" tabindex="-1">
+            <span class="bn-icon"><svg width="12" height="9" viewBox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line y1="0.5" x2="12" y2="0.5" stroke="currentColor"></line>
+<line y1="4.5" x2="12" y2="4.5" stroke="currentColor"></line>
+<line y1="8.5" x2="12" y2="8.5" stroke="currentColor"></line>
+</svg>
+</span>
+            <span class="bn-text">Close</span>
+        </button>
+
+        <div class="bottom-nav__dynamic" data-active-nav="main" style="--bn-dynamic-width: 475px; --bn-dynamic-height: 16px;">
+
+            <nav id="bn-none" class="bottom-nav__none" data-minw="382px" data-mobile-height="0px" style="translate: none; rotate: none; scale: none; opacity: 0; visibility: hidden; transform: translate3d(0px, 100%, 0px); display: none;"></nav>
+
+            <nav id="bn-main" class="bottom-nav__menu" data-minw="358px" data-mobile-height="250px" style="display: flex; translate: none; rotate: none; scale: none; opacity: 1; visibility: inherit; transform: translate3d(0px, 0%, 0px);">
+                <div class="bottom-nav__menu-link">
+                    <a href="/about" class="hover-anim" data-hover-anim-init="1" aria-label="About"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">A</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">b</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">u</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div></div></a>
+                    <a href="/services" class="hover-anim" data-hover-anim-init="1" aria-label="Services"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">S</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">v</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div></div></a>
+                    <a href="/works" class="hover-anim" data-hover-anim-init="1" aria-label="Work"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">W</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">k</div></div></a>
+                    
+                    <a href="/clients" class="hover-anim" data-hover-anim-init="1" aria-label="Clients"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">C</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div></div></a>
+                     <a href="/blog" class="hover-anim" data-hover-anim-init="1" aria-label="Blog"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">B</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">g</div></div></a>
+                    <a href="/jobs" class="hover-anim" data-hover-anim-init="1" aria-label="Jobs"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">J</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">b</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div></div></a>
+                    <a href="/archives" class="hover-anim" data-hover-anim-init="1" aria-label="Archive"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">A</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">h</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">v</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div></div></a>
+                    <a href="/contact" class="hover-anim" data-hover-anim-init="1" aria-label="Contact"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">C</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div></div></a>
+                </div>
+                <div class="bottom-nav__menu-more">
+                    <div class="wrap-lang">
+                        <a href="https://www.dontmatter.eu" class="lang-ctab hover-underline  active " hreflang="en" aria-current="page">English</a>
+                        <a href="https://www.dontmatter.gr" class="lang-ctab hover-underline " hreflang="el">Greek</a>
+                        </div> 
+                    <div class="wrap-time">
+                        <span id="clock">13:57:26 (GMT-5)</span>
+                    </div>
+                </div>
+            </nav>
+
+            <div id="bn-context" class="bottom-nav__context" data-minw="250px" data-mobile-height="0px" style="translate: none; rotate: none; scale: none; opacity: 0; visibility: hidden; transform: translate3d(0px, 100%, 0px); display: none;">
+                <span id="bn-context-title" class="bottom-nav__label"></span>
+                <a id="bn-context-link" class="bottom-nav__link hover-anim" href="/works" data-hover-anim-init="1" aria-label="View All"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">V</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">w</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">A</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div></div></a>
+            </div>
+
+            <div id="bn-tools" class="bottom-nav__tools" data-minw="250px" data-mobile-height="0px" style="translate: none; rotate: none; scale: none; opacity: 0; visibility: hidden; transform: translate3d(0px, 100%, 0px); display: none;">
+                <button class="bottom-nav__tool-btn" data-layout="grid">Grid</button>
+                <button class="bottom-nav__tool-btn" data-layout="list">List</button>
+            </div>
+
+            <div id="bn-projects" class="bottom-nav__tools bottom-nav__tools--marquee" data-minw="280px" data-mobile-height="0px" style="translate: none; rotate: none; scale: none; opacity: 0; visibility: hidden; transform: translate3d(0px, 100%, 0px); display: none;">
+                <button type="button" class="bottom-nav__marquee" id="startProjectTrigger" aria-label="Start a project">
+                    <span class="bottom-nav__marquee-track">
+                        <span class="bottom-nav__marquee-item">Start a project</span>
+                        <span class="bottom-nav__marquee-item" aria-hidden="true">Start a project</span>
+                        <span class="bottom-nav__marquee-item" aria-hidden="true">Start a project</span>
+                        <span class="bottom-nav__marquee-item" aria-hidden="true">Start a project</span>
+                    </span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+<div id="bn-measure-root" class="bottom-nav__measure-root" aria-hidden="true"></div></div>
+
+<div class="form-overlay" id="formOverlay"></div>
+
+<aside class="side-panel" id="contactPanel" data-lenis-prevent="">
+    <div class="panel-header">
+        <h2 class="panel-title">Get in touch with us</h2>
+        <button class="close-btn" aria-label="Close"></button>
+    </div>
+
+        <form action="/contactus" id="contactForm" method="POST" data-ajax-form="" data-recaptcha="{&quot;enabled&quot;:true,&quot;action&quot;:&quot;contact&quot;,&quot;site_key&quot;:&quot;6LduIZYtAAAAAHSVXdg-8rAA1ZQVhMO6lAWOtx_S&quot;}" class="is-initialized" novalidate="">
+        <input type="hidden" name="_token" value="owwV3mrGHl1jQSWm31pZ0rQTVw1Xz0uzCrQUMnt3" autocomplete="off">
+        <input type="hidden" name="g-recaptcha-response">
+
+        <div class="form-group">
+            <label for="c_fullname" style="display: none;">Full Name</label>
+            <input type="text" name="fullname" id="c_fullname" class="form-input" placeholder="Full Name" required="">
+        </div>
+        <div class="form-group">
+            <label for="c_email" style="display: none;">Your Email</label>
+            <input type="email" name="email" id="c_email" class="form-input" placeholder="Your Email" required="">
+        </div>
+        <div class="form-group">
+            <label for="c_tel" style="display: none;">Your Telephone</label>
+            <input type="tel" name="phone" id="c_tel" class="form-input" placeholder="Your Telephone">
+        </div>
+        <div class="form-group max-out">
+            <label for="c_message" style="display: none;">Write your message here</label>
+            <textarea name="message" id="c_message" class="form-input" placeholder="Write your message here" rows="3" required=""></textarea>
+        </div>
+
+        <div class="form-footer">
+            <label class="privacy-checkbox">
+                <input type="checkbox" name="privacy_policy" required="">
+                I agree with                 <a href="/privacy-policy" title="Privacy Policy">Privacy Policy</a>
+            </label>
+            <button type="submit" class="submit-btn">Send</button>
+                            <p class="recaptcha-policy" style="font-size: 11px; opacity: 0.6; margin-top: 10px; grid-column: 1 / -1; text-align: left;">
+                    This site is protected by reCAPTCHA and the Google
+                    <a href="https://policies.google.com/privacy" target="_blank" style="text-decoration: underline;">Privacy Policy</a> and
+                    <a href="https://policies.google.com/terms" target="_blank" style="text-decoration: underline;">Terms of Service</a> apply.
+                </p>
+                    </div>
+    </form>
+
+    <div class="form-response"></div>
+</aside>
+
+<aside class="side-panel" id="projectPanel" data-lenis-prevent="">
+    <div class="panel-header">
+        <h2 class="panel-title">Want to start a project?</h2>
+        <button class="close-btn" aria-label="close"></button>
+    </div>
+
+    
+        <form id="projectForm" method="POST" action="/contactus-request" data-ajax-form="" novalidate="" data-recaptcha="{&quot;enabled&quot;:true,&quot;action&quot;:&quot;request&quot;,&quot;site_key&quot;:&quot;6LduIZYtAAAAAHSVXdg-8rAA1ZQVhMO6lAWOtx_S&quot;}" class="is-initialized">
+        <input type="hidden" name="_token" value="owwV3mrGHl1jQSWm31pZ0rQTVw1Xz0uzCrQUMnt3" autocomplete="off">
+        <input type="hidden" name="g-recaptcha-response">
+
+        <div class="form-group">
+            <label for="s_fullname" style="display: none;">Your Name</label>
+            <input type="text" class="form-input" id="s_fullname" name="fullname" placeholder="Your Name" required="">
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="s_email" style="display: none;">Your Email</label>
+                <input id="s_email" type="email" name="email" class="form-input" placeholder="Your Email" required="">
+            </div>
+            <div class="form-group">
+                <label for="s_tel" style="display: none;">Your Telephone</label>
+                <input id="s_tel" type="tel" name="phone" class="form-input" placeholder="Your Telephone" required="">
+            </div>
+        </div>
+
+        <div class="form-box">
+            <fieldset class="form-group" data-checkbox-group="">
+                <legend class="form-label">What services do you need?</legend>
+                <div class="pills-container">
+                    <label class="pill-btn">
+                        <input type="checkbox" name="services[]" value="Branding">
+                        Branding
+                    </label>
+                    <label class="pill-btn">
+                        <input type="checkbox" name="services[]" value="Web Design">
+                        Web Design
+                    </label>
+                    <label class="pill-btn">
+                        <input type="checkbox" name="services[]" value="Development">
+                        Development
+                    </label>
+                    <label class="pill-btn">
+                        <input type="checkbox" name="services[]" value="Marketing">
+                        Marketing
+                    </label>
+                    <label class="pill-btn">
+                        <input type="checkbox" name="services[]" value="Application">
+                        Application
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+                <legend class="form-label">What is your project budget?</legend>
+                <div class="pills-container">
+                    <label class="pill-btn">
+                        <input type="radio" name="budget" value="1-2K" required="">
+                        €1-2K
+                    </label>
+                    <label class="pill-btn">
+                        <input type="radio" name="budget" value="3-5K">
+                        €3-5K
+                    </label>
+                    <label class="pill-btn">
+                        <input type="radio" name="budget" value="5-7K+">
+                        €5-7K
+                    </label>
+                    <label class="pill-btn">
+                        <input type="radio" name="budget" value="10K+">
+                        €10K+
+                    </label>
+                </div>
+            </fieldset>
+        </div>
+
+        <div class="form-group max-out">
+            <label for="c_message" style="display: none;">Write your message here</label>
+            <textarea name="message" id="c_message" class="form-input" placeholder="Write your message here" rows="3" required=""></textarea>
+        </div>
+
+        <div class="form-footer">
+            <div class="form-group">
+                <label class="privacy-checkbox">
+                    <input type="checkbox" name="privacy_policy" required="">
+                                            I agree with <a href="/privacy-policy">Privacy Policy</a>
+                                    </label>
+            </div>
+            <button type="submit" class="submit-btn">Send</button>
+                            <p class="recaptcha-policy" style="font-size: 11px; opacity: 0.6; margin-top: 10px; grid-column: 1 / -1; text-align: left;">
+                    This site is protected by reCAPTCHA and the Google
+                    <a href="https://policies.google.com/privacy" target="_blank" style="text-decoration: underline;">Privacy Policy</a> and
+                    <a href="https://policies.google.com/terms" target="_blank" style="text-decoration: underline;">Terms of Service</a> apply.
+                </p>
+                    </div>
+    </form>
+
+    <div class="form-response"></div>
+</aside>
+
+<!-- Notification Popup -->
+    <div id="headerNotification" class="noti-popup is-visible">
+        <div class="noti-popup__content">
+            <a href="/blog/dontmatter-laravel-partner" class="noti-popup__img">
+                <picture><source srcset="//cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&amp;fm=webp&amp;q=82" alt="DontMatter Is Now an Official Laravel Partner" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+            </a>
+            <div class="noti-popup__text">
+                <a href="/blog/dontmatter-laravel-partner">DontMatter Is Now an Official Laravel Partner</a>
+                <a href="/blog/dontmatter-laravel-partner" class="noti-popup__link hover-anim" data-hover-anim-init="1" aria-label="(READ MORE)"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">(</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">R</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">E</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">A</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">D</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">M</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">O</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">R</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">E</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">)</div></div></a>
+            </div>
+            <button type="button" class="noti-popup__close" id="closeNotification" aria-label="Close">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g transform="translate(1.5,1.5)">
+                        <path d="M0.545784 7L0 6.45422L2.96342 3.49061L0 0.545784L0.545784 0L3.50939 2.96342L6.45422 0L7 0.545784L4.03658 3.49061L7 6.45422L6.45422 7L3.50939 4.03658L0.545784 7Z" fill="#1C1B1F"></path>
+                    </g>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+
+<div class="widget-wrapper">
+    <button type="button" class="widget-trigger" aria-label="Open DontMatter panel" aria-expanded="false" aria-haspopup="dialog">
+        <span class="widget-orb" aria-hidden="true">
+            <span class="widget-orb__glow"></span>
+            <span class="widget-orb__core">
+                <span class="widget-orb__swirl widget-orb__swirl--a"></span>
+                <span class="widget-orb__swirl widget-orb__swirl--b"></span>
+                <span class="widget-orb__frost"></span>
+                <span class="widget-orb__light"></span>
+            </span>
+            <span class="widget-orb__word">
+                <span class="widget-orb-message__text">click me!</span>
+            </span>
+        </span>
+    </button>
+
+    <div class="widget-panel" data-lenis-prevent="">
+        <div class="widget-header">
+            <div class="window-controls">
+                <button type="button" class="control red close-widget" aria-label="close"></button>
+                <button type="button" class="control yellow close-widget" aria-label="close"></button>
+                <button type="button" class="control green close-widget" aria-label="close"></button>
+            </div>
+        </div>
+
+        <div class="widget-greeting">
+            <h2 class="xs-title greeting-text">Good Afternoon!</h2>
+            <p class="current-date">Dec 5</p>
+        </div>
+
+        <div class="widget-content">
+            <div class="widget-row two-col">
+                                <div class="card playlist-card">
+                    <div class="vinyl-icon">
+                        <!-- Placeholder for Vinyl -->
+                        <a href="https://open.spotify.com/playlist/7FTOgDkpTY2DzJ7jDuT566?si=ag25ljb7RQGizLVCjGq6lw" target="_blanl">
+                            <img src="https://dontmatter.eu/portal-img/default/1/frame-1208.png" alt="DontMatter Spotify playlist" loading="lazy">
+                        </a>
+                    </div>
+                    <p class="card-label">#Oct Playlist 2026</p>
+                </div>
+                                <div class="card share-card">
+                    <form id="shareForm" class="share-content">
+                        <input type="hidden" name="_token" value="owwV3mrGHl1jQSWm31pZ0rQTVw1Xz0uzCrQUMnt3" autocomplete="off">                        <div class="input-group">
+                            <label id="shareFormMessLable" for="shareFormMess" style="display: none;">Your
+                                Message</label>
+                            <textarea id="shareFormMess" aria-labelledby="shareFormMessLable" name="message" placeholder="Share something that matters" class="share-input message-input" required=""></textarea>
+                        </div>
+                        <div class="separator"></div>
+                        <div class="input-group from-group">
+                            <label id="shareFormNameLable" for="shareFormName" style="display: none;">Your
+                                Name</label>
+                            <input id="shareFormName" aria-labelledby="shareFormNameLable" type="text" name="from" placeholder="From: " class="share-input name-input" required="">
+                        </div>
+                        <button type="submit" class="share-submit-btn" aria-label="sent">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+                        </button>
+                    </form>
+                    <div id="shareResult" class="share-result" style="display: none;">
+                        <p class="status-msg">Your thought is ready.</p>
+                        <button type="button" id="copyUrlBtn" class="copy-link-btn hover-anim" data-hover-anim-init="1" aria-label="Copy Link"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">C</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">p</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">y</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">L</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">k</div></div></button>
+                        <button type="button" id="resetShareBtn" class="reset-link">Send another one</button>
+                    </div>
+                </div>
+            </div>
+
+                            <div class="widget-row">
+                    <h3 class="xs-title section-title">Our Latest Project</h3>
+                    <a href="/works/olon-energy-web-design-development" class="card project-card">
+                        <div class="project-image">
+                            <picture><source srcset="//cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=1920&amp;fm=webp&amp;q=82" alt="OLON Energy" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                        </div>
+                        <p class="card-label">OLON Energy</p>
+                    </a>
+                </div>
+            
+                            <div class="widget-row">
+                    <h3 class="section-title">What's New</h3>
+                    <div class="news-grid">
+                                                    <a href="/blog/dontmatter-laravel-partner" class="news-item">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&amp;fm=webp&amp;q=82" alt="DontMatter Is Now an Official Laravel Partner" class="news-image" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                <h4>DontMatter Is Now an Official Laravel Partner</h4>
+                                <span class="read-time"></span>
+                            </a>
+                                                    <a href="/blog/ai-built-websites-production-ready" class="news-item">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1920&amp;fm=webp&amp;q=82" alt="AI-Built Websites: Why a Demo Isn&amp;#x27;t Ready for Production" class="news-image" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                <h4>AI-Built Websites: Why a Demo Isn't Ready for Production</h4>
+                                <span class="read-time"></span>
+                            </a>
+                                            </div>
+                </div>
+                    </div>
+    </div>
+</div>
+    <div class="page-transition-overlay" aria-hidden="true" style="translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate3d(0px, 0px, 0px) scale(1, 0);"></div>
+    <div class="trans-panel"></div>
+    <div class="next-project-panel" style="--screen-diagonal"></div>
+
+    <main data-page-namespace="homepage">
+                <section class="hero" data-nav-section="" data-title="Works" data-link="/works">
+
+            <div class="bg-container">
+                                    <img id="bg-1" class="bg-img" src="//cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=1920&amp;fm=webp&amp;q=82" alt="Kasparian Jewels" width="1920" height="1080" loading="eager" decoding="async" aria-hidden="true" style="z-index: 0; opacity: 0;">
+                                <img id="bg-2" class="bg-img" alt="ODIO ANO POLIS" width="1920" height="1080" decoding="async" src="//cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=1920&amp;fm=webp&amp;q=82" style="z-index: 1; opacity: 1;">
+            </div>
+
+                        <a class="hero-project-link is-active" id="hero-project-link" href="/works/odio-anopolis-web-design-development" aria-label="View the project"><span class="sr-only">View the project</span></a>
+            <div class="hero-view-label" id="hero-view-label" aria-hidden="true">VIEW THE PROJECT</div>
+
+            <div class="overlay" id="overlay" style="opacity: 1;"></div>
+
+            <div class="hero__wrap">
+                <h1 class="hero-title xl-title solari-title is-solari-ready" data-default="We built what matters" data-solari-animated="1" aria-label="We Build What 
+                    Matters" style="min-height: 224px; translate: none; rotate: none; scale: none; opacity: 0; visibility: hidden; transform: translate(0px, -20px);"><div aria-hidden="true" style="position: relative; display: block; text-align: center; overflow: clip;"><div aria-hidden="true" style="position: relative; display: block; text-align: center;"><div aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">W</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div></div> <div aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">B</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">u</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">d</div></div> <div aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">W</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">h</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div></div> </div></div><div aria-hidden="true" style="position: relative; display: block; text-align: center; overflow: clip;"><div aria-hidden="true" style="position: relative; display: block; text-align: center;"> <div aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">M</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div></div></div></div></h1>
+                    <p class="d-none">Η DontMatter είναι digital agency στη Θεσσαλονίκη, με αντικείμενο το custom web design &amp; development, την ανάπτυξη digital platforms και portals, το e-Commerce, το branding και το digital marketing. Σχεδιάζουμε και αναπτύσσουμε websites και συστήματα από το μηδέν, συνδυάζοντας UI/UX design, custom development, στρατηγική και τεχνολογία σε κάθε project. Έχουμε συνεργαστεί με επιχειρήσεις και brands από διαφορετικούς κλάδους, αναπτύσσοντας από εταιρικά websites και e-shops μέχρι μεγάλα ειδησεογραφικά portals, custom platforms και performance marketing στρατηγικές. Η προσέγγισή μας βασίζεται στη σωστή κατανόηση του project, στη λεπτομέρεια του design και σε τεχνικές λύσεις που μπορούν να εξελίσσονται μαζί με τις ανάγκες κάθε επιχείρησης.</p>
+            </div>
+
+            <div class="gallery-strip" id="gallery-strip">
+                                                            
+                        <a href="/works/eat-out-skg-branding-web-design-digital-marketing">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/eatoutskg-mobile.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Eat Out SKG" data-alt-mobile="Eat Out SKG">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=198&amp;fm=webp&amp;q=82" alt="Eat Out SKG" width="66" height="66" loading="eager" fetchpriority="high" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/inalan-fiber-internet-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/12.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Inalan" data-alt-mobile="Inalan">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=198&amp;fm=webp&amp;q=82" alt="Inalan" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/olon-energy-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-5-iJki3.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="OLON Energy" data-alt-mobile="OLON Energy">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=198&amp;fm=webp&amp;q=82" alt="OLON Energy" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/kasparian-jewels-ecommerce-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/kasparian-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Kasparian Jewels" data-alt-mobile="Kasparian Jewels">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=198&amp;fm=webp&amp;q=82" alt="Kasparian Jewels" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/odio-anopolis-web-design-development">
+                            <div class="gallery-item active-thumb" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/odioanopolis-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="ODIO ANO POLIS" data-alt-mobile="ODIO ANO POLIS">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=198&amp;fm=webp&amp;q=82" alt="ODIO ANO POLIS" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/athletiko-sports-portal-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Athletiko.gr" data-alt-mobile="Athletiko.gr">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=198&amp;fm=webp&amp;q=82" alt="Athletiko.gr" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/metrosport-sports-portal-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-2-gnfnE.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/metrospot-cover-mobile.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Metrosport" data-alt-mobile="Metrosport">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-2-gnfnE.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2-gnfnE.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2-gnfnE.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-2-gnfnE.png?w=198&amp;fm=webp&amp;q=82" alt="Metrosport" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/growth-lab-sports-branding-web-design-wordpress-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/growth-lab-sports-website.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/mobile-OD1gP.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Growth Lab Sports" data-alt-mobile="Growth Lab Sports">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/growth-lab-sports-website.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/growth-lab-sports-website.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/growth-lab-sports-website.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/growth-lab-sports-website.png?w=198&amp;fm=webp&amp;q=82" alt="Growth Lab Sports" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/vezyroglou-farm-redesign-website">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-XjGVk.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/vezyroglou-mobile-vsWYf.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Vezyroglou Farm" data-alt-mobile="Vezyroglou Farm">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-XjGVk.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-XjGVk.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-XjGVk.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-XjGVk.jpg?w=198&amp;fm=webp&amp;q=82" alt="Vezyroglou Farm" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/cbs-education-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-3.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/icbs-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="ICBS Business College" data-alt-mobile="ICBS Business College">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-3.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-3.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-3.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-3.jpg?w=198&amp;fm=webp&amp;q=82" alt="ICBS Business College" width="66" height="66" loading="eager" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/nikoletta-gkogkou-psychologist-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/nikoletta-gkoghkoy-cor5k.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/nikoletta-gkoghkoy-cor5k.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Nikoletta Gkogkou" data-alt-mobile="Nikoletta Gkogkou">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/nikoletta-gkoghkoy-cor5k.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/nikoletta-gkoghkoy-cor5k.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/nikoletta-gkoghkoy-cor5k.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/nikoletta-gkoghkoy-cor5k.png?w=198&amp;fm=webp&amp;q=82" alt="Nikoletta Gkogkou" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/glow-lifestyle-portal-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-8-eWusI.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/glow-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="GLOW" data-alt-mobile="GLOW">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-8-eWusI.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-8-eWusI.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-8-eWusI.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-8-eWusI.png?w=198&amp;fm=webp&amp;q=82" alt="GLOW" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/tv100-news-portal-live-streaming">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/tv100-banner.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/tv100-mobile-lN8Jm.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="TV100" data-alt-mobile="TV100">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/tv100-banner.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/tv100-banner.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/tv100-banner.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/tv100-banner.jpg?w=198&amp;fm=webp&amp;q=82" alt="TV100" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/emakedonia-news-portal-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/emakedonia-cover.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/emakedonia.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Emakedonia" data-alt-mobile="Emakedonia">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/emakedonia-cover.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/emakedonia-cover.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/emakedonia-cover.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/emakedonia-cover.jpg?w=198&amp;fm=webp&amp;q=82" alt="Emakedonia" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/primetel-telecom-platform-onboarding">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/primetel.jpeg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-12mobile.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Primetel" data-alt-mobile="Primetel">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/primetel.jpeg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/primetel.jpeg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/primetel.jpeg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/primetel.jpeg?w=198&amp;fm=webp&amp;q=82" alt="Primetel" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/hippo-sub">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/hippo-sub.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/hippo-sub-mobile.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Hippo Sub" data-alt-mobile="Hippo Sub">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/hippo-sub.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/hippo-sub.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/hippo-sub.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/hippo-sub.png?w=198&amp;fm=webp&amp;q=82" alt="Hippo Sub" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/techgear-tech-portal-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-AXbDE.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/techgear-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Techgear" data-alt-mobile="Techgear">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-AXbDE.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-AXbDE.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-AXbDE.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-21-AXbDE.jpg?w=198&amp;fm=webp&amp;q=82" alt="Techgear" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/sound-visual-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/soundandvisual.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/mobile-H2MEB.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Sound and Visual" data-alt-mobile="Sound and Visual">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/soundandvisual.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/soundandvisual.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/soundandvisual.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/soundandvisual.jpg?w=198&amp;fm=webp&amp;q=82" alt="Sound and Visual" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/maison-sparkle-brand-identity-web-design">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-155.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-9-taGki.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Maison Sparkle" data-alt-mobile="Maison Sparkle">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-155.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-155.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-155.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-155.png?w=198&amp;fm=webp&amp;q=82" alt="Maison Sparkle" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/eleology-e-commerce-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/eleology-main.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/mobile.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Εleology" data-alt-mobile="Εleology">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/eleology-main.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/eleology-main.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/eleology-main.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/eleology-main.png?w=198&amp;fm=webp&amp;q=82" alt="Εleology" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/365jobs-recruitment-platform">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-4-rLoha.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/mobile-9VYgq.png?w=1200&amp;fm=webp&amp;q=82" data-alt="365 Jobs" data-alt-mobile="365 Jobs">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-4-rLoha.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-4-rLoha.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-4-rLoha.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-4-rLoha.png?w=198&amp;fm=webp&amp;q=82" alt="365 Jobs" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/avga-tsakiri-food-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/avga-tsakiris.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/instagram-story-1.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Avga Tsakiris" data-alt-mobile="Avga Tsakiris">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/avga-tsakiris.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/avga-tsakiris.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/avga-tsakiris.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/avga-tsakiris.jpg?w=198&amp;fm=webp&amp;q=82" alt="Avga Tsakiris" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/avanti-sailing-ui-ux-web-development-en">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-7-q3BM0.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/frame-7-q3BM0.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Avanti Sailing" data-alt-mobile="Avanti Sailing">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-7-q3BM0.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-7-q3BM0.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-7-q3BM0.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-7-q3BM0.png?w=198&amp;fm=webp&amp;q=82" alt="Avanti Sailing" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/thessaloniki-sto-piato-branding-gastronomy-website">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/mm-laptop-lt-apr-03.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/instagram-post-64.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Thessaloniki Sto Piato" data-alt-mobile="Thessaloniki Sto Piato">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/mm-laptop-lt-apr-03.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/mm-laptop-lt-apr-03.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/mm-laptop-lt-apr-03.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/mm-laptop-lt-apr-03.png?w=198&amp;fm=webp&amp;q=82" alt="Thessaloniki Sto Piato" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/aviamos-branding-travel-agency">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-8.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/aviamos.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Aviamos" data-alt-mobile="Aviamos">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-8.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-8.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-8.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-8.jpg?w=198&amp;fm=webp&amp;q=82" alt="Aviamos" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/repetedesign-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/repete.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/mobile-post.png?w=1200&amp;fm=webp&amp;q=82" data-alt="RePete" data-alt-mobile="RePete">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/repete.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/repete.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/repete.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/repete.png?w=198&amp;fm=webp&amp;q=82" alt="RePete" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/home-89-radio-website-live-streaming">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-2-1cBIv.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/mobilehome891.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Home 89.1" data-alt-mobile="Home 89.1">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-2-1cBIv.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2-1cBIv.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2-1cBIv.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-2-1cBIv.png?w=198&amp;fm=webp&amp;q=82" alt="Home 89.1" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/oneandonlybaby-digital-marketing-shopify">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/main-oneandonly-H88rw.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/oneand-only-mobile.png?w=1200&amp;fm=webp&amp;q=82" data-alt="One &amp; Only Baby" data-alt-mobile="One &amp; Only Baby">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/main-oneandonly-H88rw.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/main-oneandonly-H88rw.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/main-oneandonly-H88rw.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/main-oneandonly-H88rw.png?w=198&amp;fm=webp&amp;q=82" alt="One &amp; Only Baby" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/velomont-b2b-ordering-platform">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/velomont-cover.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/velomont-mobile-cover.png?w=1200&amp;fm=webp&amp;q=82" data-alt="Velomont Chocolate" data-alt-mobile="Velomont Chocolate">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/velomont-cover.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/velomont-cover.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/velomont-cover.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/velomont-cover.jpg?w=198&amp;fm=webp&amp;q=82" alt="Velomont Chocolate" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/finebeing-wellness-portal-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/finebeingcover.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/finebeingcover.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="FineBeing" data-alt-mobile="FineBeing">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/finebeingcover.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/finebeingcover.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/finebeingcover.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/finebeingcover.jpg?w=198&amp;fm=webp&amp;q=82" alt="FineBeing" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/real-bio-clean-brand-identity-web-design">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/real-bio-clean.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/realbioclean.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Real Bio Clean" data-alt-mobile="Real Bio Clean">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/real-bio-clean.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/real-bio-clean.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/real-bio-clean.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/real-bio-clean.jpg?w=198&amp;fm=webp&amp;q=82" alt="Real Bio Clean" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/dkd-architectural-materials-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/dkd-cover.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/dkd-mobile-YdL5j.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="DKD" data-alt-mobile="DKD">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/dkd-cover.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/dkd-cover.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/dkd-cover.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/dkd-cover.jpg?w=198&amp;fm=webp&amp;q=82" alt="DKD" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/vst-group-web-design-development-real-estate">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/cover-LBBv7.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/vstgroup-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="VST Group" data-alt-mobile="VST Group">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/cover-LBBv7.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/cover-LBBv7.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/cover-LBBv7.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/cover-LBBv7.png?w=198&amp;fm=webp&amp;q=82" alt="VST Group" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/kompatsiaris-web-design-development-catering">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/kobatsiaris-cover.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/kobatsiaris-YaGmy.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Kobatsiaris" data-alt-mobile="Kobatsiaris">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/kobatsiaris-cover.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/kobatsiaris-cover.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/kobatsiaris-cover.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/kobatsiaris-cover.png?w=198&amp;fm=webp&amp;q=82" alt="Kobatsiaris" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/planetarium-events-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-1465.jpg?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/frame-1465.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="Planetarium" data-alt-mobile="Planetarium">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-1465.jpg?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-1465.jpg?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-1465.jpg?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-1465.jpg?w=198&amp;fm=webp&amp;q=82" alt="Planetarium" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                            
+                        <a href="/works/pap-group-web-design-development">
+                            <div class="gallery-item" data-title="" data-media="//cdn.dontmatter.gr/portal-img/blog/1/frame-1152-7MHRX.png?w=1920&amp;fm=webp&amp;q=82" data-media-mobile="//cdn.dontmatter.gr/portal-img/blog/1/papgroup-mobile.jpg?w=1200&amp;fm=webp&amp;q=82" data-alt="PAP Group" data-alt-mobile="PAP Group">
+                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-1152-7MHRX.png?w=66&amp;fm=webp&amp;q=82 66w, //cdn.dontmatter.gr/portal-img/blog/1/frame-1152-7MHRX.png?w=132&amp;fm=webp&amp;q=82 132w, //cdn.dontmatter.gr/portal-img/blog/1/frame-1152-7MHRX.png?w=198&amp;fm=webp&amp;q=82 198w" sizes="66px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-1152-7MHRX.png?w=198&amp;fm=webp&amp;q=82" alt="PAP Group" width="66" height="66" loading="lazy" decoding="async" sizes="66px"></picture>
+                            </div>
+                        </a>
+                                                </div>
+        </section>
+                            <section class="what-we-do mwg_effect036">
+			<p class="whero">About Us</p>
+                        <p class="sentence">We design what <span class="hover">matters</span> from identity and content to technology and <span class="hover">development</span> creating work with clear <span class="hover">direction</span> and real value.</p>
+            
+			<div class="medias" aria-hidden="true">
+                                                            <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/glow-TV8Fi.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/glow-TV8Fi.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/glow-TV8Fi.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/glow-TV8Fi.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/glow-TV8Fi.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/glow-TV8Fi.png?w=1920&amp;fm=webp&amp;q=82" alt="Glow" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/aviamos-BJSG0.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/aviamos-BJSG0.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/aviamos-BJSG0.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/aviamos-BJSG0.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/aviamos-BJSG0.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/aviamos-BJSG0.png?w=1920&amp;fm=webp&amp;q=82" alt="Aviamos" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/inalan-KNZaR.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/inalan-KNZaR.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/inalan-KNZaR.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/inalan-KNZaR.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/inalan-KNZaR.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/inalan-KNZaR.png?w=1920&amp;fm=webp&amp;q=82" alt="Inalan" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/nuvia.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/nuvia.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/nuvia.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/nuvia.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/nuvia.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/nuvia.png?w=1920&amp;fm=webp&amp;q=82" alt="Nuvia" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/odio-ffMJN.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/odio-ffMJN.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/odio-ffMJN.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/odio-ffMJN.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/odio-ffMJN.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/odio-ffMJN.png?w=1920&amp;fm=webp&amp;q=82" alt="Odio" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/instagram-post-18.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/instagram-post-18.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/instagram-post-18.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/instagram-post-18.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/instagram-post-18.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/instagram-post-18.png?w=1920&amp;fm=webp&amp;q=82" alt="Instagram Post 18" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                                                <picture><source srcset="//cdn.dontmatter.gr/portal-img/gallery/1/repete-post1.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/gallery/1/repete-post1.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/gallery/1/repete-post1.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/gallery/1/repete-post1.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/gallery/1/repete-post1.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/gallery/1/repete-post1.png?w=1920&amp;fm=webp&amp;q=82" alt="Repete" width="1200" height="800" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                    			</div>
+		</section>
+                <!-- <section class="over">
+            <div class="container">
+            <h2 class="xs-text split-line text-center">ABOUT US</h2>
+                <div class="over__head">
+                        <div class="m-title">
+                            <p>We’ve been around the block a few times.</p>
+                            <p>
+                                Stacking up
+                                <img src="//cdn.dontmatter.gr/_dontmatter/images/cal.png" alt="20" class="animate-img calendar" loading="lazy">
+                                years of experience,
+                            </p>
+                            <p>
+                                <img src="//cdn.dontmatter.gr/_dontmatter/images/paperplane.png" alt="paper plane" class="animate-img" loading="lazy">
+                                countless late-night ideas,
+                            </p>
+                            <p>
+                                and more
+                                <img src="//cdn.dontmatter.gr/_dontmatter/images/coffee.png" alt="coffee" class="animate-img coffee" loading="lazy">
+                                coffee than we’d ever admit.
+                            </p>
+                            <p>
+                                <img src="//cdn.dontmatter.gr/_dontmatter/images/folder.png" alt="folder" class="animate-img folder" loading="lazy">
+                                500 projects launched, 500+ pixels perfected,
+                                <img src="//cdn.dontmatter.gr/_dontmatter/images/laptop.png" alt="laptop" class="animate-img laptop" loading="lazy">
+                            </p>
+                            <p>We’ve got the numbers to prove it.</p>
+                            <p>And we’re just getting started.</p>
+                        </div>
+                        <div class="m-title-mobile">
+                            <p>We’ve been around </br>the block a few times.</p>
+                            <p>
+                            Stacking up <img src="//cdn.dontmatter.gr/_dontmatter/images/cal.png" alt="20" class="animate-img calendar" loading="lazy"> years of
+                            </p>
+                            <p>experience,</p>
+                            <p> <img src="//cdn.dontmatter.gr/_dontmatter/images/paperplane.png" alt="paper plane" class="animate-img" loading="lazy"> countless late-night ideas, </p>
+                            <p>and more <img src="//cdn.dontmatter.gr/_dontmatter/images/coffee.png" alt="coffee" class="animate-img coffee" loading="lazy"> coffee</p>
+                            <p>than we’d ever admit.</p>
+                            <p><img src="//cdn.dontmatter.gr/_dontmatter/images/folder.png" alt="folder" class="animate-img folder" loading="lazy"> 500 projects launched,</p>
+                            <p>500+ pixels perfected, <img src="//cdn.dontmatter.gr/_dontmatter/images/laptop.png" alt="laptop" class="animate-img laptop" loading="lazy"></p>
+                            <p>We’ve got the numbers to prove it.</p>
+                            <p>And we’re just getting started.</p>
+                        </div>
+
+
+                </div>
+            </div>
+        </section> -->
+
+                    <section class="aboutus" data-nav-section="" data-title="About Us" data-link="/about">
+                <div class="container">
+                    <div class="aboutus__wrap">
+
+                        <!-- <div class="aboutus__wrap-content">
+                        <h2 class="xs-text split-line">About Us</h2>
+                            <div class="html-content xl-text split-line">
+                                <p dir="ltr">At DontMatter, we bring branding, design, development, and marketing together into a single, unified approach. We build solutions grounded in solid structure and consistency, aimed at delivering results that are meaningful and stand the test of time. Along the way, we've partnered with brands and organizations across sectors such as Media, Technology, and Business, delivering projects that demand precision, expertise, and clear direction.</p>
+<p><svg data-cds="Spark">http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32" fill="var(--cds-clay, #d97757)" aria-hidden="true"&gt;</svg></p>
+                            </div>
+                        </div> -->
+                        <div class="reel">
+                            <div class="reel__wrap" data-reel-reveal-init="1">
+                                <div class="reel__reveal" style="clip-path: inset(0px 100% 0px 0px);"><video autoplay="" loop="" muted="" playsinline="" src="/uploads/originals/1/dontmatter-K21zA.mp4"></video></div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+                                <section class="clients" data-nav-section="" data-title="Our Clients" data-link="/clients">
+                <div class="container">
+                    <div class="clients__wrap">
+                        <div class="clients__wrap-title">
+                            <h2 class="s-text">Trusted By</h2>
+                        </div>
+
+                        <div class="clients__marquee-container">
+                            <div class="clients__marquee-track" style="--count: 24">
+                                                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1359.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1377.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1386.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1376.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1361.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1371.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1366.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1365.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1363.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1367.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1368.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1370.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1372.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1374.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1375.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1373.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1379.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1380.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1381.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1382.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1383.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1384.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1385.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1387.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                                                                <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1359.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1377.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1386.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1376.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1361.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1371.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1366.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1365.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1363.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1367.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1368.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1370.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1372.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1374.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1375.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1373.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1379.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1380.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1381.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1382.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1383.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1384.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1385.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                            <div class="client-logo">
+                                                                                            <img src="//cdn.dontmatter.gr/uploads/originals/1/frame-1387.svg" alt="Client Logo" width="180" height="180" sizes="180px" loading="lazy" decoding="async">
+                                                                                    </div>
+                                                                                                </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+        <section class="services" data-nav-section="" data-title="Services" data-link="/services" data-title-mobile="Services" data-link-mobile="/services">
+
+                                                <a href="/services/logo-design-visual-identity" class="service" data-nav-display="none" data-nav-section="" data-title="Logo Design &amp; Visual Identity" data-link="/services/logo-design-visual-identity">
+                        <picture><source srcset="//cdn.dontmatter.gr/portal-img/service/1/logo-design-visual-identity.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/service/1/logo-design-visual-identity.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/service/1/logo-design-visual-identity.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/service/1/logo-design-visual-identity.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/service/1/logo-design-visual-identity.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="100vw" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/service/1/logo-design-visual-identity.png?w=1920&amp;fm=webp&amp;q=82" alt="Trail 1" class="service-bg-img" loading="lazy" decoding="async" sizes="100vw" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, -18vh, 0px); will-change: transform;"></picture>
+                        <div class="service__card">
+                                                                                                <video class="dm-lazy-video" preload="metadata" muted="" playsinline="" loop="" autoplay="" data-src="//cdn.dontmatter.gr/uploads/originals/1/video.mp4"></video>
+                                                            
+                            <span class="span-content x-text">(more information)</span>
+                        </div>
+                        <div class="service__contnet">
+                            <h3>Logo Design &amp; Visual Identity</h3>
+                            <!-- <div class="html-content x-text">
+                                <p dir="ltr">We design logos and comprehensive brand systems built around the philosophy and character of each brand. We start with strategy and creative direction tailored to the business's needs, and translate it into a clear, modern image.</p>
+                            </div> -->
+                        </div>
+                    </a>
+                                    <a href="/services/web-design-development" class="service" data-nav-display="none" data-nav-section="" data-title="Web Design &amp; Development" data-link="/services/web-design-development">
+                        <picture><source srcset="//cdn.dontmatter.gr/portal-img/service/1/web-design-development.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/service/1/web-design-development.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/service/1/web-design-development.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/service/1/web-design-development.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/service/1/web-design-development.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="100vw" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/service/1/web-design-development.png?w=1920&amp;fm=webp&amp;q=82" alt="Trail 1" class="service-bg-img" loading="lazy" decoding="async" sizes="100vw" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, -18vh, 0px); will-change: transform;"></picture>
+                        <div class="service__card">
+                                                                                                <video class="dm-lazy-video" preload="metadata" muted="" playsinline="" loop="" autoplay="" data-src="//cdn.dontmatter.gr/uploads/originals/1/0402-1.mp4"></video>
+                                                            
+                            <span class="span-content x-text">(more information)</span>
+                        </div>
+                        <div class="service__contnet">
+                            <h3>Web Design &amp; Development</h3>
+                            <!-- <div class="html-content x-text">
+                                <p dir="ltr">We design and develop custom websites that stand out. We start with modern UI/UX design in Figma, tailored to each business's identity and needs, and turn it into a fast, secure result.</p>
+                            </div> -->
+                        </div>
+                    </a>
+                                    <a href="/services/digital-marketing" class="service" data-nav-display="none" data-nav-section="" data-title="Digital Marketing" data-link="/services/digital-marketing">
+                        <picture><source srcset="//cdn.dontmatter.gr/portal-img/service/1/frame-1349-1snkv.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/service/1/frame-1349-1snkv.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/service/1/frame-1349-1snkv.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/service/1/frame-1349-1snkv.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/service/1/frame-1349-1snkv.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="100vw" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/service/1/frame-1349-1snkv.png?w=1920&amp;fm=webp&amp;q=82" alt="Trail 1" class="service-bg-img" loading="lazy" decoding="async" sizes="100vw" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, -18vh, 0px); will-change: transform;"></picture>
+                        <div class="service__card">
+                                                                                                <video class="dm-lazy-video" preload="metadata" muted="" playsinline="" loop="" autoplay="" data-src="//cdn.dontmatter.gr/uploads/originals/1/0402-15.mp4"></video>
+                                                            
+                            <span class="span-content x-text">(more information)</span>
+                        </div>
+                        <div class="service__contnet">
+                            <h3>Digital Marketing</h3>
+                            <!-- <div class="html-content x-text">
+                                <p dir="ltr">We design digital marketing strategies with clear direction and a focus on results. Every action is based on data and fits into a unified framework, so the overall presence operates with consistency and performance.</p>
+                            </div> -->
+                        </div>
+                    </a>
+                                    <a href="/services/social-media-content-9uuug" class="service" data-nav-display="none" data-nav-section="" data-title="Social Media Content" data-link="/services/social-media-content-9uuug">
+                        <picture><source srcset="//cdn.dontmatter.gr/portal-img/service/1/social-media-content.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/service/1/social-media-content.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/service/1/social-media-content.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/service/1/social-media-content.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/service/1/social-media-content.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="100vw" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/service/1/social-media-content.png?w=1920&amp;fm=webp&amp;q=82" alt="Trail 1" class="service-bg-img" loading="lazy" decoding="async" sizes="100vw" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, -18vh, 0px); will-change: transform;"></picture>
+                        <div class="service__card">
+                                                                                                <video class="dm-lazy-video" preload="metadata" muted="" playsinline="" loop="" autoplay="" data-src="//cdn.dontmatter.gr/uploads/originals/1/0402-13.mp4"></video>
+                                                            
+                            <span class="span-content x-text">(more information)</span>
+                        </div>
+                        <div class="service__contnet">
+                            <h3>Social Media Content</h3>
+                            <!-- <div class="html-content x-text">
+                                <p dir="ltr">We design the strategy and creative direction for your social media presence. We focus on brand consistency and content, so every action fits within a clear direction and works as part of a unified whole.</p>
+                            </div> -->
+                        </div>
+                    </a>
+                                    </section>
+
+        <section class="blog" data-nav-section="" data-title="Blog" data-link="/blog">
+            <div class="blog__wrap">
+                <div class="blog__wrap-header">
+                    <h2 class="xs-text">What’s New</h2>
+                </div>
+                <div class="blog__wrap-swiper">
+                    <div class="swiper myBlogSwiper swiper-initialized swiper-horizontal swiper-backface-hidden">
+                        <div class="swiper-wrapper">
+                                                                                                                                <article class="swiper-slide blog__card swiper-slide-active" style="margin-right: 20px;">
+                                        <div class="blog__card-link">
+                                            <div style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+                                                <a href="/blog/dontmatter-laravel-partner" style="position: absolute; inset: 0; z-index: 1;" aria-label="DontMatter Is Now an Official Laravel Partner"></a>
+                                                <div class="blog__card-img-box object-container">
+                                                    <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/blog/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/blog/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/blog/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/blog/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&amp;fm=webp&amp;q=82" alt="DontMatter Is Now an Official Laravel Partner" class="blog__card-img" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                </div>
+
+                                                <div class="blog__card-content">
+                                                    <h3 class="blog__card-title l-text-md">DontMatter Is Now an Official Laravel Partner</h3>
+                                                    <p class="blog__card-subtitle l-text-md">
+                                                        DontMatter has joined the official Laravel Partner Program as a Laravel Community Partner. We are the first and only com...
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="blog__card-more m-text">
+                                                                                                    <a href="/yannis-elpidis" class="blog__card-author" style="color: inherit; text-decoration: none;">Yannis Elpidis</a>
+                                                                                                <span class="line"></span>
+                                                <div class="blog__card-time">5 Min Read</div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                                                                                    <article class="swiper-slide blog__card swiper-slide-next" style="margin-right: 20px;">
+                                        <div class="blog__card-link">
+                                            <div style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+                                                <a href="/blog/ai-built-websites-production-ready" style="position: absolute; inset: 0; z-index: 1;" aria-label="AI-Built Websites: Why a Demo Isn't Ready for Production"></a>
+                                                <div class="blog__card-img-box object-container">
+                                                    <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/blog/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/blog/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/blog/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/blog/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1920&amp;fm=webp&amp;q=82" alt="AI-Built Websites: Why a Demo Isn&amp;#x27;t Ready for Production" class="blog__card-img" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                </div>
+
+                                                <div class="blog__card-content">
+                                                    <h3 class="blog__card-title l-text-md">AI-Built Websites: Why a Demo Isn't Ready for Production</h3>
+                                                    <p class="blog__card-subtitle l-text-md">
+                                                        AI has made building a website a matter of minutes. Architecture, security and maintenance still take real engineering.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="blog__card-more m-text">
+                                                                                                    <a href="/mattero-bretsa" class="blog__card-author" style="color: inherit; text-decoration: none;">Matteo Bretsa</a>
+                                                                                                <span class="line"></span>
+                                                <div class="blog__card-time">6 Min Read</div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                                                                                    <article class="swiper-slide blog__card" style="margin-right: 20px;">
+                                        <div class="blog__card-link">
+                                            <div style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+                                                <a href="/blog/micro-interactions-user-trust" style="position: absolute; inset: 0; z-index: 1;" aria-label="The Details We Don't Notice: How Micro-interactions Build Trust"></a>
+                                                <div class="blog__card-img-box object-container">
+                                                    <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/ws-ta-micro-interactions-khtizoyn-empistosyni.jpg?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/blog/1/ws-ta-micro-interactions-khtizoyn-empistosyni.jpg?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/blog/1/ws-ta-micro-interactions-khtizoyn-empistosyni.jpg?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/blog/1/ws-ta-micro-interactions-khtizoyn-empistosyni.jpg?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/blog/1/ws-ta-micro-interactions-khtizoyn-empistosyni.jpg?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/ws-ta-micro-interactions-khtizoyn-empistosyni.jpg?w=1920&amp;fm=webp&amp;q=82" alt="The Details We Don&amp;#x27;t Notice: How Micro-interactions Build Trust" class="blog__card-img" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                </div>
+
+                                                <div class="blog__card-content">
+                                                    <h3 class="blog__card-title l-text-md">The Details We Don't Notice: How Micro-interactions Build Trust</h3>
+                                                    <p class="blog__card-subtitle l-text-md">
+                                                        Small details we barely notice, but they shape how trustworthy a website feels.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="blog__card-more m-text">
+                                                                                                    <a href="/anastasia-rentzou" class="blog__card-author" style="color: inherit; text-decoration: none;">Anastasia Rentzou</a>
+                                                                                                <span class="line"></span>
+                                                <div class="blog__card-time">4 Min Read</div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                                                                                    <article class="swiper-slide blog__card" style="margin-right: 20px;">
+                                        <div class="blog__card-link">
+                                            <div style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+                                                <a href="/blog/matomo-vs-ga4-eu-hosted-analytics" style="position: absolute; inset: 0; z-index: 1;" aria-label="Matomo Analytics vs GA4: Your Data, in Europe, Yours"></a>
+                                                <div class="blog__card-img-box object-container">
+                                                    <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/matomo-enantion-google-analytics-4.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/blog/1/matomo-enantion-google-analytics-4.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/blog/1/matomo-enantion-google-analytics-4.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/blog/1/matomo-enantion-google-analytics-4.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/blog/1/matomo-enantion-google-analytics-4.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/matomo-enantion-google-analytics-4.png?w=1920&amp;fm=webp&amp;q=82" alt="Matomo Analytics vs GA4: Your Data, in Europe, Yours" class="blog__card-img" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                </div>
+
+                                                <div class="blog__card-content">
+                                                    <h3 class="blog__card-title l-text-md">Matomo Analytics vs GA4: Your Data, in Europe, Yours</h3>
+                                                    <p class="blog__card-subtitle l-text-md">
+                                                        Matomo Analytics: your website statistics, hosted in Europe and 100% yours
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="blog__card-more m-text">
+                                                                                                    <a href="/yannis-elpidis" class="blog__card-author" style="color: inherit; text-decoration: none;">Yannis Elpidis</a>
+                                                                                                <span class="line"></span>
+                                                <div class="blog__card-time">4 Min Read</div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                                                                                    <article class="swiper-slide blog__card" style="margin-right: 20px;">
+                                        <div class="blog__card-link">
+                                            <div style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+                                                <a href="/blog/newsletter-strategic-value-marketing" style="position: absolute; inset: 0; z-index: 1;" aria-label="The Strategic Value of Newsletters in Modern Marketing"></a>
+                                                <div class="blog__card-img-box object-container">
+                                                    <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/frame-2611212.jpg?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2611212.jpg?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2611212.jpg?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2611212.jpg?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/blog/1/frame-2611212.jpg?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/frame-2611212.jpg?w=1920&amp;fm=webp&amp;q=82" alt="The Strategic Value of Newsletters in Modern Marketing" class="blog__card-img" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                </div>
+
+                                                <div class="blog__card-content">
+                                                    <h3 class="blog__card-title l-text-md">The Strategic Value of Newsletters in Modern Marketing</h3>
+                                                    <p class="blog__card-subtitle l-text-md">
+                                                        Why an email list is one of the most stable and measurable channels a brand can have.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="blog__card-more m-text">
+                                                                                                    <a href="/nasia-plati" class="blog__card-author" style="color: inherit; text-decoration: none;">Nasia Plati</a>
+                                                                                                <span class="line"></span>
+                                                <div class="blog__card-time">4 Min Read</div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                                                                                    <article class="swiper-slide blog__card" style="margin-right: 20px;">
+                                        <div class="blog__card-link">
+                                            <div style="position: relative; display: flex; flex-direction: column; gap: 10px;">
+                                                <a href="/blog/do-you-still-need-sass-how-modern-css-made-preprocessors-redundant" style="position: absolute; inset: 0; z-index: 1;" aria-label="Do You Still Need Sass? How Modern CSS Made Preprocessors Redundant"></a>
+                                                <div class="blog__card-img-box object-container">
+                                                    <picture><source srcset="//cdn.dontmatter.gr/portal-img/blog/1/cssbetter.png?w=480&amp;fm=webp&amp;q=82 480w, //cdn.dontmatter.gr/portal-img/blog/1/cssbetter.png?w=768&amp;fm=webp&amp;q=82 768w, //cdn.dontmatter.gr/portal-img/blog/1/cssbetter.png?w=1024&amp;fm=webp&amp;q=82 1024w, //cdn.dontmatter.gr/portal-img/blog/1/cssbetter.png?w=1440&amp;fm=webp&amp;q=82 1440w, //cdn.dontmatter.gr/portal-img/blog/1/cssbetter.png?w=1920&amp;fm=webp&amp;q=82 1920w" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" type="image/webp"><img src="//cdn.dontmatter.gr/portal-img/blog/1/cssbetter.png?w=1920&amp;fm=webp&amp;q=82" alt="Do You Still Need Sass? How Modern CSS Made Preprocessors Redundant" class="blog__card-img" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"></picture>
+                                                </div>
+
+                                                <div class="blog__card-content">
+                                                    <h3 class="blog__card-title l-text-md">Do You Still Need Sass? How Modern CSS Made Preprocessors Redundant</h3>
+                                                    <p class="blog__card-subtitle l-text-md">
+                                                        4 Min Read
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="blog__card-more m-text">
+                                                                                                    <a href="/thanos-gkomisis" class="blog__card-author" style="color: inherit; text-decoration: none;">Thanos Gkomisis</a>
+                                                                                                <span class="line"></span>
+                                                <div class="blog__card-time">3 Min Read</div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-logo">
+        <svg role="img" aria-label="DontMatter" focusable="false" width="233" height="28" viewBox="0 0 233 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_90_169)">
+<path d="M224.531 5.79078L215.793 28H218.745L227.483 5.79078H224.531Z" fill="currentColor"></path>
+<path d="M230.048 5.79078L221.31 28H224.257L233 5.79078H230.048Z" fill="currentColor"></path>
+<path d="M8.73799 0L0 22.2092H2.95179L11.6898 0H8.73799Z" fill="currentColor"></path>
+<path d="M14.2545 0L5.51221 22.2092H8.464L17.2063 0H14.2545Z" fill="currentColor"></path>
+<path d="M27.5833 19.8879C29.4178 19.8879 30.8003 19.2716 31.7306 18.0434C32.6609 16.8152 33.1217 15.0721 33.1217 12.8267V9.39102C33.1217 7.14139 32.6565 5.40247 31.7306 4.17425C30.8003 2.94604 29.4178 2.32982 27.5833 2.32982H24.0751V19.8963H27.5833V19.8879ZM21.3232 0H27.7137C30.5133 0 32.6 0.932771 33.9738 2.79831C35.3518 4.66385 36.0387 7.43262 36.0387 11.1046C36.0387 14.7766 35.3518 17.5412 33.9738 19.4109C32.5957 21.2765 30.509 22.2092 27.7137 22.2092H21.3232V0Z" fill="currentColor"></path>
+<path d="M46.0679 20.3943C47.533 20.3943 48.7111 19.968 49.6066 19.1197C50.5021 18.2713 50.9499 16.9545 50.9499 15.1734V12.8182C50.9499 11.0371 50.5021 9.72023 49.6066 8.87187C48.7111 8.02352 47.5286 7.59723 46.0679 7.59723C44.6073 7.59723 43.4248 8.02352 42.5293 8.87187C41.6337 9.72023 41.186 11.0371 41.186 12.8182V15.1734C41.186 16.9545 41.6337 18.2713 42.5293 19.1197C43.4248 19.968 44.6029 20.3943 46.0679 20.3943ZM46.0679 22.5933C44.8898 22.5933 43.8247 22.3907 42.8727 21.9897C41.9206 21.5888 41.1121 21.0106 40.4469 20.2551C39.7818 19.5038 39.2732 18.6005 38.921 17.5496C38.5733 16.4986 38.395 15.3169 38.395 14C38.395 12.6831 38.5689 11.5309 38.921 10.4673C39.2688 9.4079 39.7774 8.50045 40.4469 7.74495C41.1121 6.99367 41.9206 6.41544 42.8727 6.01025C43.8247 5.60928 44.8898 5.40669 46.0679 5.40669C47.246 5.40669 48.3111 5.60928 49.2632 6.01025C50.2152 6.41544 51.0238 6.99367 51.6889 7.74495C52.3541 8.49623 52.8627 9.40368 53.2148 10.4673C53.5626 11.5267 53.7408 12.7042 53.7408 14C53.7408 15.2957 53.567 16.4986 53.2148 17.5496C52.867 18.6005 52.3584 19.4995 51.6889 20.2551C51.0238 21.0106 50.2152 21.5846 49.2632 21.9897C48.3111 22.3907 47.246 22.5933 46.0679 22.5933Z" fill="currentColor"></path>
+<path d="M57.4751 22.2092V5.79078H60.0965V8.46247H60.2269C60.4008 8.0615 60.6181 7.6732 60.8833 7.30178C61.1441 6.93036 61.4658 6.60537 61.8484 6.33102C62.231 6.05668 62.6831 5.83298 63.2091 5.66415C63.7351 5.49533 64.3437 5.41091 65.0436 5.41091C66.813 5.41091 68.2345 5.95538 69.3039 7.04854C70.3734 8.14169 70.9081 9.68646 70.9081 11.6786V22.2092H68.2867V12.1218C68.2867 10.615 67.9476 9.49653 67.2694 8.76636C66.5913 8.03618 65.6001 7.66898 64.2872 7.66898C63.7612 7.66898 63.2482 7.73229 62.7483 7.85891C62.244 7.98553 61.7962 8.17546 61.405 8.43292C61.0137 8.68616 60.6964 9.01538 60.4529 9.42056C60.2138 9.82575 60.0921 10.29 60.0921 10.8218V22.2134H57.4707L57.4751 22.2092Z" fill="currentColor"></path>
+<path d="M93.1051 22.2092C91.814 22.2092 90.8706 21.8589 90.2707 21.1625C89.6708 20.4619 89.3708 19.5629 89.3708 18.4655V7.98975H83.7324V5.795H87.9275C88.497 5.795 88.8926 5.68526 89.123 5.46156C89.3534 5.23787 89.4665 4.85378 89.4665 4.30087V0H91.9879V5.79078H99.6912V7.98553H91.9879V20.0145H99.6912V22.2092H93.1051Z" fill="currentColor"></path>
+<path d="M209.307 5.79078V16.9292V23.9608H209.047L204.23 12.5354L199.413 23.9608H199.148V16.9292V5.79078H196.626V28H200.035L204.065 18.1996H204.26L208.295 28H211.833V5.79078H209.307Z" fill="currentColor"></path>
+<path d="M168.704 5.79078C169.995 5.79078 170.939 6.14109 171.539 6.8375C172.139 7.53814 172.439 8.43714 172.439 9.53452V20.0103H178.077V22.205H173.882C173.312 22.205 172.917 22.3147 172.686 22.5384C172.456 22.7621 172.343 23.1462 172.343 23.6991V27.9958H169.822V22.205H162.118V20.0103H169.822V7.98131H162.118V5.78655H168.704V5.79078Z" fill="currentColor"></path>
+<path d="M151.763 5.79078C153.054 5.79078 153.997 6.14109 154.597 6.8375C155.197 7.53814 155.497 8.43714 155.497 9.53452V20.0103H161.135V22.205H156.94C156.371 22.205 155.975 22.3147 155.745 22.5384C155.514 22.7621 155.401 23.1462 155.401 23.6991V27.9958H152.876V22.205H145.172V20.0103H152.876V7.98131H145.172V5.78655H151.758L151.763 5.79078Z" fill="currentColor"></path>
+<path d="M136.521 20.4914C137.243 20.4914 137.908 20.3648 138.521 20.1115C139.134 19.8583 139.664 19.508 140.112 19.0606C140.56 18.6132 140.908 18.0898 141.16 17.4863C141.412 16.8827 141.538 16.2201 141.538 15.4983V15.2746H131.835V15.625C131.835 16.3467 131.948 17.0051 132.178 17.596C132.409 18.1911 132.726 18.7061 133.13 19.1408C133.535 19.5755 134.026 19.909 134.604 20.1453C135.182 20.3774 135.821 20.4956 136.521 20.4956M136.356 5.41091C137.578 5.41091 138.678 5.61351 139.651 6.01447C140.625 6.41544 141.455 6.99367 142.142 7.74917C142.829 8.50045 143.36 9.40368 143.733 10.4546C144.103 11.5056 144.29 12.6747 144.29 13.9705C144.29 15.2662 144.099 16.4733 143.716 17.5327C143.333 18.5921 142.803 19.4995 142.125 20.2551C141.447 21.0063 140.634 21.5846 139.682 21.9897C138.73 22.3907 137.678 22.5933 136.517 22.5933C135.356 22.5933 134.348 22.3907 133.422 21.9897C132.491 21.5846 131.7 21.0317 131.044 20.3184C130.387 19.6093 129.887 18.7652 129.535 17.7902C129.188 16.8152 129.009 15.7431 129.009 14.5782V13.3711H141.529V12.6072C141.529 11.8854 141.408 11.2186 141.169 10.6024C140.929 9.98613 140.586 9.45855 140.138 9.01116C139.69 8.56376 139.143 8.22189 138.499 7.97709C137.856 7.73229 137.139 7.60989 136.352 7.60989C135.217 7.60989 134.235 7.86313 133.4 8.37383C132.57 8.88453 131.935 9.58095 131.5 10.4757L129.566 9.20109C130.07 8.09949 130.905 7.19204 132.074 6.47875C133.244 5.76967 134.669 5.41091 136.352 5.41091" fill="currentColor"></path>
+<path d="M126.753 7.98553H121.806V20.0145H126.753V22.2092H119.18V18.073H119.015C118.667 19.3645 118.006 20.3817 117.032 21.1118C116.059 21.842 114.82 22.2092 113.311 22.2092H110.951V19.6642H114.129C115.637 19.6642 116.854 19.2421 117.785 18.3937C118.715 17.5496 119.176 16.4353 119.176 15.0636V7.98553H112.62V5.79078H126.744V7.98553H126.753Z" fill="currentColor"></path>
+<path d="M78.6116 10.0199H81.233V3.74374C81.233 2.64215 80.933 1.74314 80.3331 1.04673C79.7332 0.350317 78.7898 0 77.4987 0H70.9126V2.19475H78.6159V10.0199H78.6116Z" fill="currentColor"></path>
+<path d="M186.48 7.64787C185.889 7.64787 185.332 7.72385 184.806 7.87157C184.28 8.01929 183.824 8.23877 183.428 8.52578C183.033 8.81278 182.724 9.1631 182.494 9.57673C182.263 9.99035 182.15 10.4757 182.15 11.0286V16.9545C182.15 17.5074 182.263 17.9885 182.494 18.4022C182.724 18.8158 183.033 19.1661 183.428 19.4531C183.824 19.7401 184.28 19.9596 184.806 20.1073C185.332 20.255 185.889 20.331 186.48 20.331C188.01 20.331 189.197 19.8794 190.04 18.9762C190.884 18.073 191.305 16.8785 191.305 15.3928V12.5903C191.305 11.1046 190.884 9.91016 190.04 9.00693C189.197 8.10371 188.01 7.65209 186.48 7.65209M182.15 8.44136H182.281C183.376 6.40277 185.115 5.38137 187.497 5.38137C189.575 5.38137 191.201 6.13687 192.371 7.64365C193.54 9.15044 194.127 11.265 194.127 13.9831C194.127 16.7012 193.54 18.8158 192.371 20.3226C191.201 21.8294 189.575 22.5849 187.497 22.5849C185.111 22.5849 183.372 21.5635 182.281 19.5249H182.15V22.2008H179.524V5.76545H182.15V8.44136Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_90_169">
+<rect width="233" height="28" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+    </div>
+    <div class="footer-top">
+        <div class="html-content xl-text">
+            <p id="footer-tagline">
+                Right now, it’s <span id="footer-clock">20:57</span> in Thessaloniki. <span id="footer-tagline-rest">Our boss is on a call while casually playing guitar, because apparently that’s normal here.</span>
+            </p>
+        </div>
+        <div class="footer-partners">
+            <div class="footer-laravel-partner">
+                <a href="https://laravel.com/partners?region=europe&amp;tier=community" target="_blank" rel="noopener noreferrer" aria-label="Laravel Community Partner">
+                    <img src="/_dontmatter/images/community-partner-light.svg" alt="Laravel Community Partner" width="120" height="48">
+                </a>
+            </div>
+            <div class="footer-google-partner">
+                <a href="https://www.google.com/partners/agency?id=2524782228" target="_blank" rel="noopener noreferrer" aria-label="Google Partner">
+                    <img src="https://www.dontmatter.gr/uploads/originals/1/google-partner.svg" alt="Google Partner" width="120" height="48">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-bottom-right">
+            <a href="mailto:info@dontmatter.gr" class="hover-anim" data-hover-anim-init="1" aria-label="info@dontmatter.gr"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">f</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">@</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">d</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">m</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">.</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">g</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div></div></a>
+                                        <div class="social-links">
+                                            <a target="_blank" rel="noopener noreferrer" title="Instagram" href="https://www.instagram.com/dontmatter.dc/" class="hover-anim" aria-label="Instagram" data-hover-anim-init="1"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">I</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">t</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">g</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">m</div></div></a>,                                            <a target="_blank" rel="noopener noreferrer" title="Facebook" href="https://www.facebook.com/dontmatter.dc" class="hover-anim" aria-label="Facebook" data-hover-anim-init="1"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">F</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">b</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">k</div></div></a>,                                            <a target="_blank" rel="noopener noreferrer" title="Linkedin" href="https://www.linkedin.com/company/dontmatter/" class="hover-anim" aria-label="Linkedin" data-hover-anim-init="1"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">L</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">k</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">d</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">n</div></div></a>                                    </div>
+                    </div>
+        <div class="footer-bottom-center">
+                                                                <a href="/terms-of-use" title="Terms of Use" class="hover-anim" data-hover-anim-init="1" aria-label="Terms of Use"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">T</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">m</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">f</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">U</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">s</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div></div></a><span class="footer-sep">,</span>                                    <a href="/cookie-policy" title="Cookie Policy" class="hover-anim" data-hover-anim-init="1" aria-label="Cookie Policy"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">C</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">k</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">e</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">P</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">y</div></div></a><span class="footer-sep">,</span>                                    <a href="/privacy-policy" title="Privacy Policy" class="hover-anim" data-hover-anim-init="1" aria-label="Privacy Policy"><div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">P</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">r</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">v</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">a</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">y</div></div> <div class="word" aria-hidden="true" style="position: relative; display: inline-block;"><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">P</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">o</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">l</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">i</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">c</div><div class="char" aria-hidden="true" style="position: relative; display: inline-block;">y</div></div></a>                                    </div>
+        <div class="footer-bottom-left">
+            <span>© 2026 All Rights Reserved.</span>
+        </div>
+    </div>
+</footer>
+    </main>
+
+    
+            
+    
+
+
+<label for="g-recaptcha-response-100000" class="sr-only">reCaptcha</label><div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;"><div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-b4iggx9v2ts" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/enterprise/anchor?ar=1&amp;k=6LduIZYtAAAAAHSVXdg-8rAA1ZQVhMO6lAWOtx_S&amp;co=aHR0cHM6Ly9kb250bWF0dGVyLmV1OjQ0Mw..&amp;hl=en&amp;v=DqDoLJqJmjhqr0vRwNZ2MCHA&amp;size=invisible&amp;anchor-ms=20000&amp;execute-ms=30000&amp;ovv=CADq00gF&amp;cb=x23v8r73ibjw"></iframe></div><div class="grecaptcha-error"></div><textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div></body></html>

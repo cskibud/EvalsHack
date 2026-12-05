@@ -1,0 +1,14 @@
+{
+  "pair_id": "how-studio",
+  "url": "https://how.studio/",
+  "page_type": "agency",
+  "brand": "how",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5615,
+    "captured_height": 5615,
+    "blank_fraction": 0.42
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

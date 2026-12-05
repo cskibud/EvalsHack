@@ -1,0 +1,34 @@
+{
+  "pair_id": "driessenarchitectuur-nl",
+  "url": "https://driessenarchitectuur.nl/",
+  "page_type": "architecture",
+  "brand": "driessenarchitectuur",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 7837,
+    "captured_height": 7837,
+    "blank_fraction": 0.18
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:01:49",
+    "usage": {
+      "prompt_tokens": 1101,
+      "total_tokens": 6161,
+      "completion_tokens": 5060,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4527,
+    "captured_height": 4527,
+    "blank_fraction": 0.42
+  },
+  "length_ratio": 0.58,
+  "kept": false,
+  "qa_notes": "length ratio 0.58"
+}

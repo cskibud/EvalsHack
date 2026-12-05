@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Brand Studio, Copenhagen</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f4f1ec;
+    --paper-2:#eae6df;
+    --muted:#6b665e;
+    --line:#d8d2c8;
+    --accent:#d7ff3e;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 48px;}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);
+    padding:12px 18px;z-index:100;border-radius:0 0 8px 0;
+  }
+  .skip:focus{left:0;}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,241,236,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:1280px;margin:0 auto;padding:18px 48px;
+    display:flex;align-items:center;gap:40px;
+  }
+  .brandmark{
+    font-weight:800;font-size:20px;letter-spacing:-.02em;
+    display:flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .brandmark .dot{
+    width:11px;height:11px;background:var(--ink);border-radius:50%;
+    display:inline-block;
+  }
+  nav.links{
+    display:flex;gap:26px;flex:1;flex-wrap:wrap;
+    font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  nav.links a{padding:4px 0;border-bottom:1px solid transparent;transition:.2s;}
+  nav.links a:hover{color:var(--ink);border-bottom-color:var(--ink);}
+  .nav-cta{
+    font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    background:var(--ink);color:var(--paper);padding:11px 20px;border-radius:999px;
+    white-space:nowrap;transition:.2s;
+  }
+  .nav-cta:hover{background:#000;transform:translateY(-1px);}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:56px 0 40px;}
+  .hero-grid{
+    display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:start;
+  }
+  .hero-eyebrow{
+    font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:26px;display:flex;gap:10px;align-items:center;
+  }
+  .hero-eyebrow::before{
+    content:"";width:26px;height:1px;background:var(--muted);display:inline-block;
+  }
+  h1{
+    font-size:clamp(46px,5.4vw,76px);
+    line-height:.98;letter-spacing:-.035em;font-weight:800;
+    max-width:15ch;
+  }
+  h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--accent) 62%);}
+  .hero-lede{
+    margin-top:30px;font-size:19px;line-height:1.5;color:#3a3733;max-width:46ch;
+  }
+  .hero-actions{margin-top:34px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+  .btn-primary{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--ink);color:var(--paper);
+    padding:16px 28px;border-radius:999px;font-weight:700;font-size:14px;
+    letter-spacing:.02em;transition:.2s;
+  }
+  .btn-primary:hover{transform:translateY(-2px);background:#000;}
+  .btn-primary .arrow{transition:.2s;}
+  .btn-primary:hover .arrow{transform:translateX(4px);}
+  .hero-meta{font-size:13px;color:var(--muted);letter-spacing:.04em;}
+
+  .hero-side{display:flex;flex-direction:column;gap:18px;}
+  .hero-side .card{
+    border-radius:var(--radius);overflow:hidden;background:var(--paper-2);
+  }
+  .hero-side .card img{width:100%;height:auto;}
+  .hero-side .cap{
+    font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+    padding:2px 2px 0;
+  }
+
+  /* ---------- MARQUEE STRIP ---------- */
+  .strip{
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:var(--paper-2);
+    padding:22px 0;margin-top:26px;overflow:hidden;
+  }
+  .strip-track{
+    display:flex;gap:56px;align-items:center;justify-content:center;
+    flex-wrap:wrap;
+    font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  .strip-track span{display:flex;align-items:center;gap:56px;}
+  .strip-track .sep{width:6px;height:6px;background:var(--muted);border-radius:50%;}
+
+  /* ---------- GALLERY / MASCOTS ---------- */
+  .gallery{padding:64px 0 20px;}
+  .gallery-head{
+    display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
+    margin-bottom:28px;flex-wrap:wrap;
+  }
+  .gallery-head .tag{
+    font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  }
+  .gallery-head .quote{font-size:20px;font-weight:600;letter-spacing:-.01em;}
+  .gallery-grid{
+    display:grid;grid-template-columns:repeat(6,1fr);gap:14px;
+  }
+  .gallery-grid figure{
+    border-radius:var(--radius);overflow:hidden;background:var(--paper-2);
+    position:relative;
+  }
+  .gallery-grid figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;}
+  .gallery-grid .tall{grid-row:span 1;}
+  .gallery-foot{
+    margin-top:26px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
+    font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;
+  }
+  .gallery-foot strong{color:var(--ink);}
+  .gallery-foot a{border-bottom:1px solid var(--ink);padding-bottom:2px;font-weight:700;color:var(--ink);}
+
+  /* ---------- SECTION HEADINGS ---------- */
+  .section{padding:80px 0;}
+  .section-head{
+    display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:end;
+    padding-bottom:34px;border-bottom:1px solid var(--line);margin-bottom:44px;
+  }
+  .kicker{
+    font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:16px;
+  }
+  h2{
+    font-size:clamp(34px,3.4vw,48px);line-height:1.02;letter-spacing:-.03em;font-weight:800;
+    max-width:16ch;
+  }
+  .section-head p{font-size:17px;color:#3a3733;max-width:44ch;}
+
+  /* ---------- SERVICES ---------- */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .service{
+    background:var(--paper-2);border-radius:var(--radius);padding:32px;
+    display:flex;flex-direction:column;gap:16px;min-height:260px;
+    transition:.25s;border:1px solid transparent;
+  }
+  .service:hover{background:var(--ink);color:var(--paper);transform:translateY(-4px);}
+  .service:hover .num,.service:hover p{color:#b9b3a8;}
+  .service .num{
+    font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted);
+  }
+  .service h3{font-size:26px;letter-spacing:-.02em;font-weight:800;}
+  .service p{font-size:15px;color:#4a463f;line-height:1.55;}
+  .service .icon{
+    width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;
+    display:flex;align-items:center;justify-content:center;font-size:18px;margin-top:auto;
+  }
+
+  /* ---------- TAG CLOUD ---------- */
+  .tagcloud{
+    display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;
+    border-top:1px solid var(--line);padding-top:32px;
+  }
+  .tagcloud a{
+    font-size:13px;font-weight:600;letter-spacing:.04em;
+    border:1px solid var(--line);border-radius:999px;padding:9px 18px;
+    transition:.2s;background:transparent;
+  }
+  .tagcloud a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+
+  /* ---------- TEAM ---------- */
+  .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 22px;}
+  .team-member{
+    display:flex;align-items:center;gap:12px;padding:14px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .avatar{
+    width:42px;height:42px;border-radius:50%;background:var(--paper-2);
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:800;color:var(--muted);flex-shrink:0;
+    border:1px solid var(--line);
+  }
+  .team-member span{font-size:15px;font-weight:600;letter-spacing:-.01em;}
+  .human{
+    margin-top:44px;background:var(--ink);color:var(--paper);
+    border-radius:var(--radius);padding:44px 48px;
+    display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;
+  }
+  .human .kicker{color:var(--accent);}
+  .human h3{font-size:26px;letter-spacing:-.02em;line-height:1.2;font-weight:800;}
+  .human p{color:#c9c4ba;font-size:16px;}
+
+  /* ---------- BIG STATEMENT / CIRCLE ---------- */
+  .circle-block{
+    padding:80px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .circle-block .inner{
+    display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+  }
+  .circle-block h2{max-width:12ch;}
+  .circle-block p{font-size:18px;color:#3a3733;max-width:46ch;}
+  .circle-block .sig{
+    margin-top:24px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    font-weight:700;color:var(--muted);
+  }
+  .circle-cta{
+    display:inline-flex;align-items:center;gap:10px;margin-top:26px;
+    font-weight:700;font-size:14px;border-bottom:2px solid var(--ink);padding-bottom:4px;
+  }
+
+  /* ---------- PROOF / CASES ---------- */
+  .proof{padding:80px 0;}
+  .proof-head{margin-bottom:48px;}
+  .proof-head h2{max-width:18ch;margin-top:16px;}
+  .case{
+    display:grid;grid-template-columns:.9fr 1.4fr 1fr;gap:40px;
+    padding:36px 0;border-top:1px solid var(--line);align-items:start;
+  }
+  .case:last-of-type{border-bottom:1px solid var(--line);}
+  .case .idx{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted);}
+  .case h3{font-size:24px;letter-spacing:-.02em;line-height:1.15;font-weight:800;margin-bottom:12px;}
+  .case p{font-size:15px;color:#4a463f;line-height:1.55;}
+  .case .meta{
+    font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin-top:16px;
+  }
+  .case .meta b{color:var(--ink);}
+  .case .link{
+    margin-top:16px;display:inline-block;font-weight:700;font-size:14px;
+    border-bottom:2px solid var(--ink);padding-bottom:2px;
+  }
+  .case .link:hover{opacity:.6;}
+  .case-side{border-left:1px solid var(--line);padding-left:32px;}
+
+  /* ---------- CTA / CONTACT ---------- */
+  .contact{
+    background:var(--ink);color:var(--paper);padding:80px 0;
+  }
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;}
+  .contact h2{color:var(--paper);max-width:10ch;font-size:clamp(44px,5vw,68px);}
+  .contact .kicker{color:var(--accent);}
+  .contact p{color:#c9c4ba;font-size:16px;margin-top:16px;max-width:40ch;}
+  .contact-details{display:flex;flex-direction:column;gap:28px;padding-top:8px;}
+  .contact-details .block h4{
+    font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+    margin-bottom:8px;font-weight:700;
+  }
+  .contact-details .block p{color:var(--paper);margin:0;font-size:16px;line-height:1.5;}
+  .contact-details .block a{border-bottom:1px solid #555;padding-bottom:1px;}
+  .contact-details .block a:hover{color:var(--accent);border-color:var(--accent);}
+  .contact-footer{
+    margin-top:56px;padding-top:28px;border-top:1px solid #2c2c2c;
+    display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
+    font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8a857c;
+  }
+
+  /* ---------- PROJECT INDEX ---------- */
+  .index{padding:80px 0;}
+  .index-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap;}
+  .index-head h2{max-width:14ch;}
+  .index-head .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;}
+  .index-list{border-top:1px solid var(--line);}
+  .index-row{
+    display:grid;grid-template-columns:60px 1fr 140px 40px;gap:24px;align-items:center;
+    padding:22px 0;border-bottom:1px solid var(--line);
+    transition:.2s;
+  }
+  .index-row:hover{padding-left:12px;background:var(--paper-2);}
+  .index-row .n{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted);}
+  .index-row .name{font-size:22px;font-weight:800;letter-spacing:-.02em;}
+  .index-row .year{font-size:13px;color:var(--muted);letter-spacing:.06em;text-align:right;}
+  .index-row .go{font-size:18px;text-align:right;transition:.2s;}
+  .index-row:hover .go{transform:translateX(4px);}
+  .index-foot{
+    margin-top:32px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
+    font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+  }
+  .index-foot a{font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px;}
+
+  /* ---------- FOOTER ---------- */
+  footer.site{
+    border-top:1px solid var(--line);padding:44px 0 32px;background:var(--paper-2);
+  }
+  .foot-top{
+    display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+    padding-bottom:24px;border-bottom:1px solid var(--line);
+  }
+  .foot-top .brandmark{font-size:22px;}
+  .foot-links{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+  .foot-links a:hover{color:var(--ink);}
+  .foot-bottom{
+    padding-top:24px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
+    font-size:12px;color:var(--muted);letter-spacing:.04em;
+  }
+  .foot-bottom .right{display:flex;gap:22px;align-items:center;flex-wrap:wrap;}
+  .cookie{
+    background:transparent;border:1px solid var(--line);border-radius:999px;
+    padding:8px 16px;font-size:12px;font-weight:600;color:var(--muted);
+    cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .cookie:hover{border-color:var(--ink);color:var(--ink);}
+
+  @media (max-width:1100px){
+    .hero-grid,.section-head,.circle-block .inner,.contact-grid{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:1fr;}
+    .team-grid{grid-template-columns:repeat(2,1fr);}
+    .case{grid-template-columns:1fr;}
+    .case-side{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:20px;}
+    .gallery-grid{grid-template-columns:repeat(3,1fr);}
+    .human{grid-template-columns:1fr;}
+    .index-row{grid-template-columns:40px 1fr 100px 30px;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brandmark"><span class="dot"></span>Brand</a>
+    <nav class="links">
+      <a href="#">AUTOR</a>
+      <a href="#">FRUE PLADS MARKED</a>
+      <a href="#">GENERATOR</a>
+      <a href="#">RESONATOR</a>
+      <a href="#">ECOCARE</a>
+      <a href="#">RYTMISK CENTER</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Reach me</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-eyebrow">Projects &nbsp;·&nbsp; Services &nbsp;·&nbsp; About &nbsp;·&nbsp; Contact</div>
+          <h1>I make Identity systems for <em>growing brands.</em></h1>
+          <p class="hero-lede">You leave with a mark, a visual language and the rules that hold them. Built once. Still compounding.</p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">See the work <span class="arrow">→</span></a>
+            <span class="hero-meta">Brand Studio, Copenhagen</span>
+          </div>
+        </div>
+        <div class="hero-side">
+          <div class="card">
+            <img src="https://framerusercontent.com/images/HwfQMdqMYw1GoNNBNBHs55NHIY.webp" alt="Warming up the circle.">
+          </div>
+          <div class="cap">Warming up the circle.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div class="strip-track">
+        <span>Small studio. Serious systems.</span>
+        <span class="sep"></span>
+        <span>Built once. Still compounding.</span>
+        <span class="sep"></span>
+        <span>Brand Studio, Copenhagen</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="wrap">
+      <div class="gallery-head">
+        <div class="tag">The circle, warmed up</div>
+        <div class="quote">Small studio. Serious systems.</div>
+      </div>
+      <div class="gallery-grid">
+        <figure><img src="https://framerusercontent.com/images/X7hKv2eWqpr7KfGw1rnajfo3vl8.png?width=956&height=2311" alt="Chaosama, the studio mascot, standing"></figure>
+        <figure><img src="https://framerusercontent.com/images/MkM0l31QrVt3Qo44S0902hfqba8.webp?width=956&height=2311" alt="Chaosama, the studio mascot, standing"></figure>
+        <figure><img src="https://framerusercontent.com/images/SuEKepqYWefKlC1N3FH4U2jAqNw.webp?width=956&height=2311" alt="Chaosama in chrome, standing"></figure>
+        <figure><img src="https://framerusercontent.com/images/fuc4DjURBS5qeQ8IZKoqJK24LQ.webp" alt="Studio mascot"></figure>
+        <figure><img src="https://framerusercontent.com/images/oywFAUU8y3jmGpqggoLL87GjZ4.webp" alt="Studio mascot"></figure>
+        <figure><img src="https://framerusercontent.com/images/KRhZvxnegAVbKixaJgzsrumM0jc.webp" alt="Studio mascot"></figure>
+      </div>
+      <div class="gallery-foot">
+        <span><strong>HOME RUN</strong> — Nice swing. Now call me.</span>
+        <a href="tel:+4526321316">+45 26321316</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">What an identity system is</div>
+          <h2>Three ways in.</h2>
+        </div>
+        <p>Direction before execution. Two routes, one mandate. A foundation to build from. A mark, a language and the rules behind them, built as one. Your team runs it every day. It holds when the business grows.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service">
+          <div class="num">01 / Sprint</div>
+          <h3>Sprint</h3>
+          <p>Direction before execution. Two routes, one mandate. A foundation to build from.</p>
+          <div class="icon">↗</div>
+        </div>
+        <div class="service">
+          <div class="num">02 / Execution</div>
+          <h3>Execution</h3>
+          <p>Mark to campaign, every piece built on one system. The one you have, or the one we make.</p>
+          <div class="icon">↗</div>
+        </div>
+        <div class="service">
+          <div class="num">03 / Always On</div>
+          <h3>Always On</h3>
+          <p>You call, write, or slide into our DMs. We pick up, adapt, and stay close.</p>
+          <div class="icon">↗</div>
+        </div>
+      </div>
+
+      <div class="tagcloud">
+        <a href="#">Logo</a>
+        <a href="#">Branding</a>
+        <a href="#">Expression</a>
+        <a href="#">Web</a>
+        <a href="#">Art Direction</a>
+        <a href="#">Foundation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Our services · The circle</div>
+          <h2>Small studio. Good circle.</h2>
+        </div>
+        <p>The specialists I call, the people I trust. Direction, taste, every decision, and the person you call.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-member"><div class="avatar">BK</div><span>Birk Kromann</span></div>
+        <div class="team-member"><div class="avatar">KC</div><span>Kaan Catalkaya</span></div>
+        <div class="team-member"><div class="avatar">MG</div><span>Marine Gastineau</span></div>
+        <div class="team-member"><div class="avatar">MD</div><span>Morten Duemose</span></div>
+        <div class="team-member"><div class="avatar">KS</div><span>Karoline Schapiro</span></div>
+        <div class="team-member"><div class="avatar">AB</div><span>Anne Katrine Bagai</span></div>
+        <div class="team-member"><div class="avatar">KS</div><span>Kamilla Sylvest</span></div>
+        <div class="team-member"><div class="avatar">PØ</div><span>Peter Ørntoft</span></div>
+      </div>
+
+      <div class="human">
+        <div>
+          <div class="kicker">What stays human</div>
+          <h3>Direction, taste, every decision, and the person you call.</h3>
+        </div>
+        <p>I take the brief. Agents take the boring bits. Specialists take the bits I’m not good at. You get the taste of one person and the invoice of one person.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIRCLE BLOCK -->
+  <section class="circle-block">
+    <div class="wrap">
+      <div class="inner">
+        <div>
+          <div class="kicker">Brand STUDIO, COPENHAGEN</div>
+          <h2>Small studio. Good circle.</h2>
+          <div class="sig">Always On · Stay close →</div>
+          <a href="#contact" class="circle-cta">Rytmisk Center →</a>
+        </div>
+        <div>
+          <p>Direction, taste, every decision, and the person you call. One person on the brief, a circle of specialists around it. Built to hold, built to compound.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="proof" id="work">
+    <div class="wrap">
+      <div class="proof-head">
+        <div class="kicker">Proof · Brands we've built for</div>
+        <h2>The work holds while the business scales.</h2>
+        <p style="margin-top:20px;font-size:17px;color:#3a3733;max-width:50ch;">Enduring identities, ongoing relationships. One identity. Every audience. Endless variation.</p>
+      </div>
+
+      <div class="case">
+        <div class="idx">01 / RYTMISK CENTER</div>
+        <div>
+          <h3>One identity. Every audience. Endless variation.</h3>
+          <p>Course enrollments up over 30% since launch. Partnership ongoing since 2024.</p>
+          <div class="meta">CLIENT: <b>RYTMISK CENTER</b></div>
+        </div>
+        <div class="case-side">
+          <a href="#" class="link">See the case study →</a>
+        </div>
+      </div>
+
+      <div class="case">
+        <div class="idx">02 / ECOCARE</div>
+        <div>
+          <h3>One system. Every city. No panic.</h3>
+          <p>Two brothers in London, 6 people when we started. Now 20, serving 12,000 customers a year across the UK.</p>
+          <div class="meta">CLIENT: <b>ECOCARE</b></div>
+        </div>
+        <div class="case-side">
+          <a href="#" class="link">See the case study →</a>
+        </div>
+      </div>
+
+      <div class="case">
+        <div class="idx">03 / GENERATOR</div>
+        <div>
+          <h3>One yellow. One typeface. No exceptions.</h3>
+          <p>One brand guide, adapted every edition for 7 years. It still holds up.</p>
+          <div class="meta">CLIENT: <b>GENERATOR</b></div>
+        </div>
+        <div class="case-side">
+          <a href="#" class="link">See the case study →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT INDEX -->
+  <section class="index">
+    <div class="wrap">
+      <div class="index-head">
+        <div>
+          <div class="kicker">All projects</div>
+          <h2>Brands we've built for.</h2>
+        </div>
+        <div class="tag">© 2017–2026 Brand Studio ApS</div>
+      </div>
+
+      <div class="index-list">
+        <div class="index-row"><div class="n">01</div><div class="name">Ecocare</div><div class="year">2020 →</div><div class="go">↗</div></div>
+        <div class="index-row"><div class="n">02</div><div class="name">Rytmisk Center</div><div class="year">2024 →</div><div class="go">↗</div></div>
+        <div class="index-row"><div class="n">03</div><div class="name">Generator</div><div class="year">2019 →</div><div class="go">↗</div></div>
+        <div class="index-row"><div class="n">04</div><div class="name">Folkeskolen</div><div class="year">2020 – 2023</div><div class="go">↗</div></div>
+        <div class="index-row"><div class="n">05</div><div class="name">Autor</div><div class="year">2020</div><div class="go">↗</div></div>
+        <div class="index-row"><div class="n">06</div><div class="name">Resonator</div><div class="year">2021 – 2023</div><div class="go">↗</div></div>
+        <div class="index-row"><div class="n">07</div><div class="name">Frue Plads Marked</div><div class="year">2025</div><div class="go">↗</div></div>
+      </div>
+
+      <div class="index-foot">
+        <span>Swipe file · Visual identity</span>
+        <a href="#services">All services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <div class="kicker">Let’s smash it!</div>
+          <h2>Let’s smash it!</h2>
+          <p>Direction, taste, every decision, and the person you call. Reach out and I’ll pick up.</p>
+        </div>
+        <div class="contact-details">
+          <div class="block">
+            <h4>Copenhagen</h4>
+            <p><strong>KOMPLEKS</strong><br>Flensborggade 8, Kælderen<br>Vesterbro, Copenhagen</p>
+          </div>
+          <div class="block">
+            <h4>Questions</h4>
+            <p><a href="tel:+4526321316">+45 26321316</a></p>
+          </div>
+          <div class="block">
+            <h4>Designbureau på dansk</h4>
+            <p>About the studio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-footer">
+        <span>© 2017–2026 Brand Studio ApS · CVR 38524240</span>
+        <span>Imprint</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <a href="#" class="brandmark"><span class="dot"></span>Brand</a>
+      <div class="foot-links">
+        <a href="#">AUTOR</a>
+        <a href="#">FRUE PLADS MARKED</a>
+        <a href="#">GENERATOR</a>
+        <a href="#">RESONATOR</a>
+        <a href="#">ECOCARE</a>
+        <a href="#">RYTMISK CENTER</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2017–2026 Brand Studio ApS · CVR 38524240</span>
+      <div class="right">
+        <button class="cookie" type="button">Cookie settings</button>
+        <span>Imprint</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

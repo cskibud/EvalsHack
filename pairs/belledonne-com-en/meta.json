@@ -1,0 +1,14 @@
+{
+  "pair_id": "belledonne-com-en",
+  "url": "https://belledonne.com/en",
+  "page_type": "ecommerce",
+  "brand": "belledonne",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.07
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

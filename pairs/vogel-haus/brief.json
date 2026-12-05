@@ -1,0 +1,321 @@
+{
+  "pair_id": "vogel-haus",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "Peaks",
+    "Whistle",
+    "Updates",
+    "Help Center",
+    "Help",
+    "Socials"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "link",
+      "text": "Whistle 2026.2 is here ›"
+    },
+    {
+      "type": "h1",
+      "text": "We make software we're proud of"
+    },
+    {
+      "type": "p",
+      "text": "A tiny studio with unreasonable standards. We make our own apps, design brands, and build software for people who notice the difference."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "h2",
+      "text": "We are nerds."
+    },
+    {
+      "type": "p",
+      "text": "We build for awe, not engagement. For moments of clarity, not hours of scrolling. We want our apps to make your day a little better."
+    },
+    {
+      "type": "p",
+      "text": "We believe your data is yours. It stays on your device, not our servers. We don't track you. We don't sell you. We don't even want to know who you are. We just want to make something useful for you."
+    },
+    {
+      "type": "p",
+      "text": "We build software that lasts. No subscriptions that hold your data hostage. No growth hacks that prioritize metrics over people."
+    },
+    {
+      "type": "p",
+      "text": "We optimize for stories, not profit. For the person who tells a friend, not the metric that impresses investors. We'd rather have a thousand people who love what we make than a million who feel trapped by it."
+    },
+    {
+      "type": "p",
+      "text": "We're small on purpose. No investors. No growth targets. No trend chasing. Just two friends building software we'd want to use. That's it. That's the company."
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Florian"
+    },
+    {
+      "type": "p",
+      "text": "Clemens"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h2",
+      "text": "These are ours"
+    },
+    {
+      "type": "p",
+      "text": "These are the apps we build for ourselves, tools we use every day to sleep better, train smarter, and feel more energized."
+    },
+    {
+      "type": "link",
+      "text": "Whistle AI Workout Planner"
+    },
+    {
+      "type": "link",
+      "text": "Peaks Circadian Rhythm"
+    },
+    {
+      "type": "h2",
+      "text": "Trusted by thousands"
+    },
+    {
+      "type": "p",
+      "text": "We build for people who notice the details. Turns out, they write reviews too."
+    },
+    {
+      "type": "blockquote",
+      "text": "I don’t normally review or rate apps, so my willingness to do so is a testament to the app. This app has a simple purpose - present information about my sleep and energy levels to me in a way that I can understand. Goal Achieved. In addition the app has a simple, clean UI that does it’s job."
+    },
+    {
+      "type": "p",
+      "text": "App Store Review"
+    },
+    {
+      "type": "blockquote",
+      "text": "Peaks is a must have companion app to help you understand the benefits of sleep with your life. Has great information, as well as, information that helps plan your day to be more productive! Download and give it a try!"
+    },
+    {
+      "type": "blockquote",
+      "text": "Perfect companion to make most of my time by helping me adjust types of work to specific cycle in my circadian rhythm. I know when to deep focus, I get nudge when to rest and take it easy. My life is so much more comfortable with this app!"
+    },
+    {
+      "type": "blockquote",
+      "text": "This app is exactly what I was looking for all the insights I need with simplicity and flexibility"
+    },
+    {
+      "type": "blockquote",
+      "text": "I was curious about my energy ups and downs and this app really has helped me think more about when to focus, exercise, and just take a break."
+    },
+    {
+      "type": "blockquote",
+      "text": "I love Macaw. I wanted a simple budget tracking app with enough complexity to keep track of multiple buckets and enough simplicity to not require a PhD to set up those buckets and track the expenses taken from them."
+    },
+    {
+      "type": "blockquote",
+      "text": "I’ve been using this app for years at this point and it predicts my rhythm and helps me better understand my energy levels and body"
+    },
+    {
+      "type": "blockquote",
+      "text": "This is an outstanding app that's hard to find anything similar among its peers, can be considered a semi-exclusive software, and this latest update is particularly impressive."
+    },
+    {
+      "type": "blockquote",
+      "text": "This app is beautifully designed, and very easy to access the information I’m looking for at a quick glance. It’s also very customizable as to what information you actually want to see. Overall amazing app!"
+    },
+    {
+      "type": "h2",
+      "text": "The messy middle"
+    },
+    {
+      "type": "p",
+      "text": "Building software is full of wrong turns and hard calls. Here's what that actually looks like."
+    },
+    {
+      "type": "link",
+      "text": "Building Peaks"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Join 1.000+ others"
+    },
+    {
+      "type": "h2",
+      "text": "Stay in the loop"
+    },
+    {
+      "type": "p",
+      "text": "No spam, no weekly roundups. Just a few emails a year when we ship something worth sharing."
+    },
+    {
+      "type": "button",
+      "text": "Sign up"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Brandhaus We make software we're proud of."
+    },
+    {
+      "type": "h2",
+      "text": "Apps"
+    },
+    {
+      "type": "link",
+      "text": "Macaw"
+    },
+    {
+      "type": "link",
+      "text": "Beta"
+    },
+    {
+      "type": "h2",
+      "text": "Links"
+    },
+    {
+      "type": "h2",
+      "text": "Connect"
+    },
+    {
+      "type": "link",
+      "text": "Social Media"
+    },
+    {
+      "type": "p",
+      "text": "© 2023-2026 Brandhaus Apps GmbH"
+    },
+    {
+      "type": "link",
+      "text": "Imprint"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "7/1/2026 12:20"
+    },
+    {
+      "type": "p",
+      "text": "Brandhaus Apps GmbH Mad(e) in Vienna, Austria"
+    },
+    {
+      "type": "p",
+      "text": "COMPOUND ↓ 80% Friendship 20% Delusion"
+    },
+    {
+      "type": "p",
+      "text": "CARE INSTRUCTIONS ↓ Do not watch user Handle with strong opinions Wash at 3am at 30° Do not accept good enough Iron out the details Be nice to each other"
+    },
+    {
+      "type": "p",
+      "text": "************************** THANK YOU FOR YOUR VISIT **************************"
+    },
+    {
+      "type": "p",
+      "text": "Come back anytime. We'll be here"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.vogel.haus/icons/vogelhaus.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://media.vogel.haus/media/d93f94fa205e9c87-256.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://media.vogel.haus/media/c66c2ed81bdeee19-256.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://media.vogel.haus/media/c2cc64931dda3790-606.webp",
+      "alt": "The Brandhaus constellation"
+    },
+    {
+      "src": "https://www.vogel.haus/icons/source-0.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://media.vogel.haus/media/d4091214e5d70105-402.webp",
+      "alt": "A picture of Clemens"
+    },
+    {
+      "src": "https://www.vogel.haus/icons/clemens-signature.svg",
+      "alt": "Clemens"
+    },
+    {
+      "src": "https://media.vogel.haus/media/c29473f7dc0f7dc9-1600.webp",
+      "alt": "Florian's signature"
+    },
+    {
+      "src": "https://media.vogel.haus/media/59c342d801a043d2-804.webp",
+      "alt": "A sketch of the skyline of Vienna"
+    },
+    {
+      "src": "https://media.vogel.haus/media/5f1bfa5a2dc03920-402.webp",
+      "alt": "A picture of Florian"
+    },
+    {
+      "src": "https://media.vogel.haus/media/85cd1fa30db7e8dd-1600.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://media.vogel.haus/media/a364dd675068f400-3024.webp",
+      "alt": ""
+    }
+  ]
+}

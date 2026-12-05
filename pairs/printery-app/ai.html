@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Design brochures, reports, and catalogs online.</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #16181d;
+    background: #ffffff;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+
+  /* Skip link */
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    background: #16181d; color: #fff; padding: 10px 16px; z-index: 100;
+    border-radius: 0 0 6px 0; text-decoration: none; font-size: 14px;
+  }
+  .skip:focus { left: 0; }
+
+  /* Header */
+  header.site {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #ececef;
+  }
+  .nav {
+    display: flex; align-items: center; gap: 28px;
+    height: 64px;
+  }
+  .nav .logo {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 19px; letter-spacing: -0.02em;
+    text-decoration: none; color: #16181d;
+  }
+  .nav .logo img { width: 26px; height: 26px; }
+  .nav .links {
+    display: flex; align-items: center; gap: 26px;
+    margin-right: auto;
+  }
+  .nav .links a {
+    text-decoration: none; font-size: 14.5px; color: #3a3d45;
+    font-weight: 500;
+  }
+  .nav .links a:hover { color: #16181d; }
+  .nav .right { display: flex; align-items: center; gap: 18px; }
+  .nav .right a.login { text-decoration: none; font-size: 14.5px; font-weight: 600; }
+  .nav .right a.login:hover { color: #4a4dff; }
+
+  /* Dropdown-ish group labels for Help Center / Guides */
+  .nav .links .group { position: relative; }
+  .nav .links .group > a { display: inline-flex; align-items: center; gap: 6px; }
+  .nav .links .group .sub {
+    display: none; position: absolute; top: 100%; left: 0;
+    background: #fff; border: 1px solid #ececef; border-radius: 10px;
+    padding: 8px; min-width: 320px; margin-top: 10px;
+    box-shadow: 0 12px 30px rgba(20,20,40,0.10);
+  }
+  .nav .links .group:hover .sub { display: block; }
+  .nav .links .group .sub a {
+    display: block; padding: 10px 12px; border-radius: 6px; font-size: 14px;
+  }
+  .nav .links .group .sub a:hover { background: #f5f5f8; }
+  .nav .links .group .sub a strong { display: block; color: #16181d; font-weight: 600; }
+  .nav .links .group .sub a span { color: #6b6f78; font-size: 13px; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 8px; padding: 12px 20px; border-radius: 8px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    border: 1px solid transparent; cursor: pointer;
+    transition: background .15s, border-color .15s, color .15s, transform .05s;
+    font-family: inherit;
+  }
+  .btn.primary { background: #16181d; color: #fff; }
+  .btn.primary:hover { background: #2c2f38; }
+  .btn.secondary { background: #fff; color: #16181d; border-color: #d9dade; }
+  .btn.secondary:hover { border-color: #b9bbc2; background: #fafafb; }
+  .btn.ghost { background: transparent; color: #16181d; padding: 12px 4px; }
+  .btn.ghost:hover { color: #4a4dff; }
+  .btn.small { padding: 9px 14px; font-size: 14px; }
+
+  /* Hero */
+  .hero { padding: 72px 0 40px; }
+  .hero-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 56px; align-items: center;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 600; color: #4a4dff;
+    background: #f0f0ff; padding: 6px 12px; border-radius: 999px;
+    margin-bottom: 22px; letter-spacing: 0.01em;
+  }
+  h1 {
+    font-size: 52px; line-height: 1.06; letter-spacing: -0.03em;
+    margin: 0 0 22px; font-weight: 700;
+  }
+  .hero p.lead {
+    font-size: 18px; color: #4a4d56; margin: 0 0 32px; max-width: 520px;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .hero-media {
+    position: relative;
+    border-radius: 14px; overflow: hidden;
+    border: 1px solid #e6e7eb;
+    box-shadow: 0 30px 60px -30px rgba(20,20,60,0.25), 0 10px 20px -10px rgba(20,20,60,0.12);
+    background: #f4f5f7;
+  }
+  .hero-media img { width: 100%; height: auto; }
+
+  /* Section base */
+  section.block { padding: 88px 0; }
+  section.block.tint { background: #f8f8fa; }
+  h2 {
+    font-size: 38px; line-height: 1.1; letter-spacing: -0.025em;
+    margin: 0 0 18px; font-weight: 700;
+  }
+  .section-lead { font-size: 18px; color: #4a4d56; max-width: 720px; margin: 0 0 48px; }
+  h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; margin: 0 0 10px; font-weight: 700; }
+  h4 { font-size: 18px; line-height: 1.3; letter-spacing: -0.01em; margin: 0 0 8px; font-weight: 700; }
+  p { margin: 0 0 14px; }
+
+  /* Feature cards (3-up) */
+  .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .card {
+    background: #fff; border: 1px solid #e9eaee; border-radius: 14px;
+    padding: 32px 28px; display: flex; flex-direction: column;
+  }
+  .card .kicker { font-size: 13px; font-weight: 600; color: #6b6f78; margin-bottom: 14px; }
+  .card ul { margin: 16px 0 24px; padding: 0; list-style: none; }
+  .card ul li {
+    position: relative; padding-left: 22px; margin-bottom: 8px;
+    font-size: 14.5px; color: #3a3d45;
+  }
+  .card ul li::before {
+    content: ""; position: absolute; left: 0; top: 9px;
+    width: 8px; height: 8px; border-radius: 2px; background: #4a4dff;
+  }
+  .card .card-link { margin-top: auto; font-weight: 600; font-size: 14.5px; color: #16181d; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .card .card-link:hover { color: #4a4dff; }
+  .card .card-link::after { content: "→"; }
+
+  /* Features grid (2x2 + interactive) */
+  .features-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 56px; }
+  .feature { padding: 8px 0; }
+  .feature p { color: #4a4d56; font-size: 15.5px; }
+
+  /* Interactive illustrations */
+  .interactive { margin-top: 64px; }
+  .interactive h3 { font-size: 24px; }
+  .interactive-lead { color: #4a4d56; max-width: 640px; margin-bottom: 32px; }
+  .demos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .demo {
+    background: #fff; border: 1px solid #e9eaee; border-radius: 14px;
+    padding: 26px; display: flex; flex-direction: column;
+  }
+  .demo p { font-size: 14.5px; color: #4a4d56; }
+  .demo .demo-preview {
+    margin: 18px 0; padding: 16px; border-radius: 10px; background: #f8f8fa;
+    border: 1px dashed #d9dade; min-height: 120px;
+    font-size: 13px; color: #6b6f78;
+  }
+  .demo .demo-preview .line { height: 8px; background: #e3e4e8; border-radius: 4px; margin-bottom: 8px; }
+  .demo .demo-preview .line.w80 { width: 80%; }
+  .demo .demo-preview .line.w60 { width: 60%; }
+  .demo .demo-preview .line.w40 { width: 40%; }
+  .demo .demo-preview .line.accent { background: #4a4dff; }
+  .demo .btn { margin-top: auto; align-self: flex-start; }
+
+  /* Story block */
+  .story {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+  }
+  .story-text p { color: #4a4d56; font-size: 15.5px; }
+  .story-panel {
+    background: #fff; border: 1px solid #e9eaee; border-radius: 14px;
+    padding: 32px; box-shadow: 0 20px 40px -30px rgba(20,20,60,0.2);
+  }
+  .story-panel .story-line { height: 10px; background: #eceef2; border-radius: 5px; margin-bottom: 12px; }
+  .story-panel .story-line.w90 { width: 90%; }
+  .story-panel .story-line.w75 { width: 75%; }
+  .story-panel .story-line.w60 { width: 60%; }
+  .story-panel .story-line.accent { background: #dcdcff; }
+  .story-panel .story-line.new { background: #4a4dff; }
+
+  /* Preflight block */
+  .preflight {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+  }
+  .preflight-panel {
+    background: #16181d; color: #e9eaee; border-radius: 14px; padding: 28px;
+  }
+  .preflight-panel .row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 12px 0; border-bottom: 1px solid #2a2d36; font-size: 14px;
+  }
+  .preflight-panel .row:last-child { border-bottom: none; }
+  .preflight-panel .tag {
+    font-size: 12px; padding: 3px 8px; border-radius: 999px; background: #2a2d36; color: #b9bbc2;
+  }
+  .preflight-panel .tag.warn { background: #3a2a12; color: #f0b45a; }
+  .preflight-panel .tag.ok { background: #163a24; color: #6fd08a; }
+  .preflight-note { font-size: 13px; color: #6b6f78; margin-top: 18px; }
+
+  /* Templates */
+  .templates { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-bottom: 40px; }
+  .template {
+    border: 1px solid #e9eaee; border-radius: 14px; overflow: hidden;
+    background: #fff; display: flex; flex-direction: column;
+  }
+  .template img { aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+  .template .body { padding: 24px; }
+  .template .body p { color: #4a4d56; font-size: 14.5px; margin: 0; }
+  .template-links { display: flex; flex-wrap: wrap; gap: 24px; }
+  .template-links a { font-weight: 600; font-size: 14.5px; text-decoration: none; }
+  .template-links a:hover { color: #4a4dff; }
+
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .step { padding-top: 20px; border-top: 2px solid #16181d; }
+  .step .num { font-size: 13px; font-weight: 700; color: #4a4dff; margin-bottom: 10px; letter-spacing: 0.04em; }
+  .step p { color: #4a4d56; font-size: 15px; }
+  .step a { font-weight: 600; font-size: 14.5px; text-decoration: none; }
+  .step a:hover { color: #4a4dff; }
+
+  /* Figma callout */
+  .figma-callout {
+    margin-top: 56px; padding: 40px; border-radius: 16px;
+    background: #f0f0ff; border: 1px solid #dcdcff;
+    display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center;
+  }
+  .figma-callout p { color: #3a3d45; margin: 0; }
+
+  /* FAQ */
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 56px; }
+  .faq .q h4 { font-size: 16px; margin-bottom: 8px; }
+  .faq .q p { color: #4a4d56; font-size: 14.5px; margin: 0; }
+  .faq-intro { color: #4a4d56; max-width: 720px; margin-bottom: 48px; font-size: 16px; }
+
+  /* Footer */
+  footer.site {
+    background: #16181d; color: #b9bbc2; padding: 56px 0 40px; margin-top: 0;
+  }
+  footer.site .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  footer.site .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 18px; }
+  footer.site .brand img { width: 24px; height: 24px; filter: invert(1); }
+  footer.site a { color: #b9bbc2; text-decoration: none; font-size: 14px; }
+  footer.site a:hover { color: #fff; }
+  footer.site .foot-links { display: flex; gap: 24px; flex-wrap: wrap; }
+
+  /* Responsive fallback (page is designed for 1440 desktop) */
+  @media (max-width: 1080px) {
+    .hero-grid, .story, .preflight, .figma-callout { grid-template-columns: 1fr; }
+    .cards-3, .demos, .templates, .steps, .features-grid, .faq { grid-template-columns: 1fr; }
+    h1 { font-size: 42px; }
+    h2 { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <img src="https://www.printery.app/brand/printery-mark.svg" alt="">
+      Brand
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#top">Brand</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#features">Features</a>
+      <a href="#templates">Templates</a>
+      <div class="group">
+        <a href="#faq">Help Center</a>
+        <div class="sub">
+          <a href="#faq"><strong>Help Center</strong><span>Learn the editor and find answers.</span></a>
+          <a href="#steps"><strong>Guides</strong><span>Follow a complete print design workflow.</span></a>
+          <a href="#figma"><strong>Figma plugin ↗</strong><span>Bring supported designs into Brand web.</span></a>
+        </div>
+      </div>
+    </nav>
+    <div class="right">
+      <a class="login" href="#top">Log in</a>
+      <a class="btn primary small" href="#templates">Create a document</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Browser-based publishing</span>
+        <h1>Design brochures, reports, and catalogs online.</h1>
+        <p class="lead">Brand is a browser-based publishing tool for designers and small marketing teams. Flow text across pages, reuse layouts, and export a PDF for your printer.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#templates">Create a document</a>
+          <a class="btn secondary" href="#templates">Browse templates</a>
+          <button class="btn secondary" type="button">Import from Figma</button>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://www.printery.app/images/homepage/ofform-workspace-en-20261013-1600.webp" alt="OFFORM product catalog in the English Brand editor, showing the collection index and Orbit Vase pages, page settings, and the current zoom and page-navigation controls.">
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="block tint" id="solutions">
+    <div class="wrap">
+      <h2>Your content. A format that fits.</h2>
+      <p class="section-lead">From a brand introduction to a detailed product range, build the pages your audience needs.</p>
+
+      <div class="cards-3">
+        <article class="card">
+          <div class="kicker">Brand &amp; marketing</div>
+          <h3>Bring your brand to every page.</h3>
+          <p>For designers, studios, and marketing teams</p>
+          <p>Create company profiles, service brochures, and campaign booklets. Keep type, color, and recurring details consistent as the layout changes.</p>
+          <ul>
+            <li>Shared paragraph and object styles</li>
+            <li>Parent pages for repeated elements</li>
+            <li>Physical page sizes and bleed</li>
+          </ul>
+          <a class="card-link" href="#templates">Preview the brochure template</a>
+        </article>
+
+        <article class="card">
+          <div class="kicker">Reports &amp; editorials</div>
+          <h3>Give long stories a clear structure.</h3>
+          <p>For report authors and design teams</p>
+          <p>Lay out project reports, annual reviews, and editorial documents. Keep the body text connected when a paragraph grows or moves to another page.</p>
+          <ul>
+            <li>Linked text frames and columns</li>
+            <li>Page numbers and a table of contents</li>
+            <li>Tables that continue across pages</li>
+          </ul>
+          <a class="card-link" href="#templates">Preview the report template</a>
+        </article>
+
+        <article class="card">
+          <div class="kicker">Catalogs &amp; products</div>
+          <h3>Turn product data into designed pages.</h3>
+          <p>For product marketers and growing brands</p>
+          <p>Build catalogs and product sheets from a CSV. Map product details and images, review missing resources, then refine the generated document.</p>
+          <ul>
+            <li>CSV field and image mapping</li>
+            <li>Reusable product layouts</li>
+            <li>Editable output in a new document</li>
+          </ul>
+          <a class="card-link" href="#templates">Explore the catalog maker</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="block" id="features">
+    <div class="wrap">
+      <h2>A complete publication. Connected from the start.</h2>
+      <p class="section-lead">Keep your content, page design, and print preparation in the same workspace, with controls built for documents that span more than one page.</p>
+
+      <div class="features-grid">
+        <div class="feature">
+          <h3>Update the design. Keep the pages in step.</h3>
+          <p>Use facing pages, parent pages, page numbering, and named paragraph and object styles to carry a consistent design through your document.</p>
+        </div>
+        <div class="feature">
+          <h3>Edit the whole story. Let the layout follow.</h3>
+          <p>Keep body text in an independent Story. Link frames across columns and pages, control paragraph styles, and find text that no longer fits.</p>
+        </div>
+        <div class="feature">
+          <h3>Reuse the structure. Make each edition your own.</h3>
+          <p>Start with a template or generate a catalog from CSV data. Review font and image usage, then replace resources across the document.</p>
+        </div>
+        <div class="feature">
+          <h3>Check the details before the print run.</h3>
+          <p>Set physical dimensions, bleed, crop marks, and RGB or CMYK output with an ICC profile. Preflight flags missing fonts, low-resolution images, and overset text.</p>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE ILLUSTRATIONS -->
+      <div class="interactive">
+        <h3>See how the pieces work together.</h3>
+        <p class="interactive-lead">Three interactive illustrations of the workflow.</p>
+        <div class="demos">
+          <div class="demo">
+            <p>Build a visual language with shared styles and parent pages. Update the system, keep the details.</p>
+            <div class="demo-preview" aria-hidden="true">
+              <div class="line accent w40"></div>
+              <div class="line w80"></div>
+              <div class="line w60"></div>
+              <div class="line w80"></div>
+            </div>
+            <button class="btn secondary small" type="button">Try a shared style change</button>
+          </div>
+
+          <div class="demo">
+            <p>Edit one complete story. Link text frames and let your words continue across columns and pages.</p>
+            <div class="demo-preview" aria-hidden="true">
+              <div class="line w80"></div>
+              <div class="line w60"></div>
+              <div class="line w80"></div>
+              <div class="line accent w40"></div>
+            </div>
+            <button class="btn secondary small" type="button">Add a paragraph +</button>
+          </div>
+
+          <div class="demo">
+            <p>Find missing fonts, low-resolution images, and overset text before preparing your print PDF.</p>
+            <div class="demo-preview" aria-hidden="true">
+              <div class="line w60"></div>
+              <div class="line accent w40"></div>
+              <div class="line w80"></div>
+              <div class="line w40"></div>
+            </div>
+            <button class="btn secondary small" type="button">Locate</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY BLOCK -->
+  <section class="block tint">
+    <div class="wrap">
+      <div class="story">
+        <div class="story-text">
+          <h4>A story that grows.</h4>
+          <p>Every good publication begins with an idea. Give it room to grow, and the words will find their place.</p>
+          <p>A new paragraph is part of the same story, even when it continues on another page.</p>
+          <p>The next chapter starts with a little more room to think.</p>
+          <p>From the opening thought to the final sentence, your content stays connected.</p>
+          <p>Keep shaping the layout. Keep the whole story.</p>
+          <button class="btn primary" type="button">Add a paragraph +</button>
+        </div>
+        <div class="story-panel" aria-hidden="true">
+          <div class="story-line accent w60"></div>
+          <div class="story-line w90"></div>
+          <div class="story-line w90"></div>
+          <div class="story-line w75"></div>
+          <div class="story-line w90"></div>
+          <div class="story-line w60"></div>
+          <div class="story-line new w75"></div>
+          <div class="story-line w90"></div>
+          <div class="story-line w60"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREFLIGHT -->
+  <section class="block">
+    <div class="wrap">
+      <div class="preflight">
+        <div>
+          <h4>Before you export</h4>
+          <p>Preflight checks your document for the issues that most often interrupt a print run. Review the findings, resolve them, and export with confidence.</p>
+          <button class="btn primary" type="button">Locate</button>
+          <p class="preflight-note">Illustrations explain the workflow. Open a document to use the editor.</p>
+        </div>
+        <div class="preflight-panel" aria-hidden="true">
+          <div class="row"><span>Missing fonts</span><span class="tag warn">2 issues</span></div>
+          <div class="row"><span>Low-resolution images</span><span class="tag warn">1 issue</span></div>
+          <div class="row"><span>Overset text</span><span class="tag ok">Clear</span></div>
+          <div class="row"><span>Bleed &amp; crop marks</span><span class="tag ok">Set</span></div>
+          <div class="row"><span>Color profile</span><span class="tag ok">CMYK · ICC</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMPLATES -->
+  <section class="block tint" id="templates">
+    <div class="wrap">
+      <h2>Start a few pages ahead.</h2>
+      <p class="section-lead">These are the templates inside Brand. Preview a layout, then make a copy with your own content, images, and styles.</p>
+
+      <div class="templates">
+        <article class="template">
+          <img src="https://www.printery.app/templates/jian-studio/cover.webp" alt="JIAN STUDIO architecture and interiors brochure cover">
+          <div class="body">
+            <h3>Studio brochure</h3>
+            <p>Architectural projects, materials, services and a complete studio story.</p>
+          </div>
+        </article>
+        <article class="template">
+          <img src="https://www.printery.app/templates/northline/cover.webp" alt="NORTHLINE annual review cover in midnight blue and coral">
+          <div class="body">
+            <h3>Annual report</h3>
+            <p>Strategy, performance, people and a clear financial summary.</p>
+          </div>
+        </article>
+        <article class="template">
+          <img src="https://www.printery.app/templates/ofform/cover.webp" alt="OFFORM object collection catalog cover">
+          <div class="body">
+            <h3>Product catalog</h3>
+            <p>A complete collection story with product details and editable specifications.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="template-links">
+        <a href="#templates">Explore the English catalog kit ↗</a>
+        <a href="#templates">Learn how to create a catalog from CSV ↗</a>
+        <a href="#templates">Browse all templates</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="block" id="steps">
+    <div class="wrap">
+      <h2>A straightforward way to publish.</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>Choose a starting point</h3>
+          <p>Begin with a blank document or an existing template. Set the page size and margins for your publication.</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>Shape the pages</h3>
+          <p>Add your text and images. Link the body text, apply shared styles, and build the layout across pages.</p>
+          <a href="#features">Explore the features</a>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>Review and export</h3>
+          <p>Run preflight and resolve the reported issues. Export a PDF using the size, bleed, and color settings agreed with your printer.</p>
+          <a href="#features">Read about print output</a>
+        </div>
+      </div>
+
+      <div class="figma-callout" id="figma">
+        <div>
+          <h3>Already started in Figma?</h3>
+          <p>Brand offers print tools in Figma and on the web. Use Brand for Figma to prepare and export PDFs in Figma, or bring supported designs into Brand web for connected text, multi-page layout, and print output.</p>
+        </div>
+        <div>
+          <a class="btn primary" href="#figma">From Figma to Brand web ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block tint" id="faq">
+    <div class="wrap">
+      <h2>Before your first page.</h2>
+      <p class="faq-intro">A browser-based workspace for designing and preparing your next publication.</p>
+
+      <div class="faq">
+        <div class="q">
+          <h4>What is Brand?</h4>
+          <p>Brand is online desktop publishing software for designing brochures, reports, and product catalogs. It is built for designers, studios, and small marketing teams that need connected text, consistent page layouts, and PDF output in a browser.</p>
+        </div>
+        <div class="q">
+          <h4>Do I need Figma to use Brand?</h4>
+          <p>No. Brand web works independently in your browser. Create a document or start with a built-in template. If you already design in Figma, you can bring supported content over to continue your layout.</p>
+        </div>
+        <div class="q">
+          <h4>How does connected body text work?</h4>
+          <p>Body text can live in an independent Story, connected to text frames across columns and pages. Edit the complete Story, apply paragraph styles, and use text flow to place the content. Preflight reports overset text that still needs room.</p>
+        </div>
+        <div class="q">
+          <h4>Can I build a catalog from a CSV?</h4>
+          <p>Export your spreadsheet as a CSV, then map its fields and images in Brand. Review the preview and any missing resources before generating a new, editable catalog. Each generation creates an independent document, so existing manual edits stay in their original document.</p>
+        </div>
+        <div class="q">
+          <h4>What print output is supported?</h4>
+          <p>Brand supports RGB and CMYK PDF output, physical page dimensions, bleed, crop marks, and ICC profiles. Match these settings to your printer's requirements and review preflight findings before export. PDF/X-4:2010 export is available; its delivery record separately states whether independent full-standard validation was performed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="brand">
+      <img src="https://www.printery.app/brand/printery-mark.svg" alt="">
+      Brand
+    </div>
+    <div class="foot-links">
+      <a href="#solutions">Solutions</a>
+      <a href="#features">Features</a>
+      <a href="#templates">Templates</a>
+      <a href="#faq">Help Center</a>
+      <a href="#steps">Guides</a>
+      <a href="#figma">Figma plugin ↗</a>
+      <a href="#top">Log in</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

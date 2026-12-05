@@ -42,7 +42,19 @@ STRIP_BRAND_JS = """
 """
 
 
-def capture(url: str, page_type: str = "", brand: str | None = None) -> str:
+DISPLAY_NAME_JS = """
+() => {
+  const og = document.querySelector('meta[property="og:site_name"]');
+  let name = (og && og.content) || document.title || '';
+  name = name.split(/\\s[|–—:·-]\\s/)[0].trim();
+  return name.slice(0, 40);
+}
+"""
+
+
+def capture(url: str, page_type: str = "", brand: str | None = None, strip_brand: bool = False) -> str:
+    """Capture a designer page. By default the real name stays visible, and render.py puts
+    the same name into the AI page, so the name is identical on both sides and can't be a tell."""
     pid = pair_id_for(url)
     out = PAIRS / pid
     brand = brand or brand_for(url)
@@ -61,14 +73,23 @@ def capture(url: str, page_type: str = "", brand: str | None = None) -> str:
             raise RuntimeError("blocked by bot check or page has almost no text")
         out.mkdir(parents=True, exist_ok=True)
         (out / "original.html").write_text(html, encoding="utf-8")
-        page.evaluate(STRIP_BRAND_JS, brand)
+        display_name = page.evaluate(DISPLAY_NAME_JS) or brand
+        if strip_brand:
+            page.evaluate(STRIP_BRAND_JS, brand)
         size = screenshot_page(page, out / "original.png")
         browser.close()
+    old = {}
+    if (out / "meta.json").exists():  # keep generation info when recapturing
+        from common import read_json
+        old = read_json(out / "meta.json")
     write_json(out / "meta.json", {
+        **old,
         "pair_id": pid,
         "url": url,
-        "page_type": page_type,
+        "page_type": page_type or old.get("page_type", ""),
         "brand": brand,
+        "display_name": display_name,
+        "brand_stripped": strip_brand,
         "capture_date": dt.date.today().isoformat(),
         "original": size,
     })

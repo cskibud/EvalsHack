@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — 1 & 2 oct. 2026 · Montréal</title>
+<style>
+  :root{
+    --ink:#141414;
+    --paper:#f4f1ec;
+    --muted:#6b6660;
+    --line:#d8d3ca;
+    --accent:#b8452f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1440px;margin:0 auto;padding:0 64px;}
+  img{display:block;width:100%;height:100%;object-fit:cover;}
+
+  /* ---------- TOP BAR ---------- */
+  header.topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,241,236,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 64px;max-width:1440px;margin:0 auto;
+  }
+  .logo{font-size:22px;font-weight:800;letter-spacing:-.03em;}
+  .logo span{color:var(--accent);}
+  .navline{display:flex;gap:28px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .navline a{color:inherit;text-decoration:none;}
+  .navline a:hover{color:var(--ink);}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:72px 0 40px;}
+  .kicker{
+    font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(64px,9vw,132px);
+    line-height:.92;letter-spacing:-.045em;font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:40px 80px;
+    margin-top:36px;padding-top:28px;border-top:1px solid var(--line);
+    font-size:14px;color:var(--muted);
+  }
+  .hero-meta div b{display:block;color:var(--ink);font-size:15px;font-weight:700;margin-bottom:2px;letter-spacing:.02em;}
+
+  .hero-img{margin-top:48px;height:600px;overflow:hidden;border-radius:2px;}
+
+  /* ---------- INTRO ---------- */
+  .intro{padding:96px 0 24px;}
+  .intro-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:80px;}
+  .intro h2{
+    font-size:clamp(38px,4.4vw,60px);
+    line-height:1.02;letter-spacing:-.035em;font-weight:800;
+  }
+  .intro h2 em{font-style:normal;color:var(--accent);}
+  .intro p{font-size:19px;line-height:1.6;color:#2c2a27;margin-bottom:22px;max-width:60ch;}
+  .intro p.lead{font-size:22px;font-weight:500;}
+
+  /* ---------- TWO IMAGES ---------- */
+  .duo{padding:56px 0;}
+  .duo-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start;}
+  .duo-grid figure{overflow:hidden;border-radius:2px;}
+  .duo-grid figure.tall{height:640px;}
+  .duo-grid figure.wide{height:480px;margin-top:100px;}
+
+  .statement{
+    padding:72px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    text-align:center;
+  }
+  .statement p{
+    font-size:clamp(24px,2.8vw,36px);line-height:1.3;letter-spacing:-.02em;
+    max-width:22ch;margin:0 auto;font-weight:500;
+  }
+
+  /* ---------- SCHEDULE ---------- */
+  .schedule{padding:96px 0 32px;}
+  .day{margin-bottom:72px;}
+  .day-head{
+    display:flex;align-items:baseline;gap:24px;
+    padding-bottom:18px;border-bottom:2px solid var(--ink);margin-bottom:8px;
+  }
+  .day-head h3{font-size:clamp(30px,3.4vw,46px);letter-spacing:-.03em;font-weight:800;}
+  .day-head .tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+  .event{
+    display:grid;grid-template-columns:180px 1fr;gap:40px;
+    padding:22px 0;border-bottom:1px solid var(--line);
+  }
+  .event .time{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;padding-top:3px;}
+  .event p{font-size:17px;line-height:1.5;max-width:75ch;}
+  .event p + p{margin-top:10px;color:#3a3733;}
+  .event .pill{
+    display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    background:var(--ink);color:var(--paper);padding:4px 10px;border-radius:99px;font-weight:700;
+  }
+
+  /* ---------- FEATURE IMAGES ---------- */
+  .feature{padding:64px 0;}
+  .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  .feature-grid figure{height:560px;overflow:hidden;border-radius:2px;}
+
+  .caption-block{padding:24px 0 64px;}
+  .caption-block p{
+    font-size:clamp(20px,2vw,26px);line-height:1.45;letter-spacing:-.01em;
+    max-width:34ch;font-weight:500;border-left:3px solid var(--accent);padding-left:24px;
+  }
+
+  /* ---------- PARTNERS ---------- */
+  .partners{padding:96px 0;border-top:1px solid var(--line);}
+  .section-label{
+    font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:32px;
+  }
+  .partner-list{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:0 48px;
+  }
+  .partner-list p{
+    padding:12px 0;border-bottom:1px solid var(--line);
+    font-size:15px;color:#2c2a27;
+  }
+
+  /* ---------- GALLERY ---------- */
+  .gallery{padding:32px 0 96px;}
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(12,1fr);
+    grid-auto-rows:80px;
+    gap:16px;
+  }
+  .gallery-grid figure{overflow:hidden;border-radius:2px;}
+  .g1{grid-column:span 5;grid-row:span 5;}
+  .g2{grid-column:span 4;grid-row:span 3;}
+  .g3{grid-column:span 3;grid-row:span 4;}
+  .g4{grid-column:span 4;grid-row:span 3;}
+  .g5{grid-column:span 3;grid-row:span 4;}
+  .g6{grid-column:span 5;grid-row:span 3;}
+  .g7{grid-column:span 4;grid-row:span 4;}
+
+  /* ---------- WORDS ---------- */
+  .words{padding:96px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .words-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .words-grid h3{
+    font-size:clamp(28px,3vw,42px);letter-spacing:-.03em;font-weight:800;
+    padding-top:20px;border-top:2px solid var(--ink);
+  }
+  .words-grid h3:nth-child(2){color:var(--accent);}
+
+  .big-statement{padding:96px 0;text-align:center;}
+  .big-statement h2{
+    font-size:clamp(32px,4vw,54px);line-height:1.1;letter-spacing:-.035em;
+    font-weight:800;max-width:20ch;margin:0 auto;
+  }
+  .big-statement h2 em{font-style:normal;color:var(--accent);}
+
+  /* ---------- LISTS ---------- */
+  .lists{padding:32px 0 96px;}
+  .list-block{margin-bottom:64px;}
+  .list-block h4{
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);font-weight:700;margin-bottom:20px;
+  }
+  .cols-3{columns:3;column-gap:48px;}
+  .cols-4{columns:4;column-gap:40px;}
+  .cols-3 p,.cols-4 p{
+    font-size:14px;padding:7px 0;border-bottom:1px solid var(--line);
+    break-inside:avoid;color:#2c2a27;
+  }
+
+  /* ---------- NEWSLETTER ---------- */
+  .newsletter{
+    background:var(--ink);color:var(--paper);
+    padding:80px 0;margin-top:32px;
+  }
+  .newsletter .inner{max-width:820px;}
+  .newsletter h3{
+    font-size:clamp(28px,3.2vw,44px);letter-spacing:-.03em;line-height:1.1;
+    font-weight:800;margin-bottom:24px;
+  }
+  .newsletter p{font-size:17px;color:#c9c4bc;margin-bottom:32px;max-width:60ch;}
+  .newsletter a{
+    color:var(--paper);text-decoration:none;font-size:18px;font-weight:600;
+    border-bottom:1px solid var(--accent);padding-bottom:2px;
+  }
+  .newsletter a:hover{color:var(--accent);}
+  .volunteer{
+    display:inline-block;margin-top:28px;font-size:13px;letter-spacing:.14em;
+    text-transform:uppercase;border:1px solid #4a4640;padding:14px 26px;border-radius:99px;
+    color:var(--paper);text-decoration:none;transition:.2s;
+  }
+  .volunteer:hover{background:var(--paper);color:var(--ink);border-color:var(--paper);}
+
+  /* ---------- FOOTER ---------- */
+  footer{padding:80px 0 48px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:64px;align-items:start;}
+  .foot-date{font-size:clamp(36px,4.6vw,64px);letter-spacing:-.04em;font-weight:800;line-height:1;}
+  .foot-date em{font-style:normal;color:var(--accent);}
+  .tickets{
+    display:inline-block;margin-top:24px;background:var(--accent);color:#fff;
+    text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    font-size:13px;padding:16px 32px;border-radius:99px;
+  }
+  .tickets:hover{background:#9a3825;}
+  .foot-col p{font-size:14px;color:var(--muted);margin-bottom:10px;}
+  .foot-col a{color:var(--ink);text-decoration:none;font-size:15px;border-bottom:1px solid var(--line);}
+  .foot-col a:hover{border-color:var(--accent);color:var(--accent);}
+  .foot-bottom{
+    margin-top:72px;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
+    font-size:12px;letter-spacing:.06em;color:var(--muted);
+  }
+  .foot-bottom a{color:var(--muted);text-decoration:none;margin-left:24px;}
+  .foot-bottom a:hover{color:var(--ink);}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">Brand<span>.</span></div>
+    <nav class="navline">
+      <a href="#accueil">Accueil</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#partenaires">Partenaires</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" id="accueil">
+    <div class="kicker">Partenaire principal — De retour en 2027</div>
+    <h1>Brand<br><em>Montréal</em></h1>
+    <div class="hero-meta">
+      <div><b>4415 St-Antoine O.</b>Montréal, Canada</div>
+      <div><b>1 & 2 oct. 2026</b>Deux jours d'expériences immersives</div>
+      <div><b>RCA Building</b>Saint-Henri</div>
+    </div>
+    <div class="hero-img">
+      <img src="https://framerusercontent.com/images/XHSA7XmcGFkJNpBooCfKQ0ps1fM.webp?width=2999&height=2000" alt="">
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="intro-grid">
+      <div>
+        <h2>Brand<br>c'est <em>quoi</em> ?</h2>
+      </div>
+      <div>
+        <p class="lead">Ancienne usine emblématique de Saint-Henri, le RCA Building devient le terrain d'expression de Brand pour deux jours d'installations, de rencontres et d'expériences immersives.</p>
+        <p>Une expérience à habiter. Un lieu à ressentir, imaginer et partager. Provoquons un changement.</p>
+        <p>Brand rassemble designers, artisans, architectes et marques autour d'installations immersives pensées comme des expériences à vivre.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DUO IMAGES -->
+  <section class="duo">
+    <div class="duo-grid">
+      <figure class="tall">
+        <img src="https://framerusercontent.com/images/82fBIQH0QzUFnZocyIkY5z8UwU.webp?width=2142&height=2142" alt="">
+      </figure>
+      <figure class="wide">
+        <img src="https://framerusercontent.com/images/iYQy29SZvQiUbjlVovOjsdmsIWs.webp?width=714&height=774" alt="">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="statement">
+    <p>L'événement prend la forme d'un souffle collectif. Un moment suspendu où se rencontrent les esprits créatifs, les voix engagées et celles et ceux qui façonnent le changement.</p>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="schedule" id="horaires">
+
+    <div class="day">
+      <div class="day-head">
+        <h3>1 oct. 2026</h3>
+        <span class="tag">Jour 01</span>
+      </div>
+
+      <div class="event">
+        <div class="time">Table ronde</div>
+        <div>
+          <p>La cuisine est-elle encore une cuisine ? Présenté par Thermador avec Baril Design, Cosentino et Chef Oli (modérateur)</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Atelier</div>
+        <div>
+          <p>Léo Comptoir Floral vous invite à un atelier d'initiation à la confection d'un bouquet de fleurs.</p>
+          <p><span class="pill">Walk-in</span></p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Perfo</div>
+        <div>
+          <p>Perfo de skate de 20 minutes sur une création en béton Fabriquée par béton Johnstone imaginée par LeBicar</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Kiosque</div>
+        <div>
+          <p>Spritz rosé offert par Dooor à leur kiosque</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Rendez-vous</div>
+        <div>
+          <p>Rendez-vous au coeur de l'installation imaginée par Appareil architecture et fabriquée par Miralis.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-head">
+        <h3>2 oct. 2026</h3>
+        <span class="tag">Jour 02</span>
+      </div>
+
+      <div class="event">
+        <div class="time">Discussion</div>
+        <div>
+          <p>Le goût du beau : Nolan White, Living by Lo (Lauren MacLean) &amp; Guillaume Éthier</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Table ronde</div>
+        <div>
+          <p>Peter Sealy (modérateur), Kim Parizeau (Appareil Architecture), Alexandre Morin (Provencher_Roy) et Christine Djerrahian (Future Simple Studio)</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Conférence</div>
+        <div>
+          <p>Le marketing de soi : Développer une présence qui dépasse votre portfolio par Florence Brouillard, Présidente BrouillardRP</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Contexte</div>
+        <div>
+          <p>Des pratiques émergentes aux studios établis, Brand réunit des créateurs, artisans et partenaires qui façonnent le design actuel à travers des installations immersives et des collaborations inédites.</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="time">Anniversaire</div>
+        <div>
+          <p>Pour souligner les 40 ans de BARIL, Sangaré puise dans les archives de la marque pour imaginer une installation qui retrace son évolution à travers le temps.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FEATURE IMAGES -->
+  <section class="feature">
+    <div class="feature-grid">
+      <figure>
+        <img src="https://framerusercontent.com/images/3a44OkwSzkJmUHgIY0TlJYyPpfw.webp?width=2999&height=2000" alt="">
+      </figure>
+      <figure>
+        <img src="https://framerusercontent.com/images/pv3PZNF3sRkHbTsxzxrPtnYqc.webp?width=2000&height=3000" alt="">
+      </figure>
+    </div>
+  </section>
+
+  <div class="caption-block">
+    <p>Baril / Sangaré — Costal / Demuy Studio — Luminaire Authentik / Jeremy Le Chatelier</p>
+  </div>
+
+  <!-- PARTNERS -->
+  <section class="partners" id="partenaires">
+    <div class="section-label">Partenaires</div>
+    <div class="partner-list">
+      <p>Baril / Sangaré</p>
+      <p>Costal / Demuy Studio</p>
+      <p>Luminaire Authentik / Jeremy Le Chatelier</p>
+      <p>Béton Johnstone / LeBicar</p>
+      <p>Ciot / Michael Godmer</p>
+      <p>DOOOR / Perron Design</p>
+      <p>Atelier La Vie Apothicaire / Fabrique Allwood / Atelier Dansereau</p>
+      <p>Rubi / Agence Spatiale</p>
+      <p>Interfonction / Sangaré</p>
+      <p>Verbois / Must Société / Jeremy Joo</p>
+      <p>Miralis / Appareil Architecture</p>
+      <p>De Gaspé / BY LEMOIGNAN</p>
+      <p>Cosentino</p>
+      <p>IKEA Canada / Mister Minimalist</p>
+      <p>Sugastune / Michelena</p>
+      <p>Sokio / Atelier Barda</p>
+      <p>Steel Cucine / Aanagram</p>
+      <p>Finitech / Saman / Machine</p>
+      <p>Farrow &amp; Ball / Régine Apollon</p>
+      <p>Variocook / Karine Matte</p>
+      <p>Sherwin Williams / Lucas Bunbitos</p>
+      <p>Dacat Studio / Fibrã / Flaura cuir végétal</p>
+      <p>Montauk sofa</p>
+      <p>Taktik Design</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="gallery-grid">
+      <figure class="g1"><img src="https://framerusercontent.com/images/Fw1Ree0zmj32ym7tLWHZOEPlS2I.jpg?width=8192&height=5464" alt=""></figure>
+      <figure class="g2"><img src="https://framerusercontent.com/images/v0FuVM1Bjn7CjNnXgmrFJekZFdE.png?width=240&height=240" alt=""></figure>
+      <figure class="g3"><img src="https://framerusercontent.com/images/sp1UxAXrOIY9HhHUU3I62cGGIA.webp?width=1320&height=1760" alt=""></figure>
+      <figure class="g4"><img src="https://framerusercontent.com/images/SCp9xYNeu5hI5pp2w3dOHUObYKI.webp?width=1283&height=1916" alt=""></figure>
+      <figure class="g5"><img src="https://framerusercontent.com/images/2zjeKg7G8itrqCbMvvikQdjjw.webp?width=1728&height=2160" alt=""></figure>
+      <figure class="g6"><img src="https://framerusercontent.com/images/91CYML75zXxa2u8QoA6bv4Vb7qM.jpeg?width=2624&height=3936" alt=""></figure>
+      <figure class="g7"><img src="https://framerusercontent.com/images/2Lw2GKcssbpCoo412aqubqevq4.webp?width=1206&height=1449" alt=""></figure>
+    </div>
+  </section>
+
+  <!-- WORDS -->
+  <section class="words">
+    <div class="words-grid">
+      <h3>Ressentir</h3>
+      <h3>Imaginer</h3>
+      <h3>Partager</h3>
+      <h3>Habiter</h3>
+    </div>
+  </section>
+
+  <!-- BIG STATEMENT -->
+  <section class="big-statement">
+    <h2>À la croisée de l'exposition, de l'installation et de <em>l'expérience collective.</em></h2>
+  </section>
+
+  <!-- LISTS -->
+  <section class="lists">
+
+    <div class="list-block">
+      <h4>Exposants &amp; créateurs</h4>
+      <div class="cols-3">
+        <p>A Deumain Studios</p>
+        <p>Antoine Jeraj</p>
+        <p>Atelier Alz</p>
+        <p>Atelier Pellerin</p>
+        <p>Charles O'keefe</p>
+        <p>Charles Turcotte</p>
+        <p>David Lee</p>
+        <p>Disamare</p>
+        <p>Elaine Fortin</p>
+        <p>Essai Mobilier</p>
+        <p>Étienne Vernier</p>
+        <p>Full Room</p>
+        <p>Gabriel Page</p>
+        <p>Hamster</p>
+        <p>Jérémy Paguet</p>
+        <p>Juba</p>
+        <p>Karim Charlebois</p>
+        <p>Laboratoire Textile</p>
+        <p>Le Tenon et la Mortaise</p>
+        <p>Machine</p>
+        <p>Marc-Olivier Desjardins</p>
+        <p>Mélina Schoenborn</p>
+        <p>MDT</p>
+        <p>Olivier Lacroix</p>
+        <p>Rebecca Murdock</p>
+        <p>Sam Later</p>
+        <p>Sangare</p>
+        <p>Sabiritual</p>
+        <p>Sauvé Morissette</p>
+        <p>Séjour Studio</p>
+        <p>Studio Jeta</p>
+        <p>Studio Kaijen</p>
+        <p>Studio Minéral</p>
+        <p>Studio Le Chaos</p>
+        <p>Studio Super Sunday</p>
+        <p>SuperGrand</p>
+        <p>Tactil</p>
+        <p>Trëma Objects</p>
+        <p>Yann Salami</p>
+        <p>Yield</p>
+        <p>Zap Studio</p>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <h4>Marques &amp; partenaires</h4>
+      <div class="cols-4">
+        <p>LSM</p>
+        <p>Adresse civique</p>
+        <p>Arch</p>
+        <p>Collection tissée</p>
+        <p>Béton Johnstone</p>
+        <p>Ciot</p>
+        <p>Costal</p>
+        <p>Dacat Studio</p>
+        <p>De Gaspé</p>
+        <p>DOOOR</p>
+        <p>Fabrique Allwood</p>
+        <p>Farrow &amp; Ball</p>
+        <p>Fibrã</p>
+        <p>Finitec</p>
+        <p>Flaura cuir végétal</p>
+        <p>IKEA</p>
+        <p>Interfonction</p>
+        <p>Kameleon Atelier MRKT</p>
+        <p>La vie apothicaire</p>
+        <p>Luminaire Authentik</p>
+        <p>Michelena</p>
+        <p>Miralis</p>
+        <p>Montauk</p>
+        <p>Must Société</p>
+        <p>Rubi</p>
+        <p>Saman</p>
+        <p>Sherwin Williams</p>
+        <p>Sokio</p>
+        <p>Steel</p>
+        <p>Sugastune</p>
+        <p>Variocook</p>
+        <p>Verbois</p>
+        <p>Hôtel Alt Montréal</p>
+        <p>Renwill</p>
+        <p>Lawrence</p>
+        <p>Thermador</p>
+        <p>Sangaré</p>
+        <p>Demuy Studio</p>
+        <p>Jeremy Le Chatelier</p>
+        <p>LeBicar</p>
+        <p>Michael Godmer</p>
+        <p>Perron Design</p>
+        <p>Atelier Dansereau</p>
+        <p>Agence Spatiale</p>
+        <p>Jeremy Joo</p>
+        <p>Appareil Architecture</p>
+        <p>BY LEMOIGNAN</p>
+        <p>Mister Minimalist</p>
+        <p>Atelier Barda</p>
+        <p>Aanagram</p>
+        <p>Régine Apollon</p>
+        <p>Karine Matte</p>
+        <p>Bunbitos</p>
+        <p>Baril</p>
+        <p>Caesarstone</p>
+        <p>Café Saint-Henri</p>
+        <p>Design TO</p>
+        <p>Dulux</p>
+        <p>Eli Health</p>
+        <p>Groupe API</p>
+        <p>Kermesse</p>
+        <p>Kohler</p>
+        <p>Lightbeans</p>
+        <p>Mate Libre</p>
+        <p>Montréal Ville Design</p>
+        <p>Polari</p>
+        <p>Teknion</p>
+        <p>Canapé</p>
+        <p>La Pièce</p>
+        <p>La Presse</p>
+        <p>v2com</p>
+        <p>Kollectif</p>
+        <p>Brouillard ᴿᴾ</p>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="wrap inner">
+    <h3>Reste connecté à l'expérience.</h3>
+    <p>On t'écrit à l'occasion pour partager ce qu'on imagine, ce qu'on prépare, et les évènements à venir.</p>
+    <a href="mailto:gestion@Brand-montreal.ca">gestion@Brand-montreal.ca</a>
+    <br>
+    <a class="volunteer" href="#">Devenir bénévole</a>
+    <p style="margin-top:32px;font-size:13px;color:#8a857d;">Crédits : <a href="#" style="color:#c9c4bc;font-size:13px;border-bottom-color:#4a4640;">Demande Spéciale</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-date">1 &amp; 2 oct. <em>2026</em></div>
+      <a class="tickets" href="#">Billets</a>
+    </div>
+    <div class="foot-col">
+      <p>Lieu</p>
+      <p style="color:var(--ink);font-size:15px;">4415 St-Antoine O.<br>Montréal, Canada</p>
+    </div>
+    <div class="foot-col">
+      <p>Contact</p>
+      <p><a href="mailto:contact@Brand-montreal.ca">contact@Brand-montreal.ca</a></p>
+      <p style="margin-top:20px;"><a href="#">Politique de confidentialité</a></p>
+      <p><a href="#">Conditions d'utilisation de Swapcard</a></p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>Tous droits réservés à Brand Montréal</span>
+    <span>
+      <a href="#">Accueil</a>
+      <a href="#">Horaires</a>
+      <a href="#">Partenaires</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

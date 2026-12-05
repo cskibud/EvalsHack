@@ -1,0 +1,36 @@
+{
+  "pair_id": "noth-in",
+  "url": "https://www.noth.in/",
+  "page_type": "agency",
+  "brand": "noth",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 12052,
+    "captured_height": 8000,
+    "blank_fraction": 0.34
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:07:10",
+    "usage": {
+      "prompt_tokens": 1722,
+      "total_tokens": 7600,
+      "completion_tokens": 5878,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 7226,
+    "captured_height": 7226,
+    "blank_fraction": 0.18
+  },
+  "length_ratio": 0.9,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Nothin'",
+  "brand_stripped": false
+}

@@ -1,0 +1,818 @@
+{
+  "pair_id": "dada-montreal-ca",
+  "page_type": "event",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Accueil"
+    },
+    {
+      "type": "p",
+      "text": "Horaires"
+    },
+    {
+      "type": "p",
+      "text": "Partenaires"
+    },
+    {
+      "type": "p",
+      "text": "Partenaire principal"
+    },
+    {
+      "type": "p",
+      "text": "De retour en 2027"
+    },
+    {
+      "type": "p",
+      "text": "4415 St-Antoine O."
+    },
+    {
+      "type": "p",
+      "text": "Montréal, Canada"
+    },
+    {
+      "type": "p",
+      "text": "Ancienne usine emblématique de Saint-Henri, le RCA Building devient le terrain d’expression de Brand pour deux jours d’installations, de rencontres et d’expériences immersives."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Brand c'est quoi ?"
+    },
+    {
+      "type": "p",
+      "text": "Une expérience à habiter. Un lieu à ressentir, imaginer et partager. Provoquons un changement."
+    },
+    {
+      "type": "p",
+      "text": "Brand rassemble designers, artisans, architectes et marques autour d’installations immersives pensées comme des expériences à vivre."
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "L’événement prend la forme d’un souffle collectif. Un moment suspendu où se rencontrent les esprits créatifs, les voix engagées et celles et ceux qui façonnent le changement."
+    },
+    {
+      "type": "h3",
+      "text": "1 oct. 2026"
+    },
+    {
+      "type": "p",
+      "text": "La cuisine est-elle encore une cuisine ? Présenté par Thermador avec Baril Design, Cosentino et Chef Oli (modérateur)"
+    },
+    {
+      "type": "p",
+      "text": "Léo Comptoir Floral vous invite à un atelier d’initiation à la confection d’un bouquet de fleurs."
+    },
+    {
+      "type": "p",
+      "text": "Walk-in"
+    },
+    {
+      "type": "p",
+      "text": "Perfo de skate de 20 minutes sur une création en béton Fabriquée par béton Johnstone imaginée par LeBicar"
+    },
+    {
+      "type": "p",
+      "text": "Spritz rosé offert par Dooor à leur kiosque"
+    },
+    {
+      "type": "p",
+      "text": "Rendez-vous au coeur de l’installation imaginée par Appareil architecture et fabriquée par Miralis."
+    },
+    {
+      "type": "h3",
+      "text": "2 oct. 2026"
+    },
+    {
+      "type": "p",
+      "text": "Le goût du beau : Nolan White, Living by Lo (Lauren MacLean) & Guillaume Éthier"
+    },
+    {
+      "type": "p",
+      "text": "Peter Sealy (modérateur), Kim Parizeau (Appareil Architecture), Alexandre Morin (Provencher_Roy) et Christine Djerrahian (Future Simple Studio)"
+    },
+    {
+      "type": "p",
+      "text": "Le marketing de soi : Développer une présence qui dépasse votre portfolio par Florence Brouillard, Présidente BrouillardRP"
+    },
+    {
+      "type": "p",
+      "text": "Des pratiques émergentes aux studios établis, Brand réunit des créateurs, artisans et partenaires qui façonnent le design actuel à travers des installations immersives et des collaborations inédites."
+    },
+    {
+      "type": "p",
+      "text": "Pour souligner les 40 ans de BARIL, Sangaré puise dans les archives de la marque pour imaginer une installation qui retrace son évolution à travers le temps."
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Baril / Sangaré"
+    },
+    {
+      "type": "p",
+      "text": "Costal / Demuy Studio"
+    },
+    {
+      "type": "p",
+      "text": "Luminaire Authentik / Jeremy Le Chatelier"
+    },
+    {
+      "type": "p",
+      "text": "Béton Johnstone / LeBicar"
+    },
+    {
+      "type": "p",
+      "text": "Ciot / Michael Godmer"
+    },
+    {
+      "type": "p",
+      "text": "DOOOR / Perron Design"
+    },
+    {
+      "type": "p",
+      "text": "Atelier La Vie Apothicaire / Fabrique Allwood / Atelier Dansereau"
+    },
+    {
+      "type": "p",
+      "text": "Rubi / Agence Spatiale"
+    },
+    {
+      "type": "p",
+      "text": "Interfonction / Sangaré"
+    },
+    {
+      "type": "p",
+      "text": "Verbois / Must Société / Jeremy Joo"
+    },
+    {
+      "type": "p",
+      "text": "Miralis / Appareil Architecture"
+    },
+    {
+      "type": "p",
+      "text": "De Gaspé / BY LEMOIGNAN"
+    },
+    {
+      "type": "p",
+      "text": "Cosentino"
+    },
+    {
+      "type": "p",
+      "text": "IKEA Canada / Mister Minimalist"
+    },
+    {
+      "type": "p",
+      "text": "Sugastune / Michelena"
+    },
+    {
+      "type": "p",
+      "text": "Sokio / Atelier Barda"
+    },
+    {
+      "type": "p",
+      "text": "Steel Cucine / Aanagram"
+    },
+    {
+      "type": "p",
+      "text": "Finitech / Saman / Machine"
+    },
+    {
+      "type": "p",
+      "text": "Farrow & Ball / Régine Apollon"
+    },
+    {
+      "type": "p",
+      "text": "Variocook / Karine Matte"
+    },
+    {
+      "type": "p",
+      "text": "Sherwin Williams / Lucas Bunbitos"
+    },
+    {
+      "type": "p",
+      "text": "Dacat Studio / Fibrã / Flaura cuir végétal"
+    },
+    {
+      "type": "p",
+      "text": "Montauk sofa"
+    },
+    {
+      "type": "p",
+      "text": "Taktik Design"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h3",
+      "text": "Ressentir"
+    },
+    {
+      "type": "h3",
+      "text": "Imaginer"
+    },
+    {
+      "type": "h3",
+      "text": "Partager"
+    },
+    {
+      "type": "h3",
+      "text": "Habiter"
+    },
+    {
+      "type": "h2",
+      "text": "À la croisée de l’exposition, de l’installation et de l’expérience collective."
+    },
+    {
+      "type": "p",
+      "text": "A Deumain Studios"
+    },
+    {
+      "type": "p",
+      "text": "Antoine Jeraj"
+    },
+    {
+      "type": "p",
+      "text": "Atelier Alz"
+    },
+    {
+      "type": "p",
+      "text": "Atelier Pellerin"
+    },
+    {
+      "type": "p",
+      "text": "Charles O’keefe"
+    },
+    {
+      "type": "p",
+      "text": "Charles Turcotte"
+    },
+    {
+      "type": "p",
+      "text": "David Lee"
+    },
+    {
+      "type": "p",
+      "text": "Disamare"
+    },
+    {
+      "type": "p",
+      "text": "Elaine Fortin"
+    },
+    {
+      "type": "p",
+      "text": "Essai Mobilier"
+    },
+    {
+      "type": "p",
+      "text": "Étienne Vernier"
+    },
+    {
+      "type": "p",
+      "text": "Full Room"
+    },
+    {
+      "type": "p",
+      "text": "Gabriel Page"
+    },
+    {
+      "type": "p",
+      "text": "Hamster"
+    },
+    {
+      "type": "p",
+      "text": "Jérémy Paguet"
+    },
+    {
+      "type": "p",
+      "text": "Juba"
+    },
+    {
+      "type": "p",
+      "text": "Karim Charlebois"
+    },
+    {
+      "type": "p",
+      "text": "Laboratoire Textile"
+    },
+    {
+      "type": "p",
+      "text": "Le Tenon et la Mortaise"
+    },
+    {
+      "type": "p",
+      "text": "Machine"
+    },
+    {
+      "type": "p",
+      "text": "Marc-Olivier Desjardins"
+    },
+    {
+      "type": "p",
+      "text": "Mélina Schoenborn"
+    },
+    {
+      "type": "p",
+      "text": "MDT"
+    },
+    {
+      "type": "p",
+      "text": "Olivier Lacroix"
+    },
+    {
+      "type": "p",
+      "text": "Rebecca Murdock"
+    },
+    {
+      "type": "p",
+      "text": "Sam Later"
+    },
+    {
+      "type": "p",
+      "text": "Sangare"
+    },
+    {
+      "type": "p",
+      "text": "Sabiritual"
+    },
+    {
+      "type": "p",
+      "text": "Sauvé Morissette"
+    },
+    {
+      "type": "p",
+      "text": "Séjour Studio"
+    },
+    {
+      "type": "p",
+      "text": "Studio Jeta"
+    },
+    {
+      "type": "p",
+      "text": "Studio Kaijen"
+    },
+    {
+      "type": "p",
+      "text": "Studio Minéral"
+    },
+    {
+      "type": "p",
+      "text": "Studio Le Chaos"
+    },
+    {
+      "type": "p",
+      "text": "Studio Super Sunday"
+    },
+    {
+      "type": "p",
+      "text": "SuperGrand"
+    },
+    {
+      "type": "p",
+      "text": "Tactil"
+    },
+    {
+      "type": "p",
+      "text": "Trëma Objects"
+    },
+    {
+      "type": "p",
+      "text": "Yann Salami"
+    },
+    {
+      "type": "p",
+      "text": "Yield"
+    },
+    {
+      "type": "p",
+      "text": "Zap Studio"
+    },
+    {
+      "type": "p",
+      "text": "LSM"
+    },
+    {
+      "type": "p",
+      "text": "Adresse civique"
+    },
+    {
+      "type": "p",
+      "text": "Arch"
+    },
+    {
+      "type": "p",
+      "text": "Collection tissée"
+    },
+    {
+      "type": "p",
+      "text": "Béton Johnstone"
+    },
+    {
+      "type": "p",
+      "text": "Ciot"
+    },
+    {
+      "type": "p",
+      "text": "Costal"
+    },
+    {
+      "type": "p",
+      "text": "Dacat Studio"
+    },
+    {
+      "type": "p",
+      "text": "De Gaspé"
+    },
+    {
+      "type": "p",
+      "text": "DOOOR"
+    },
+    {
+      "type": "p",
+      "text": "Fabrique Allwood"
+    },
+    {
+      "type": "p",
+      "text": "Farrow & Ball"
+    },
+    {
+      "type": "p",
+      "text": "Fibrã"
+    },
+    {
+      "type": "p",
+      "text": "Finitec"
+    },
+    {
+      "type": "p",
+      "text": "Flaura cuir végétal"
+    },
+    {
+      "type": "p",
+      "text": "IKEA"
+    },
+    {
+      "type": "p",
+      "text": "Interfonction"
+    },
+    {
+      "type": "p",
+      "text": "Kameleon Atelier MRKT"
+    },
+    {
+      "type": "p",
+      "text": "La vie apothicaire"
+    },
+    {
+      "type": "p",
+      "text": "Luminaire Authentik"
+    },
+    {
+      "type": "p",
+      "text": "Michelena"
+    },
+    {
+      "type": "p",
+      "text": "Miralis"
+    },
+    {
+      "type": "p",
+      "text": "Montauk"
+    },
+    {
+      "type": "p",
+      "text": "Must Société"
+    },
+    {
+      "type": "p",
+      "text": "Rubi"
+    },
+    {
+      "type": "p",
+      "text": "Saman"
+    },
+    {
+      "type": "p",
+      "text": "Sherwin Williams"
+    },
+    {
+      "type": "p",
+      "text": "Sokio"
+    },
+    {
+      "type": "p",
+      "text": "Steel"
+    },
+    {
+      "type": "p",
+      "text": "Sugastune"
+    },
+    {
+      "type": "p",
+      "text": "Variocook"
+    },
+    {
+      "type": "p",
+      "text": "Verbois"
+    },
+    {
+      "type": "p",
+      "text": "Hôtel Alt Montréal"
+    },
+    {
+      "type": "p",
+      "text": "Renwill"
+    },
+    {
+      "type": "p",
+      "text": "Lawrence"
+    },
+    {
+      "type": "p",
+      "text": "Thermador"
+    },
+    {
+      "type": "p",
+      "text": "Sangaré"
+    },
+    {
+      "type": "p",
+      "text": "Demuy Studio"
+    },
+    {
+      "type": "p",
+      "text": "Jeremy Le Chatelier"
+    },
+    {
+      "type": "p",
+      "text": "LeBicar"
+    },
+    {
+      "type": "p",
+      "text": "Michael Godmer"
+    },
+    {
+      "type": "p",
+      "text": "Perron Design"
+    },
+    {
+      "type": "p",
+      "text": "Atelier Dansereau"
+    },
+    {
+      "type": "p",
+      "text": "Agence Spatiale"
+    },
+    {
+      "type": "p",
+      "text": "Jeremy Joo"
+    },
+    {
+      "type": "p",
+      "text": "Appareil Architecture"
+    },
+    {
+      "type": "p",
+      "text": "BY LEMOIGNAN"
+    },
+    {
+      "type": "p",
+      "text": "Mister Minimalist"
+    },
+    {
+      "type": "p",
+      "text": "Atelier Barda"
+    },
+    {
+      "type": "p",
+      "text": "Aanagram"
+    },
+    {
+      "type": "p",
+      "text": "Régine Apollon"
+    },
+    {
+      "type": "p",
+      "text": "Karine Matte"
+    },
+    {
+      "type": "p",
+      "text": "Bunbitos"
+    },
+    {
+      "type": "p",
+      "text": "Baril"
+    },
+    {
+      "type": "p",
+      "text": "Caesarstone"
+    },
+    {
+      "type": "p",
+      "text": "Café Saint-Henri"
+    },
+    {
+      "type": "p",
+      "text": "Design TO"
+    },
+    {
+      "type": "p",
+      "text": "Dulux"
+    },
+    {
+      "type": "p",
+      "text": "Eli Health"
+    },
+    {
+      "type": "p",
+      "text": "Groupe API"
+    },
+    {
+      "type": "p",
+      "text": "Kermesse"
+    },
+    {
+      "type": "p",
+      "text": "Kohler"
+    },
+    {
+      "type": "p",
+      "text": "Lightbeans"
+    },
+    {
+      "type": "p",
+      "text": "Mate Libre"
+    },
+    {
+      "type": "p",
+      "text": "Montréal Ville Design"
+    },
+    {
+      "type": "p",
+      "text": "Polari"
+    },
+    {
+      "type": "p",
+      "text": "Teknion"
+    },
+    {
+      "type": "p",
+      "text": "Canapé"
+    },
+    {
+      "type": "p",
+      "text": "La Pièce"
+    },
+    {
+      "type": "p",
+      "text": "La Presse"
+    },
+    {
+      "type": "p",
+      "text": "v2com"
+    },
+    {
+      "type": "p",
+      "text": "Kollectif"
+    },
+    {
+      "type": "p",
+      "text": "Brouillard ᴿᴾ"
+    },
+    {
+      "type": "p",
+      "text": "Reste connecté à l'expérience. On t'écrit à l'occasion pour partager ce qu'on imagine, ce qu'on prépare, et les évènements à venir."
+    },
+    {
+      "type": "link",
+      "text": "gestion@Brand-montreal.ca"
+    },
+    {
+      "type": "p",
+      "text": "Devenir bénévole"
+    },
+    {
+      "type": "link",
+      "text": "Crédits : Demande Spéciale"
+    },
+    {
+      "type": "h3",
+      "text": "1 & 2 oct. 2026"
+    },
+    {
+      "type": "p",
+      "text": "Billets"
+    },
+    {
+      "type": "link",
+      "text": "contact@Brand-montreal.ca"
+    },
+    {
+      "type": "link",
+      "text": "Politique de confidentialité"
+    },
+    {
+      "type": "link",
+      "text": "Conditions d'utilisation de Swapcard"
+    },
+    {
+      "type": "p",
+      "text": "Tous droits réservés à Brand Montréal"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/XHSA7XmcGFkJNpBooCfKQ0ps1fM.webp?width=2999&height=2000",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/82fBIQH0QzUFnZocyIkY5z8UwU.webp?width=2142&height=2142",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/iYQy29SZvQiUbjlVovOjsdmsIWs.webp?width=714&height=774",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/3a44OkwSzkJmUHgIY0TlJYyPpfw.webp?width=2999&height=2000",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/pv3PZNF3sRkHbTsxzxrPtnYqc.webp?width=2000&height=3000",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/Fw1Ree0zmj32ym7tLWHZOEPlS2I.jpg?width=8192&height=5464",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/v0FuVM1Bjn7CjNnXgmrFJekZFdE.png?width=240&height=240",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/sp1UxAXrOIY9HhHUU3I62cGGIA.webp?width=1320&height=1760",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/SCp9xYNeu5hI5pp2w3dOHUObYKI.webp?width=1283&height=1916",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/2zjeKg7G8itrqCbMvvikQdjjw.webp?width=1728&height=2160",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/91CYML75zXxa2u8QoA6bv4Vb7qM.jpeg?width=2624&height=3936",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/2Lw2GKcssbpCoo412aqubqevq4.webp?width=1206&height=1449",
+      "alt": ""
+    }
+  ]
+}

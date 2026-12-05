@@ -1,0 +1,14 @@
+{
+  "pair_id": "vibemedia-pl",
+  "url": "https://vibemedia.pl/",
+  "page_type": "portfolio",
+  "brand": "vibemedia",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 30310,
+    "captured_height": 8000,
+    "blank_fraction": 0.81
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

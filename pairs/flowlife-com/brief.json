@@ -1,0 +1,833 @@
+{
+  "pair_id": "flowlife-com",
+  "page_type": "startup",
+  "brand_name": "Brand",
+  "navigation": [
+    "All Products",
+    "Black Friday",
+    "Gifting Season",
+    "Bundle Deals",
+    "Bestsellers",
+    "New Arrivals",
+    "Massage",
+    "Red Light",
+    "Vagus Stimulation",
+    "Pemf"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Consent"
+    },
+    {
+      "type": "link",
+      "text": "Details"
+    },
+    {
+      "type": "link",
+      "text": "[#IABV2SETTINGS#]"
+    },
+    {
+      "type": "link",
+      "text": "About"
+    },
+    {
+      "type": "button",
+      "text": "Show more"
+    },
+    {
+      "type": "link",
+      "text": "Show details"
+    },
+    {
+      "type": "button",
+      "text": "Necessary 13"
+    },
+    {
+      "type": "link",
+      "text": "Google 1"
+    },
+    {
+      "type": "link",
+      "text": "Learn more about this provider"
+    },
+    {
+      "type": "p",
+      "text": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization."
+    },
+    {
+      "type": "link",
+      "text": "Hotjar 1"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn 2"
+    },
+    {
+      "type": "link",
+      "text": "OpenAI 2"
+    },
+    {
+      "type": "link",
+      "text": "Pinterest 1"
+    },
+    {
+      "type": "link",
+      "text": "bzr.openai.com linkedin.com 3"
+    },
+    {
+      "type": "link",
+      "text": "collect.Brand.com consent.cookiebot.com 2"
+    },
+    {
+      "type": "link",
+      "text": "helloretailcdn.com 1"
+    },
+    {
+      "type": "button",
+      "text": "Preferences 2"
+    },
+    {
+      "type": "link",
+      "text": "Klaviyo 1"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn 1"
+    },
+    {
+      "type": "button",
+      "text": "Statistics 17"
+    },
+    {
+      "type": "link",
+      "text": "Hotjar 10"
+    },
+    {
+      "type": "link",
+      "text": "TikTok 1"
+    },
+    {
+      "type": "link",
+      "text": "assets.voyado.com 1"
+    },
+    {
+      "type": "link",
+      "text": "Brand.com 4"
+    },
+    {
+      "type": "button",
+      "text": "Marketing 45"
+    },
+    {
+      "type": "link",
+      "text": "Meta Platforms, Inc. 4"
+    },
+    {
+      "type": "link",
+      "text": "Google 6"
+    },
+    {
+      "type": "link",
+      "text": "Klaviyo 5"
+    },
+    {
+      "type": "link",
+      "text": "Microsoft 7"
+    },
+    {
+      "type": "link",
+      "text": "Myvisitors.se 3"
+    },
+    {
+      "type": "link",
+      "text": "OpenAI 3"
+    },
+    {
+      "type": "link",
+      "text": "Pinterest 3"
+    },
+    {
+      "type": "link",
+      "text": "TikTok 7"
+    },
+    {
+      "type": "link",
+      "text": "collect.Brand.com 1"
+    },
+    {
+      "type": "link",
+      "text": "Brand.com 1"
+    },
+    {
+      "type": "link",
+      "text": "ojrq.net pxf.io 2"
+    },
+    {
+      "type": "link",
+      "text": "utt.impactcdn.com 2"
+    },
+    {
+      "type": "button",
+      "text": "Unclassified 20"
+    },
+    {
+      "type": "link",
+      "text": "Impact 1"
+    },
+    {
+      "type": "link",
+      "text": "Impact Radius 1"
+    },
+    {
+      "type": "link",
+      "text": "Myvisitors.se 5"
+    },
+    {
+      "type": "link",
+      "text": "app.socialproofy.io 2"
+    },
+    {
+      "type": "link",
+      "text": "Brand.com 6"
+    },
+    {
+      "type": "link",
+      "text": "utt.impactcdn.com 1"
+    },
+    {
+      "type": "link",
+      "text": "Cross-domain consent [#BULK_CONSENT_DOMAINS_COUNT#]"
+    },
+    {
+      "type": "link",
+      "text": "Cookiebot"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PURPOSES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_FEATURES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PARTNERS#]"
+    },
+    {
+      "type": "button",
+      "text": "Deny"
+    },
+    {
+      "type": "button",
+      "text": "Allow selection"
+    },
+    {
+      "type": "button",
+      "text": "Customize"
+    },
+    {
+      "type": "button",
+      "text": "Allow all"
+    },
+    {
+      "type": "link",
+      "text": "Skip to main content"
+    },
+    {
+      "type": "link",
+      "text": "Last chance. Black Friday prices, up to 40% off."
+    },
+    {
+      "type": "link",
+      "text": "Up to 10,000 SEK off red light panels."
+    },
+    {
+      "type": "link",
+      "text": "This external link will open in a new tab: This external link will open in a new tab: 8 out of 10 give Brand 5 stars."
+    },
+    {
+      "type": "button",
+      "text": "Help center"
+    },
+    {
+      "type": "button",
+      "text": "Shop"
+    },
+    {
+      "type": "button",
+      "text": "Science"
+    },
+    {
+      "type": "button",
+      "text": "Pain"
+    },
+    {
+      "type": "button",
+      "text": "Community"
+    },
+    {
+      "type": "button",
+      "text": "Other"
+    },
+    {
+      "type": "button",
+      "text": "Upper Body"
+    },
+    {
+      "type": "button",
+      "text": "Lower Body"
+    },
+    {
+      "type": "button",
+      "text": "Our Athletes"
+    },
+    {
+      "type": "button",
+      "text": "Returns"
+    },
+    {
+      "type": "button",
+      "text": "Order & Payment"
+    },
+    {
+      "type": "button",
+      "text": "Shipping & Delivery"
+    },
+    {
+      "type": "button",
+      "text": "SE / SEK"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand"
+    },
+    {
+      "type": "button",
+      "text": "Search"
+    },
+    {
+      "type": "h2",
+      "text": "Suggested searches"
+    },
+    {
+      "type": "button",
+      "text": "Energy in the dark"
+    },
+    {
+      "type": "button",
+      "text": "Lower back pain"
+    },
+    {
+      "type": "button",
+      "text": "Neck pain"
+    },
+    {
+      "type": "button",
+      "text": "Tense shoulders"
+    },
+    {
+      "type": "button",
+      "text": "Stiff after training"
+    },
+    {
+      "type": "button",
+      "text": "Tired legs"
+    },
+    {
+      "type": "button",
+      "text": "Massage pillow"
+    },
+    {
+      "type": "button",
+      "text": "Foot massage"
+    },
+    {
+      "type": "h2",
+      "text": "Choose language and country"
+    },
+    {
+      "type": "button",
+      "text": "Sweden (SEK) +"
+    },
+    {
+      "type": "button",
+      "text": "English +"
+    },
+    {
+      "type": "p",
+      "text": "Delivery & Returns"
+    },
+    {
+      "type": "p",
+      "text": "We ship fast from our warehouse in Sweden. Orders placed before 11:00 AM CET/CEST are dispatched the same day in 90% of cases. All other orders ship within one business day. Choose between express, home delivery, parcel, parcel locker or business delivery and enjoy free shipping on orders over 500 SEK."
+    },
+    {
+      "type": "p",
+      "text": "Your basket is empty"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h3",
+      "text": "SAVE UP TO 40%."
+    },
+    {
+      "type": "link",
+      "text": "TO BLACK FRIDAY SAVE UP TO 40%."
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h3",
+      "text": "RED LIGHT FOR DAILY RECOVERY"
+    },
+    {
+      "type": "link",
+      "text": "RED LIGHT PANELS RED LIGHT FOR DAILY RECOVERY"
+    },
+    {
+      "type": "link",
+      "text": "ALL RED LIGHT RED LIGHT FOR DAILY RECOVERY"
+    },
+    {
+      "type": "h2",
+      "text": "Trending now. Most bought, at the year's best prices."
+    },
+    {
+      "type": "button",
+      "text": "Previous"
+    },
+    {
+      "type": "button",
+      "text": "Next"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Flowlymph Roller Go"
+    },
+    {
+      "type": "p",
+      "text": "1 499 SEK 1 199 SEK"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Flowfeet Pro"
+    },
+    {
+      "type": "p",
+      "text": "2 999 SEK 2 399 SEK"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Flowgun Heat"
+    },
+    {
+      "type": "p",
+      "text": "1 999 SEK 1 499 SEK"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Panel 4300 Eight Waves"
+    },
+    {
+      "type": "p",
+      "text": "39 999 SEK 29 999 SEK"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Flowpression Boots Ultra Red Light S/M"
+    },
+    {
+      "type": "p",
+      "text": "9 999 SEK 7 999 SEK"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Panel 1500 Seven Waves"
+    },
+    {
+      "type": "p",
+      "text": "14 999 SEK 11 499 SEK"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Flowplate Vibe Pro"
+    },
+    {
+      "type": "p",
+      "text": "5 999 SEK 4 999 SEK"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Flowpillow Heat"
+    },
+    {
+      "type": "p",
+      "text": "1 299 SEK 899 SEK"
+    },
+    {
+      "type": "p",
+      "text": "Flowpillow Pro"
+    },
+    {
+      "type": "p",
+      "text": "Flowfeet Heat"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Panel 300 Seven Waves"
+    },
+    {
+      "type": "p",
+      "text": "6 999 SEK 4 999 SEK"
+    },
+    {
+      "type": "h2",
+      "text": "Gifting Season. Give recovery."
+    },
+    {
+      "type": "p",
+      "text": "Gifts they will use every day. With a 100-day money-back guarantee."
+    },
+    {
+      "type": "link",
+      "text": "Shop gifts Gifting Season. Give recovery."
+    },
+    {
+      "type": "p",
+      "text": "Trusted by +300 000 Athletes"
+    },
+    {
+      "type": "p",
+      "text": "8 out of 10 give Brand 5 stars"
+    },
+    {
+      "type": "p",
+      "text": "Featured in Vogue"
+    },
+    {
+      "type": "p",
+      "text": "Best Cold Plunge 2026"
+    },
+    {
+      "type": "p",
+      "text": "Tested and loved by Women's Health"
+    },
+    {
+      "type": "p",
+      "text": "Best rehab product in Runners world"
+    },
+    {
+      "type": "p",
+      "text": "Up to 100-days money-back guarantee"
+    },
+    {
+      "type": "h2",
+      "text": "Are you in pain? Read about what helps."
+    },
+    {
+      "type": "p",
+      "text": "Tension and stiffness in the lower and upper back after long days at the desk or heavy training."
+    },
+    {
+      "type": "p",
+      "text": "Aching knees after running, squats and jumps, when the joint takes the load of every step."
+    },
+    {
+      "type": "p",
+      "text": "Stiffness and tension that build up from screen time, training and a neck that never gets to rest."
+    },
+    {
+      "type": "p",
+      "text": "Sore heels and tired feet after long days on the move. The foot absorbs the force of every step."
+    },
+    {
+      "type": "p",
+      "text": "Tight, aching hips from running, lifting and long hours of sitting."
+    },
+    {
+      "type": "p",
+      "text": "Stiff, sore shoulders after training, overhead work and long hours at the screen."
+    },
+    {
+      "type": "p",
+      "text": "Tight calves and cramps after running and hard training sessions."
+    },
+    {
+      "type": "p",
+      "text": "Tired hands and wrists from gripping, typing and repetitive movement."
+    },
+    {
+      "type": "p",
+      "text": "Jaw tension and tired facial muscles from stress, clenching and long days."
+    },
+    {
+      "type": "p",
+      "text": "Sore elbows from gripping, pulling and lifting."
+    },
+    {
+      "type": "p",
+      "text": "Heavy, sore arms after training and repetitive work."
+    },
+    {
+      "type": "p",
+      "text": "Tight glutes that affect running, squatting and sitting."
+    },
+    {
+      "type": "p",
+      "text": "Tight chest muscles after pressing, heavy lifting and a forward-leaning posture."
+    },
+    {
+      "type": "p",
+      "text": "A tight, overloaded core that affects almost every movement the body makes."
+    },
+    {
+      "type": "button",
+      "text": "10"
+    },
+    {
+      "type": "button",
+      "text": "11"
+    },
+    {
+      "type": "button",
+      "text": "12"
+    },
+    {
+      "type": "button",
+      "text": "13"
+    },
+    {
+      "type": "button",
+      "text": "14"
+    },
+    {
+      "type": "h2",
+      "text": "10 Years of Flow. 10 New Products. At Black Friday Prices."
+    },
+    {
+      "type": "p",
+      "text": "Flowlight LED Mask Pro+ Three Waves"
+    },
+    {
+      "type": "p",
+      "text": "4 999 SEK 3 499 SEK"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Laser Mask Ultra+ Four Waves"
+    },
+    {
+      "type": "p",
+      "text": "Flowpression Boots Ultra Red Light L/XL"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Wearable Knee 60 Two Waves (excl motor)"
+    },
+    {
+      "type": "p",
+      "text": "1 499 SEK 1 299 SEK"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Wearable Foot 60 Two Waves (excl motor)"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Wearable Motor"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Wearable Foot & Knee + Motor Kit"
+    },
+    {
+      "type": "p",
+      "text": "4 497 SEK 3 497 SEK"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Wearable Knee + Motor Kit"
+    },
+    {
+      "type": "p",
+      "text": "2 998 SEK 2 498 SEK"
+    },
+    {
+      "type": "p",
+      "text": "Flowlight Wearable Foot + Motor Kit"
+    },
+    {
+      "type": "p",
+      "text": "Flownerve Neck Pro"
+    },
+    {
+      "type": "p",
+      "text": "3 999 SEK 2 999 SEK"
+    },
+    {
+      "type": "h2",
+      "text": "Beyond Limits."
+    },
+    {
+      "type": "p",
+      "text": "We exist for those who refuse to settle. For the ones who push further, recover smarter, and demand more from themselves. This is Brand. Made Possible."
+    },
+    {
+      "type": "link",
+      "text": "About us Beyond Limits."
+    },
+    {
+      "type": "h2",
+      "text": "Our athletes. See how they recover."
+    },
+    {
+      "type": "p",
+      "text": "Professional tennis player and Brand global ambassador."
+    },
+    {
+      "type": "p",
+      "text": "Professional footballer and Brand ambassador."
+    },
+    {
+      "type": "h2",
+      "text": "Ten Years of flow"
+    },
+    {
+      "type": "p",
+      "text": "Ten years of building what recovery actually looks like. 10 Products. In 10 weeks."
+    },
+    {
+      "type": "link",
+      "text": "Read more Ten Years of flow"
+    },
+    {
+      "type": "h2",
+      "text": "Our Therapies"
+    },
+    {
+      "type": "p",
+      "text": "Red light therapy with both red and near-infrared wavelengths. Supports skin, muscle recovery, and inflammation reduction."
+    },
+    {
+      "type": "p",
+      "text": "Lymphatic drainage therapy uses rhythmic external pressure to move fluid the body cannot move on its own. Reduces swelling and relieves heaviness in the legs."
+    },
+    {
+      "type": "p",
+      "text": "Vagus nerve stimulation uses a gentle electrical signal to activate the body's recovery system. Lowers the stress response and supports sleep and recovery."
+    },
+    {
+      "type": "p",
+      "text": "PEMF therapy with pulsed electromagnetic fields. Supports circulation, muscle recovery, and inflammation reduction."
+    },
+    {
+      "type": "p",
+      "text": "Percussion therapy stimulates muscles and fascia with rhythmic pulses. Enhance circulation, alleviate stiffness, and expedite recovery."
+    },
+    {
+      "type": "p",
+      "text": "Compression therapy enhances circulation, reduces swelling, and accelerates recovery. A proven method for athletes and individuals with active lifestyles."
+    },
+    {
+      "type": "p",
+      "text": "Cold therapy triggers vasoconstriction and reduces inflammation at the tissue level. Supports faster recovery, pain relief, and nervous system resilience."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://a.storyblok.com/f/287548624629656/1200x1500/2eba6eb949/hero-lc26-woman_desktop_en.jpg/m/1920x0/filters:quality(75)",
+      "alt": "A woman in sunglasses in red light. Text: Last chance, Black Friday prices."
+    },
+    {
+      "src": "https://a.storyblok.com/f/287548624629656/930x1500/733a518870/hero-lc26-woman_mobile_en.jpg/m/1920x0/filters:quality(75)",
+      "alt": "A woman in sunglasses in red light. Text: Last chance, Black Friday prices."
+    },
+    {
+      "src": "https://a.storyblok.com/f/287548624629656/1600x2000/0fab73da67/hero-lc26-red-light-pilates_desktop_en.jpg/m/1920x0/filters:quality(75)",
+      "alt": "A woman training on a mat in front of a red light panel. Text: Last chance, Black Friday prices."
+    },
+    {
+      "src": "https://a.storyblok.com/f/287548624629656/1080x1742/5a96eda865/hero-lc26-red-light-pilates_mobile_en.jpg/m/1920x0/filters:quality(75)",
+      "alt": "A woman training on a mat in front of a red light panel. Text: Last chance, Black Friday prices."
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F354_flowlymph-roller-go_product_2-original.jpg&w=1920&q=75",
+      "alt": "Flowlymph Roller Go"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F349_flowfeet-pro_product_1-original.jpg&w=1920&q=75",
+      "alt": "Flowfeet Pro"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F177_9155091756-flowgun-heat_product_website_3-original.jpg&w=1920&q=75",
+      "alt": "Flowgun Heat"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F226_18c8670bb9-flowlight-4300_product_1-original.jpg&w=1920&q=75",
+      "alt": "Flowlight Panel 4300 Eight Waves"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F305_ddbf0d8cf2-flowpression-boots-ultra-red-light_product_6-original.jpg&w=1920&q=75",
+      "alt": "Flowpression Boots Ultra Red Light S/M"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F191_aaaf8fd2a2-flowlight-seven-1500-original.jpg&w=1920&q=75",
+      "alt": "Flowlight Panel 1500 Seven Waves"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F358_20128abbf7_flowplate_vibe_pro_product_4-original.jpg&w=1920&q=75",
+      "alt": "Flowplate Vibe Pro"
+    },
+    {
+      "src": "https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F2_91f7562760-flowpillow-heat-red-black-original.jpg&w=1920&q=75",
+      "alt": "Flowpillow Heat"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "pair_id": "oldtomcapital-com",
+  "url": "https://www.oldtomcapital.com/",
+  "page_type": "finance",
+  "brand": "oldtomcapital",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5348,
+    "captured_height": 5348,
+    "blank_fraction": 0.33
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:18:44",
+    "usage": {
+      "prompt_tokens": 907,
+      "total_tokens": 6517,
+      "completion_tokens": 5610,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4877,
+    "captured_height": 4877,
+    "blank_fraction": 0.28
+  },
+  "length_ratio": 0.91,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Old Tom Capital",
+  "brand_stripped": false
+}

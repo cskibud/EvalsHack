@@ -1,0 +1,134 @@
+{
+  "pair_id": "otherkind-design",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Brand is a craft-led design studio that specializes in 0→1 brand and product design. You pull us in when you need to build tempo and momentum."
+    },
+    {
+      "type": "p",
+      "text": "Led by vbahk and dpark, our team embeds within your founding team to create inspiration, find clarity in ambiguity, and walk alongside you as you build your vision."
+    },
+    {
+      "type": "link",
+      "text": "hello@Brand.design"
+    },
+    {
+      "type": "h2",
+      "text": "Past Engagements"
+    },
+    {
+      "type": "h2",
+      "text": "Select Projects"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h3",
+      "text": "Team"
+    },
+    {
+      "type": "p",
+      "text": "We exist to create a sanctuary for creativity. We want to inspire ourselves and everyone who collaborates with us. Aside from that, we also exist to have fun. Everyone internally and externally should enjoy the process of design."
+    },
+    {
+      "type": "link",
+      "text": "jobs@Brand.design"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Vanessa — Cofounder"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "Dpark — Cofounder"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Kelly — Product Design"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Ivan — Product Design"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Bean — Design Dog"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Join the team"
+    },
+    {
+      "type": "link",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "Twitter"
+    },
+    {
+      "type": "link",
+      "text": "Photobook"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.otherkind.design/projects/cloudflare/cloudflare1.png",
+      "alt": "Cloudflare"
+    },
+    {
+      "src": "https://www.otherkind.design/projects/otherkind/vanessa.webp",
+      "alt": "Vanessa"
+    },
+    {
+      "src": "https://www.otherkind.design/projects/otherkind/dpark.webp",
+      "alt": "Dpark"
+    },
+    {
+      "src": "https://www.otherkind.design/projects/otherkind/kelly.webp",
+      "alt": "Kelly"
+    },
+    {
+      "src": "https://www.otherkind.design/projects/otherkind/ivan.jpg",
+      "alt": "Ivan"
+    },
+    {
+      "src": "https://www.otherkind.design/projects/otherkind/bean.webp",
+      "alt": "Bean"
+    },
+    {
+      "src": "https://www.otherkind.design/projects/otherkind/join.webp",
+      "alt": "Join Brand"
+    }
+  ]
+}

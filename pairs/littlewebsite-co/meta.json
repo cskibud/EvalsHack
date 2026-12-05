@@ -1,0 +1,14 @@
+{
+  "pair_id": "littlewebsite-co",
+  "url": "https://littlewebsite.co/",
+  "page_type": "agency",
+  "brand": "littlewebsite",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5114,
+    "captured_height": 5114,
+    "blank_fraction": 0.44
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

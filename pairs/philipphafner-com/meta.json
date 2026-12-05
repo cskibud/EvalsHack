@@ -1,0 +1,14 @@
+{
+  "pair_id": "philipphafner-com",
+  "url": "https://philipphafner.com/",
+  "page_type": "portfolio",
+  "brand": "philipphafner",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.69
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

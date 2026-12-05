@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Brand Identity & Web Design Studio</title>
+<style>
+  :root{
+    --bg:#0e0e0e;
+    --bg-soft:#161616;
+    --bg-card:#1c1c1c;
+    --line:#2a2a2a;
+    --text:#f2efe9;
+    --muted:#8f8b84;
+    --accent:#e8ff5a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{width:1440px;max-width:100%;margin:0 auto;padding:0 80px;}
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  p{margin:0;}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:34px 80px 26px;
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;
+    gap:38px;
+    font-size:12px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .nav p{color:var(--muted);}
+  .flags{display:flex;gap:14px;align-items:center;}
+  .flags img{width:26px;height:auto;opacity:.85;border-radius:2px;}
+  .prague{display:flex;align-items:center;gap:10px;margin-left:22px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .prague img{width:34px;height:auto;opacity:.8;}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:90px 80px 70px;border-bottom:1px solid var(--line);}
+  .hero-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:60px;
+    margin-bottom:70px;
+  }
+  .hero-tagline{
+    max-width:340px;
+    font-size:15px;
+    color:var(--muted);
+    line-height:1.5;
+  }
+  .hero-tagline .talk{
+    display:inline-block;
+    margin-top:12px;
+    color:var(--accent);
+    border-bottom:1px solid var(--accent);
+    padding-bottom:2px;
+    font-size:15px;
+  }
+  h1{
+    font-size:64px;
+    line-height:1.02;
+    letter-spacing:-.03em;
+    font-weight:500;
+    max-width:1000px;
+  }
+  .hero-marks{
+    display:flex;
+    align-items:center;
+    gap:60px;
+    margin-top:56px;
+    flex-wrap:wrap;
+  }
+  .hero-marks img{height:56px;width:auto;opacity:.95;}
+  .hero-marks .aww{height:20px;}
+
+  /* ---------- Intro strip ---------- */
+  .intro{
+    padding:80px;
+    border-bottom:1px solid var(--line);
+  }
+  .intro p{
+    font-size:30px;
+    line-height:1.35;
+    letter-spacing:-.015em;
+    max-width:1000px;
+    font-weight:400;
+  }
+  .intro p em{font-style:normal;color:var(--muted);}
+
+  /* ---------- Awards row ---------- */
+  .awards{
+    display:flex;
+    gap:80px;
+    padding:44px 80px;
+    border-bottom:1px solid var(--line);
+    align-items:center;
+    font-size:13px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .awards span{display:flex;align-items:center;gap:14px;}
+  .awards img{height:26px;width:auto;}
+
+  /* ---------- Selected work ---------- */
+  .section{padding:100px 80px;border-bottom:1px solid var(--line);}
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:64px;
+  }
+  h2{
+    font-size:44px;
+    letter-spacing:-.025em;
+    font-weight:500;
+    line-height:1.1;
+  }
+  .section-head .kicker{
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .project{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    padding:60px 0;
+    border-top:1px solid var(--line);
+    align-items:start;
+  }
+  .project:first-of-type{border-top:none;padding-top:0;}
+  .project h3{
+    font-size:32px;
+    letter-spacing:-.02em;
+    font-weight:500;
+    margin-bottom:20px;
+  }
+  .project p{color:var(--muted);font-size:17px;line-height:1.6;max-width:520px;}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;}
+  .tag{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:7px 16px;
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--text);
+    background:var(--bg-soft);
+  }
+  .tag img{height:14px;width:auto;}
+  .project-media{
+    border-radius:6px;
+    overflow:hidden;
+    background:var(--bg-card);
+    aspect-ratio:4/3;
+  }
+  .project-media img{width:100%;height:100%;object-fit:cover;}
+  .project-media.square{aspect-ratio:1/1;}
+
+  .view-all{
+    display:inline-block;
+    margin-top:56px;
+    font-size:15px;
+    letter-spacing:.04em;
+    color:var(--accent);
+    border-bottom:1px solid var(--accent);
+    padding-bottom:3px;
+  }
+
+  /* ---------- What we do ---------- */
+  .what-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-bottom:70px;
+    flex-wrap:wrap;
+    gap:30px;
+  }
+  .what-head h3{
+    font-size:44px;
+    letter-spacing:-.025em;
+    font-weight:500;
+    line-height:1.1;
+  }
+  .clients-marquee{
+    font-size:12px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .service{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:60px;
+    padding:52px 0;
+    border-top:1px solid var(--line);
+  }
+  .service:first-of-type{border-top:none;}
+  .service .label{
+    font-size:14px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+  .service h4{
+    font-size:26px;
+    letter-spacing:-.015em;
+    font-weight:500;
+    margin-bottom:16px;
+  }
+  .service p{color:var(--muted);font-size:17px;line-height:1.65;max-width:720px;}
+  .service p + p{margin-top:18px;}
+
+  /* ---------- How we work ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+    margin-top:70px;
+  }
+  .step{
+    border-top:1px solid var(--line);
+    padding-top:28px;
+  }
+  .step .num{
+    font-size:12px;
+    letter-spacing:.18em;
+    color:var(--accent);
+    margin-bottom:18px;
+  }
+  .step h3{
+    font-size:22px;
+    font-weight:500;
+    letter-spacing:-.01em;
+    margin-bottom:14px;
+  }
+  .step p{color:var(--muted);font-size:15px;line-height:1.6;}
+  .how-intro{color:var(--muted);font-size:18px;max-width:720px;margin-top:24px;line-height:1.6;}
+
+  /* ---------- Testimonials ---------- */
+  .kind{
+    font-size:12px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:18px;
+  }
+  .quotes{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--line);
+    margin-top:60px;
+    border:1px solid var(--line);
+  }
+  .quote{
+    background:var(--bg);
+    padding:48px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    gap:36px;
+  }
+  .quote p.q{
+    font-size:19px;
+    line-height:1.55;
+    letter-spacing:-.005em;
+    color:var(--text);
+  }
+  .quote .who h3{
+    font-size:17px;
+    font-weight:500;
+    margin-bottom:4px;
+  }
+  .quote .who p{
+    font-size:13px;
+    letter-spacing:.06em;
+    color:var(--muted);
+  }
+
+  /* ---------- Meet / CTA ---------- */
+  .meet{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 80px;
+    border-bottom:1px solid var(--line);
+  }
+  .meet p{
+    font-size:13px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .meet .yourmove{
+    font-size:13px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+
+  .cta{padding:120px 80px;}
+  .cta h2{
+    font-size:72px;
+    letter-spacing:-.035em;
+    line-height:1.02;
+    font-weight:500;
+    max-width:900px;
+  }
+  .cta .sub{
+    color:var(--muted);
+    font-size:19px;
+    max-width:620px;
+    margin-top:32px;
+    line-height:1.6;
+  }
+  .cta-actions{
+    display:flex;
+    gap:18px;
+    margin-top:48px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-block;
+    padding:18px 34px;
+    border-radius:999px;
+    font-size:14px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    border:1px solid var(--line);
+  }
+  .btn.primary{
+    background:var(--accent);
+    color:#0e0e0e;
+    border-color:var(--accent);
+    font-weight:600;
+  }
+  .btn.ghost{color:var(--text);}
+
+  /* ---------- Footer ---------- */
+  footer{
+    border-top:1px solid var(--line);
+    padding:60px 80px 40px;
+  }
+  .foot-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:60px;
+    padding-bottom:50px;
+    border-bottom:1px solid var(--line);
+  }
+  .foot-brand{
+    font-size:14px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+    max-width:280px;
+    line-height:1.7;
+  }
+  .foot-links{
+    display:flex;
+    gap:60px;
+    font-size:15px;
+  }
+  .foot-links a{border-bottom:1px solid transparent;padding-bottom:2px;}
+  .foot-links a:hover{border-color:var(--accent);color:var(--accent);}
+  .foot-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-top:32px;
+    font-size:12px;
+    color:var(--muted);
+    letter-spacing:.06em;
+    flex-wrap:wrap;
+    gap:20px;
+  }
+  .cookie-row{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    flex-wrap:wrap;
+  }
+  .cookie-row p{max-width:520px;font-size:12px;color:var(--muted);}
+  button.cookie{
+    background:none;
+    border:1px solid var(--line);
+    color:var(--text);
+    padding:8px 18px;
+    border-radius:999px;
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    cursor:pointer;
+    font-family:inherit;
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <nav class="nav">
+      <p>SERVICES</p>
+      <p>WORK</p>
+      <p>ABOUT</p>
+      <p>CONTACT</p>
+    </nav>
+    <div class="flags">
+      <img src="https://framerusercontent.com/images/7HtKQ7jTNApaphGDLN723IDLi8.svg?width=44&height=28" alt="English">
+      <img src="https://framerusercontent.com/images/I3JyM8oEuXgbVs6xO2tVUn3hddg.svg?width=44&height=28" alt="Polish">
+      <img src="https://framerusercontent.com/images/iW5kRLlwr2gj1ezkLq3SrJkGYoE.svg?width=44&height=28" alt="Czech">
+      <span class="prague">
+        <img src="https://framerusercontent.com/images/QwTt6LD3xTDQOuFNdBXSBJXYTto.svg?width=45&height=14" alt="Prague-based">
+        Prague-based
+      </span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div class="hero-tagline">
+        Your company has evolved, but your brand hasn't?
+        <br>
+        <span class="talk">We should talk.</span>
+      </div>
+      <h1>We make brands and websites for companies ready to be taken seriously.</h1>
+    </div>
+    <div class="hero-marks">
+      <img src="https://framerusercontent.com/images/YDSN7o9RxdZ6VFdGQ4WiS51sVNE.svg?width=98&height=81" alt="Red Dot Award 2026 – Packaging Design">
+      <img class="aww" src="https://framerusercontent.com/images/t0rT87sEX7Wk9YvE3Tl01eScRjs.svg?width=49&height=8" alt="Awwwards Honorable Mention">
+    </div>
+  </section>
+
+  <section class="intro">
+    <p>Strategy, design, and code. No middlemen, no handoffs, no gap between what’s designed and what goes live.</p>
+  </section>
+
+  <div class="awards">
+    <span>
+      <img src="https://framerusercontent.com/images/YDSN7o9RxdZ6VFdGQ4WiS51sVNE.svg?width=98&height=81" alt="Red Dot Award 2026 – Packaging Design">
+      Red Dot Award 2026
+    </span>
+    <span>
+      <img src="https://framerusercontent.com/images/t0rT87sEX7Wk9YvE3Tl01eScRjs.svg?width=49&height=8" alt="Awwwards Honorable Mention">
+      4× Awwwards Honorable Mention
+    </span>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <span class="kicker">01 — 04</span>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>Netcraft Solutions</h3>
+        <p>A cybersecurity firm that went from blending in with competitors to winning enterprise clients on first impression.</p>
+        <div class="tags">
+          <span class="tag"><img src="https://framerusercontent.com/images/vWIX4XuaTxZc895XN4QW1F6Q1w.svg?width=12&height=16" alt="Branding">Logo design</span>
+          <span class="tag"><img src="https://framerusercontent.com/images/sf8LlzHanA6hSXHuFCy1QmKrBs.svg?width=12&height=16" alt="Web design">Branding</span>
+          <span class="tag"><img src="https://framerusercontent.com/images/xalCpTMWTG8ZSpkFzZMLc5aZDPQ.svg?width=7&height=16" alt="Framer development">Web design</span>
+          <span class="tag"><img src="https://framerusercontent.com/images/NOKmfgZ5rujPPtTwZi7FkKcaIVU.jpg?width=1280&height=854" alt="Netcraft Solutions cybersecurity team photographed for their new brand identity by Brand">Framer dev</span>
+        </div>
+      </div>
+      <div class="project-media">
+        <img src="https://framerusercontent.com/images/NOKmfgZ5rujPPtTwZi7FkKcaIVU.jpg?width=1280&height=854" alt="Netcraft Solutions cybersecurity team photographed for their new brand identity by Brand">
+      </div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>Oh My Bean</h3>
+        <p>A specialty coffee roastery that more than doubled its roasting volume within a year of its rebrand – and won a Red Dot Award for its packaging.</p>
+        <div class="tags">
+          <span class="tag"><img src="https://framerusercontent.com/images/OGeVYoroKTQSTlby8Zxlddo7oI.svg?width=12&height=16" alt="Packaging design">Packaging</span>
+        </div>
+      </div>
+      <div class="project-media square">
+        <img src="https://framerusercontent.com/images/v4G0UddM0qVodUi7IPfP0A9jOak.jpg?width=1280&height=1280" alt="Oh My Bean Colombia Geisha coffee packaging with floral flavour profile, designed by Brand">
+      </div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>Foxdeli</h3>
+        <p>A SaaS scale-up that stopped looking like a startup and started closing like a category leader. Revenue up 52%.</p>
+      </div>
+      <div></div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>Adam Mirek</h3>
+        <p>A science communicator whose new digital presence opened doors to collaborations and projects beyond his existing audience.</p>
+        <div class="tags">
+          <span class="tag"><img src="https://framerusercontent.com/images/vWIX4XuaTxZc895XN4QW1F6Q1w.svg?width=12&height=16" alt="Branding">UX design</span>
+          <span class="tag"><img src="https://framerusercontent.com/images/sf8LlzHanA6hSXHuFCy1QmKrBs.svg?width=12&height=16" alt="Web design">UI design</span>
+          <span class="tag"><img src="https://framerusercontent.com/images/xalCpTMWTG8ZSpkFzZMLc5aZDPQ.svg?width=7&height=16" alt="Framer development">Webflow dev</span>
+        </div>
+      </div>
+      <div></div>
+    </div>
+
+    <a class="view-all" href="#">View all projects →</a>
+  </section>
+
+  <section class="section">
+    <div class="what-head">
+      <div>
+        <p class="kicker" style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;">What we do</p>
+        <h3>We design brands &amp; build websites</h3>
+      </div>
+      <span class="clients-marquee">← OUR CLIENTS →</span>
+    </div>
+
+    <div class="service">
+      <div class="label">Strategy</div>
+      <div>
+        <p>Every project starts here. We define who you are, who you're for, and how your brand should show up. Positioning, messaging, visual direction – the decisions that make everything else make sense. Without this, design is guesswork.</p>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="label">Brand identity</div>
+      <div>
+        <h4>Brand identity</h4>
+        <p>Logo, typography, colour system, visual language, brand book. We build identities that hold up across touchpoints, markets, and languages – systems, not just logos. Everything your brand needs to show up consistently, wherever it shows up.</p>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="label">Web design</div>
+      <div>
+        <p>Websites designed for clarity and conversion. We structure the experience, design every screen, and make sure it works across devices and contexts. Whether it's a full corporate site, a product page, or a campaign landing – designed to perform, not just to look good.</p>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="label">Development</div>
+      <div>
+        <h4>Development</h4>
+        <p>We build what we design. Framer, Webflow, custom solutions – responsive, fast, and easy to manage without a developer. Because we handle both design and code, what you approve is exactly what goes live. No handoff. No reinterpretation. No surprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How we work</h2>
+    <p class="how-intro">Every project follows the same four steps. We call them the 4 D's — not the most original name, but the process itself makes up for it.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="num">01 — D</div>
+        <h3>Discovery</h3>
+        <p>We start with a conversation. We want to understand your company, your market, and what isn't working about your current brand or website. If we're the right fit, we follow up with a proposal tailored to your situation. No templates, no generic decks.</p>
+      </div>
+      <div class="step">
+        <div class="num">02 — D</div>
+        <h3>Direction</h3>
+        <p>Before any design work begins, we define the foundation: positioning, audience, visual direction. You'll see our thinking, our references, and our rationale before we move forward. Nothing is designed without a reason.</p>
+      </div>
+      <div class="step">
+        <div class="num">03 — D</div>
+        <h3>Design</h3>
+        <p>This is where the work becomes visible. Brand identity, website layouts, visual systems – developed through a structured process with clear rounds of revision. You work directly with us throughout. No handoffs to juniors, no surprises.</p>
+      </div>
+      <div class="step">
+        <div class="num">04 — D</div>
+        <h3>Delivery</h3>
+        <p>Websites go live in Framer or Webflow – built by the same team that designed them. Brand assets arrive in a comprehensive brand book with guidelines for consistent use. We don't disappear after launch – if you need us, we're here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="kind">KIND WORDS →</p>
+    <h2>What our clients say</h2>
+
+    <div class="quotes">
+      <div class="quote">
+        <p class="q">Working with you guys was a smooth ride from start to finish – you nailed the vision and made the whole process feel effortless. Can only recommend to anyone looking for a brand identity or website that actually stands out.</p>
+        <div class="who">
+          <h3>Vladislav Bartošík</h3>
+          <p>CEO, Netcraft Solutions</p>
+        </div>
+      </div>
+      <div class="quote">
+        <p class="q">Highly recommended! Thanks to their creativity and expertise, we now have a fresh new brand and a clear direction that nothing and no one can stop!</p>
+        <div class="who">
+          <h3>Petr Chlup</h3>
+          <p>CRO, Foxdeli</p>
+        </div>
+      </div>
+      <div class="quote">
+        <p class="q">Working with Brand gave us far more than a new visual identity – they helped us clarify what we want to communicate, to whom, and how. Matt and Pavel were remarkably attentive to everything we shared with them, and the results reflected that immediately. The entire process was an enriching experience for us.</p>
+        <div class="who">
+          <h3>Lucia Tóthová</h3>
+          <p>Curator, CAT</p>
+        </div>
+      </div>
+      <div class="quote">
+        <p class="q">Pavel and Matt helped bring Slovak post-war modernist architecture closer to both local and international audiences. Their dedication, sense for current trends, and great personal energy led to a unique online platform that remains unmatched in the local digital space.</p>
+        <div class="who">
+          <h3>Adam Gajdoš</h3>
+          <p>Co-founder, Archtung</p>
+        </div>
+      </div>
+      <div class="quote">
+        <p class="q">Matt and Pavel instantly won me over with their unique, colorful, and stylish approach. I keep coming back with new projects, and the results are always outstanding.</p>
+        <div class="who">
+          <h3>Science Communicator</h3>
+          <p>&nbsp;</p>
+        </div>
+      </div>
+      <div class="quote">
+        <p class="q">I have been working with the guys for years and it has always been inspiring. I really appreciate their style of work, the ability to look from a broad perspective, and the conversation we have.</p>
+        <div class="who">
+          <h3>Gabriela Warzycka-Tutak</h3>
+          <p>Head of the Gdańsk City Gallery 1</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="meet">
+    <p>Meet Matt &amp; Pavel</p>
+    <p class="yourmove">Your move</p>
+  </div>
+
+  <section class="cta">
+    <h2>Let’s talk about your brand</h2>
+    <p class="sub">If your company has outgrown the way it looks, we'd like to hear about it. Tell us what you're working on.</p>
+    <div class="cta-actions">
+      <a class="btn primary" href="#">Start a conversation</a>
+      <a class="btn ghost" href="#">Book a video call</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-top">
+      <div class="foot-brand">Brand Identity &amp; Web Design Studio</div>
+      <div class="foot-links">
+        <a href="mailto:hello@Brand.com">hello@Brand.com</a>
+        <a href="#">@Brand_design</a>
+        <a href="#">Brand</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Brand</span>
+      <div class="cookie-row">
+        <p>We use cookies to personalize content, run ads, and analyze traffic.</p>
+        <button class="cookie" type="button">Cookie Settings</button>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

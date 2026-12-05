@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Branding & Web Design Studio</title>
+<style>
+  :root{
+    --bg:#0d0d0d;
+    --bg-soft:#141414;
+    --ink:#f2f0ec;
+    --muted:#8a8781;
+    --line:#262624;
+    --accent:#d8ff4f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1240px;margin:0 auto;padding:0 40px;}
+  img{display:block;width:100%;height:auto;object-fit:cover;}
+  h1,h2,h3,h4{font-weight:500;line-height:1.1;letter-spacing:-0.01em;}
+  p{font-size:15px;color:var(--muted);}
+
+  /* ---------- HERO / NAV ---------- */
+  .hero{
+    position:relative;
+    padding:48px 0 90px;
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:60px;
+  }
+  .nav-list{list-style:none;display:flex;flex-direction:column;gap:4px;}
+  .nav-list h3{
+    font-size:26px;
+    color:var(--ink);
+    letter-spacing:-0.02em;
+    cursor:pointer;
+    transition:color .25s ease, transform .25s ease;
+  }
+  .nav-list h3:hover{color:var(--accent);transform:translateX(6px);}
+  .nav-list h3:nth-child(1){opacity:.45;}
+  .nav-list h3:nth-child(1):hover{opacity:1;}
+
+  .side-info{
+    display:flex;
+    gap:70px;
+    text-align:left;
+  }
+  .side-info .col p{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;}
+  .side-info .col p:first-child{color:var(--ink);}
+  .side-info .col p a{color:inherit;text-decoration:none;}
+  .side-info .col p a:hover{color:var(--accent);}
+
+  .hero-tag{
+    margin-top:90px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:24px;
+    align-items:flex-end;
+  }
+  .hero-tag p{
+    font-size:13px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+    white-space:nowrap;
+  }
+  .hero-tag p:first-child{color:var(--ink);}
+
+  /* ---------- STATEMENT ---------- */
+  .statement{
+    padding:120px 0 90px;
+    border-bottom:1px solid var(--line);
+  }
+  .statement h2{
+    font-size:clamp(34px,4.4vw,62px);
+    line-height:1.18;
+    letter-spacing:-0.015em;
+    max-width:1050px;
+    font-weight:400;
+  }
+  .statement .about-label{
+    margin-top:48px;
+    font-size:13px;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about{
+    padding:90px 0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+    border-bottom:1px solid var(--line);
+  }
+  .about h4{
+    font-size:22px;
+    font-weight:400;
+    line-height:1.6;
+    color:var(--ink);
+  }
+  .about h4::first-letter{color:var(--accent);}
+  .about-img{
+    border-radius:6px;
+    overflow:hidden;
+    height:340px;
+  }
+  .about-img img{height:100%;}
+
+  /* ---------- SERVICE BLOCKS ---------- */
+  .service{
+    padding:100px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .service .eyebrow{
+    font-size:12px;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:26px;
+  }
+  .service .tagline{
+    font-size:16px;
+    color:var(--muted);
+    margin-bottom:8px;
+    letter-spacing:.02em;
+  }
+  .service h1{
+    font-size:clamp(60px,10vw,150px);
+    letter-spacing:.06em;
+    font-weight:400;
+    line-height:1;
+    margin-bottom:34px;
+  }
+  .service .desc{
+    max-width:560px;
+    font-size:16px;
+    line-height:1.7;
+    color:#b8b5ae;
+    margin-bottom:64px;
+  }
+  .service-img{
+    border-radius:8px;
+    overflow:hidden;
+    margin-bottom:60px;
+    height:260px;
+  }
+  .service-img img{height:100%;}
+  .service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+    border-top:1px solid var(--line);
+    padding-top:44px;
+  }
+  .service-grid .cell p:first-child{
+    font-size:12px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .service-grid .cell h4{
+    font-size:19px;
+    font-weight:400;
+    color:var(--ink);
+    line-height:1.5;
+  }
+  .service-grid .cell h4 span{display:block;}
+  .service-grid .cell h4 + h4{margin-top:6px;}
+
+  .branding-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:56px;
+    max-width:900px;
+  }
+  .branding-tags h4{
+    font-size:14px;
+    font-weight:400;
+    color:var(--ink);
+    border:1px solid var(--line);
+    padding:10px 20px;
+    border-radius:100px;
+    transition:background .25s ease,color .25s ease,border-color .25s ease;
+  }
+  .branding-tags h4:hover{background:var(--accent);color:#0d0d0d;border-color:var(--accent);}
+  .branding-meta{
+    display:flex;
+    gap:80px;
+    align-items:baseline;
+    border-top:1px solid var(--line);
+    padding-top:44px;
+  }
+  .branding-meta h4{font-size:18px;font-weight:400;color:var(--ink);}
+  .branding-meta p{font-size:13px;letter-spacing:.2em;text-transform:uppercase;}
+
+  /* ---------- WORKS ---------- */
+  .works{
+    padding:110px 0 90px;
+    border-bottom:1px solid var(--line);
+  }
+  .works-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-bottom:70px;
+  }
+  .works-head h1{
+    font-size:clamp(56px,9vw,130px);
+    letter-spacing:.14em;
+    font-weight:400;
+    line-height:1;
+  }
+  .works-head p{
+    font-size:13px;
+    letter-spacing:.24em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .works-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:56px 48px;
+  }
+  .work-card .work-img{
+    border-radius:8px;
+    overflow:hidden;
+    background:var(--bg-soft);
+    height:340px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .work-card .work-img img{height:100%;object-fit:contain;padding:30px;}
+  .work-card .work-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-top:22px;
+    gap:16px;
+  }
+  .work-card h3{font-size:26px;font-weight:400;color:var(--ink);}
+  .work-card p{
+    font-size:12px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--muted);
+    white-space:nowrap;
+  }
+  .works-cta{
+    margin-top:80px;
+    text-align:center;
+  }
+  .works-cta h4{
+    display:inline-block;
+    font-size:16px;
+    font-weight:400;
+    letter-spacing:.06em;
+    color:var(--ink);
+    border:1px solid var(--line);
+    padding:18px 44px;
+    border-radius:100px;
+    cursor:pointer;
+    transition:background .3s ease,color .3s ease,border-color .3s ease;
+  }
+  .works-cta h4:hover{background:var(--accent);color:#0d0d0d;border-color:var(--accent);}
+
+  /* ---------- VALUE STRIPS ---------- */
+  .values{padding:20px 0 60px;}
+  .value-strip{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+    padding:70px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .value-strip:nth-child(even) .value-text{order:2;}
+  .value-strip .value-img{
+    border-radius:8px;
+    overflow:hidden;
+    height:280px;
+  }
+  .value-strip .value-img img{height:100%;}
+  .value-strip .value-text p{
+    font-size:19px;
+    line-height:1.65;
+    color:#c8c5be;
+  }
+
+  /* ---------- CTA ---------- */
+  .cta{
+    padding:130px 0 100px;
+    text-align:center;
+    border-bottom:1px solid var(--line);
+  }
+  .cta h2{
+    font-size:clamp(40px,6.5vw,96px);
+    letter-spacing:.14em;
+    font-weight:400;
+    line-height:1.15;
+  }
+  .cta h2:first-child{
+    color:var(--muted);
+    font-size:clamp(28px,3.6vw,52px);
+    margin-bottom:22px;
+    letter-spacing:.2em;
+  }
+  .cta .cta-img{
+    margin-top:80px;
+    border-radius:10px;
+    overflow:hidden;
+    height:300px;
+  }
+  .cta .cta-img img{height:100%;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding:44px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:16px;
+  }
+  footer p{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
+
+  @media (max-width:900px){
+    .topbar{flex-direction:column;gap:40px;}
+    .side-info{gap:40px;}
+    .about,.value-strip{grid-template-columns:1fr;gap:36px;}
+    .value-strip:nth-child(even) .value-text{order:0;}
+    .service-grid{grid-template-columns:1fr;gap:32px;}
+    .works-grid{grid-template-columns:1fr;}
+    .branding-meta{flex-direction:column;gap:16px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO / NAV -->
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <nav class="nav-list">
+        <h3>Home</h3>
+        <h3>Studio</h3>
+        <h3>Works</h3>
+        <h3>Pricing</h3>
+        <h3>Store</h3>
+        <h3>Career</h3>
+        <h3>Contact</h3>
+      </nav>
+      <div class="side-info">
+        <div class="col">
+          <p>Socials</p>
+          <p>Behance</p>
+          <p>Instagram</p>
+          <p>Email</p>
+          <p>hello@Brand.design</p>
+        </div>
+        <div class="col">
+          <p>Menu</p>
+          <p>Hue - the Emotion</p>
+          <p>Haus - the structure</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-tag">
+      <p>B r a n d i n g &amp; w e b d e s i g n s t u d i o</p>
+      <p>V a n c o u v e r , C a n a d a</p>
+      <p>H u e , V i e t n a m</p>
+      <p>W o r k i n g w o r l d w i d e</p>
+    </div>
+  </div>
+</header>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap">
+    <h2>Y o u b r i n g t h e v i s i o n . W e g i v e i t a f a c e , a v o i c e , a n d a f u t u r e t h e w o r l d c a n ’ t i g n o r e .</h2>
+    <p class="about-label">about</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section">
+  <div class="wrap">
+    <div class="about">
+      <h4>Brand is a small studio with big intentions, crafting heart-grabbing work for hard-working companies worldwide. Built on one belief: every company deserves to be taken seriously. From your first day to your biggest milestone, we pour our heart and soul into everything we design so your brand looks ready to become the next big thing.</h4>
+      <div class="about-img">
+        <img src="https://framerusercontent.com/images/SZgMuweedt4W0R6AnZ8Cjwzob3A.jpg?width=5760&height=720" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 01: WEBSITE -->
+<section class="service">
+  <div class="wrap">
+    <p class="eyebrow">services 01</p>
+    <p class="tagline">Your 24/7 salesperson</p>
+    <h1>W e b s i t e</h1>
+    <p class="desc">Framer solutions built to grow alongside your business, giving you a powerful online presence without the technical complexity.</p>
+
+    <div class="service-img">
+      <img src="https://framerusercontent.com/images/SOS9AP7HyKVYNlx5QC1OrrvCskk.jpg?width=5760&height=720" alt="">
+    </div>
+
+    <div class="service-grid">
+      <div class="cell">
+        <p>01</p>
+        <p>Services</p>
+        <h4><span>No-code design &amp;</span><span>development in Framer</span></h4>
+      </div>
+      <div class="cell">
+        <p>02</p>
+        <p>Time</p>
+        <h4>3 - 6 weeks delivery</h4>
+      </div>
+      <div class="cell">
+        <p>03</p>
+        <p>Starting @ 4k</p>
+        <h4>See pricing</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE 02: BRANDING -->
+<section class="service">
+  <div class="wrap">
+    <p class="eyebrow">services 02</p>
+    <p class="tagline">Your visual identity</p>
+    <h1>B r a n d i n g</h1>
+    <p class="desc">Memorable first impression for the right audience that reflects the quality of your offering and the ambitions of your company.</p>
+
+    <div class="branding-tags">
+      <h4>Brand Strategy</h4>
+      <h4>Visual Identity</h4>
+      <h4>Narrative &amp; Brand Voice Development</h4>
+      <h4>Digital Design</h4>
+      <h4>Brand Positioning</h4>
+      <h4>Copywriting</h4>
+      <h4>Visual Storytelling</h4>
+      <h4>Campaign</h4>
+      <h4>Packaging Design</h4>
+    </div>
+
+    <div class="branding-meta">
+      <h4>4 weeks delivery</h4>
+      <p>Starting @ 1.5k</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section class="works">
+  <div class="wrap">
+    <p class="eyebrow" style="font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);margin-bottom:26px;">( s e r i o u s l y )</p>
+    <div class="works-head">
+      <h1>G o o d<br>W o r k s</h1>
+      <p>Website Design - branding - graphics</p>
+    </div>
+
+    <div class="works-grid">
+      <div class="work-card">
+        <div class="work-img">
+          <img src="https://iili.io/qIF1PIe.png" alt="">
+        </div>
+        <div class="work-title">
+          <h3>Pagoda</h3>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-img">
+          <img src="https://iili.io/CEfhNig.png" alt="">
+        </div>
+        <div class="work-title">
+          <h3>Mosaic</h3>
+          <p>Brand Identity</p>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-img" style="background:#1a1a1a;">
+          <h3 style="color:var(--muted);font-size:22px;letter-spacing:.1em;">Maison Annam</h3>
+        </div>
+        <div class="work-title">
+          <h3>Maison Annam</h3>
+          <p>Comming Soon</p>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-img" style="background:#1a1a1a;">
+          <h3 style="color:var(--muted);font-size:22px;letter-spacing:.1em;">Futures + Fringes</h3>
+        </div>
+        <div class="work-title">
+          <h3>Futures + Fringes</h3>
+          <p>Website Design</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="works-cta">
+      <h4>Discover our projects</h4>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values">
+  <div class="wrap">
+    <div class="value-strip">
+      <div class="value-img">
+        <img src="https://framerusercontent.com/images/3RSTkXSmakPyzpZYwWRKbFlX9w.png?width=2752&height=294" alt="">
+      </div>
+      <div class="value-text">
+        <p>Professional design that makes you look established and credible from day one.</p>
+      </div>
+    </div>
+
+    <div class="value-strip">
+      <div class="value-img">
+        <img src="https://framerusercontent.com/images/ErTmZ7ixKvvzSdfrpewflkfeknI.jpg?width=2752&height=294" alt="">
+      </div>
+      <div class="value-text">
+        <p>Hidden in every business is something competitors can't copy. A unique perspective. An unexpected strength. A contrarian belief. We find it and make it your visual signature.</p>
+      </div>
+    </div>
+
+    <div class="value-strip">
+      <div class="value-img">
+        <img src="https://framerusercontent.com/images/GrcH0Z12bFiDWLmTl5RU2FCStE.jpg?width=2752&height=294" alt="">
+      </div>
+      <div class="value-text">
+        <p>We value transparency, especially when it comes to pricing. Our packages are straightforward, offering fixed rates tailored to your needs. No hidden fees, no surprises.</p>
+      </div>
+    </div>
+
+    <div class="value-strip">
+      <div class="value-img">
+        <img src="https://framerusercontent.com/images/DO0TEbjLgqi7LtyI00LsjTxIQE.jpg?width=2752&height=294" alt="">
+      </div>
+      <div class="value-text">
+        <p>Our clients see an average 472% return on investment within just 3 months. Close more clients &amp; grow business with highly optimized design, tailored to drive purchases and engagement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <h2>H a v e a s e a t</h2>
+    <h2>R e a d y t o b u i l d s o m e t h i n g g r e a t ?</h2>
+    <div class="cta-img">
+      <img src="https://framerusercontent.com/images/hBXjjOOkSkkZ4g5V9mc7HYQLlE.jpg?width=4320&height=1080" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:16px;">
+    <p>Design by Brand</p>
+    <p>hello@Brand.design</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "pair_id": "ko-collective-com",
+  "url": "https://www.ko-collective.com/",
+  "page_type": "agency",
+  "brand": "ko-collective",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 7960,
+    "captured_height": 7960,
+    "blank_fraction": 0.12
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:18:37",
+    "usage": {
+      "prompt_tokens": 337,
+      "total_tokens": 2986,
+      "completion_tokens": 2649,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 2430,
+    "captured_height": 2430,
+    "blank_fraction": 0.39
+  },
+  "length_ratio": 0.31,
+  "kept": false,
+  "qa_notes": "length ratio 0.31"
+}

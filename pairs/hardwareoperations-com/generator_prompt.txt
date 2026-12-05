@@ -1,0 +1,33 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: animation
+Navigation links: → vincent@Brand.com → get in touch
+
+Content, in order (images are referenced as IMAGE n):
+h2: Visualizing future relics *
+p: Hi, I am Vincent , a 3D motion designer and animation director, focused on high-end product visualization and animation.
+p: I’ve been a freelance motion designer for close to a decade, working on a wide variety of branding, advertising and product visualization projects, for clients big and small.
+p: My approach is built around strong concepts, intentional restraint and detail-oriented craft. Helping great products to cut through the noise of crowded markets, one frame at a time.
+link: a. Short-form product films Film & Motion
+link: b. Stills and video for launches & campaigns Launch & Campaign
+link: c. Concept, art & animation direction Creative Sparring
+link: d. Freelance Support two more hands
+h2: Let’s talk about your project
+link: Email me
+link: Email Vincent →
+link: LinkedIn ↗
+link: Instagram ↗
+link: vincent@Brand.com →
+link: Imprint
+link: Privacy
+link: GTC
+
+Images:
+none

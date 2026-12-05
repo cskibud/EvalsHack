@@ -1,0 +1,585 @@
+<!DOCTYPE html><html lang="en"><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-B72TPGH7NP&amp;gtg_health=1"></script><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push(i)})
+(window,'G-B72TPGH7NP','google_tags_first_party');</script><script async="" src="/88bu/"></script>
+			<script>
+				window.dataLayer = window.dataLayer || [];
+				function gtag(){dataLayer.push(arguments);}
+				gtag('js', new Date());
+				gtag('set', 'developer_id.dY2E1Nz', true);
+				
+			</script>
+			
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beacon | Net Worth Tracker &amp; Financial Independence Dashboard</title>
+  <meta name="description" content="Beacon is a private financial dashboard for exploring a transparent FI date based on the assumptions you choose.">
+  <link rel="canonical" href="https://findyourbeacon.app/">
+  <link rel="stylesheet" href="css/style.css" type="text/css">
+  <link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg">
+  <link rel="shortcut icon" href="images/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+
+  <!-- Link open graph values -->
+  <meta property="og:title" content="Beacon | A Transparent Financial Independence Date">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://findyourbeacon.app">
+  <meta property="og:description" content="Beacon is a private financial dashboard for exploring a transparent FI date based on the assumptions you choose.">
+  <meta property="og:image" content="https://findyourbeacon.app/images/Beacon-financial-og.jpg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://findyourbeacon.app/#organization",
+          "name": "Beacon",
+          "legalName": "Beacon – Financial Clarity Inc.",
+          "url": "https://findyourbeacon.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://findyourbeacon.app/images/Beacon_Logo_V2.svg"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/find-your-beacon"
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Jordan King"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "CA"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://findyourbeacon.app/#softwareapplication",
+          "name": "Beacon",
+          "url": "https://findyourbeacon.app/",
+          "image": "https://findyourbeacon.app/images/Beacon-Financial-Clarity-Dashboard.png",
+          "screenshot": "https://findyourbeacon.app/images/Beacon-Financial-Clarity-Dashboard.png",
+          "featureList": ["Manual investable asset tracking", "Financial independence target calculation", "Assumption-led financial independence date modeling", "Scenario planning and comparison", "Net worth history and trend tracking", "Withdrawal runway projections", "Government retirement benefit estimates"],
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CAD"
+          },
+          "provider": {
+            "@id": "https://findyourbeacon.app/#organization"
+          },
+          "description": "Beacon is Canadian personal-finance software for manually tracking investable assets and exploring a transparent financial independence date based on the assumptions you choose. It is not financial, investment, tax, legal, or retirement planning advice."
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://findyourbeacon.app/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Beacon connect to banks?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Beacon does not connect to banks, brokerages, or financial institutions. You enter financial information manually."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Beacon financial advice?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Beacon is a deterministic modeling and record-keeping tool. It is not financial, investment, tax, legal, or retirement planning advice."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who is Beacon for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Beacon is for people who want to manually track investable assets, test financial independence assumptions, and understand how savings, spending, returns, and withdrawal rate affect a projected FI date."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is an FI date calculated?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Beacon calculates an FI target by dividing annual spending by the withdrawal rate, then projects current investable assets plus ongoing savings at the expected return until that target is reached."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are investable assets?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Investable assets are assets that can realistically support future spending, such as cash, taxable investments, retirement accounts, and other liquid or income-producing investments."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-B72TPGH7NP"></script><script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-B72TPGH7NP');
+</script></head>
+<!-- Google tag (gtag.js) -->
+
+
+<body>
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="logo">
+      <svg height="28" viewBox="0 0 395 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M95.8696 56.0673C95.4014 56.0673 95.0002 55.6661 95.0002 55.198V15.14C95.0002 14.6719 95.4014 14.2706 95.8696 14.2706H111.853C116.266 14.2706 119.209 15.2069 121.817 17.1462C125.428 19.7543 126.899 24.7031 125.228 28.9162C124.358 31.0562 122.887 32.193 120.881 33.263C123.756 33.6643 125.562 35.5368 126.632 36.8743C128.17 38.8805 128.973 41.288 128.973 44.0967C128.973 47.7749 127.501 50.7842 124.693 52.9242C121.951 54.9973 118.206 56.0673 113.591 56.0673H95.8696ZM104.831 29.5849H111.384C112.722 29.5849 113.792 29.3174 114.528 28.7156C115.196 28.1137 115.531 27.3112 115.531 26.2412C115.531 25.2381 115.196 24.4356 114.528 23.9006C113.859 23.2987 112.856 23.0312 111.652 23.0312H104.831V29.5849ZM104.831 47.8417H112.655C114.661 47.8417 116.199 47.4405 117.336 46.638C118.339 45.9024 118.874 44.8992 118.874 43.4949C118.874 42.2243 118.339 41.288 117.336 40.5524C116.266 39.8168 114.795 39.4155 112.923 39.4155H104.831V47.8417ZM145.517 56.0673V16.0094C145.517 14.3375 145.852 14.0031 146.387 14.0031H175.678C176.146 14.0031 176.547 14.3375 176.547 14.8056V22.3625C176.547 22.8306 176.146 23.2318 175.678 23.2318H155.883V30.1868H168.388C168.857 30.1868 169.258 30.5881 169.258 31.0562V38.5461C169.258 39.0143 168.857 39.4155 168.388 39.4155H155.883V46.5711H175.611C176.079 46.5711 176.48 46.9724 176.48 47.4405V54.9305C176.48 55.3986 176.079 55.7998 175.611 55.7998H146.387C145.852 55.7998 145.517 55.3986 145.517 56.0673ZM193.961 56.0673C193.694 56.0673 193.426 55.9336 193.293 55.6661C193.092 55.4654 193.092 55.1311 193.159 54.8636L208.741 14.8056C208.874 14.4712 209.209 14.2706 209.543 14.2706H218.504C218.839 14.2706 219.173 14.4712 219.307 14.8056L234.621 54.8636C234.688 55.1311 234.688 55.3986 234.487 55.6661C234.354 55.9336 234.086 56.0673 233.819 56.0673H224.523C224.189 56.0673 223.854 55.8667 223.721 55.5323L221.246 49.3798L206.199 49.4467L203.725 55.5323C203.591 55.8667 203.257 56.0673 202.923 56.0673H193.961ZM208.941 41.0205H218.571L213.756 26.8431L208.941 41.0205ZM267.617 56.0673C263.672 56.0673 260.06 55.1311 256.85 53.2586C253.64 51.3192 251.099 48.7111 249.294 45.4342C247.488 42.1574 246.552 38.4793 246.552 34.3999C246.552 30.4543 247.488 26.7762 249.36 23.4993C251.233 20.2893 253.841 17.6812 257.051 15.8087C260.328 13.9362 264.006 13 267.885 13C270.827 13 273.703 13.6687 276.512 14.8725C279.32 16.1431 281.728 17.815 283.734 19.955C284.002 20.2893 284.002 20.7575 283.734 21.0918L277.381 26.3081C277.18 26.5087 276.98 26.6424 276.712 26.6424C276.445 26.6424 276.177 26.5087 276.043 26.3081C272.633 22.1618 267.149 21.2925 262.535 24.1681C258.522 26.6424 257.051 31.1899 257.252 35.7374C257.452 40.3518 260.796 44.2974 265.21 45.6349C269.222 46.8386 273.168 45.9024 276.043 42.8261C276.244 42.6924 276.445 42.5586 276.712 42.6255C276.98 42.6255 277.18 42.6924 277.314 42.893L283.801 47.4405C284.068 47.7749 284.068 48.243 283.801 48.5774C281.661 50.8511 279.12 52.7236 276.311 54.0611C273.435 55.3986 270.493 56.0673 267.617 56.0673ZM322.08 56.0673C318.068 56.0673 314.389 55.1311 311.179 53.2586C307.903 51.3861 305.294 48.7111 303.355 45.5011C301.483 42.2243 300.546 38.4793 300.546 34.4668C300.546 30.5212 301.483 26.8431 303.355 23.5662C305.294 20.2893 307.836 17.6812 311.113 15.8087C314.389 13.9362 318.068 13 322.08 13C326.026 13 329.704 13.9362 332.981 15.8087C336.257 17.6812 338.866 20.2893 340.738 23.5662C342.677 26.8431 343.614 30.5212 343.614 34.4668C343.614 38.4793 342.677 42.1574 340.738 45.4342C338.866 48.7111 336.257 51.3192 332.981 53.2586C329.704 55.1311 326.026 56.0673 322.08 56.0673ZM322.214 46.4374C324.153 46.4374 325.959 45.9024 327.564 44.8992C329.236 43.8292 330.573 42.4249 331.509 40.5524C332.512 38.7468 332.981 36.6737 332.981 34.4668C332.981 32.3268 332.512 30.2537 331.509 28.4481C330.573 26.6424 329.236 25.2381 327.564 24.1681C325.959 23.165 324.153 22.63 322.214 22.63C320.207 22.63 318.402 23.165 316.73 24.1681C314.991 25.2381 313.654 26.6424 312.651 28.4481C311.648 30.3206 311.179 32.3268 311.179 34.4668C311.179 36.6737 311.648 38.7468 312.651 40.5524C313.721 42.358 315.058 43.8292 316.73 44.8324C318.402 45.9024 320.207 46.4374 322.214 46.4374ZM361.028 56.0673C360.56 56.0673 360.158 55.6661 360.158 55.198V15.14C360.158 14.6719 360.56 14.2706 361.028 14.2706H368.919C369.187 14.2706 369.454 14.4044 369.655 14.605L385.036 38.3455V15.14C385.036 14.6719 385.437 14.2706 385.905 14.2706H394.131C394.599 14.2706 395 14.6719 395 15.14V55.198C395 55.6661 394.599 56.0673 394.131 56.0673H386.24C385.972 56.0673 385.705 55.9336 385.504 55.7329L370.19 32.1262V55.198C370.19 55.6661 369.788 56.0673 369.32 56.0673H361.028Z" fill="white"></path>
+        <path d="M37.4972 28.7416C32.6709 28.7416 28.7378 32.672 28.7378 37.501C28.7378 42.3274 32.6682 46.2605 37.4972 46.2605C42.3236 46.2605 46.2567 42.3301 46.2567 37.501C46.2567 32.6747 42.3263 28.7416 37.4972 28.7416ZM37.4972 41.3664C35.3699 41.3664 33.6379 39.6344 33.6379 37.507C33.6379 35.3797 35.3699 33.6476 37.4972 33.6476C39.6246 33.6476 41.3566 35.3797 41.3566 37.507C41.3566 39.6344 39.6246 41.3664 37.4972 41.3664Z" fill="white"></path>
+        <path d="M37.4972 0.00472081C16.8213 0.00472081 0 16.8261 0 37.5019C0 50.9649 7.28516 63.4736 19.0023 70.1271C19.329 70.3122 19.6811 70.3957 20.0332 70.3957C20.7592 70.3957 21.4634 70.0145 21.8445 69.3467C22.4108 68.3448 22.0587 67.0707 21.0641 66.5044C10.6388 60.5841 4.17026 49.4731 4.17026 37.5015C4.17026 19.12 19.1219 4.16829 37.5035 4.16829C55.885 4.16829 70.8367 19.12 70.8367 37.5015C70.8367 49.2296 64.5534 60.232 54.4438 66.2136C53.4492 66.798 53.1225 68.0721 53.7105 69.0667C54.295 70.0612 55.5799 70.388 56.5636 69.7999C67.9358 63.0737 75 50.7028 75 37.4972C75 16.8213 58.1787 0 37.5028 0L37.4972 0.00472081Z" fill="white"></path>
+        <path d="M49.2439 58.9575C57.0881 54.656 61.9561 46.4414 61.9561 37.5122C61.9561 24.0268 50.99 13.0645 37.5084 13.0645C24.0231 13.0645 13.0607 24.0306 13.0607 37.5122C13.0607 46.7321 18.1607 55.0667 26.3676 59.2846C26.6725 59.4443 26.9992 59.5169 27.3149 59.5169C28.0663 59.5169 28.8032 59.1067 29.1734 58.3843C29.6925 57.3606 29.2932 56.1084 28.2732 55.5784C21.4636 52.0829 17.2346 45.1606 17.2346 37.5128C17.2346 26.3255 26.3312 17.2291 37.5184 17.2291C48.7056 17.2291 57.8021 26.3256 57.8021 37.5128C57.8021 44.9287 53.7584 51.7388 47.2532 55.3062C46.2405 55.8652 45.8775 57.1283 46.4256 58.1302C46.9737 59.1429 48.2478 59.5133 49.2497 58.9579L49.2439 58.9575Z" fill="white"></path>
+        <circle cx="37.7665" cy="37.7674" r="4.39238" fill="white"></circle>
+      </svg>
+    </div>
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#features">Features</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://my.findyourbeacon.app/login" class="nav-login" target="_blank" rel="noopener">Log in</a>
+      <a href="https://my.findyourbeacon.app/login?view=sign-up" class="btn nav-cta" target="_blank" rel="noopener" data-cta-placement="nav">Get your date</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#how" class="mobile-nav-link">How it works</a>
+    <a href="#dashboard" class="mobile-nav-link">Dashboard</a>
+    <a href="#features" class="mobile-nav-link">Features</a>
+    <a href="https://my.findyourbeacon.app/login" class="mobile-nav-link" target="_blank" rel="noopener">Log in</a>
+    <a href="https://my.findyourbeacon.app/login?view=sign-up" class="mobile-cta" target="_blank" rel="noopener" data-cta-placement="mobile">Get your date</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-eyebrow">Private Financial Dashboard</div>
+    <h1>Find your <em>financial independence</em> date.</h1>
+    <p class="hero-sub">A transparent FI date based on the assumptions you choose. Adjust your inputs, compare
+      scenarios, and see how each choice shapes your path.</p>
+    <div class="hero-actions">
+      <div class="cta-stack">
+        <a href="https://my.findyourbeacon.app/login?view=sign-up" class="btn btn-primary" target="_blank" rel="noopener" data-cta-placement="hero">Get your date</a>
+        <p class="cta-microcopy">Create a private dashboard in ~2 minutes. No advisor access required.<br>Private by design—your inputs aren’t shared with an advisor or broker.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section-light" id="how">
+    <p class="section-eyebrow">How it works</p>
+    <h2 class="section-heading">Three inputs.<br><em>One clear plan.</em></h2>
+
+    <div class="cards-row">
+      <div class="feature-card">
+        <div class="card-number">01</div>
+        <div class="how-preview how-preview--inputs" aria-hidden="true">
+          <span>Starting point</span>
+          <div><small>Investable assets</small><b>$482k</b></div>
+          <div><small>Annual savings</small><b>$38k</b></div>
+        </div>
+        <h3 class="card-title">Set your starting point.</h3>
+        <p class="card-desc">Enter the assets you can invest, your annual spending, and the amount you save. Every input stays visible.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="card-number">02</div>
+        <div class="how-preview how-preview--projection" aria-hidden="true">
+          <div class="how-preview__projection-head"><span>Your projection</span><b>6.8% return</b></div>
+          <svg viewBox="0 0 260 70" focusable="false"><path class="how-preview__projection-fill" d="M0 56C28 55 38 48 59 49s36-22 56-18 31-20 50-15 27-13 45-15 30-3 50-10V70H0Z"></path><path d="M0 56C28 55 38 48 59 49s36-22 56-18 31-20 50-15 27-13 45-15 30-3 50-10"></path></svg>
+        </div>
+        <h3 class="card-title">Choose your assumptions.</h3>
+        <p class="card-desc">Adjust returns and withdrawal rate, then compare the paths they create without hiding the math.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="card-number">03</div>
+        <div class="how-preview how-preview--date" aria-hidden="true">
+          <span>Your FI date</span>
+          <strong>MAR<br>2042</strong>
+          <small>15 years, 6 months away</small>
+        </div>
+        <h3 class="card-title">See your next move.</h3>
+        <p class="card-desc">Get your FI date, the number behind it, and a plan you can revisit as your life and portfolio change.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator: replaced dashboard preview -->
+  <section class="beacon-calculator section-light" id="dashboard" data-beacon-calculator="">
+    <div class="beacon-calculator__section">
+      <div class="section-eyebrow">Live Calculator</div>
+      <div class="beacon-calculator__grid">
+        <div>
+          <h2 class="beacon-calculator__heading">Enter your details.<br><em>Receive your date.</em></h2>
+          <p class="beacon-calculator__intro">Adjust assumptions and compare scenarios. The model recalculates instantly, with every input and result visible.</p>
+
+          <div class="beacon-calculator__controls">
+            <label class="beacon-calculator__slider">
+              <span class="beacon-calculator__slider-head">
+                <span>Current assets</span>
+                <output data-output="assets">$480k</output>
+              </span>
+              <span class="beacon-calculator__track">
+                <span class="beacon-calculator__track-fill" data-fill="assets" style="width: 8.68687%;"></span>
+                <input data-input="assets" type="range" min="50000" max="5000000" step="5000" value="482300">
+              </span>
+            </label>
+
+            <label class="beacon-calculator__slider">
+              <span class="beacon-calculator__slider-head">
+                <span>Annual spend (target)</span>
+                <output data-output="annualSpend">$96k</output>
+              </span>
+              <span class="beacon-calculator__track">
+                <span class="beacon-calculator__track-fill" data-fill="annualSpend" style="width: 15.8333%;"></span>
+                <input data-input="annualSpend" type="range" min="20000" max="500000" step="2000" value="96000">
+              </span>
+            </label>
+
+            <label class="beacon-calculator__slider">
+              <span class="beacon-calculator__slider-head">
+                <span>Annual savings</span>
+                <output data-output="annualSave">$38k</output>
+              </span>
+              <span class="beacon-calculator__track">
+                <span class="beacon-calculator__track-fill" data-fill="annualSave" style="width: 16.9231%;"></span>
+                <input data-input="annualSave" type="range" min="5000" max="200000" step="1000" value="38400">
+              </span>
+            </label>
+
+            <label class="beacon-calculator__slider">
+              <span class="beacon-calculator__slider-head">
+                <span>Expected annual return</span>
+                <output data-output="annualReturn">6.8%</output>
+              </span>
+              <span class="beacon-calculator__track">
+                <span class="beacon-calculator__track-fill" data-fill="annualReturn" style="width: 36.9231%;"></span>
+                <input data-input="annualReturn" type="range" min="0.02" max="0.15" step="0.001" value="0.068">
+              </span>
+            </label>
+
+            <label class="beacon-calculator__slider">
+              <span class="beacon-calculator__slider-head">
+                <span>Withdrawal rate</span>
+                <output data-output="withdrawRate">4.00%</output>
+              </span>
+              <span class="beacon-calculator__track">
+                <span class="beacon-calculator__track-fill" data-fill="withdrawRate" style="width: 42.8571%;"></span>
+                <input data-input="withdrawRate" type="range" min="0.025" max="0.06" step="0.0025" value="0.04">
+              </span>
+            </label>
+          </div>
+
+          <p class="beacon-calculator__note">Illustrative only—not financial advice. This model assumes constant nominal returns and reflects the inputs you choose.</p>
+        </div>
+
+        <div>
+          <div class="beacon-calculator__readout">
+            <div class="beacon-calculator__readout-cell">
+              <span>Your number</span>
+              <strong data-result="target">$2,400,000</strong>
+            </div>
+            <div class="beacon-calculator__readout-cell beacon-calculator__readout-cell--accent">
+              <span>Your date</span>
+              <strong data-result="date">JUN 2042</strong>
+            </div>
+            <div class="beacon-calculator__readout-cell">
+              <span>Time to FI</span>
+              <strong data-result="time">15y 6m</strong>
+            </div>
+          </div>
+
+          <div class="beacon-calculator__panel">
+            <div class="beacon-calculator__panel-head">
+              <span>Progress to number</span>
+              <strong data-result="progress">20.0%</strong>
+            </div>
+            <div class="beacon-calculator__progress">
+              <span data-result="progressFill" style="width: 20%;"></span>
+            </div>
+            <div class="beacon-calculator__progress-labels">
+              <span data-result="assetsCompact">$480k today</span>
+              <span data-result="targetCompact">$2.40M target</span>
+            </div>
+          </div>
+
+          <div class="beacon-calculator__panel beacon-calculator__panel--chart">
+            <div class="beacon-calculator__panel-head">
+              <span>Projection</span>
+              <small>Based on your assumptions</small>
+            </div>
+            <div class="beacon-calculator__chart-scroll">
+              <svg class="beacon-calculator__chart" data-chart="" viewBox="0 0 740 260" role="img" aria-label="Projected assets until financial independence">
+      <defs>
+        <linearGradient id="bc-calc-area" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1E264C" stop-opacity="0.16"></stop>
+          <stop offset="100%" stop-color="#1E264C" stop-opacity="0"></stop>
+        </linearGradient>
+      </defs>
+      
+        <g>
+          <line x1="62" x2="720" y1="228" y2="228" stroke="#EDEEF4"></line>
+          <text x="52" y="232" text-anchor="end" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">$0.0M</text>
+        </g>
+      
+        <g>
+          <line x1="62" x2="720" y1="177" y2="177" stroke="#EDEEF4"></line>
+          <text x="52" y="181" text-anchor="end" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">$0.6M</text>
+        </g>
+      
+        <g>
+          <line x1="62" x2="720" y1="126" y2="126" stroke="#EDEEF4"></line>
+          <text x="52" y="130" text-anchor="end" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">$1.3M</text>
+        </g>
+      
+        <g>
+          <line x1="62" x2="720" y1="75" y2="75" stroke="#EDEEF4"></line>
+          <text x="52" y="79" text-anchor="end" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">$1.9M</text>
+        </g>
+      
+        <g>
+          <line x1="62" x2="720" y1="24" y2="24" stroke="#EDEEF4"></line>
+          <text x="52" y="28" text-anchor="end" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">$2.6M</text>
+        </g>
+      
+      <line x1="62" x2="720" y1="36.569390576618446" y2="36.569390576618446" stroke="#1E264C" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"></line>
+      <text x="716" y="29.569390576618446" text-anchor="end" style="font: 600 10px Inter, sans-serif; fill: #1E264C; letter-spacing: 0.1em;">TARGET · $2.40M</text>
+      <path d="M 62.00 189.71 L 65.54 189.24 L 69.08 188.77 L 72.61 188.30 L 76.15 187.82 L 79.69 187.34 L 83.23 186.86 L 86.76 186.37 L 90.30 185.88 L 93.84 185.39 L 97.38 184.90 L 100.91 184.40 L 104.45 183.90 L 107.99 183.40 L 111.53 182.89 L 115.06 182.38 L 118.60 181.87 L 122.14 181.36 L 125.68 180.84 L 129.22 180.32 L 132.75 179.80 L 136.29 179.27 L 139.83 178.75 L 143.37 178.21 L 146.90 177.68 L 150.44 177.14 L 153.98 176.60 L 157.52 176.06 L 161.05 175.51 L 164.59 174.96 L 168.13 174.41 L 171.67 173.85 L 175.20 173.29 L 178.74 172.73 L 182.28 172.16 L 185.82 171.59 L 189.35 171.02 L 192.89 170.45 L 196.43 169.87 L 199.97 169.29 L 203.51 168.70 L 207.04 168.11 L 210.58 167.52 L 214.12 166.92 L 217.66 166.33 L 221.19 165.72 L 224.73 165.12 L 228.27 164.51 L 231.81 163.90 L 235.34 163.28 L 238.88 162.66 L 242.42 162.04 L 245.96 161.41 L 249.49 160.78 L 253.03 160.15 L 256.57 159.51 L 260.11 158.87 L 263.65 158.23 L 267.18 157.58 L 270.72 156.93 L 274.26 156.27 L 277.80 155.61 L 281.33 154.95 L 284.87 154.28 L 288.41 153.61 L 291.95 152.94 L 295.48 152.26 L 299.02 151.58 L 302.56 150.89 L 306.10 150.20 L 309.63 149.51 L 313.17 148.81 L 316.71 148.11 L 320.25 147.41 L 323.78 146.70 L 327.32 145.98 L 330.86 145.27 L 334.40 144.55 L 337.94 143.82 L 341.47 143.09 L 345.01 142.36 L 348.55 141.62 L 352.09 140.88 L 355.62 140.13 L 359.16 139.38 L 362.70 138.63 L 366.24 137.87 L 369.77 137.10 L 373.31 136.34 L 376.85 135.56 L 380.39 134.79 L 383.92 134.01 L 387.46 133.22 L 391.00 132.43 L 394.54 131.64 L 398.08 130.84 L 401.61 130.04 L 405.15 129.23 L 408.69 128.42 L 412.23 127.60 L 415.76 126.78 L 419.30 125.95 L 422.84 125.12 L 426.38 124.28 L 429.91 123.44 L 433.45 122.60 L 436.99 121.75 L 440.53 120.89 L 444.06 120.03 L 447.60 119.17 L 451.14 118.30 L 454.68 117.43 L 458.22 116.55 L 461.75 115.66 L 465.29 114.77 L 468.83 113.88 L 472.37 112.98 L 475.90 112.08 L 479.44 111.17 L 482.98 110.25 L 486.52 109.33 L 490.05 108.41 L 493.59 107.48 L 497.13 106.54 L 500.67 105.60 L 504.20 104.65 L 507.74 103.70 L 511.28 102.75 L 514.82 101.78 L 518.35 100.82 L 521.89 99.84 L 525.43 98.86 L 528.97 97.88 L 532.51 96.89 L 536.04 95.89 L 539.58 94.89 L 543.12 93.89 L 546.66 92.87 L 550.19 91.86 L 553.73 90.83 L 557.27 89.80 L 560.81 88.77 L 564.34 87.72 L 567.88 86.68 L 571.42 85.62 L 574.96 84.56 L 578.49 83.50 L 582.03 82.43 L 585.57 81.35 L 589.11 80.27 L 592.65 79.18 L 596.18 78.08 L 599.72 76.98 L 603.26 75.87 L 606.80 74.76 L 610.33 73.63 L 613.87 72.51 L 617.41 71.37 L 620.95 70.23 L 624.48 69.09 L 628.02 67.93 L 631.56 66.77 L 635.10 65.61 L 638.63 64.43 L 642.17 63.26 L 645.71 62.07 L 649.25 60.88 L 652.78 59.68 L 656.32 58.47 L 659.86 57.26 L 663.40 56.04 L 666.94 54.81 L 670.47 53.58 L 674.01 52.33 L 677.55 51.09 L 681.09 49.83 L 684.62 48.57 L 688.16 47.30 L 691.70 46.02 L 695.24 44.74 L 698.77 43.45 L 702.31 42.15 L 705.85 40.84 L 709.39 39.53 L 712.92 38.21 L 716.46 36.88 L 720.00 35.55 L 720 228 L 62 228 Z" fill="url(#bc-calc-area)"></path>
+      <path d="M 62.00 189.71 L 65.54 189.24 L 69.08 188.77 L 72.61 188.30 L 76.15 187.82 L 79.69 187.34 L 83.23 186.86 L 86.76 186.37 L 90.30 185.88 L 93.84 185.39 L 97.38 184.90 L 100.91 184.40 L 104.45 183.90 L 107.99 183.40 L 111.53 182.89 L 115.06 182.38 L 118.60 181.87 L 122.14 181.36 L 125.68 180.84 L 129.22 180.32 L 132.75 179.80 L 136.29 179.27 L 139.83 178.75 L 143.37 178.21 L 146.90 177.68 L 150.44 177.14 L 153.98 176.60 L 157.52 176.06 L 161.05 175.51 L 164.59 174.96 L 168.13 174.41 L 171.67 173.85 L 175.20 173.29 L 178.74 172.73 L 182.28 172.16 L 185.82 171.59 L 189.35 171.02 L 192.89 170.45 L 196.43 169.87 L 199.97 169.29 L 203.51 168.70 L 207.04 168.11 L 210.58 167.52 L 214.12 166.92 L 217.66 166.33 L 221.19 165.72 L 224.73 165.12 L 228.27 164.51 L 231.81 163.90 L 235.34 163.28 L 238.88 162.66 L 242.42 162.04 L 245.96 161.41 L 249.49 160.78 L 253.03 160.15 L 256.57 159.51 L 260.11 158.87 L 263.65 158.23 L 267.18 157.58 L 270.72 156.93 L 274.26 156.27 L 277.80 155.61 L 281.33 154.95 L 284.87 154.28 L 288.41 153.61 L 291.95 152.94 L 295.48 152.26 L 299.02 151.58 L 302.56 150.89 L 306.10 150.20 L 309.63 149.51 L 313.17 148.81 L 316.71 148.11 L 320.25 147.41 L 323.78 146.70 L 327.32 145.98 L 330.86 145.27 L 334.40 144.55 L 337.94 143.82 L 341.47 143.09 L 345.01 142.36 L 348.55 141.62 L 352.09 140.88 L 355.62 140.13 L 359.16 139.38 L 362.70 138.63 L 366.24 137.87 L 369.77 137.10 L 373.31 136.34 L 376.85 135.56 L 380.39 134.79 L 383.92 134.01 L 387.46 133.22 L 391.00 132.43 L 394.54 131.64 L 398.08 130.84 L 401.61 130.04 L 405.15 129.23 L 408.69 128.42 L 412.23 127.60 L 415.76 126.78 L 419.30 125.95 L 422.84 125.12 L 426.38 124.28 L 429.91 123.44 L 433.45 122.60 L 436.99 121.75 L 440.53 120.89 L 444.06 120.03 L 447.60 119.17 L 451.14 118.30 L 454.68 117.43 L 458.22 116.55 L 461.75 115.66 L 465.29 114.77 L 468.83 113.88 L 472.37 112.98 L 475.90 112.08 L 479.44 111.17 L 482.98 110.25 L 486.52 109.33 L 490.05 108.41 L 493.59 107.48 L 497.13 106.54 L 500.67 105.60 L 504.20 104.65 L 507.74 103.70 L 511.28 102.75 L 514.82 101.78 L 518.35 100.82 L 521.89 99.84 L 525.43 98.86 L 528.97 97.88 L 532.51 96.89 L 536.04 95.89 L 539.58 94.89 L 543.12 93.89 L 546.66 92.87 L 550.19 91.86 L 553.73 90.83 L 557.27 89.80 L 560.81 88.77 L 564.34 87.72 L 567.88 86.68 L 571.42 85.62 L 574.96 84.56 L 578.49 83.50 L 582.03 82.43 L 585.57 81.35 L 589.11 80.27 L 592.65 79.18 L 596.18 78.08 L 599.72 76.98 L 603.26 75.87 L 606.80 74.76 L 610.33 73.63 L 613.87 72.51 L 617.41 71.37 L 620.95 70.23 L 624.48 69.09 L 628.02 67.93 L 631.56 66.77 L 635.10 65.61 L 638.63 64.43 L 642.17 63.26 L 645.71 62.07 L 649.25 60.88 L 652.78 59.68 L 656.32 58.47 L 659.86 57.26 L 663.40 56.04 L 666.94 54.81 L 670.47 53.58 L 674.01 52.33 L 677.55 51.09 L 681.09 49.83 L 684.62 48.57 L 688.16 47.30 L 691.70 46.02 L 695.24 44.74 L 698.77 43.45 L 702.31 42.15 L 705.85 40.84 L 709.39 39.53 L 712.92 38.21 L 716.46 36.88 L 720.00 35.55" fill="none" stroke="#1E264C" stroke-width="1.8"></path>
+      <line x1="720" x2="720" y1="24" y2="228" stroke="#0E9F5E" stroke-dasharray="2 3" stroke-width="1"></line>
+      <circle cx="720" cy="36.569390576618446" r="5.5" fill="#fff" stroke="#0E9F5E" stroke-width="2"></circle>
+      <rect x="636" y="46.569390576618446" width="84" height="20" rx="4" fill="#0E9F5E"></rect>
+      <text x="678" y="60.569390576618446" text-anchor="middle" style="font: 600 10px Inter, sans-serif; fill: #fff; letter-spacing: 0.06em;">FI · JUN 2042</text>
+      
+        <text x="62" y="252" text-anchor="middle" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">2026</text>
+      
+        <text x="274.258064516129" y="252" text-anchor="middle" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">2031</text>
+      
+        <text x="486.51612903225805" y="252" text-anchor="middle" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">2036</text>
+      
+        <text x="698.7741935483871" y="252" text-anchor="middle" style="font: 500 10px Inter, sans-serif; fill: #9AA0BA; font-variant-numeric: tabular-nums;">2041</text>
+      
+    </svg>
+            </div>
+          </div>
+
+          <a class="btn btn-dark beacon-calculator__button" href="https://my.findyourbeacon.app/login?view=sign-up" target="_blank" rel="noopener" data-cta-placement="calculator">Get your date</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product features -->
+  <section class="features-section" id="features" aria-labelledby="features-title">
+    <div class="features-section__inner">
+      <div class="features-section__intro">
+        <p class="features-section__eyebrow">Built for the whole plan</p>
+        <h2 id="features-title">Go beyond<br><em>your FI date.</em></h2>
+        <p>Track the trend, test the choices in front of you, and see how your retirement income could work over time.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card feature-card--scenario">
+          <div class="feature-card__content">
+            <p class="feature-card__eyebrow">Scenario planner</p>
+            <h3>Test the choices in front of you.</h3>
+            <p>Compare a baseline with the decisions you are considering—from saving more to retiring sooner—without losing sight of your original plan.</p>
+          </div>
+          <div class="feature-preview feature-preview--scenarios" aria-hidden="true">
+            <div class="feature-preview__tabs"><span class="is-active">Primary plan</span><span>Scenario</span></div>
+            <div class="feature-preview__scenario-list">
+              <div class="feature-preview__scenario"><span class="feature-preview__dot"></span><div><small>Baseline</small><strong>Your current plan</strong></div><b>2039</b></div>
+              <div class="feature-preview__scenario feature-preview__scenario--accent"><span class="feature-preview__dot"></span><div><small>Retire by 2035</small><strong>Required monthly savings</strong></div><b>$820</b></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card feature-card--history">
+          <div class="feature-card__content">
+            <p class="feature-card__eyebrow">Net worth history</p>
+            <h3>See your progress take shape.</h3>
+            <p>Log account snapshots and follow the assets, liabilities, and long-term trend behind your number.</p>
+          </div>
+          <div class="feature-preview feature-preview--history" aria-hidden="true">
+            <div class="feature-preview__metric"><span>Net worth</span><strong>$482,300</strong><small>+8.4% year over year</small></div>
+            <svg viewBox="0 0 360 110" focusable="false"><path class="feature-preview__gridline" d="M0 22H360M0 55H360M0 88H360"></path><path class="feature-preview__area" d="M0 91C34 87 49 78 77 80S121 60 150 66s42-23 72-16 30-26 63-20 39-19 75-27V110H0Z"></path><path class="feature-preview__line" d="M0 91C34 87 49 78 77 80S121 60 150 66s42-23 72-16 30-26 63-20 39-19 75-27"></path></svg>
+          </div>
+        </article>
+
+        <article class="feature-card feature-card--runway">
+          <div class="feature-card__content">
+            <p class="feature-card__eyebrow">Withdrawal runway</p>
+            <h3>Model retirement beyond day one.</h3>
+            <p>See projected withdrawals, portfolio value, and retirement cash flow over time—not just the date you first reach financial independence.</p>
+          </div>
+          <div class="feature-preview feature-preview--runway" aria-hidden="true">
+            <div class="feature-preview__runway-head"><span>Projected withdrawal runway</span><strong>40+ years</strong></div>
+            <div class="feature-preview__bar"><i></i></div>
+            <div class="feature-preview__runway-labels"><span>Retirement starts</span><span>Long-term view</span></div>
+            <div class="feature-preview__cashflow"><span>Retirement cash flow</span><b>Portfolio withdrawals + benefits</b></div>
+          </div>
+        </article>
+
+        <article class="feature-card feature-card--benefits">
+          <div class="feature-card__content">
+            <p class="feature-card__eyebrow">Government benefits</p>
+            <h3>Include the full retirement picture.</h3>
+            <p>Bring Beacon's country estimate for government retirement benefits into your FI calculation and retirement cash-flow view.</p>
+          </div>
+          <div class="feature-preview feature-preview--benefits" aria-hidden="true">
+            <span class="feature-preview__benefit-label">Retirement cash flow</span>
+            <div class="feature-preview__stack"><i></i><i></i><i></i></div>
+            <div class="feature-preview__legend"><span><i></i>Portfolio withdrawals</span><span><i></i>Government benefits estimate</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="feature-goal">
+        <div>
+          <p class="feature-card__eyebrow">Retire by…</p>
+          <h3>Turn a target date into a saving plan.</h3>
+          <p>Choose the age or date that matters to you, then see the monthly saving it could take to get there.</p>
+        </div>
+        <a class="btn feature-goal__button" href="https://my.findyourbeacon.app/login?view=sign-up" target="_blank" rel="noopener" data-cta-placement="features">Get your date</a>
+      </div>
+      <p class="features-section__note">Illustrative planning tools only. Government-benefit estimates are not financial advice or a guarantee of future benefits.</p>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section-light" id="reviews" hidden="">
+    <div class="stats-header">
+      <h2 class="section-heading">The numbers that matter to people who've <em>earned</em> them</h2>
+      <p class="stats-header-body">Beacon users are serious about their money. They've built real wealth and they want
+        to know what it means. These are the results they see when they use Beacon.</p>
+    </div>
+
+    <div class="stats-grid">
+      <!-- Col 1: Tall card -->
+      <div class="stat-card stat-tall">
+        <div class="stat-card-quote">"Beacon lets me see exactly how my assumptions shape my financial-independence date."</div>
+        <div class="stat-card-content">
+          <p class="stat-card-title">- Alicia Brown</p>
+          <p class="stat-card-desc">2X Canadian Olympian</p>
+        </div>
+      </div>
+
+      <!-- Col 2: Image + stat -->
+      <div class="stat-col">
+        <div class="placeholder-img">
+          <picture>
+            <img src="images/Beacon-Stat-1.png" alt="Screenshot of the Beacon dashboard showing transparent calculations" loading="lazy">
+          </picture>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-number">2.3</div>
+          <p class="stat-card-title">Years earlier than expected</p>
+          <p class="stat-card-desc">Average surprise when users see their actual number. Based on surveyed Beacon users.</p>
+        </div>
+      </div>
+
+      <!-- Col 3: stat + Image -->
+      <div class="stat-col">
+        <div class="stat-card">
+          <div class="stat-card-number">100%</div>
+          <p class="stat-card-title">Transparent calculations</p>
+          <p class="stat-card-desc">Every assumption visible, every number traceable.</p>
+        </div>
+        <div class="placeholder-img">
+          <picture>
+            <img src="images/Beacon-Stat-2.png" alt="Screenshot of the Beacon dashboard showing transparent calculations" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-light home-faq-section" id="faq">
+    <div class="home-faq-shell">
+      <div class="home-faq-heading">
+        <p class="section-eyebrow">FAQ</p>
+        <h2 class="section-heading">Clear answers before you model your date.</h2>
+      </div>
+      <div class="blog-faq home-faq" itemscope="" itemtype="https://schema.org/FAQPage">
+        <details itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">
+          <summary itemprop="name">Does Beacon connect to banks?</summary>
+          <p itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><span itemprop="text">No. Beacon does not connect to banks, brokerages, or financial institutions. You enter financial information manually. Learn more about Beacon as a <a href="private-net-worth-tracker-no-bank-sync/">private net worth tracker with no bank sync</a>.</span></p>
+        </details>
+        <details itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">
+          <summary itemprop="name">Is Beacon financial advice?</summary>
+          <p itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><span itemprop="text">No. Beacon is a deterministic modeling and record-keeping tool. It is not financial, investment, tax, legal, or retirement planning advice.</span></p>
+        </details>
+        <details itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">
+          <summary itemprop="name">Who is Beacon for?</summary>
+          <p itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><span itemprop="text">Beacon is for people who want to manually track investable assets, test financial independence assumptions, and understand how savings, spending, returns, and withdrawal rate affect a projected FI date.</span></p>
+        </details>
+        <details itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">
+          <summary itemprop="name">How is an FI date calculated?</summary>
+          <p itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><span itemprop="text">Beacon calculates an FI target by dividing annual spending by the withdrawal rate, then projects current investable assets plus ongoing savings at the expected return until that target is reached.</span></p>
+        </details>
+        <details itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">
+          <summary itemprop="name">What are investable assets?</summary>
+          <p itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><span itemprop="text">Investable assets are assets that can realistically support future spending, such as cash, taxable investments, retirement accounts, and other liquid or income-producing investments.</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA -->
+  <section class="cta-section fade-in">
+    <h2>Replace uncertainty<br>with a date.</h2>
+    <a href="https://my.findyourbeacon.app/login?view=sign-up" class="btn btn-primary" target="_blank" rel="noopener" data-cta-placement="closing">Get your date</a>
+    <p class="cta-microcopy cta-microcopy--center">Create a private dashboard in ~2 minutes. No advisor access required.<br>Private by design—your inputs aren’t shared with an advisor or broker.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="logo" style="font-size:13px;">
+      <svg height="20" viewBox="0 0 395 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M95.8696 56.0673C95.4014 56.0673 95.0002 55.6661 95.0002 55.198V15.14C95.0002 14.6719 95.4014 14.2706 95.8696 14.2706H111.853C116.266 14.2706 119.209 15.2069 121.817 17.1462C125.428 19.7543 126.899 24.7031 125.228 28.9162C124.358 31.0562 122.887 32.193 120.881 33.263C123.756 33.6643 125.562 35.5368 126.632 36.8743C128.17 38.8805 128.973 41.288 128.973 44.0967C128.973 47.7749 127.501 50.7842 124.693 52.9242C121.951 54.9973 118.206 56.0673 113.591 56.0673H95.8696ZM104.831 29.5849H111.384C112.722 29.5849 113.792 29.3174 114.528 28.7156C115.196 28.1137 115.531 27.3112 115.531 26.2412C115.531 25.2381 115.196 24.4356 114.528 23.9006C113.859 23.2987 112.856 23.0312 111.652 23.0312H104.831V29.5849ZM104.831 47.8417H112.655C114.661 47.8417 116.199 47.4405 117.336 46.638C118.339 45.9024 118.874 44.8992 118.874 43.4949C118.874 42.2243 118.339 41.288 117.336 40.5524C116.266 39.8168 114.795 39.4155 112.923 39.4155H104.831V47.8417ZM145.517 56.0673V16.0094C145.517 14.3375 145.852 14.0031 146.387 14.0031H175.678C176.146 14.0031 176.547 14.3375 176.547 14.8056V22.3625C176.547 22.8306 176.146 23.2318 175.678 23.2318H155.883V30.1868H168.388C168.857 30.1868 169.258 30.5881 169.258 31.0562V38.5461C169.258 39.0143 168.857 39.4155 168.388 39.4155H155.883V46.5711H175.611C176.079 46.5711 176.48 46.9724 176.48 47.4405V54.9305C176.48 55.3986 176.079 55.7998 175.611 55.7998H146.387C145.852 55.7998 145.517 55.3986 145.517 56.0673ZM193.961 56.0673C193.694 56.0673 193.426 55.9336 193.293 55.6661C193.092 55.4654 193.092 55.1311 193.159 54.8636L208.741 14.8056C208.874 14.4712 209.209 14.2706 209.543 14.2706H218.504C218.839 14.2706 219.173 14.4712 219.307 14.8056L234.621 54.8636C234.688 55.1311 234.688 55.3986 234.487 55.6661C234.354 55.9336 234.086 56.0673 233.819 56.0673H224.523C224.189 56.0673 223.854 55.8667 223.721 55.5323L221.246 49.3798L206.199 49.4467L203.725 55.5323C203.591 55.8667 203.257 56.0673 202.923 56.0673H193.961ZM208.941 41.0205H218.571L213.756 26.8431L208.941 41.0205ZM267.617 56.0673C263.672 56.0673 260.06 55.1311 256.85 53.2586C253.64 51.3192 251.099 48.7111 249.294 45.4342C247.488 42.1574 246.552 38.4793 246.552 34.3999C246.552 30.4543 247.488 26.7762 249.36 23.4993C251.233 20.2893 253.841 17.6812 257.051 15.8087C260.328 13.9362 264.006 13 267.885 13C270.827 13 273.703 13.6687 276.512 14.8725C279.32 16.1431 281.728 17.815 283.734 19.955C284.002 20.2893 284.002 20.7575 283.734 21.0918L277.381 26.3081C277.18 26.5087 276.98 26.6424 276.712 26.6424C276.445 26.6424 276.177 26.5087 276.043 26.3081C272.633 22.1618 267.149 21.2925 262.535 24.1681C258.522 26.6424 257.051 31.1899 257.252 35.7374C257.452 40.3518 260.796 44.2974 265.21 45.6349C269.222 46.8386 273.168 45.9024 276.043 42.8261C276.244 42.6924 276.445 42.5586 276.712 42.6255C276.98 42.6255 277.18 42.6924 277.314 42.893L283.801 47.4405C284.068 47.7749 284.068 48.243 283.801 48.5774C281.661 50.8511 279.12 52.7236 276.311 54.0611C273.435 55.3986 270.493 56.0673 267.617 56.0673ZM322.08 56.0673C318.068 56.0673 314.389 55.1311 311.179 53.2586C307.903 51.3861 305.294 48.7111 303.355 45.5011C301.483 42.2243 300.546 38.4793 300.546 34.4668C300.546 30.5212 301.483 26.8431 303.355 23.5662C305.294 20.2893 307.836 17.6812 311.113 15.8087C314.389 13.9362 318.068 13 322.08 13C326.026 13 329.704 13.9362 332.981 15.8087C336.257 17.6812 338.866 20.2893 340.738 23.5662C342.677 26.8431 343.614 30.5212 343.614 34.4668C343.614 38.4793 342.677 42.1574 340.738 45.4342C338.866 48.7111 336.257 51.3192 332.981 53.2586C329.704 55.1311 326.026 56.0673 322.08 56.0673ZM322.214 46.4374C324.153 46.4374 325.959 45.9024 327.564 44.8992C329.236 43.8292 330.573 42.4249 331.509 40.5524C332.512 38.7468 332.981 36.6737 332.981 34.4668C332.981 32.3268 332.512 30.2537 331.509 28.4481C330.573 26.6424 329.236 25.2381 327.564 24.1681C325.959 23.165 324.153 22.63 322.214 22.63C320.207 22.63 318.402 23.165 316.73 24.1681C314.991 25.2381 313.654 26.6424 312.651 28.4481C311.648 30.3206 311.179 32.3268 311.179 34.4668C311.179 36.6737 311.648 38.7468 312.651 40.5524C313.721 42.358 315.058 43.8292 316.73 44.8324C318.402 45.9024 320.207 46.4374 322.214 46.4374ZM361.028 56.0673C360.56 56.0673 360.158 55.6661 360.158 55.198V15.14C360.158 14.6719 360.56 14.2706 361.028 14.2706H368.919C369.187 14.2706 369.454 14.4044 369.655 14.605L385.036 38.3455V15.14C385.036 14.6719 385.437 14.2706 385.905 14.2706H394.131C394.599 14.2706 395 14.6719 395 15.14V55.198C395 55.6661 394.599 56.0673 394.131 56.0673H386.24C385.972 56.0673 385.705 55.9336 385.504 55.7329L370.19 32.1262V55.198C370.19 55.6661 369.788 56.0673 369.32 56.0673H361.028Z" fill="white" opacity="0.5"></path>
+        <path d="M37.4972 28.7416C32.6709 28.7416 28.7378 32.672 28.7378 37.501C28.7378 42.3274 32.6682 46.2605 37.4972 46.2605C42.3236 46.2605 46.2567 42.3301 46.2567 37.501C46.2567 32.6747 42.3263 28.7416 37.4972 28.7416ZM37.4972 41.3664C35.3699 41.3664 33.6379 39.6344 33.6379 37.507C33.6379 35.3797 35.3699 33.6476 37.4972 33.6476C39.6246 33.6476 41.3566 35.3797 41.3566 37.507C41.3566 39.6344 39.6246 41.3664 37.4972 41.3664Z" fill="white" opacity="0.5"></path>
+        <path d="M37.4972 0.00472081C16.8213 0.00472081 0 16.8261 0 37.5019C0 50.9649 7.28516 63.4736 19.0023 70.1271C19.329 70.3122 19.6811 70.3957 20.0332 70.3957C20.7592 70.3957 21.4634 70.0145 21.8445 69.3467C22.4108 68.3448 22.0587 67.0707 21.0641 66.5044C10.6388 60.5841 4.17026 49.4731 4.17026 37.5015C4.17026 19.12 19.1219 4.16829 37.5035 4.16829C55.885 4.16829 70.8367 19.12 70.8367 37.5015C70.8367 49.2296 64.5534 60.232 54.4438 66.2136C53.4492 66.798 53.1225 68.0721 53.7105 69.0667C54.295 70.0612 55.5799 70.388 56.5636 69.7999C67.9358 63.0737 75 50.7028 75 37.4972C75 16.8213 58.1787 0 37.5028 0L37.4972 0.00472081Z" fill="white" opacity="0.5"></path>
+        <path d="M49.2439 58.9575C57.0881 54.656 61.9561 46.4414 61.9561 37.5122C61.9561 24.0268 50.99 13.0645 37.5084 13.0645C24.0231 13.0645 13.0607 24.0306 13.0607 37.5122C13.0607 46.7321 18.1607 55.0667 26.3676 59.2846C26.6725 59.4443 26.9992 59.5169 27.3149 59.5169C28.0663 59.5169 28.8032 59.1067 29.1734 58.3843C29.6925 57.3606 29.2932 56.1084 28.2732 55.5784C21.4636 52.0829 17.2346 45.1606 17.2346 37.5128C17.2346 26.3255 26.3312 17.2291 37.5184 17.2291C48.7056 17.2291 57.8021 26.3256 57.8021 37.5128C57.8021 44.9287 53.7584 51.7388 47.2532 55.3062C46.2405 55.8652 45.8775 57.1283 46.4256 58.1302C46.9737 59.1429 48.2478 59.5133 49.2497 58.9579L49.2439 58.9575Z" fill="white" opacity="0.5"></path>
+        <circle cx="37.7665" cy="37.7674" r="4.39238" fill="white" opacity="0.5"></circle>
+      </svg>
+    </div>
+    <div class="copyright">
+      <span>© 2026 Beacon. Financial independence, clearly modeled.</span>
+    </div>
+    <div class="contact-social">
+      <a class="social-link" href="/about">About</a>
+      <a href="blog/" class="social-link">Blog</a>
+      <a class="social-link" href="/privacy">Privacy Policy</a>
+      <a class="social-link" href="/terms">Terms of Service</a>
+      <a href="mailto:info@findyourbeacon.app" class="social-link" target="_blank">Contact Us</a>
+      <a href="https://linkedin.com/company/find-your-beacon" class="social-link" target="_blank"><span class="visually-hidden">Beacon on LinkedIn</span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
+        </svg></a>
+    </div>
+  </footer>
+  <script src="js/scripts.js" defer=""></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;2d36f40ca8cf4650a8e7df4390eacc7e&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+
+</body></html>

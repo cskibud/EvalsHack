@@ -1,0 +1,381 @@
+{
+  "pair_id": "unifygtm-com",
+  "page_type": "saas",
+  "brand_name": "Brand",
+  "navigation": [
+    "Agents",
+    "B2B Data",
+    "Signals & Intent",
+    "Sequencing",
+    "Deliverability",
+    "Dialer",
+    "Plays",
+    "Reporting",
+    "BDRs",
+    "Account Executives"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Meet the Unify Dialer. Watch it in action"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h1",
+      "text": "Outbound agents O u t b o u n d a g e n t s for every rep"
+    },
+    {
+      "type": "h2",
+      "text": "Escape tab hell with a unified platform for prospecting , research , and sequencing all backed by frontier AI models."
+    },
+    {
+      "type": "p",
+      "text": "Hit the ground running"
+    },
+    {
+      "type": "p",
+      "text": "Unify understands your business like you do. Use the latest frontier models to generate new creative outbound ideas."
+    },
+    {
+      "type": "button",
+      "text": "Explore the interactive demo"
+    },
+    {
+      "type": "h2",
+      "text": "Unify has powered $1, 0 1 2 3 4 5 6 7 8 9 0 1 0 1 2 3 4 5 6 7 8 9 0 1 2 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 of pipeline and counting for hundreds of the fastest-growing companies."
+    },
+    {
+      "type": "h2",
+      "text": "Purpose-built for sellers"
+    },
+    {
+      "type": "link",
+      "text": "SDRs"
+    },
+    {
+      "type": "link",
+      "text": "AEs"
+    },
+    {
+      "type": "h3",
+      "text": "A new way to prospect"
+    },
+    {
+      "type": "h3",
+      "text": "Pipegen with zero pain"
+    },
+    {
+      "type": "h3",
+      "text": "Stop relying on RevOps"
+    },
+    {
+      "type": "h3",
+      "text": "Turn intent to pipeline"
+    },
+    {
+      "type": "h3",
+      "text": "Be why they hit quota"
+    },
+    {
+      "type": "h2",
+      "text": "The best sales teams win with Unify"
+    },
+    {
+      "type": "p",
+      "text": "It used to take us three tools and a lot of manual work just to keep up the outbound momentum. Now, we do everything in Unify, and we’re capitalizing on far more opportunities.”"
+    },
+    {
+      "type": "link",
+      "text": "Read their story"
+    },
+    {
+      "type": "link",
+      "text": "2x outbound pipeline"
+    },
+    {
+      "type": "link",
+      "text": "$100K+ in pipeline in <10 days"
+    },
+    {
+      "type": "link",
+      "text": "5 tools into 1 outbound engine"
+    },
+    {
+      "type": "link",
+      "text": "4.2x ROI"
+    },
+    {
+      "type": "link",
+      "text": "$2.5M in pipeline in 7 months"
+    },
+    {
+      "type": "link",
+      "text": "$3M in ENT pipeline"
+    },
+    {
+      "type": "link",
+      "text": "$1.7M pipeline in 3 months"
+    },
+    {
+      "type": "link",
+      "text": "Meeting with F100 in first 30 mins"
+    },
+    {
+      "type": "link",
+      "text": "6.8X ROI in the 5 months"
+    },
+    {
+      "type": "link",
+      "text": "$250K+ in pipeline in 2 hours"
+    },
+    {
+      "type": "link",
+      "text": "Hear more from our customers"
+    },
+    {
+      "type": "link",
+      "text": "One agent with the whole outbound toolkit at its disposal"
+    },
+    {
+      "type": "link",
+      "text": "B2B contact & company data"
+    },
+    {
+      "type": "link",
+      "text": "Multi-channel Sequencing"
+    },
+    {
+      "type": "link",
+      "text": "Automated plays"
+    },
+    {
+      "type": "link",
+      "text": "Intent signals"
+    },
+    {
+      "type": "link",
+      "text": "Managed deliverability"
+    },
+    {
+      "type": "link",
+      "text": "Reporting & analytics"
+    },
+    {
+      "type": "h3",
+      "text": "From prompt to pipeline"
+    },
+    {
+      "type": "li",
+      "text": "Product"
+    },
+    {
+      "type": "link",
+      "text": "Signals"
+    },
+    {
+      "type": "link",
+      "text": "Analytics"
+    },
+    {
+      "type": "li",
+      "text": "Solutions"
+    },
+    {
+      "type": "li",
+      "text": "Resources"
+    },
+    {
+      "type": "li",
+      "text": "Company"
+    },
+    {
+      "type": "link",
+      "text": "Partner Program"
+    },
+    {
+      "type": "link",
+      "text": "Partner Directory"
+    },
+    {
+      "type": "li",
+      "text": "Contact Sales"
+    },
+    {
+      "type": "link",
+      "text": "(415) 894 5886"
+    },
+    {
+      "type": "li",
+      "text": "Follow Us"
+    },
+    {
+      "type": "li",
+      "text": "Case studies"
+    },
+    {
+      "type": "link",
+      "text": "Perplexity"
+    },
+    {
+      "type": "link",
+      "text": "Juicebox"
+    },
+    {
+      "type": "link",
+      "text": "Campfire"
+    },
+    {
+      "type": "link",
+      "text": "Spellbook"
+    },
+    {
+      "type": "link",
+      "text": "Pylon"
+    },
+    {
+      "type": "link",
+      "text": "HyperComply"
+    },
+    {
+      "type": "link",
+      "text": "Navattic"
+    },
+    {
+      "type": "link",
+      "text": "Justworks"
+    },
+    {
+      "type": "link",
+      "text": "Announcing Unify's Next Chapter"
+    },
+    {
+      "type": "link",
+      "text": "Unify Raises $40M Series B to Transform Growth into a Science"
+    },
+    {
+      "type": "link",
+      "text": "Our New Business Reps are on track to make 1.6x industry standard. Here's why it’s well worth it."
+    },
+    {
+      "type": "link",
+      "text": "You Can Vibe Code Anything. Here's What You Actually Should."
+    },
+    {
+      "type": "link",
+      "text": "Terms"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "link",
+      "text": "DPA"
+    },
+    {
+      "type": "link",
+      "text": "Trust"
+    },
+    {
+      "type": "link",
+      "text": "Cookie settings"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a287de46be3435b8e7dfb55_3ba1f033badc9db338781c4b0d51dd56_Icon%20-%20AI%20Agents.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7634907e4909fb932_Icon%3DSales.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2854a788b2e671294f5c93_arrow-right-icon.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a28541c586afc0473c35f95_Frame%202147232988.avif",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855e5adf1957b476ddfcd_e9afe8185516e1babbc8ba68c65c5e8b_Branded%20White.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855c142a023c59e2cc7aa_af149ea193669127b79a519a51b793bc_Icon%20-%20Signals.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285588e2390698e4186ba4_a4e9253ab58df8170fd957393e7d7cf4_Vector.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285567948a06b79eb1714a_3e1db78f3b47c21c4b1a7f8cdd8a083d_Branded.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855729533d11469ee7eb1_3fd8426b4fb38accc8c78e5fa0bf42b7_Group%202147211610.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855502739eec20a9153c8_d3a542858b0f6662b6432bac58025f94_Reportingicon.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7fd34452190d71b82_Icon%3DExpansion.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7bf19fd2357eb05b7_Icon%3DGrowth.svg",
+      "alt": ""
+    }
+  ]
+}

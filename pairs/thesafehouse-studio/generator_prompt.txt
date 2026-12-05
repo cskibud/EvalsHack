@@ -1,0 +1,51 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: hotel
+Navigation links: Home
+
+Content, in order (images are referenced as IMAGE n):
+li: .studio
+li: Brand.studio
+h1: Brand .studio
+p: 12-character brandable .studio
+p: 12 characters · 3 years old
+p: A short, memorable, established domain ready to power your brand. Backed by 1 referring domains and 3 years of online authority.
+link: Buy Brand.studio
+li: Afternic
+li: GoDaddy checkout
+link: Not interested in buying this domain? Browse relevant content instead
+link: Sign in to view authority score
+p: Established backlink profile with 1 unique referring domains.
+button: View historical screenshot
+h2: Why Brand.studio is worth it
+p: Every claim below is backed by verified third-party data.
+h3: Smart investment
+p: Premium .studio extension on a name that's instantly understandable — a defensible asset that holds value over time.
+h3: Real traffic potential
+p: Demand signals indicate strong ranking potential out of the box.
+h3: Brandable & memorable
+p: Short, easy to say, easy to type — the foundation of any premium brand.
+h2: What makes Brand.studio worth owning
+p: Brand.studio is a descriptive 12-character name — carries its own meaning before anyone clicks. The .studio extension is a working STUDIO name with everything pre-indexed. For marketers running a paid-acquisition play looking to launch something distinctive, this is the kind of pickup that pays for itself the first time someone reads it out loud.
+li: Personal portfolio or agency
+li: Niche content / affiliate site
+li: Newsletter or community
+h2: Full SEO & authority breakdown
+p: Verified from public sources at the time of listing. Some advanced metrics require a free account.
+p: Free account unlocks advanced SEO data, side-by-side comparisons, and price-drop alerts on domains you're watching.
+link: Create free account
+h2: Why GoDaddy?
+p: As the world's largest domain registrar with over 20 million customers , GoDaddy manages more than 84 million domains , offering a robust platform with 24/7 customer support and a wide range of TLDs. Its user-friendly interface and comprehensive services, including hosting and website builders, make it ideal for businesses seeking an all-in-one solution.
+p: Used by SEOs, marketers, and investors all over the world.
+link: Share on X
+[IMAGE 0]
+
+Images:
+IMAGE 0: https://thesafehouse.studio/domain/thesafehouse.studio/virtua  (alt: virtua)

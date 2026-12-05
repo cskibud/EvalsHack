@@ -1,0 +1,88 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: Home, Projects, Philosophy, Collective, Start Brave, All Projects
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+button: Menu
+h1: DRĄSA — UX research, product design & coaching studio in London
+[IMAGE 0]
+h2: A unique Philosophy.
+p: DRĄSA is a studio and a workshop. We help businesses experiment their way to better products, using the same design and innovation methodologies the best teams trust.
+link: Read the full manifesto
+[IMAGE 1]
+h2: Aleks Melnikova .
+p: A Lithuanian-born leader, researcher, designer, and coach who uses research rigour, cross-industry experience, and design to help people and organisations see themselves clearly and think more bravely.
+link: Read the Full Story
+h2: Powered by the Courageous.
+link: Meet the collective
+link: Kirsten Research & Design Ops
+[IMAGE 2]
+[IMAGE 3]
+link: Ekta Strategy & Delivery
+[IMAGE 4]
+[IMAGE 5]
+link: Tom AI Product Design
+[IMAGE 6]
+[IMAGE 7]
+link: Stuart Product Design
+[IMAGE 8]
+[IMAGE 9]
+link: Pete Product & Editorial
+[IMAGE 10]
+[IMAGE 11]
+link: Franco Brand + System Design
+link: Gareth Engineering
+link: Benny Design Systems & Leadership
+link: Jenny Product Design
+link: Marc Agency Growth
+link: Jed Technology & Energy
+link: Ilaria UX Design & Research
+link: Brenden Business & Systems
+link: Jason Future Shaping
+link: Zoe EA & Operations
+h2: Where we put our energy.
+h3: Behaviour Experience Lab
+p: Leadership coaching · Team development · Design training · Facilitation
+h3: Product Experience Lab
+p: UX research · Product strategy · UX/UI design · Prototyping · Design systems
+h2: Latest Work.
+h3: Cosmic Velocity
+h3: Avanti West Coast
+h3: IoGEN
+h3: WordPrism
+h3: Pearson Smart Lesson Generator
+h2: What people say.
+blockquote: Working with Aleks and the team has been transformative for me as a founder. They helped bring long-held ideas to life with clarity and ambition, elevating the product beyond what I imagined.
+blockquote: Working with Aleks has been an absolute pleasure. Her deep knowledge of the rail industry, combined with her proactive and personable approach, makes her a standout partner.
+blockquote: Aleks and the team showed real pragmatism and flexibility to support us in getting our MVP to market in 16 weeks. They've supported us in each of our core stages of research, ideation and build.
+blockquote: The research was instrumental in sharpening our business strategy, we still refer to it and use it as a key part of any new team member's onboarding process.
+blockquote: The work that Aleks has done for us on the website and the proposition leaves everyone continuously impressed. I trust her immensely.
+h2: Let's build something brave
+p: A research, design and coaching studio for teams ready to do the braver version of the work. Made calmly, with senior practitioners.
+link: The Collective
+link: LinkedIn
+link: Privacy Policy
+link: Accessibility
+
+Images:
+IMAGE 0: https://drasa.uk/DRASA_Mark_Black_SW.svg?dpl=dpl_6LyXRLZpKsS86v6ouVRrG37qApEk  (alt: Brand)
+IMAGE 1: https://drasa.uk/_next/image?url=%2FAleks%20Updated.jpg&w=3840&q=75&dpl=dpl_6LyXRLZpKsS86v6ouVRrG37qApEk  (alt: Aleks Melnikova, founder of Brand)
+IMAGE 2: https://drasa.uk/collective/01_Kirsten.jpg  (alt: none)
+IMAGE 3: https://drasa.uk/collective/PP Hover_T-0.png  (alt: none)
+IMAGE 4: https://drasa.uk/collective/02_Ekta.jpg  (alt: none)
+IMAGE 5: https://drasa.uk/collective/PP Hover_T-5.png  (alt: none)
+IMAGE 6: https://drasa.uk/collective/03_Tom.jpg  (alt: none)
+IMAGE 7: https://drasa.uk/collective/PP Hover_T-7.png  (alt: none)
+IMAGE 8: https://drasa.uk/collective/04_Stuart.jpg  (alt: none)
+IMAGE 9: https://drasa.uk/collective/PP Hover_T-9.png  (alt: none)
+IMAGE 10: https://drasa.uk/collective/05_Pete.jpg  (alt: none)
+IMAGE 11: https://drasa.uk/collective/PP Hover_T-4.png  (alt: none)

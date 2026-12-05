@@ -1,0 +1,380 @@
+{
+  "pair_id": "thebrinkagency-com",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "Work",
+    "Services",
+    "Agency",
+    "Stories",
+    "Contact"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Play showreel"
+    },
+    {
+      "type": "button",
+      "text": "Let’s talk"
+    },
+    {
+      "type": "button",
+      "text": "Close"
+    },
+    {
+      "type": "h2",
+      "text": "The future won’t wait. Let’s build what’s next."
+    },
+    {
+      "type": "p",
+      "text": "Discover how Brand elevates your brand with expertise in Brand Identity, Digital Development, 3D Technology, AI Content Creation, and intelligent Automation. Expand your digital imagination, starting now."
+    },
+    {
+      "type": "p",
+      "text": "We aim to contact everyone within 24 hours of admission."
+    },
+    {
+      "type": "p",
+      "text": "We have a minimum engagement fee of €1000 EUR in place. Over the years, we’ve discovered this is the minimum figure that allows us to provide all our clients with our high quality work."
+    },
+    {
+      "type": "p",
+      "text": "We offer our clients a number of different dynamic billing structures, including fixed project fees, hourly rates, and monthly retainers for both design and development services."
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "button",
+      "text": "Send Now"
+    },
+    {
+      "type": "h1",
+      "text": "Bold Dutch Design, Engineered for Tomorrow"
+    },
+    {
+      "type": "p",
+      "text": "We craft powerful brand identities, immersive 3D worlds, intelligent automations, and AI-driven digital ecosystems. Don’t just engage your audience, own your digital horizon."
+    },
+    {
+      "type": "h2",
+      "text": "Turn your ideas into reality with bold & effective Dutch design."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h3",
+      "text": "Bringing the Preliator to life."
+    },
+    {
+      "type": "p",
+      "text": "3D Technology Ai-Powered content"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h3",
+      "text": "Spyker Cars - An exclusive driving experience, brought to life online"
+    },
+    {
+      "type": "p",
+      "text": "3D Technology Ai-Powered content Development Identity"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h3",
+      "text": "Auremin - Where Matter Moves Markets"
+    },
+    {
+      "type": "p",
+      "text": "3D Technology Development Identity"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h3",
+      "text": "Educating the Next Generation, Virtually"
+    },
+    {
+      "type": "p",
+      "text": "3D Technology"
+    },
+    {
+      "type": "link",
+      "text": "View all our cases"
+    },
+    {
+      "type": "h2",
+      "text": "Our services"
+    },
+    {
+      "type": "p",
+      "text": "We turn your business into a meaningful brand experience with identity, digital development, AI-powered content, and immersive 3D technology, driving deeper customer engagement."
+    },
+    {
+      "type": "h3",
+      "text": "Identity"
+    },
+    {
+      "type": "link",
+      "text": "Go to Identity"
+    },
+    {
+      "type": "h3",
+      "text": "Development"
+    },
+    {
+      "type": "link",
+      "text": "Go to Development"
+    },
+    {
+      "type": "link",
+      "text": "Go to 3D Technology"
+    },
+    {
+      "type": "h3",
+      "text": "Ai-Powered content"
+    },
+    {
+      "type": "link",
+      "text": "Go to Ai-Powered content"
+    },
+    {
+      "type": "link",
+      "text": "What we offer"
+    },
+    {
+      "type": "h2",
+      "text": "Clients and Partners"
+    },
+    {
+      "type": "p",
+      "text": "At Brand, we partner with brands to tackle complex challenges and elevate their market presence. Our collaborative approach ensures we create solutions that not only meet brand needs but also drive brand stories forward, empowering our partnerships to thrive in the dynamic digital landscape."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h1",
+      "text": "More Than a Car: Designing the Spyker Lifestyle Online"
+    },
+    {
+      "type": "p",
+      "text": "Would you like to know more? Get in touch with Jasper"
+    },
+    {
+      "type": "link",
+      "text": "+31 (0) 20 290 05 05"
+    },
+    {
+      "type": "link",
+      "text": "hello@Brand.com"
+    },
+    {
+      "type": "p",
+      "text": "For a brand like Spyker, the website design cannot stop at presenting a beautiful car. The Spyker Preliator, represents craftsmanship, performance and individuality, but also something less tangible: a particular way of experiencing the world."
+    },
+    {
+      "type": "p",
+      "text": "That became the starting point for the digital experience."
+    },
+    {
+      "type": "h2",
+      "text": "Designing around a feeling"
+    },
+    {
+      "type": "p",
+      "text": "Rather than building the website around specifications and isolated product shots, we asked a different question: what could a day with a Spyker actually feel like?"
+    },
+    {
+      "type": "p",
+      "text": "The experience follows the Preliator from a quiet morning at Lake Como, through the roads of the Stelvio Pass, to an evening in Verona. Each setting reveals a different side of the car, while gradually building a world around it."
+    },
+    {
+      "type": "p",
+      "text": "It shifts the role of the website from product presentation to storytelling. Visitors are not only looking at the car; they are moving through the atmosphere, places and moments associated with owning one."
+    },
+    {
+      "type": "h2",
+      "text": "The world around Spyker"
+    },
+    {
+      "type": "p",
+      "text": "For us, that is where digital automotive experiences become interesting."
+    },
+    {
+      "type": "p",
+      "text": "Interactive 3D, cinematic visuals, sound and scroll-driven animation all contribute to that idea. But the technology is never the story by itself. Its role is to make the lifestyle surrounding the Spyker Preliator feel more tangible."
+    },
+    {
+      "type": "p",
+      "text": "That same thinking shaped the film we created around the project, capturing the journey from morning to evening and showing how the car exists within a broader world rather than in isolation."
+    },
+    {
+      "type": "link",
+      "text": "→ Watch the video"
+    },
+    {
+      "type": "h2",
+      "text": "Selling the experience before the product"
+    },
+    {
+      "type": "p",
+      "text": "Most people will never spend a day behind the wheel of a Spyker. A digital experience can close part of that distance."
+    },
+    {
+      "type": "p",
+      "text": "The opportunity is bigger than reproducing a showroom online:it’s possible to create a world people want to step into."
+    },
+    {
+      "type": "p",
+      "text": "Want to turn your product into a digital experience people can actually feel? Let’s build it."
+    },
+    {
+      "type": "h3",
+      "text": "Why Work Still Feels Harder Than It Should and How AI Can Help"
+    },
+    {
+      "type": "p",
+      "text": "Read this article"
+    },
+    {
+      "type": "h3",
+      "text": "Seeing the World Through a Chicken's Eyes"
+    },
+    {
+      "type": "p",
+      "text": "Would you like to know more? Get in touch with Simon"
+    },
+    {
+      "type": "link",
+      "text": "+31 (0) 20 290 05 01"
+    },
+    {
+      "type": "p",
+      "text": "Work is supposed to move ideas forward. Yet for many teams, a growing part of the day is spent preparing to work instead of doing the work itself."
+    },
+    {
+      "type": "p",
+      "text": "At Brand, we experienced this ourselves. Important information was spread across emails, meeting notes, documents and different platforms. Administrative tasks interrupted the day, while switching between tools made it difficult to maintain focus."
+    },
+    {
+      "type": "p",
+      "text": "That led us to a simple question: why does work still feel harder than it should?"
+    },
+    {
+      "type": "p",
+      "text": "The pattern was clear. Teams spend too much time searching for information, access to systems creates bottlenecks, and routine tasks take attention away from work requiring creativity, expertise and judgement. The problem was not a lack of intelligence. It was a lack of structure."
+    },
+    {
+      "type": "p",
+      "text": "Research reflects this experience. Asana found that 58% of the working day is spent on “work about work”: searching for information, coordinating tasks and switching between tools. Research from UC Irvine also suggests it can take around 23 minutes to regain focus after an interruption. Together, these inefficiencies leave far less time for focused, meaningful work."
+    },
+    {
+      "type": "h2",
+      "text": "From a shared frustration to a new platform"
+    },
+    {
+      "type": "link",
+      "text": "KAI"
+    },
+    {
+      "type": "p",
+      "text": "KAI is an AI workplace assistant that connects the information and tools a company already uses. Instead of searching separately through emails, meetings, documents and internal systems, people can ask KAI what they need. It can retrieve information, find decisions in meeting transcripts, draft replies, schedule meetings and complete recurring administrative tasks."
+    },
+    {
+      "type": "p",
+      "text": "The goal is not to introduce another tool that demands attention. KAI works as a useful layer across the platforms already part of the working day, helping teams reduce searching, switching and repetitive work."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2FScreenshot_2026_10_01_at_4_39_08_PM_eb293d761e.png&w=3840&q=75",
+      "alt": "Spyker Cars"
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2FSpyker_tags_691469a804.webp&w=3840&q=75",
+      "alt": "Spyker Cars"
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2FAuremin_55960edb5c.webp&w=3840&q=75",
+      "alt": "Auremin"
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2FTBI_tags_62e5028cbc.webp&w=3840&q=75",
+      "alt": "TBI Praktijkfonds"
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2Fscania_picture_thebrinkageny_808d8e6adf.webp&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2F2e68bf4d2778698cdd5123ee6734d2b4.png%3Fupdated_at%3D2024-03-27T13%3A03%3A53.583Z&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2FPioneer_car_a0b1c34733.webp&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fthebrinkagency.ams3.digitaloceanspaces.com%2Fc3ab77ed7f39634ab85da60b594af9f8.jpg&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2Fkpcn_brandbook_visual_identity_overview_the_brink_agency_2173e1f682.webp&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2FSPYKER_PRELIATOR_XXV_HEADLIGHT_LIGHTS_ON_4efc3c042e.webp&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2Ftbi_vr_truck_career_orientation_experience_ca20365a67.webp&w=3840&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://www.thebrinkagency.com/_next/image?url=https%3A%2F%2Fcdn.thebrinkagency.com%2Fwoman_using_waterschap_mobile_app_outdoors_park_path_838df44fb6.webp&w=3840&q=75",
+      "alt": ""
+    }
+  ]
+}

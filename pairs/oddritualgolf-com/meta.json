@@ -1,0 +1,36 @@
+{
+  "pair_id": "oddritualgolf-com",
+  "url": "https://oddritualgolf.com/",
+  "page_type": "ecommerce",
+  "brand": "oddritualgolf",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 8481,
+    "captured_height": 8000,
+    "blank_fraction": 0.27
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:17:10",
+    "usage": {
+      "prompt_tokens": 1723,
+      "total_tokens": 9753,
+      "completion_tokens": 8030,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 12019,
+    "captured_height": 8000,
+    "blank_fraction": 0.12
+  },
+  "length_ratio": 1.0,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "oddritual",
+  "brand_stripped": false
+}

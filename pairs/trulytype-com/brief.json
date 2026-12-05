@@ -1,0 +1,385 @@
+{
+  "pair_id": "trulytype-com",
+  "page_type": "type-foundry",
+  "brand_name": "Brand",
+  "navigation": [
+    "@ Brand @ Brand @ Brand",
+    "Browse Browse Fonts ▾ Browse Browse Fonts ▾ Browse Browse Fonts ▾",
+    "Ordinary Sans Ordinary Sans Ordinary Sans",
+    "Afrika Sans Afrika Sans Afrika Sans",
+    "Werk Sans Werk Sans Werk Sans",
+    "Dooijes Sans Dooijes Sans Dooijes Sans",
+    "Practice Sans Practice Sans Practice Sans",
+    "Tilt Script Tilt Script Tilt Script",
+    "Grotex Sans Grotex Sans Grotex Sans",
+    "Everyday Sans Everyday Sans Everyday Sans"
+  ],
+  "blocks": [
+    {
+      "type": "h4",
+      "text": "Studio"
+    },
+    {
+      "type": "link",
+      "text": "@Brand"
+    },
+    {
+      "type": "link",
+      "text": "Commission"
+    },
+    {
+      "type": "link",
+      "text": "Our Office"
+    },
+    {
+      "type": "link",
+      "text": "In Use"
+    },
+    {
+      "type": "link",
+      "text": "Try"
+    },
+    {
+      "type": "link",
+      "text": "License"
+    },
+    {
+      "type": "h4",
+      "text": "Support"
+    },
+    {
+      "type": "link",
+      "text": "FAQs"
+    },
+    {
+      "type": "link",
+      "text": "Font Licenses"
+    },
+    {
+      "type": "link",
+      "text": "Payments & Refunds"
+    },
+    {
+      "type": "h4",
+      "text": "Legal"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service"
+    },
+    {
+      "type": "link",
+      "text": "EULA"
+    },
+    {
+      "type": "h4",
+      "text": "Browse"
+    },
+    {
+      "type": "link",
+      "text": "All typefaces"
+    },
+    {
+      "type": "link",
+      "text": "Ordinary Sans"
+    },
+    {
+      "type": "link",
+      "text": "Afrika Sans"
+    },
+    {
+      "type": "link",
+      "text": "Werk Sans"
+    },
+    {
+      "type": "link",
+      "text": "Dooijes Sans"
+    },
+    {
+      "type": "link",
+      "text": "Practice Sans"
+    },
+    {
+      "type": "link",
+      "text": "Tilt Script"
+    },
+    {
+      "type": "link",
+      "text": "Grotex Sans"
+    },
+    {
+      "type": "link",
+      "text": "Everyday Sans"
+    },
+    {
+      "type": "link",
+      "text": "Winona Sans"
+    },
+    {
+      "type": "link",
+      "text": "Blanche Sans"
+    },
+    {
+      "type": "link",
+      "text": "Ulrich Sans"
+    },
+    {
+      "type": "link",
+      "text": "Yoko Mono"
+    },
+    {
+      "type": "link",
+      "text": "Dakota Serif"
+    },
+    {
+      "type": "link",
+      "text": "Cart"
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "button",
+      "text": "Close"
+    },
+    {
+      "type": "h1",
+      "text": "@Brand is a Los Angeles type foundry. Type for titles, music, architecture, and the page."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Introducing Afrika Sans and 12 other fonts made for stories, titles and everything in between."
+    },
+    {
+      "type": "link",
+      "text": "Learn More"
+    },
+    {
+      "type": "link",
+      "text": "License Now"
+    },
+    {
+      "type": "p",
+      "text": "Discover our collection"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "h3",
+      "text": "Dooijes Sans available in 4 weights"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "h3",
+      "text": "Ulrich Sans available in 1 weight"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h3",
+      "text": "Ordinary Sans available in 6 weights"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "h3",
+      "text": "Everyday Sans available in 4 weights"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h3",
+      "text": "Dakota Serif available in 1 weight"
+    },
+    {
+      "type": "h3",
+      "text": "Werk Sans available in 4 weights"
+    },
+    {
+      "type": "h3",
+      "text": "Practice Sans available in 9 weights"
+    },
+    {
+      "type": "h3",
+      "text": "Yoko Mono available in 1 weight"
+    },
+    {
+      "type": "h3",
+      "text": "Tilt Script available in 4 weights"
+    },
+    {
+      "type": "h3",
+      "text": "Blanche Sans available in 5 weights"
+    },
+    {
+      "type": "h3",
+      "text": "Grotex Sans available in 3 weights"
+    },
+    {
+      "type": "h3",
+      "text": "Winona Sans available in 5 weights"
+    },
+    {
+      "type": "p",
+      "text": "@Brand is a type foundry founded by Philip Cronerud."
+    },
+    {
+      "type": "button",
+      "text": "Subscribe"
+    },
+    {
+      "type": "p",
+      "text": "Copyright © 2013 – 2026"
+    },
+    {
+      "type": "h3",
+      "text": "Fonts"
+    },
+    {
+      "type": "link",
+      "text": "Log in"
+    },
+    {
+      "type": "h3",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Los Angeles, CA 90046"
+    },
+    {
+      "type": "p",
+      "text": "United States"
+    },
+    {
+      "type": "link",
+      "text": "mail@Brand.com"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "button",
+      "text": "Invert off"
+    },
+    {
+      "type": "button",
+      "text": "All"
+    },
+    {
+      "type": "button",
+      "text": "Sans"
+    },
+    {
+      "type": "button",
+      "text": "Serif"
+    },
+    {
+      "type": "button",
+      "text": "Script"
+    },
+    {
+      "type": "button",
+      "text": "Mono"
+    },
+    {
+      "type": "button",
+      "text": "OK"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://trulytype.com/1-poster.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://trulytype.com/1-drag.png",
+      "alt": ""
+    },
+    {
+      "src": "https://trulytype.com/0-poster.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://trulytype.com/0-drag.png",
+      "alt": ""
+    },
+    {
+      "src": "https://trulytype.com/2-poster.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://trulytype.com/2-drag.png",
+      "alt": ""
+    },
+    {
+      "src": "https://trulytype.com/media/fonts/afrika-sans/afrika_0-3.jpg",
+      "alt": "Afrika Sans Typeface"
+    },
+    {
+      "src": "https://trulytype.com/media/fonts/dooijes-sans/tettorode_0-scaled.jpg",
+      "alt": "Dooijes Sans Typeface"
+    },
+    {
+      "src": "https://trulytype.com/media/fonts/ulrich-sans/ulrich_2.jpg",
+      "alt": "Ulrich Sans Typeface"
+    },
+    {
+      "src": "https://trulytype.com/media/fonts/ordinary-sans/ordinary_0-1.jpg",
+      "alt": "Ordinary Sans Typeface"
+    },
+    {
+      "src": "https://trulytype.com/media/fonts/everyday-sans/001_everyday_0101-1.jpg",
+      "alt": "Everyday Sans Typeface"
+    },
+    {
+      "src": "https://trulytype.com/media/fonts/dakota-serif/dakota_1.jpg",
+      "alt": "Dakota Serif Typeface"
+    }
+  ]
+}

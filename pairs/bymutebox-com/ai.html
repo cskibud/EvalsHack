@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Mutebox</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    background: #f7f6f3;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 60px; }
+
+  /* ---------- Top bar ---------- */
+  .topbar {
+    background: #111;
+    color: #e8e6e1;
+    font-size: 12px;
+    letter-spacing: .04em;
+  }
+  .topbar .wrap {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 26px;
+    height: 40px;
+  }
+  .topbar a { opacity: .8; transition: opacity .2s; }
+  .topbar a:hover { opacity: 1; }
+  .topbar .sep { opacity: .3; }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(247,246,243,.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #e4e1da;
+  }
+  header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 78px;
+  }
+  .logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+  }
+  .logo span { color: #8a8578; font-weight: 400; }
+  nav.mainnav {
+    display: flex;
+    gap: 34px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  nav.mainnav a {
+    position: relative;
+    padding: 6px 0;
+    color: #3a3a3a;
+  }
+  nav.mainnav a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 1.5px;
+    background: #1a1a1a;
+    transition: width .25s ease;
+  }
+  nav.mainnav a:hover::after { width: 100%; }
+  .menu-btn {
+    display: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: 1px solid #1a1a1a;
+    border-radius: 100px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background: #111;
+  }
+  .hero video, .hero img.hero-img {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    opacity: .85;
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 80px;
+    color: #fff;
+    background: linear-gradient(90deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.15) 55%, rgba(0,0,0,0) 100%);
+  }
+  .hero-overlay .eyebrow {
+    font-size: 13px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+    opacity: .85;
+  }
+  .hero-overlay h1 {
+    font-size: 96px;
+    font-weight: 700;
+    letter-spacing: -.04em;
+    line-height: .95;
+    margin-bottom: 26px;
+  }
+  .hero-overlay .tagline {
+    font-size: 22px;
+    font-weight: 300;
+    max-width: 560px;
+    line-height: 1.4;
+  }
+  .hero-overlay .tagline strong { font-weight: 600; }
+
+  /* ---------- Section headings ---------- */
+  .section { padding: 100px 0; }
+  .section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 48px;
+    gap: 40px;
+  }
+  .section-head h2 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -.03em;
+    line-height: 1.1;
+    max-width: 620px;
+  }
+  .section-head p {
+    font-size: 16px;
+    color: #6a655a;
+    max-width: 380px;
+  }
+
+  /* ---------- Feature grid ---------- */
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+  .feature-card {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #e9e6df;
+    aspect-ratio: 16 / 10;
+  }
+  .feature-card img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform .7s cubic-bezier(.2,.7,.2,1);
+  }
+  .feature-card:hover img { transform: scale(1.04); }
+  .feature-card .cap {
+    position: absolute;
+    left: 24px; bottom: 20px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    text-shadow: 0 1px 12px rgba(0,0,0,.5);
+  }
+  .feature-card.tall { aspect-ratio: 4 / 5; }
+  .feature-grid .span2 { grid-column: span 2; }
+
+  .badge {
+    position: absolute;
+    top: 18px; left: 18px;
+    background: #fff;
+    color: #1a1a1a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 100px;
+  }
+
+  /* ---------- Split feature rows ---------- */
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .split + .split { margin-top: 100px; }
+  .split .media {
+    border-radius: 6px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: #e9e6df;
+  }
+  .split .media img { width: 100%; height: 100%; object-fit: cover; }
+  .split .copy h3 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+    margin-bottom: 18px;
+    line-height: 1.15;
+  }
+  .split .copy p {
+    font-size: 17px;
+    color: #5c574c;
+    max-width: 440px;
+  }
+  .split.reverse .media { order: 2; }
+
+  /* ---------- Play video ---------- */
+  .play-section {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    aspect-ratio: 21 / 9;
+    background: #111;
+  }
+  .play-section img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    opacity: .8;
+  }
+  .play-section .play-inner {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    gap: 18px;
+  }
+  .play-btn {
+    width: 92px; height: 92px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.15);
+    border: 1.5px solid rgba(255,255,255,.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .25s, background .25s;
+  }
+  .play-btn:hover { transform: scale(1.06); background: rgba(255,255,255,.28); }
+  .play-btn svg { width: 30px; height: 30px; fill: #fff; margin-left: 4px; }
+  .play-section .play-inner span {
+    font-size: 14px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Download / Quote ---------- */
+  .quote-section {
+    background: #111;
+    color: #f2f0ea;
+    border-radius: 8px;
+    padding: 80px 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+  }
+  .quote-section h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -.03em;
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+  .quote-section .sub {
+    font-size: 16px;
+    color: #a8a396;
+    margin-bottom: 34px;
+  }
+  .download-card {
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 6px;
+    padding: 26px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: background .25s, border-color .25s;
+  }
+  .download-card:hover { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.4); }
+  .download-card .dl-label { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #a8a396; margin-bottom: 6px; }
+  .download-card .dl-title { font-size: 20px; font-weight: 600; }
+  .download-card .dl-icon {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.3);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .download-card .dl-icon svg { width: 18px; height: 18px; fill: #fff; }
+
+  form.quote-form label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #a8a396;
+    margin-bottom: 8px;
+  }
+  form.quote-form .field { margin-bottom: 20px; }
+  form.quote-form input,
+  form.quote-form textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,.25);
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    padding: 8px 0;
+    outline: none;
+    transition: border-color .2s;
+  }
+  form.quote-form input:focus,
+  form.quote-form textarea:focus { border-color: #fff; }
+  form.quote-form textarea { resize: vertical; min-height: 60px; }
+  form.quote-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .human-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #a8a396;
+    margin-bottom: 22px;
+  }
+  .human-check input { width: 16px; height: 16px; accent-color: #fff; }
+  .form-note {
+    font-size: 12px;
+    color: #7d786c;
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #f2f0ea;
+    color: #111;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    padding: 15px 32px;
+    border-radius: 100px;
+    transition: transform .2s, background .2s;
+  }
+  .btn-primary:hover { transform: translateY(-2px); background: #fff; }
+
+  /* ---------- About ---------- */
+  .about-section {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 70px;
+    align-items: center;
+  }
+  .about-section .media {
+    border-radius: 6px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+  .about-section .media img { width: 100%; height: 100%; object-fit: cover; }
+  .about-section h2 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -.03em;
+    line-height: 1.15;
+    margin-bottom: 22px;
+  }
+  .about-section p {
+    font-size: 17px;
+    color: #5c574c;
+    margin-bottom: 26px;
+    max-width: 460px;
+  }
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    padding: 14px 30px;
+    border: 1px solid #1a1a1a;
+    border-radius: 100px;
+    transition: background .2s, color .2s;
+  }
+  .btn-outline:hover { background: #1a1a1a; color: #fff; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: #111;
+    color: #cfcabd;
+    padding: 80px 0 40px;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+  }
+  .footer-top .brand-col .logo { color: #fff; margin-bottom: 20px; }
+  .footer-top .brand-col p {
+    font-size: 14px;
+    color: #8f8a7d;
+    max-width: 300px;
+    line-height: 1.6;
+  }
+  .footer-col h4 {
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #6f6a5e;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 12px; }
+  .footer-col a {
+    font-size: 14px;
+    color: #cfcabd;
+    transition: color .2s;
+  }
+  .footer-col a:hover { color: #fff; }
+  .footer-newsletter {
+    display: flex;
+    gap: 0;
+    margin-top: 8px;
+    border-bottom: 1px solid rgba(255,255,255,.25);
+    max-width: 300px;
+  }
+  .footer-newsletter input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 0;
+    outline: none;
+  }
+  .footer-newsletter button {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    padding: 10px 0 10px 16px;
+  }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 34px;
+    font-size: 13px;
+    color: #6f6a5e;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-bottom .socials { display: flex; gap: 24px; }
+  .footer-bottom .socials a { color: #cfcabd; }
+  .footer-bottom .socials a:hover { color: #fff; }
+
+  /* ---------- Cookie banner ---------- */
+  .cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(920px, calc(100% - 40px));
+    background: #fff;
+    border: 1px solid #e4e1da;
+    border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0,0,0,.18);
+    padding: 26px 30px;
+    z-index: 100;
+    font-size: 13px;
+    color: #3a3a3a;
+  }
+  .cookie-banner .cb-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 14px;
+    gap: 20px;
+  }
+  .cookie-banner .cb-head h3 { font-size: 16px; font-weight: 700; }
+  .cookie-banner .cb-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-bottom: 16px;
+    font-size: 12px;
+  }
+  .cookie-banner .cb-links a { color: #6a655a; text-decoration: underline; text-underline-offset: 2px; }
+  .cookie-banner .cb-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .cookie-banner .cb-tabs button {
+    font-size: 12px;
+    padding: 7px 14px;
+    border-radius: 100px;
+    border: 1px solid #e4e1da;
+    color: #3a3a3a;
+    background: #f7f6f3;
+  }
+  .cookie-banner .cb-tabs button.active { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  .cookie-banner .cb-body {
+    max-height: 150px;
+    overflow-y: auto;
+    margin-bottom: 16px;
+    padding-right: 8px;
+    font-size: 12px;
+    color: #6a655a;
+    line-height: 1.7;
+  }
+  .cookie-banner .cb-body p { margin-bottom: 10px; }
+  .cookie-banner .cb-body a { text-decoration: underline; text-underline-offset: 2px; }
+  .cookie-banner .cb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-end;
+  }
+  .cookie-banner .cb-actions button {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 100px;
+    border: 1px solid #1a1a1a;
+  }
+  .cookie-banner .cb-actions .accept { background: #1a1a1a; color: #fff; }
+  .cookie-banner .cb-actions .reject { background: #fff; color: #1a1a1a; }
+  .cookie-banner .cb-actions .settings { background: #fff; color: #1a1a1a; border-color: #cfcabd; }
+
+  @media (max-width: 1100px) {
+    nav.mainnav { display: none; }
+    .menu-btn { display: inline-block; }
+    .hero-overlay h1 { font-size: 64px; }
+    .quote-section { grid-template-columns: 1fr; padding: 50px 34px; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <a href="#">Leasing</a>
+    <a href="#">Responsibility</a>
+    <a href="#">Downloads</a>
+    <a href="#">Contact</a>
+    <span class="sep">|</span>
+    <a href="#">Dansk</a>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">Brand<span>.</span></a>
+    <nav class="mainnav">
+      <a href="#">Mutebox One</a>
+      <a href="#">Mutebox Pro</a>
+      <a href="#">Mutebox Dual Glass</a>
+      <a href="#">Mutebox Work</a>
+      <a href="#">Mutebox Meet</a>
+    </nav>
+    <button class="menu-btn">Menu</button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <img class="hero-img" src="https://image.mux.com/K1WTQhBzFzlXQYjg58TjbboN3VLrtfTrQcDlCm59NSY/thumbnail.webp?time=0" alt="Mutebox Video">
+  <div class="hero-overlay">
+    <div class="eyebrow">Acoustic Design Solutions</div>
+    <h1>Mutebox</h1>
+    <div class="tagline"><strong>Acoustic Design Solutions</strong><br>that Connect People with Peace.</div>
+  </div>
+</section>
+
+<!-- Product features -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Create focus and flexibility<br>without remodeling.</h2>
+      <p>A Four-Person Think Box</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card span2">
+        <img src="https://image.mux.com/eKW14NMN1vf7r021C3dCnmtD2h02L01PNi6F5ROSrJ65cQ/thumbnail.webp?time=0" alt="Mutebox Video">
+        <span class="cap">A Four-Person Think Box</span>
+      </div>
+
+      <div class="feature-card">
+        <img src="https://image.mux.com/awpjaLCO4L01818zoFyrq4amp1w2b77atmk6LK99TQRs/thumbnail.webp?time=0" alt="Mutebox Video">
+        <span class="badge">New</span>
+        <span class="cap">Eight-Person Meeting Pod</span>
+      </div>
+
+      <div class="feature-card">
+        <img src="https://cdn.sanity.io/images/lvfez1g7/production/952f315d4d1deb2c43577554e88c16077b3e74b1-3840x2160.jpg?crop=&hotspot=&w=3200&h=1800&auto=format" alt="Mutebox">
+        <span class="cap">The Original Mutebox</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Split features -->
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="split">
+      <div class="media">
+        <img src="https://image.mux.com/qpWpz00ScMi02N1801dLPsrtI00BQWeGgbuobOKtotcILfw/thumbnail.webp?time=0" alt="Mutebox Video">
+      </div>
+      <div class="copy">
+        <h3>A-class Noise Reduction</h3>
+        <p>Acoustic Design Solutions that Connect People with Peace.</p>
+      </div>
+    </div>
+
+    <div class="split reverse">
+      <div class="media">
+        <img src="https://image.mux.com/M1oOtrJHMBWNcxrplqVSf02PNyTmfcl8yDsfsUeVEEaY/thumbnail.webp?time=0" alt="Mutebox Video">
+      </div>
+      <div class="copy">
+        <h3>Separate With Style</h3>
+        <p>Create focus and flexibility without remodeling.</p>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="media">
+        <img src="https://image.mux.com/P4HwdIllvXfMGzd1mipKcca7E1tnLh28tBTTh00AMHoY/thumbnail.webp?time=0" alt="Mutebox Video">
+      </div>
+      <div class="copy">
+        <h3>Let The Light Shine Through</h3>
+        <p>A Four-Person Think Box</p>
+      </div>
+    </div>
+
+    <div class="split reverse">
+      <div class="media">
+        <img src="https://image.mux.com/gwFDfKyn9nmQbZo2Wz2acSMLHMkE302am8UChWZWUdB00/thumbnail.webp?time=0" alt="Mutebox Video">
+      </div>
+      <div class="copy">
+        <h3>Have a Seat</h3>
+        <p>Eight-Person Meeting Pod</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Play video -->
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="play-section">
+      <img src="https://image.mux.com/OIdH6BkDSxFWABPXziEtXa02kA02oxf3BqDIy9GOH7lS00/thumbnail.webp?time=0" alt="Mutebox Video">
+      <div class="play-inner">
+        <button class="play-btn" aria-label="Play video">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <span>Play video</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Download + Quote -->
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="quote-section">
+      <div>
+        <h2>Download</h2>
+        <p class="sub">Product Catalogue</p>
+        <a href="#" class="download-card">
+          <div>
+            <div class="dl-label">PDF</div>
+            <div class="dl-title">Product Catalogue</div>
+          </div>
+          <div class="dl-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12l4-4 1.4 1.4L12 18l-5.4-5.6L8 11l4 4V3h0zM5 19h14v2H5z"/></svg>
+          </div>
+        </a>
+      </div>
+
+      <div>
+        <h2>Request Quote</h2>
+        <p class="sub">We Will Respond Within 24 Hours</p>
+        <form class="quote-form" onsubmit="return false;">
+          <div class="row">
+            <div class="field">
+              <label>Name</label>
+              <input type="text" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input type="email" placeholder="you@company.com">
+            </div>
+          </div>
+          <div class="field">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your project"></textarea>
+          </div>
+          <div class="human-check">
+            <input type="checkbox" id="human">
+            <label for="human" style="margin:0;text-transform:none;letter-spacing:0;font-size:13px;color:#a8a396;">Don't fill this out if you're human:</label>
+          </div>
+          <p class="form-note">Mutebox ApS uses the information provided to contact you about our products and services. You can unsubscribe at any time via email. For more details, see our privacy policy.</p>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="about-section">
+      <div class="media">
+        <img src="https://image.mux.com/3rF02uBGVTue6ZJgjugUhSYmHL02h9JKmaXbUSgXqsqFM/thumbnail.webp?time=0" alt="Mutebox Video">
+      </div>
+      <div>
+        <h2>Founded in Denmark with the purpose of bringing clarity, focus, and balance to the workplace.</h2>
+        <p>Need help? Our experts are here to support you and provide the best advice on products, solutions, and acoustics optimization for your workspace.</p>
+        <a href="#" class="btn-outline">About Mutebox</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand-col">
+        <div class="logo">Brand<span style="color:#8f8a7d;">.</span></div>
+        <p>Founded in Denmark with the purpose of bringing clarity, focus, and balance to the workplace.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#">Visit Our Showrooms</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Downloads</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Cookie and Privacy Policy</a></li>
+          <li><a href="#">Image bank</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+4571969400">+45 71 96 94 00</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+        <h4 style="margin-top:28px;">Sign Up to Our Newsletter</h4>
+        <div class="footer-newsletter">
+          <input type="email" placeholder="Your email">
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright 2026</span>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cookie banner -->
+<div class="cookie-banner">
+  <div class="cb-head">
+    <h3>Samtykke</h3>
+    <div class="cb-links">
+      <a href="#">Detaljer</a>
+      <a href="#">[#IABV2SETTINGS#]</a>
+      <a href="#">Om</a>
+      <a href="#">her</a>
+    </div>
+  </div>
+  <p style="margin-bottom:14px;font-size:14px;">Velbekomme.</p>
+  <div class="cb-tabs">
+    <button class="active">Nødvendig 21</button>
+    <button>Præferencer 0</button>
+    <button>Statistik 24</button>
+    <button>Marketing 42</button>
+    <button>Uklassificeret 26</button>
+  </div>
+  <div class="cb-body">
+    <p>Nogle af de data, der indsamles af denne udbyder, er til personalisering og måling af reklameeffektivitet. Udbyderen kan bruge IP-adresserne til måling og personalisering af annoncer.</p>
+    <p>
+      <a href="#">Dreamdata 5</a> ·
+      <a href="#">Få mere at vide om denne udbyder</a> ·
+      <a href="#">Google 1</a> ·
+      <a href="#">HubSpot 1</a> ·
+      <a href="#">LinkedIn 1</a> ·
+      <a href="#">hsadspixel.net hs-banner.com linkedin.com 8</a> ·
+      <a href="#">ss.mutebox.dk sst.Brand.com consent.cookiebot.com 4</a> ·
+      <a href="#">www.mutebox.dk 1</a>
+    </p>
+    <p>Vi bruger ikke cookies af denne type.</p>
+    <p>
+      <a href="#">Dreamdata 2</a> ·
+      <a href="#">Hotjar 3</a> ·
+      <a href="#">HubSpot 5</a> ·
+      <a href="#">Microsoft 4</a> ·
+      <a href="#">Brand.com mutebox.dk 4</a> ·
+      <a href="#">mutebox.dk 2</a> ·
+      <a href="#">sst.Brand.com ss.mutebox.dk 4</a>
+    </p>
+    <p>
+      <a href="#">Meta Platforms, Inc. 4</a> ·
+      <a href="#">Dreamdata 9</a> ·
+      <a href="#">Google 3</a> ·
+      <a href="#">LinkedIn 2</a> ·
+      <a href="#">Microsoft 13</a> ·
+      <a href="#">lftracker.leadfeeder.com 5</a> ·
+      <a href="#">ss.mutebox.dk 2</a> ·
+      <a href="#">tr-rc.lfeeder.com 1</a>
+    </p>
+    <p>
+      <a href="#">image.mux.com 22</a> ·
+      <a href="#">www.Brand.com www.mutebox.dk 4</a> ·
+      <a href="#">Samtykke på tværs af domæner 2</a> ·
+      <a href="#">Brand.com</a> ·
+      <a href="#">mutebox.dk</a> ·
+      <a href="#">Cookiebot</a>
+    </p>
+    <p>
+      <a href="#">[#IABV2_LABEL_PURPOSES#]</a> ·
+      <a href="#">[#IABV2_LABEL_FEATURES#]</a> ·
+      <a href="#">[#IABV2_LABEL_PARTNERS#]</a>
+    </p>
+  </div>
+  <div class="cb-actions">
+    <button class="reject">Afvis</button>
+    <button class="settings">Nødvendige</button>
+    <button class="settings">Tilpas</button>
+    <button class="accept">Accepter</button>
+  </div>
+</div>
+
+</body>
+</html>

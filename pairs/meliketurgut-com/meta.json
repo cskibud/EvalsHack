@@ -1,0 +1,14 @@
+{
+  "pair_id": "meliketurgut-com",
+  "url": "https://meliketurgut.com/",
+  "page_type": "portfolio",
+  "brand": "meliketurgut",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.71
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

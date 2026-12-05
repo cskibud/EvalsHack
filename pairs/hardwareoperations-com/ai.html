@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Vincent, 3D Motion Designer</title>
+<style>
+  :root{
+    --bg:#0d0d0f;
+    --fg:#f2f0ec;
+    --muted:#8a8781;
+    --line:#26262b;
+    --accent:#e8ff47;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--fg);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1440px;margin:0 auto;padding:0 80px;}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    backdrop-filter:blur(14px);
+    background:rgba(13,13,15,.72);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    max-width:1440px;margin:0 auto;padding:22px 80px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .brand{
+    font-size:15px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  }
+  .brand span{color:var(--accent);}
+  .nav-links{display:flex;gap:38px;align-items:center;}
+  .nav-links a{
+    color:var(--muted);text-decoration:none;font-size:13px;letter-spacing:.06em;
+    transition:color .3s ease;position:relative;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;
+    background:var(--accent);transition:width .35s ease;
+  }
+  .nav-links a:hover{color:var(--fg);}
+  .nav-links a:hover::after{width:100%;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+    padding-top:120px;padding-bottom:80px;position:relative;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(circle at 78% 28%, rgba(232,255,71,.09), transparent 42%),
+      radial-gradient(circle at 18% 78%, rgba(120,120,255,.06), transparent 45%);
+  }
+  .hero h2{
+    font-size:clamp(48px,7.4vw,112px);
+    line-height:.98;letter-spacing:-.035em;font-weight:600;
+    max-width:14ch;position:relative;
+  }
+  .hero h2 .star{
+    color:var(--accent);display:inline-block;
+    animation:spin 9s linear infinite;
+    transform-origin:50% 52%;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
+
+  .hero p{
+    position:relative;
+    margin-top:28px;max-width:640px;
+    font-size:clamp(16px,1.35vw,19px);line-height:1.65;color:var(--muted);
+  }
+  .hero p:first-of-type{
+    margin-top:56px;color:var(--fg);font-size:clamp(18px,1.6vw,23px);
+    line-height:1.55;
+  }
+  .hero p strong{color:var(--fg);font-weight:500;}
+
+  /* reveal animation */
+  .reveal{
+    opacity:0;transform:translateY(26px);
+    animation:rise .9s cubic-bezier(.22,1,.36,1) forwards;
+  }
+  @keyframes rise{to{opacity:1;transform:translateY(0);}}
+  .d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.31s}
+  .d4{animation-delay:.44s}.d5{animation-delay:.57s}
+
+  /* ---------- SERVICES ---------- */
+  .services{
+    padding:120px 0 40px;border-top:1px solid var(--line);
+  }
+  .services-head{
+    display:flex;justify-content:space-between;align-items:baseline;
+    margin-bottom:56px;gap:40px;
+  }
+  .services-head span{
+    font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);
+  }
+  .service-list{display:flex;flex-direction:column;}
+  .service{
+    display:grid;grid-template-columns:80px 1fr 300px;
+    align-items:center;gap:32px;
+    padding:36px 8px;border-top:1px solid var(--line);
+    text-decoration:none;color:inherit;
+    transition:padding-left .4s cubic-bezier(.22,1,.36,1), background .4s ease;
+    position:relative;
+  }
+  .service:last-child{border-bottom:1px solid var(--line);}
+  .service::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:0;
+    background:linear-gradient(90deg,rgba(232,255,71,.07),transparent);
+    transition:width .5s cubic-bezier(.22,1,.36,1);
+  }
+  .service:hover{padding-left:26px;}
+  .service:hover::before{width:100%;}
+  .service .idx{
+    font-size:13px;color:var(--muted);letter-spacing:.1em;
+    transition:color .3s ease;
+  }
+  .service:hover .idx{color:var(--accent);}
+  .service .title{
+    font-size:clamp(22px,2.4vw,34px);letter-spacing:-.02em;font-weight:500;
+    transition:transform .4s cubic-bezier(.22,1,.36,1);
+  }
+  .service .tag{
+    font-size:13px;color:var(--muted);letter-spacing:.05em;text-align:right;
+    transition:color .3s ease, transform .4s cubic-bezier(.22,1,.36,1);
+  }
+  .service:hover .tag{color:var(--fg);transform:translateX(-6px);}
+
+  /* ---------- CONTACT ---------- */
+  .contact{
+    padding:150px 0 90px;border-top:1px solid var(--line);position:relative;
+  }
+  .contact::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(circle at 50% 0%, rgba(232,255,71,.07), transparent 55%);
+  }
+  .contact h2{
+    position:relative;
+    font-size:clamp(38px,5.4vw,80px);line-height:1.02;letter-spacing:-.035em;
+    font-weight:600;max-width:16ch;
+  }
+  .contact h2 em{font-style:normal;color:var(--accent);}
+  .contact-cta{
+    position:relative;
+    display:inline-flex;align-items:center;gap:14px;
+    margin-top:48px;padding:20px 34px;
+    border:1px solid var(--line);border-radius:100px;
+    color:var(--fg);text-decoration:none;
+    font-size:15px;letter-spacing:.04em;
+    transition:background .35s ease,color .35s ease,border-color .35s ease,transform .35s ease;
+  }
+  .contact-cta:hover{
+    background:var(--accent);color:#0d0d0f;border-color:var(--accent);
+    transform:translateY(-3px);
+  }
+  .contact-cta .arrow{transition:transform .35s ease;}
+  .contact-cta:hover .arrow{transform:translateX(5px);}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid var(--line);padding:64px 0 48px;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;
+  }
+  .foot-col h4{
+    font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--muted);font-weight:500;margin-bottom:22px;
+  }
+  .foot-col ul{list-style:none;display:flex;flex-direction:column;gap:14px;}
+  .foot-col a{
+    color:var(--fg);text-decoration:none;font-size:15px;letter-spacing:.01em;
+    transition:color .3s ease;display:inline-block;
+  }
+  .foot-col a:hover{color:var(--accent);}
+  .foot-col a.mail{color:var(--accent);}
+  .foot-col a.mail:hover{opacity:.75;}
+  .foot-bottom{
+    margin-top:64px;padding-top:28px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;gap:24px;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  }
+  .foot-bottom .legal{display:flex;gap:28px;}
+  .foot-bottom .legal a{color:var(--muted);text-decoration:none;transition:color .3s ease;}
+  .foot-bottom .legal a:hover{color:var(--fg);}
+
+  @media (max-width:900px){
+    .wrap,.nav{padding-left:28px;padding-right:28px;}
+    .service{grid-template-columns:48px 1fr;gap:16px;}
+    .service .tag{grid-column:2;text-align:left;}
+    .foot-grid{grid-template-columns:1fr;}
+    .foot-bottom{flex-direction:column;align-items:flex-start;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="brand">Brand<span>.</span></div>
+    <div class="nav-links">
+      <a href="mailto:vincent@Brand.com">→ vincent@Brand.com</a>
+      <a href="#contact">→ get in touch</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2 class="reveal d1">Visualizing future relics <span class="star">*</span></h2>
+    <p class="reveal d2">Hi, I am Vincent , a 3D motion designer and animation director, focused on high-end product visualization and animation.</p>
+    <p class="reveal d3">I’ve been a freelance motion designer for close to a decade, working on a wide variety of branding, advertising and product visualization projects, for clients big and small.</p>
+    <p class="reveal d4">My approach is built around strong concepts, intentional restraint and detail-oriented craft. Helping great products to cut through the noise of crowded markets, one frame at a time.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <div class="services-head reveal d5">
+      <span>Selected offerings</span>
+      <span>04 — Disciplines</span>
+    </div>
+    <div class="service-list">
+      <a class="service" href="#contact">
+        <span class="idx">01</span>
+        <span class="title">a. Short-form product films</span>
+        <span class="tag">Film &amp; Motion</span>
+      </a>
+      <a class="service" href="#contact">
+        <span class="idx">02</span>
+        <span class="title">b. Stills and video for launches &amp; campaigns</span>
+        <span class="tag">Launch &amp; Campaign</span>
+      </a>
+      <a class="service" href="#contact">
+        <span class="idx">03</span>
+        <span class="title">c. Concept, art &amp; animation direction</span>
+        <span class="tag">Creative Sparring</span>
+      </a>
+      <a class="service" href="#contact">
+        <span class="idx">04</span>
+        <span class="title">d. Freelance Support</span>
+        <span class="tag">two more hands</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Let’s talk about your <em>project</em></h2>
+    <a class="contact-cta" href="mailto:vincent@Brand.com">Email me <span class="arrow">→</span></a>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a class="mail" href="mailto:vincent@Brand.com">Email Vincent →</a></li>
+          <li><a href="mailto:vincent@Brand.com">vincent@Brand.com →</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Social</h4>
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram ↗</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Imprint</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">GTC</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Brand — Vincent</span>
+      <div class="legal">
+        <a href="#">Imprint</a>
+        <a href="#">Privacy</a>
+        <a href="#">GTC</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

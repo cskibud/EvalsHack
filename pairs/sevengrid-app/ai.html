@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — A calm habit tracker</title>
+<style>
+  :root{
+    --bg:#f4f1ea;
+    --surface:#ffffff;
+    --ink:#1d1c1a;
+    --muted:#6b675f;
+    --line:#e2ddd2;
+    --accent:#3f6b52;
+    --accent-soft:#e6ede7;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(29,28,26,.04),0 8px 24px rgba(29,28,26,.06);
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:"Fraunces","Georgia",serif;font-weight:600;letter-spacing:-.01em;line-height:1.15;margin:0 0 .5em;}
+  h1{font-size:56px;letter-spacing:-.02em;}
+  h2{font-size:38px;}
+  h3{font-size:24px;}
+  h4{font-size:19px;font-family:inherit;font-weight:600;letter-spacing:0;}
+  p{margin:0 0 1em;}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s;}
+  a:hover{border-bottom-color:var(--accent);}
+  img{max-width:100%;display:block;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  li{margin-bottom:.35em;}
+
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:100;}
+  .skip:focus{left:0;}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px;}
+
+  /* Nav */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,241,234,.85);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:14px 32px;
+    display:flex;align-items:center;gap:28px;justify-content:space-between;
+  }
+  .brand-word{font-family:"Fraunces",serif;font-size:24px;font-weight:700;letter-spacing:-.02em;}
+  .nav-links{display:flex;align-items:center;gap:22px;font-size:15px;color:var(--muted);flex-wrap:wrap;justify-content:flex-end;}
+  .nav-links a{color:var(--muted);}
+  .nav-links a:hover{color:var(--ink);}
+  .rating{color:var(--ink);font-weight:500;}
+
+  /* Hero */
+  .hero{padding:72px 0 40px;}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;}
+  .eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px;}
+  .hero h1{font-size:56px;max-width:14ch;}
+  .hero .lead{font-size:20px;color:var(--muted);max-width:46ch;}
+  .badges{display:flex;align-items:center;gap:16px;margin-top:28px;flex-wrap:wrap;}
+  .badges img{height:52px;width:auto;}
+  .badges .qr{height:76px;}
+  .micro{font-size:14px;color:var(--muted);margin-top:16px;}
+
+  /* Phone mock */
+  .phone{
+    background:var(--surface);
+    border:10px solid #1d1c1a;
+    border-radius:44px;
+    box-shadow:var(--shadow);
+    padding:22px 18px 26px;
+    max-width:360px;
+    margin:0 auto;
+    position:relative;
+  }
+  .phone::before{
+    content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);
+    width:90px;height:8px;border-radius:6px;background:#1d1c1a;opacity:.85;
+  }
+  .phone-top{display:flex;justify-content:space-between;align-items:center;margin:14px 0 6px;font-size:13px;color:var(--muted);}
+  .seg{display:flex;gap:6px;background:var(--bg);border-radius:999px;padding:4px;margin:10px 0 16px;}
+  .seg button{
+    flex:1;border:0;background:transparent;padding:8px 12px;border-radius:999px;
+    font:inherit;font-size:14px;color:var(--muted);cursor:pointer;transition:background .2s,color .2s;
+  }
+  .seg button.active{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06);}
+  .seg button:hover{color:var(--ink);}
+  .date-line{font-size:13px;color:var(--muted);margin-bottom:14px;}
+  .grid-head{display:grid;grid-template-columns:1.4fr repeat(7,1fr);gap:6px;font-size:11px;color:var(--muted);text-align:center;margin-bottom:8px;}
+  .grid-head span:first-child{text-align:left;}
+  .habit-row{display:grid;grid-template-columns:1.4fr repeat(7,1fr);gap:6px;align-items:center;margin-bottom:8px;}
+  .habit-name{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .cell{
+    aspect-ratio:1;border-radius:7px;background:var(--bg);border:1px solid var(--line);
+    cursor:pointer;transition:background .15s,border-color .15s,transform .1s;
+  }
+  .cell:hover{transform:scale(1.08);border-color:var(--accent);}
+  .cell.filled{background:var(--accent);border-color:var(--accent);}
+  .cell.filled.soft{background:var(--accent-soft);border-color:var(--accent-soft);}
+  .cell.skipped{background:transparent;border:1px dashed var(--muted);}
+  .cell.over{background:#d9d4c8;border-color:#d9d4c8;}
+  .phone-caption{font-size:12px;color:var(--muted);text-align:center;margin-top:14px;}
+
+  /* Sections */
+  section{padding:64px 0;}
+  .section-head{max-width:640px;margin-bottom:40px;}
+  .section-head .eyebrow{margin-bottom:12px;}
+  .muted{color:var(--muted);}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);}
+
+  /* Two column feature */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+
+  /* Themes */
+  .themes-list{display:flex;flex-direction:column;gap:18px;}
+  .theme-swatch{display:flex;align-items:center;gap:14px;}
+  .dot{width:22px;height:22px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.08);}
+
+  /* Habit types */
+  .types{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .type-card h4{margin-bottom:6px;}
+  .type-card .demo{display:flex;gap:5px;margin:14px 0;}
+  .type-card .demo .cell{width:22px;height:22px;aspect-ratio:auto;}
+
+  /* How it works */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .step-num{font-family:"Fraunces",serif;font-size:15px;color:var(--accent);font-weight:600;margin-bottom:8px;}
+
+  /* Streak compare */
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+  .compare .card h3{margin-bottom:14px;}
+  .compare .card.bad{background:#f7f4ee;}
+  .compare .card.good{background:var(--accent-soft);border-color:transparent;}
+  .compare ul{list-style:none;padding:0;}
+  .compare li{padding-left:26px;position:relative;margin-bottom:10px;}
+  .compare .bad li::before{content:"✕";position:absolute;left:0;color:#b06a5a;font-size:13px;top:3px;}
+  .compare .good li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-size:13px;top:3px;}
+  .pill{display:inline-block;font-size:13px;padding:4px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted);margin-bottom:14px;}
+
+  /* Reflection */
+  .reflection-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+  .screens-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .screens-pair img{border-radius:14px;box-shadow:var(--shadow);}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;}
+  figure{margin:0;}
+  figure img{border-radius:14px;box-shadow:var(--shadow);width:100%;}
+  figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center;}
+
+  /* Widgets */
+  .widgets{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .widget-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .control-rail{background:var(--bg);border-radius:var(--radius);padding:22px;margin-top:20px;}
+  .control-rail .row{margin-bottom:16px;}
+  .control-rail .row:last-child{margin-bottom:0;}
+  .control-rail label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px;}
+  .control-rail .chips{display:flex;gap:6px;flex-wrap:wrap;}
+  .chips button{border:1px solid var(--line);background:var(--surface);padding:5px 12px;border-radius:999px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s;}
+  .chips button:hover{border-color:var(--accent);}
+  .chips button.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+  /* Privacy */
+  .privacy{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  .privacy .card ul{list-style:none;padding:0;}
+  .privacy .card li{padding-left:24px;position:relative;}
+  .privacy .card li::before{content:"·";position:absolute;left:6px;color:var(--accent);font-weight:700;}
+
+  /* Footer */
+  footer{padding:56px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;}
+  .footer-links{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:16px;}
+  .footer-links a{color:var(--muted);}
+
+  .quote{font-family:"Fraunces",serif;font-size:24px;line-height:1.4;font-style:italic;margin:0 0 12px;}
+  .source{font-size:14px;color:var(--muted);}
+
+  @media (max-width:900px){
+    .hero-grid,.split,.compare,.reflection-grid,.widget-grid,.privacy,.types,.steps,.gallery{grid-template-columns:1fr;}
+    h1,.hero h1{font-size:40px;}
+    h2{font-size:30px;}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand-word">Brand</div>
+    <nav class="nav-links">
+      <span class="rating">5.0 stars from 105 ratings on Google Play</span>
+      <a href="#demo">Skip the demo</a>
+      <a href="#reflection">How was your week?</a>
+      <a href="#">EN</a>
+      <a href="#">DE</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">A calm habit tracker</div>
+          <h1>Your whole week, on one screen.</h1>
+          <p class="lead">Mark what you did and move on. No streaks to break. No guilt.</p>
+          <div class="badges">
+            <a href="#"><img src="https://sevengrid.app/assets/badges/app-store-black.svg" alt="Download on the App Store"></a>
+            <a href="#"><img src="https://sevengrid.app/assets/badges/google-play-black.png" alt="Get it on Google Play"></a>
+            <a href="#"><img class="qr" src="https://sevengrid.app/assets/badges/qr-get-en.svg" alt="QR code for your phone: opens the App Store or Google Play"></a>
+          </div>
+          <p class="micro">No account · Privacy first · Free with three habits, no subscription</p>
+        </div>
+
+        <div class="phone" aria-label="Interactive week grid preview">
+          <div class="phone-top">
+            <span>Brand</span>
+            <span>Week 49</span>
+          </div>
+          <div class="seg">
+            <button class="active">Week</button>
+            <button>Today</button>
+          </div>
+          <div class="date-line">Saturday, December 5, 2026 · Week 49</div>
+          <div class="grid-head">
+            <span></span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+          </div>
+          <div class="habit-row">
+            <span class="habit-name">Read</span>
+            <div class="cell filled"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell filled"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+          <div class="habit-row">
+            <span class="habit-name">Walk</span>
+            <div class="cell filled"></div><div class="cell filled"></div><div class="cell skipped"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+          <div class="habit-row">
+            <span class="habit-name">Water</span>
+            <div class="cell filled"></div><div class="cell filled soft"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell over"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+          <div class="phone-caption">Go ahead, tap a cell. That’s the whole interaction. Week and Today are both real.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Themes -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">Twenty themes</div>
+        <h2>One page, twenty moods.</h2>
+        <p>Twenty themes. Pick one and the whole page follows, the phone above included.</p>
+        <div class="themes-list">
+          <div class="theme-swatch"><span class="dot" style="background:#3f6b52"></span><span>Aurora · Free</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <p style="margin:0">It’s week 49. Two days of this week are still open.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Day up close -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">The day, up close</div>
+        <h2>One screen for the day .</h2>
+        <p>For everyone who has installed a habit tracker, then deleted it a week later.</p>
+        <p>No tabs, no dashboards, no daily summaries. Glance at the week Monday morning, then get on with your day.</p>
+        <p><a href="#demo">Try the Today list in the phone above.</a></p>
+      </div>
+      <div class="card">
+        <p style="margin:0">Pick a color for a habit. It stays that color in every theme.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Habit types -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Mon Tue Wed Thu Fri Sat Sun</div>
+      </div>
+      <div class="types">
+        <div class="type-card card">
+          <h4>Once a day</h4>
+          <p>Tap and the cell fills. Miss one and the cell simply stays empty.</p>
+          <div class="demo">
+            <div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+        </div>
+        <div class="type-card card">
+          <h4>A daily target</h4>
+          <p>Three glasses a day: each tap fills the cell a step further. A good day can run past the target if you let it: a quiet 4, never a demand.</p>
+          <div class="demo">
+            <div class="cell filled"></div><div class="cell filled soft"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell over"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+        </div>
+        <div class="type-card card">
+          <h4>At most</h4>
+          <p>Cutting back is a goal too: at most one a day. Days inside the limit fill; one day over turns a soft gray.</p>
+          <div class="demo">
+            <div class="cell filled"></div><div class="cell filled"></div><div class="cell over"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:28px">The three sample weeks are live, tap a day or two.</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h3>How it works</h3>
+      </div>
+      <div class="steps">
+        <div class="card">
+          <div class="step-num">01</div>
+          <h4>Add a few habits.</h4>
+          <p>Name and color are enough. Goals, amounts and reminders come when you need them.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">02</div>
+          <h4>Tap the days you did them.</h4>
+          <p>A tap a day is the whole job. Missed yesterday? Fill it in over coffee, the week stays open to edits.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">03</div>
+          <h4>See the whole week at a glance.</h4>
+          <p>One row per habit, seven columns. One look and you know where the week stands; the app leaves the rest of your day alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Streak compare -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">No streaks, no guilt</div>
+        <h2>A missed day is just a gap. Not a reset.</h2>
+        <p>Streaks turn habit tracking into a game you can lose. A perfect run, until one day gets in the way, and suddenly stopping feels smarter than carrying on.</p>
+      </div>
+      <div class="compare">
+        <div class="card bad">
+          <h3>With a streak counter</h3>
+          <span class="pill">Streak 4 · 2 days lost</span>
+          <ul>
+            <li>A chain you can break</li>
+            <li>Miss one day, back to zero</li>
+            <li>Skip today, start fresh tomorrow</li>
+            <li>Pressure dressed up as progress</li>
+          </ul>
+        </div>
+        <div class="card good">
+          <h3>With Brand</h3>
+          <span class="pill">This week 6/7 · nothing lost</span>
+          <ul>
+            <li>Your whole week on one screen</li>
+            <li>A missed day stays a calm gap</li>
+            <li>Pick up wherever you left off</li>
+            <li>Steady progress that actually stays</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:24px">Try it: tap a day and see what each side makes of the gap.</p>
+    </div>
+  </section>
+
+  <!-- Reading / skip -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <h3>Reading · every day</h3>
+        <ul>
+          <li>Empty: missed</li>
+          <li>Stroke: deliberately skipped</li>
+        </ul>
+        <p>Wednesday just stays empty. No reset, no red, no counter falling to zero. Habits form over weeks, not in a perfect chain, and one day does not erase the ones behind it.</p>
+        <p>Sick, traveling, just resting? Mark the day as skipped: a quiet stroke shows it was a rest day, not a missed one, and the reminder pauses. A standing rest day works too: no gym on Fridays, set it once, and every Friday rests on its own.</p>
+      </div>
+      <div class="card">
+        <h3>The other direction</h3>
+        <p>Some habits are about less, not more.</p>
+        <p><strong>Coffee · at most 1 a day</strong></p>
+        <p>Flip the goal direction to At most: 1 coffee a day, takeout on 2 days a week at most. At or under the limit counts as a win. A day over just dims a little, never red, never a punishment.</p>
+        <p class="muted">Study</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section>
+    <div class="wrap">
+      <div class="card" style="max-width:820px;margin:0 auto">
+        <p>People who see their broken streak carry on measurably less often afterwards. It hits hardest when they blame themselves for the lapse.</p>
+        <p><a href="#">On or Off Track: How (Broken) Streaks Affect Consumer Decisions</a></p>
+        <figcaption>Review</figcaption>
+        <p class="quote">“I’ve tried a lot of habit trackers, but Brand is the first one that actually feels calm instead of stressful.”</p>
+        <p class="source"><a href="#">Google Play</a></p>
+        <p>The problem is the mechanic, never you.</p>
+        <p><a href="#">The longer story Why I built a habit tracker without streaks, sources included.</a></p>
+        <p><a href="#">The Streak Graveyard Bury your broken streak. It gets a proper eulogy.</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Year -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>A year where nothing resets to zero.</h2>
+      </div>
+      <div class="gallery" style="grid-template-columns:repeat(3,1fr)">
+        <figure>
+          <div class="card" style="padding:0;overflow:hidden">
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:3px;padding:18px">
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div>
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell skipped" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div>
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div>
+            </div>
+          </div>
+          <figcaption>Read</figcaption>
+        </figure>
+        <figure>
+          <div class="card" style="padding:0;overflow:hidden">
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:3px;padding:18px">
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div>
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell skipped" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div>
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div>
+            </div>
+          </div>
+          <figcaption>Walk</figcaption>
+        </figure>
+        <figure>
+          <div class="card" style="padding:0;overflow:hidden">
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:3px;padding:18px">
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled soft" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell over" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div>
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell" style="aspect-ratio:1"></div>
+              <div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell skipped" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div><div class="cell filled" style="aspect-ratio:1"></div>
+            </div>
+          </div>
+          <figcaption>Drink water</figcaption>
+        </figure>
+      </div>
+      <p class="muted" style="margin-top:24px;text-align:center">Three habits, a year each, one column per week. Every gap is still on the page, and so is every day around it.</p>
+    </div>
+  </section>
+
+  <!-- Reflection -->
+  <section id="reflection">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Weekly reflection</div>
+        <h2>Tracking is easy. Reflection is the hard part.</h2>
+      </div>
+      <div class="reflection-grid">
+        <div>
+          <p>Habit trackers count what you did. Brand asks what it meant .</p>
+          <p>When the week ends, one unhurried screen waits before the next one starts. The questions never change.</p>
+          <p>Less “I tracked my habits,” more “here’s what my week was actually like.”</p>
+          <p>A weekly ritual, written by you, for you. No grade at the end, just an honest look back, nothing to catch up on, and never a blank page.</p>
+        </div>
+        <div class="screens-pair">
+          <figure>
+            <img src="https://sevengrid.app/assets/screens/reflection.webp" alt="A saved weekly reflection in the app: the three answers, a mood scale from heavy to light, and that week's entries with their amounts and durations.">
+          </figure>
+          <figure>
+            <img src="https://sevengrid.app/assets/screens/reflection.light.webp" alt="A saved weekly reflection in the app: the three answers, a mood scale from heavy to light, and that week's entries with their amounts and durations.">
+          </figure>
+        </div>
+      </div>
+      <figcaption style="text-align:center;margin-top:28px">Three questions, two minutes</figcaption>
+      <div class="card" style="max-width:820px;margin:32px auto 0">
+        <p>Call-center trainees who closed each day with fifteen minutes of written reflection scored 23 percent better on the final test than the group that spent the time on more practice.</p>
+        <p><a href="#">Learning by Thinking: How Reflection Can Spur Progress Along the Learning Curve</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="demo">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">See it in action</div>
+        <h2>A look inside.</h2>
+        <p>Real screens, not renderings. Any of them opens full size. The reflection screen itself is up top.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/grid.webp" alt="The weekly grid screen in Brand.">
+        </figure>
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/grid.light.webp" alt="The weekly grid screen in Brand.">
+        </figure>
+        <figcaption>The weekly grid</figcaption>
+
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/detail.webp" alt="A habit detail screen with its year heatmap.">
+        </figure>
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/detail.light.webp" alt="A habit detail screen with its year heatmap.">
+        </figure>
+        <figcaption>One habit, all year</figcaption>
+
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/themes.webp" alt="The theme catalog, with the light, dark and OLED families.">
+        </figure>
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/themes.light.webp" alt="The theme catalog, with the light, dark and OLED families.">
+        </figure>
+        <figcaption>Twenty themes</figcaption>
+
+        <figure>
+          <img src="https://sevengrid.app/assets/screens/stats.webp" alt="The weekly stats screen: one bar per weekday, one row per habit.">
+        </figure>
+        <figcaption>Weekly stats Pro</figcaption>
+      </div>
+      <figcaption style="text-align:center;margin-top:20px">Every week you wrote</figcaption>
+      <p style="text-align:center;margin-top:16px"><a href="#">The app in 28 seconds</a></p>
+    </div>
+  </section>
+
+  <!-- Widgets -->
+  <section class="widgets">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">On your home screen</div>
+        <h2>Check off without opening the app.</h2>
+        <p>Five widgets put Brand on your home screen: the week grid, a single habit row, the Today checklist, a clock that carries the habits you pick and a history heatmap. Three of them sit here, rebuilt like the phone above. Widgets are Android-only for now.</p>
+      </div>
+      <div class="widget-grid">
+        <div class="phone" aria-label="Widget preview">
+          <div class="phone-top"><span>Brand</span><span>Widgets</span></div>
+          <div class="seg">
+            <button class="active">Clock and history</button>
+            <button>Week grid</button>
+          </div>
+          <div class="card" style="padding:18px;margin-bottom:14px">
+            <div style="font-family:'Fraunces',serif;font-size:34px;letter-spacing:-.02em">9:41</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px">In view</div>
+          </div>
+          <div class="card" style="padding:18px">
+            <div class="grid-head"><span></span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+            <div class="habit-row">
+              <span class="habit-name">Read</span>
+              <div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell"></div>
+            </div>
+            <div class="habit-row">
+              <span class="habit-name">Walk</span>
+              <div class="cell filled"></div><div class="cell"></div><div class="cell filled"></div><div class="cell filled"></div><div class="cell"></div><div class="cell filled"></div><div class="cell"></div>
+            </div>
+          </div>
+          <div class="phone-caption">Go ahead and tap: the grid and the clock check off today’s cell. Theme, background, clock design and wallpaper are all set right here in the little control rail.</div>
+        </div>
+
+        <div>
+          <ul>
+            <li>In view</li>
+          </ul>
+          <figcaption>The clock keeps real time and carries your pick, the heatmap rests</figcaption>
+          <figcaption>The week grid, today’s column checks off</figcaption>
+
+          <div class="control-rail">
+            <div class="row">
+              <label>Theme</label>
+              <div class="chips"><button class="active">Aurora</button><button>Dusk</button><button>Moss</button></div>
+            </div>
+            <div class="row">
+              <label>Background</label>
+              <p class="muted" style="font-size:13px;margin:0">Straight from the app: 0% is the solid card, 100% removes it entirely. Applies to all widgets.</p>
+            </div>
+            <div class="row">
+              <label>Clock design</label>
+              <div class="chips">
+                <button class="active">Plain</button><button>Mono</button><button>Minimal</button><button>Hands</button><button>Classic</button><button>Stack</button>
+              </div>
+              <p class="muted" style="font-size:13px;margin:8px 0 0">One clock widget, six clocks. The choice also changes its shape: a band or a square, both in the widget’s top left.</p>
+            </div>
+            <div class="row">
+              <label>Wallpaper</label>
+              <p class="muted" style="font-size:13px;margin:0 0 8px">The wallpaper from the mockups, in all twenty themes, with or without the seven-dot mark at the bottom.</p>
+              <p style="margin:0;font-size:14px"><a href="#">Wallpaper with the logo</a> · <a href="#">Wallpaper without the logo</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Privacy by design</div>
+        <h2>Your week is yours, and it stays yours.</h2>
+        <p>Open it and it runs, instantly and offline.</p>
+        <p>No account. No server. No sync.</p>
+        <p>There is simply nothing to sync, nowhere of mine for it to go.</p>
+      </div>
+      <div class="privacy">
+        <div class="card">
+          <h4>Stays with you</h4>
+          <ul>
+            <li>Your habits</li>
+            <li>Notes &amp; reflections</li>
+            <li>Your whole history</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Leaves it · anonymous</h4>
+          <ul>
+            <li>Crash reports → Sentry EU servers, can be turned off</li>
+            <li>Buying Pro → RevenueCat purchase validation</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:24px">Independently checked</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="#">Skip the demo</a>
+      <a href="#">How was your week?</a>
+      <a href="#">EN</a>
+      <a href="#">DE</a>
+    </div>
+    <p style="margin:0">Brand · A calm habit tracker. No streaks, no guilt.</p>
+  </div>
+</footer>
+
+</body>
+</html>

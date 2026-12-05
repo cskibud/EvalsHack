@@ -1,0 +1,134 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: consulting
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+p: Book a consultation
+p: MENU
+[IMAGE 0]
+[IMAGE 1]
+h1: Cybersecurity & Network Architecture That Outsmarts Complexity
+p: 0://HERO
+p: Your network isn’t just technology — it’s the backbone of your business. With fearless engineering and AI-driven insight, we design infrastructures that adapt to change, resist threats, and drive business performance.
+[IMAGE 2]
+p: explore
+h2: Why companies choose Brand Solutions
+p: 1://USPS
+p: 1://B-FD
+h4: Business-first design
+p: Where technology follows strategy, not ego
+p: 2://CCDE
+h4: Cisco-certified architects
+p: Mastering complexity, not bowing to it
+p: 3://AIIA
+h4: AI infrastructure audit
+p: Intelligence that sees what humans miss
+p: 4://SITP
+h4: Strategic IT planning
+p: Bold decisions backed by real expertise
+p: 5://CSBD
+h4: Cybersecurity by design
+p: Resilience engineered from the ground up
+h4: our clients
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+h4: Technologies we trust
+[IMAGE 11]
+h2: Our Services
+p: 2://SERVICES
+h3: AI Infrastructure Audit
+p: Assessing whether your enterprise network is ready for AI - and upgrading it if it’s not
+h3: Network Design & Architecture
+p: Secure, scalable infrastructures built with fearless precision - designed to support growth and resilience.
+h3: Network Audit & Optimization
+p: We identify performance bottlenecks, cut inefficiencies, and strengthen reliability across your IT environment.
+h3: IT Consulting & Support
+p: Strategic consulting and 24/7 operational support for enterprise networks
+p: (2)
+p: No matter how hard you push and no matter what the priority, you can't increase the speed of light.
+link: The Twelve Networking Truths ↗
+p: 3://PROCESS
+h2: How We Work
+p: 1. STRATEGY 2. DESIGN 3. IMPLEMENTATION
+h3: Strategic consultation
+p: Understanding your business and technical goals
+h3: Solution design
+p: Architecture aligned with performance, security, and ROI
+h3: Implementation
+p: Reliable, fearless, zero downtime
+h2: ARTICLES
+p: All articles
+p: 4://BLOG
+p: Cybersecurity Is Not a Cost, but a Survival Tool
+p: READ MORE
+p: NIS2: A Regulation That No Longer Affects Only the Big Players
+p: Cyber Insurance: Protection That Might Leave You Stranded
+h2: FAQ
+p: 5://FAQ
+h3: Did you know that 60% of companies go bankrupt within six months after a cyberattack?
+p: Cybersecurity isn’t just an IT issue – it’s a matter of survival. Our solutions protect you from the threats most businesses never see coming.
+h3: How much does a day of network downtime really cost you?
+p: Every outage means lost productivity, lost revenue, and lost trust. We build networks engineered for reliability – because downtime isn’t an option.
+h3: What if your competitors start using AI before you do?
+p: Our AI Infrastructure audit reveals if your network is ready for the future – and gets you there first.
+h3: Are you sure your data isn’t already on the darknet?
+p: We identify security gaps and deploy protection that stops data leaks before they happen. You stay secure – not surprised.
+h3: Do you know who actually has access to your most sensitive information?
+p: We design network architecture and access control that keep your data exactly where it should be – and nowhere else.
+h3: How much are you overpaying for a network that’s not optimized?
+p: Our network audit uncovers inefficiencies and wasted costs – and eliminates them fast.
+h3: How quickly could your company recover after a cyberattack?
+p: With us, you’ve got a recovery plan, 24/7 support, and engineers who get you back online before it hurts.
+h3: Can your network handle growth or a surge in traffic from a new e-commerce launch?
+p: We design scalable networks built to grow with your business – no bottlenecks, no surprises.
+h3: Who in your company is truly responsible for cybersecurity today?
+p: The ultimate responsibility always lies with your management. We don’t replace it – we help you meet it.
+h3: How much time does your team waste fixing IT problems instead of growing the business?
+p: Brand Solutions handles the tech. Your people focus on what actually drives revenue.
+p: Explore
+link: Home
+link: About us
+link: Services
+link: References
+link: Articles
+link: Contact
+p: Kladská 1489/5
+p: 120 00 Praha 2 - Vinohrady
+p: CIN: 0466
+p: 2601
+p: VAT: CZ04662601
+p: File number: C 251672 registered at the Municipal Court in Prague
+p: LinkedIn
+p: LAST://FOOTER
+p: Brand Solutions s.r.o.
+button: Cookie Settings
+link: Privacy Policy
+link: Slow&Rat
+
+Images:
+IMAGE 0: https://framerusercontent.com/images/pfA2L5Z0IBzKWZImZVVYmnfY.svg?width=278&height=141  (alt: none)
+IMAGE 1: https://framerusercontent.com/images/g0i7SRRXETxHlFyly44mXp1Z1DY.png?width=4000&height=353  (alt: Brand Solutions)
+IMAGE 2: https://framerusercontent.com/images/O9NB6qNpLfpZzw6cQoPnmuuOUQ.jpg?width=5898&height=548  (alt: Back image)
+IMAGE 3: https://framerusercontent.com/images/VJulTbNGhyEFm2p65iOp1kjks.svg?width=138&height=29  (alt: none)
+IMAGE 4: https://framerusercontent.com/images/WsU9Ajmp4YcaApa1mOXd3fOhY.svg?width=268&height=77  (alt: Crown Worldwide Group)
+IMAGE 5: https://framerusercontent.com/images/2sCASx14ATLIfEgbaebLBjpbu4.svg?width=124&height=27  (alt: DHL)
+IMAGE 6: https://framerusercontent.com/images/4T43deKYw4a7zXSDrXVazPQoP4.svg?width=300&height=40  (alt: Commerzbank)
+IMAGE 7: https://framerusercontent.com/images/hIo2xLQR6Wzq5Aj4QEl6bcMHrQ.svg?width=134&height=17  (alt: PKP Cargo)
+IMAGE 8: https://framerusercontent.com/images/87hs5zQxcbAxAWR3Y47AFwMu4w.svg?width=300&height=54  (alt: Nature’s Care)
+IMAGE 9: https://framerusercontent.com/images/LfnrcIVrI0IiTGJcnwkpMM5udc.svg?width=1280&height=285  (alt: Purtex)
+IMAGE 10: https://framerusercontent.com/images/9M1hKJnyRexzgs7M7CIBZf6dPCI.svg?width=661&height=81  (alt: Juta Agency)
+IMAGE 11: https://framerusercontent.com/images/u9T7rpPmeT9zaf2qhb3BXlY7zXM.svg?width=72&height=38  (alt: Cisco)

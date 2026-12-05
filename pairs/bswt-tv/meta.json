@@ -1,0 +1,14 @@
+{
+  "pair_id": "bswt-tv",
+  "url": "https://bswt.tv/",
+  "page_type": "agency",
+  "brand": "bswt",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 3900,
+    "captured_height": 3900,
+    "blank_fraction": 0.91
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

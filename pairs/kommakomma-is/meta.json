@@ -1,0 +1,14 @@
+{
+  "pair_id": "kommakomma-is",
+  "url": "https://kommakomma.is/",
+  "page_type": "agency",
+  "brand": "kommakomma",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 6038,
+    "captured_height": 6038,
+    "blank_fraction": 0.46
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

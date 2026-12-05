@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Design Practice by João Ferreira</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-font-smoothing: antialiased; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #f4f2ee;
+    color: #16150f;
+    font-size: 15px;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+  }
+  .wrap {
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0 56px;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:hover { opacity: .55; transition: opacity .2s; }
+
+  /* ---------- TOP NAV ---------- */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px 0 20px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+  .topbar .brandmark {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .topbar nav { display: flex; gap: 34px; }
+
+  /* ---------- HERO ---------- */
+  .hero { padding: 34px 0 0; }
+  .hero h1 {
+    font-weight: 500;
+    font-size: 44px;
+    line-height: 1.22;
+    letter-spacing: -0.02em;
+    max-width: 1240px;
+    text-transform: lowercase;
+  }
+  .hero h1 + h1 { margin-top: 2px; }
+  .hero .loc {
+    margin-top: 26px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: #6d6a60;
+  }
+
+  /* ---------- IMAGE COLLAGE ---------- */
+  .collage {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+  .collage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    background: #e3e0d8;
+  }
+  .c0 { grid-column: 1 / span 4; }
+  .c1 { grid-column: 5 / span 3; margin-top: 46px; }
+  .c2 { grid-column: 8 / span 3; }
+  .c3 { grid-column: 11 / span 2; margin-top: 68px; }
+  .c4 { grid-column: 1 / span 5; margin-top: 6px; }
+  .c5 { grid-column: 6 / span 3; margin-top: 64px; }
+  .c6 { grid-column: 9 / span 4; margin-top: 10px; }
+  .c7 { grid-column: 2 / span 3; margin-top: 30px; }
+  .c8 { grid-column: 5 / span 3; margin-top: 96px; }
+  .c9 { grid-column: 8 / span 3; margin-top: 20px; }
+  .c10 { grid-column: 11 / span 2; margin-top: 84px; }
+  .c11 { grid-column: 1 / span 6; margin-top: 46px; }
+  .c12 { grid-column: 7 / span 6; margin-top: 46px; }
+
+  .band {
+    margin-top: 64px;
+    padding: 30px 0;
+    border-top: 1px solid #d6d2c8;
+    border-bottom: 1px solid #d6d2c8;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 60px;
+  }
+  .band .years {
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #6d6a60;
+    white-space: nowrap;
+  }
+  .band .intro {
+    max-width: 640px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .band .popup {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    border: 1px solid #16150f;
+    border-radius: 999px;
+    padding: 10px 20px;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  /* ---------- INFO COLUMNS ---------- */
+  .cols {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 1fr;
+    gap: 60px;
+    padding: 70px 0 20px;
+  }
+  .cols h2 {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: #6d6a60;
+    margin-bottom: 22px;
+  }
+  .caps p {
+    font-size: 17px;
+    line-height: 1.55;
+    margin-bottom: 14px;
+  }
+  .clients p {
+    font-size: 17px;
+    line-height: 1.75;
+    margin-bottom: 2px;
+  }
+  .collabs a {
+    display: block;
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  /* ---------- WORK LIST ---------- */
+  .worklist {
+    padding: 70px 0 10px;
+    border-top: 1px solid #d6d2c8;
+    margin-top: 50px;
+  }
+  .worklist .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 20px 0;
+    border-bottom: 1px solid #e2ded4;
+    align-items: baseline;
+  }
+  .worklist .row:last-child { border-bottom: none; }
+  .worklist .name { font-size: 26px; letter-spacing: -0.02em; }
+  .worklist .desc { font-size: 14px; color: #6d6a60; }
+
+  /* ---------- ABOUT ---------- */
+  .about {
+    padding: 80px 0 30px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 80px;
+    border-top: 1px solid #d6d2c8;
+    margin-top: 60px;
+  }
+  .about h2 {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    margin-bottom: 30px;
+  }
+  .about p { font-size: 16px; line-height: 1.6; margin-bottom: 18px; max-width: 560px; }
+  .about .bio-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    border-bottom: 1px solid #16150f;
+    padding-bottom: 3px;
+  }
+
+  /* ---------- RECOGNITION ---------- */
+  .recognition {
+    padding: 60px 0 20px;
+    border-top: 1px solid #d6d2c8;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 60px;
+  }
+  .recognition h2 {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: #6d6a60;
+  }
+  .recognition p {
+    font-size: 17px;
+    line-height: 1.55;
+    padding: 0 0 16px;
+    border-bottom: 1px solid #e2ded4;
+    margin-bottom: 16px;
+  }
+  .recognition p:last-child { border-bottom: none; }
+
+  /* ---------- RELEVANT ---------- */
+  .relevant {
+    padding: 60px 0 20px;
+    border-top: 1px solid #d6d2c8;
+    margin-top: 30px;
+  }
+  .relevant h2 {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: #6d6a60;
+    margin-bottom: 26px;
+  }
+  .relevant .rrow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 14px 0;
+    border-bottom: 1px solid #e2ded4;
+    font-size: 17px;
+  }
+  .relevant .rrow span:last-child { color: #6d6a60; }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    margin-top: 80px;
+    border-top: 1px solid #d6d2c8;
+    padding: 46px 0 70px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1.4fr;
+    gap: 50px;
+    font-size: 14px;
+  }
+  footer h3 {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: #6d6a60;
+    margin-bottom: 18px;
+  }
+  footer .flinks a { display: block; line-height: 1.9; }
+  footer .note { color: #6d6a60; line-height: 1.6; }
+  footer .press {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    border-bottom: 1px solid #16150f;
+    padding-bottom: 3px;
+  }
+  footer .legal {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    grid-column: 1 / -1;
+    border-top: 1px solid #e2ded4;
+    padding-top: 22px;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #6d6a60;
+    letter-spacing: .04em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="brandmark">Brand</div>
+    <nav>
+      <a href="#">Work</a>
+      <a href="#">Grid</a>
+      <a href="#">Inquiries</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Brand i s t h e d e s i g n p r a c t i c e b y J o ã o F e r r e i r a a b r a z i l i a n m u l t i d i s c i p l i n a r y d e s i g n e r</h1>
+    <h1>w o r k i n g a c r o s s b r a n d a n d d i g i t a l</h1>
+    <p class="loc">Guarulhos</p>
+  </section>
+
+  <!-- IMAGE COLLAGE -->
+  <section class="collage">
+    <img class="c0" src="https://framerusercontent.com/images/OpNqpYorhUG8pWySgell0PpV8c.jpg?width=380&height=475" alt="">
+    <img class="c1" src="https://framerusercontent.com/images/VmUoJMkPIG4aThqkM8TVAeZUsU.jpg?lossless=1&width=295&height=403" alt="">
+    <img class="c2" src="https://framerusercontent.com/images/I3XMOBBeojE5XVPkj7IUvMPN60.jpg?width=305&height=324" alt="">
+    <img class="c3" src="https://framerusercontent.com/images/uQu6DQzkXrhpmInHT5GCbbPDvDc.jpg?lossless=1&width=380&height=380" alt="">
+    <img class="c4" src="https://framerusercontent.com/images/LYVOwGXgtAy4X1fvMZbu6xnFQ.jpg?width=480&height=320" alt="">
+    <img class="c5" src="https://framerusercontent.com/images/hHUVx4ZLoO0tVwe5jDYuhl6fg.jpg?width=310&height=265" alt="">
+    <img class="c6" src="https://framerusercontent.com/images/3QKKIBuyN0eUdK5kVK3zg6sCPUQ.jpg?width=380&height=380" alt="">
+    <img class="c7" src="https://framerusercontent.com/images/6dsaHUt8MvA8pTbPOBlsWNX2wk.jpg?width=279&height=386" alt="">
+    <img class="c8" src="https://framerusercontent.com/images/n2leqDcB18H2WDrxBAfkpCCI6Gs.jpg?lossless=1&width=300&height=421" alt="">
+    <img class="c9" src="https://framerusercontent.com/images/crS8PMxJNSQdNXiyjPcSw3GaGI.jpg?width=312&height=427" alt="">
+    <img class="c10" src="https://framerusercontent.com/images/oiWH6A3MxmoQr7WHIVDAhm2w5oM.svg?width=2800&height=553" alt="">
+  </section>
+
+  <!-- BAND -->
+  <section class="band">
+    <div class="years">2012 — 26</div>
+    <p class="intro">A design practice shaping brands and digital experiences. Driven by meaning, storytelling, and strategy. Working project by project, partnering with clients and studios worldwide, and expanding through trusted collaborators when needed.</p>
+    <div class="popup">Pop up a message</div>
+  </section>
+
+  <!-- INFO COLUMNS -->
+  <section class="cols">
+    <div class="caps">
+      <h2>Capabilities</h2>
+      <p>Creative Direction Art Direction Digital Design Branding Identity Systems</p>
+      <p>Motion Design Brand Strategy User Experience</p>
+      <p>Visual Storytelling</p>
+    </div>
+    <div class="clients">
+      <h2>Selected Clients</h2>
+      <p>Nubank Google Nestlé O Globo Avenue Zellerfeld</p>
+      <p>Stone</p>
+      <p>Itaú</p>
+      <p>Localiza</p>
+      <p>iFood</p>
+      <p>Compsych Nescafé</p>
+      <p>Ausenco</p>
+    </div>
+    <div class="collabs">
+      <h2>Collaborations</h2>
+      <a href="#">Koto</a>
+      <a href="#">Futurebrand</a>
+      <a href="#">Metalab</a>
+      <a href="#">Serious.Business</a>
+      <a href="#">Konpo</a>
+      <a href="#">Plau</a>
+      <a href="#">iN</a>
+      <a href="#">Môre</a>
+      <a href="#">Asia</a>
+    </div>
+  </section>
+
+  <!-- WORK LIST -->
+  <section class="worklist">
+    <div class="row">
+      <div class="name">Zellerfeld</div>
+      <div class="desc">Identity System, Website Design</div>
+    </div>
+    <div class="row">
+      <div class="name">Landsight</div>
+      <div class="desc">Visual Identity, Website Design</div>
+    </div>
+    <div class="row">
+      <div class="name">Opus</div>
+      <div class="desc">Art Direction, Website Design</div>
+    </div>
+    <div class="row">
+      <div class="name">O Globo</div>
+      <div class="desc">Identity System</div>
+    </div>
+    <div class="row">
+      <div class="name">DEF</div>
+      <div class="desc">Avenue</div>
+    </div>
+    <div class="row">
+      <div class="name">Avenue</div>
+      <div class="desc">Art Direction, Visual Identity</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div>
+      <h2>Brand is a design practice led by João Ferreira, a Brazilian multidisciplinary designer with over 14 years of experience in branding and digital design.</h2>
+    </div>
+    <div>
+      <p>Started in 2012, Brand is both a personal experiment and a collaborative platform, shaped by João’s perspective on design and extended through trusted partners.</p>
+      <p>The practice focuses on brand identities and digital experiences, built through strategy, storytelling, and craft, in collaboration with global studios and clients across finance, technology, and consumer sectors.</p>
+      <a class="bio-link" href="#">Read full bio</a>
+    </div>
+  </section>
+
+  <!-- RECOGNITION -->
+  <section class="recognition">
+    <h2>Recognition</h2>
+    <div>
+      <p>9× Adobe Best of Behance · +44× Features</p>
+      <p>Awwwards · 1× SOTD · 7× HM</p>
+      <p>iF Design Award · GOL Linhas Aéreas (TangerinaDS)</p>
+      <p>Wolda · Localiza (FutureBrand)</p>
+      <p>Features · Communication Arts · World Brand Design · Mindsparkle Mag</p>
+    </div>
+  </section>
+
+  <!-- RELEVANT PROJECTS -->
+  <section class="relevant">
+    <h2>Relevant projects</h2>
+    <div class="rrow"><span>Nubank · Brand Identity (Koto)</span><span></span></div>
+    <div class="rrow"><span>Android Drop · Campaign (Koto)</span><span></span></div>
+    <div class="rrow"><span>O Globo · Brand Refresh (Asia)</span><span></span></div>
+    <div class="rrow"><span>Compsych · Brand Identity (Konpo)</span><span></span></div>
+    <div class="rrow"><span>Avenue · Brand Identity (iN)</span><span></span></div>
+    <div class="rrow"><span>The Fini Company · Brand Identity (FutureBrand)</span><span></span></div>
+  </section>
+
+  <!-- IMAGE 11 -->
+  <section class="collage" style="margin-top:60px;">
+    <img class="c11" src="https://framerusercontent.com/images/HzAzxkH4eLPKnMGRGvXgoTheMls.gif?width=1920&height=1280" alt="">
+    <div class="c12" style="padding-top:20px;">
+      <p class="note" style="color:#6d6a60;">This is a small selection of my work.</p>
+      <a class="press" href="#" style="display:inline-block;margin-top:16px;">A full portfolio upon request</a>
+      <p style="margin-top:40px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#6d6a60;">Go on, press it</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h3>Quick links</h3>
+      <div class="flinks">
+        <a href="#">Linkedin</a>
+        <a href="#">Instagram</a>
+        <a href="#">Savee</a>
+        <a href="#">Email</a>
+        <a href="#">AI Profile</a>
+      </div>
+    </div>
+    <div>
+      <h3>Brand</h3>
+      <p class="note">A design practice shaping brands and digital experiences.</p>
+    </div>
+    <div>
+      <h3>Studio</h3>
+      <p class="note">Guarulhos<br>Brazil</p>
+    </div>
+    <div>
+      <h3>Inquiries</h3>
+      <p class="note">Working project by project with clients and studios worldwide.</p>
+      <a class="press" href="#">Get in touch</a>
+    </div>
+    <div class="legal">
+      <span>© 2026</span>
+      <a href="#">Powered by Framer</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "pair_id": "originbrand-io",
+  "url": "https://www.originbrand.io/",
+  "page_type": "agency",
+  "brand": "originbrand",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 8339,
+    "captured_height": 8000,
+    "blank_fraction": 0.45
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

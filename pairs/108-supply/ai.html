@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Supply — Templates, Visuals & Tools</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f4f1ec;
+    color: #1a1a1a;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+  ul { list-style: none; }
+
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 64px; }
+
+  /* Skip link */
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    background: #1a1a1a; color: #fff; padding: 12px 20px; z-index: 999; border-radius: 0 0 8px 0;
+  }
+  .skip:focus { left: 0; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(244,241,236,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 72px;
+  }
+  .logo { font-weight: 700; font-size: 22px; letter-spacing: -0.02em; }
+  .nav-links { display: flex; gap: 26px; align-items: center; font-size: 14px; }
+  .nav-links a { opacity: 0.75; transition: opacity .2s; }
+  .nav-links a:hover { opacity: 1; }
+  .nav-cta { display: flex; gap: 10px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 10px 20px; border-radius: 100px; font-size: 14px; font-weight: 500;
+    transition: all .2s ease; white-space: nowrap;
+  }
+  .btn-dark { background: #1a1a1a; color: #fff; }
+  .btn-dark:hover { background: #000; transform: translateY(-1px); }
+  .btn-outline { border: 1px solid rgba(0,0,0,0.2); }
+  .btn-outline:hover { background: rgba(0,0,0,0.05); }
+  .btn-ghost { font-size: 14px; opacity: 0.75; }
+  .btn-ghost:hover { opacity: 1; }
+
+  /* Hero gallery */
+  .hero-gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    padding: 32px 0 0;
+  }
+  .hero-gallery figure {
+    border-radius: 10px; overflow: hidden; background: #e5e0d8;
+    aspect-ratio: 4/3;
+  }
+  .hero-gallery figure:nth-child(1) { grid-column: span 2; aspect-ratio: 16/10; }
+  .hero-gallery figure:nth-child(2) { grid-column: span 2; aspect-ratio: 16/10; }
+  .hero-gallery figure:nth-child(3) { grid-column: span 2; aspect-ratio: 16/10; }
+  .hero-gallery figure:nth-child(n+4) { grid-column: span 2; }
+  .hero-gallery img { width: 100%; height: 100%; object-fit: cover; }
+
+  .hero-offer {
+    display: flex; justify-content: center; padding: 28px 0 8px;
+  }
+  .hero-offer .btn-dark { padding: 14px 32px; font-size: 15px; }
+
+  /* Hero split */
+  .hero-split {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+    padding: 24px 0 0;
+  }
+  .hero-split figure { border-radius: 14px; overflow: hidden; background: #e5e0d8; aspect-ratio: 4/3; }
+  .hero-split img { width: 100%; height: 100%; object-fit: cover; }
+
+  .hero-labels {
+    display: flex; gap: 40px; padding: 28px 0 8px; font-size: 15px; font-weight: 500;
+  }
+  .hero-labels span { opacity: 0.8; }
+
+  /* Welcome / auth card */
+  .auth-section {
+    padding: 64px 0;
+    display: flex; justify-content: center;
+  }
+  .auth-card {
+    background: #fff; border-radius: 20px; padding: 48px;
+    width: 100%; max-width: 520px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 20px 50px -20px rgba(0,0,0,0.12);
+    text-align: center;
+  }
+  .auth-card h2 { font-size: 28px; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .auth-card p { color: #666; font-size: 15px; margin-bottom: 24px; }
+  .auth-card .btn { width: 100%; padding: 14px; font-size: 15px; margin-bottom: 12px; }
+  .auth-card .divider { color: #999; font-size: 13px; margin: 8px 0 16px; }
+
+  /* Section headings */
+  .section { padding: 72px 0; }
+  .section-narrow { max-width: 900px; }
+  h2.big { font-size: 44px; letter-spacing: -0.03em; line-height: 1.1; font-weight: 600; }
+  h3.sub { font-size: 22px; letter-spacing: -0.01em; margin-bottom: 10px; }
+  .muted { color: #666; }
+
+  /* Notes */
+  .notes { display: flex; flex-direction: column; gap: 2px; }
+  .note-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 0; border-bottom: 1px solid rgba(0,0,0,0.1);
+    font-size: 16px;
+  }
+  .note-row:hover { opacity: 0.6; }
+  .note-row .arrow { opacity: 0.4; }
+  .all-notes { display: inline-block; margin-top: 20px; font-size: 14px; text-decoration: underline; opacity: 0.7; }
+
+  /* Intro */
+  .intro h2 { font-size: 34px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 500; max-width: 1000px; }
+  .used-by { margin-top: 40px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #888; }
+  .logo-row { display: flex; gap: 48px; margin-top: 20px; flex-wrap: wrap; align-items: center; opacity: 0.5; font-weight: 600; font-size: 18px; }
+
+  /* Product grid */
+  .product-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    margin-top: 40px;
+  }
+  .product-card {
+    background: #fff; border-radius: 16px; overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .product-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(0,0,0,0.2); }
+  .product-card .thumb { aspect-ratio: 4/3; background: #e5e0d8; overflow: hidden; }
+  .product-card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .product-body { padding: 18px 20px 20px; }
+  .product-body h4 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .tag {
+    font-size: 11px; padding: 3px 9px; border-radius: 100px;
+    background: #f0ece5; color: #555;
+  }
+  .tag.new { background: #1a1a1a; color: #fff; }
+  .product-actions { display: flex; gap: 8px; }
+  .product-actions a {
+    font-size: 13px; padding: 7px 14px; border-radius: 100px;
+    border: 1px solid rgba(0,0,0,0.15);
+  }
+  .product-actions a.primary { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  .view-all { display: inline-block; margin-top: 36px; font-size: 14px; text-decoration: underline; opacity: 0.7; }
+
+  /* Mockup Gem */
+  .gem {
+    background: #1a1a1a; color: #fff; border-radius: 24px;
+    padding: 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    margin-top: 24px;
+  }
+  .gem h2 { font-size: 40px; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .gem p { color: #aaa; margin-bottom: 28px; }
+  .gem .btn { background: #fff; color: #1a1a1a; margin-right: 8px; }
+  .gem .btn.outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+  .gem figure { border-radius: 14px; overflow: hidden; aspect-ratio: 4/3; background: #333; }
+  .gem img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Details */
+  .details-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 64px;
+    margin-top: 48px;
+  }
+  .detail h3 { font-size: 20px; margin-bottom: 8px; letter-spacing: -0.01em; }
+  .detail p { color: #666; font-size: 15px; }
+
+  /* Testimonials */
+  .quotes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 40px; }
+  .quote {
+    background: #fff; border-radius: 16px; padding: 32px;
+  }
+  .quote blockquote { font-size: 15px; line-height: 1.6; margin: 16px 0 20px; }
+  .quote .attr { font-size: 13px; color: #666; }
+  .quote .attr a { text-decoration: underline; }
+  .quote .stars { color: #d4a017; font-size: 14px; letter-spacing: 2px; }
+  .badges { display: flex; gap: 24px; align-items: center; margin-top: 8px; font-size: 14px; }
+  .badges a { text-decoration: underline; opacity: 0.7; }
+
+  /* Pricing */
+  .pricing {
+    background: #fff; border-radius: 24px; padding: 64px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+    margin-top: 24px;
+  }
+  .pricing h2 { font-size: 44px; letter-spacing: -0.03em; line-height: 1.05; margin-bottom: 20px; }
+  .pricing .pill { display: inline-block; background: #1a1a1a; color: #fff; font-size: 12px; padding: 5px 12px; border-radius: 100px; margin-bottom: 20px; }
+  .pricing ul { display: flex; flex-direction: column; gap: 14px; }
+  .pricing li { display: flex; gap: 12px; font-size: 15px; align-items: flex-start; }
+  .pricing li::before { content: "✓"; font-weight: 700; color: #1a1a1a; }
+  .price-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+  .price-cta .btn { padding: 16px 32px; font-size: 16px; }
+  .price-cta .price { font-size: 15px; color: #666; }
+
+  /* Newsletter */
+  .newsletter {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+    padding: 72px 0;
+  }
+  .newsletter h2 { font-size: 36px; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .newsletter p { color: #666; margin-bottom: 24px; }
+  .newsletter form { display: flex; gap: 10px; }
+  .newsletter input {
+    flex: 1; padding: 14px 20px; border-radius: 100px; border: 1px solid rgba(0,0,0,0.15);
+    font-size: 15px; font-family: inherit; background: #fff;
+  }
+  .newsletter input:focus { outline: 2px solid #1a1a1a; outline-offset: -1px; }
+  .newsletter .privacy { font-size: 12px; margin-top: 14px; }
+  .newsletter .privacy a { text-decoration: underline; }
+
+  /* Footer */
+  footer {
+    background: #1a1a1a; color: #fff; padding: 64px 0 40px; margin-top: 40px;
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; }
+  footer h4 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.5; margin-bottom: 16px; }
+  footer ul { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+  footer ul a { opacity: 0.75; }
+  footer ul a:hover { opacity: 1; }
+  .footer-brand { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .footer-brand p { font-size: 14px; opacity: 0.6; font-weight: 400; max-width: 320px; }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 13px; opacity: 0.6; flex-wrap: wrap; gap: 16px;
+  }
+  .footer-bottom .dev { display: flex; gap: 16px; align-items: center; }
+  .footer-bottom .dev span { padding: 4px 10px; border: 1px solid rgba(255,255,255,0.2); border-radius: 100px; }
+
+  /* Feedback / offer banners */
+  .banner {
+    background: #fff; border-radius: 20px; padding: 48px; text-align: center;
+    max-width: 720px; margin: 0 auto;
+  }
+  .banner h2 { font-size: 32px; letter-spacing: -0.02em; margin-bottom: 14px; }
+  .banner p { color: #666; margin-bottom: 24px; font-size: 15px; }
+
+  .offer-banner {
+    background: #1a1a1a; color: #fff; border-radius: 20px; padding: 48px;
+    display: flex; justify-content: space-between; align-items: center; gap: 32px;
+  }
+  .offer-banner h2 { font-size: 32px; letter-spacing: -0.02em; }
+  .offer-banner .btn { background: #fff; color: #1a1a1a; }
+
+  /* Account / library */
+  .account-grid { display: grid; grid-template-columns: 240px 1fr; gap: 48px; margin-top: 40px; }
+  .account-nav { display: flex; flex-direction: column; gap: 4px; }
+  .account-nav button {
+    text-align: left; padding: 12px 16px; border-radius: 10px; font-size: 15px;
+  }
+  .account-nav button.active { background: #fff; font-weight: 600; }
+  .account-nav button:hover { background: rgba(255,255,255,0.6); }
+  .empty-state { background: #fff; border-radius: 16px; padding: 64px; text-align: center; }
+  .empty-state p:first-child { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .empty-state p:last-child { color: #666; font-size: 15px; }
+
+  .creature-picker { display: flex; gap: 16px; justify-content: center; margin: 24px 0; }
+  .creature-picker .creature {
+    width: 72px; height: 72px; border-radius: 50%; background: #f0ece5;
+    display: flex; align-items: center; justify-content: center; font-size: 28px;
+    border: 2px solid transparent;
+  }
+  .creature-picker .creature.active { border-color: #1a1a1a; }
+
+  /* Utility */
+  .center { text-align: center; }
+  .mt-24 { margin-top: 24px; }
+  .mt-40 { margin-top: 40px; }
+  .flex-wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+  @media (max-width: 1100px) {
+    .nav-links { display: none; }
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+    .quotes { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .gem, .pricing, .newsletter { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Brand</a>
+    <nav class="nav-links">
+      <a href="#">v815</a>
+      <a href="#">Web</a>
+      <a href="#">Motion</a>
+      <a href="#">Mockups</a>
+      <a href="#">Visuals</a>
+      <a href="#">Tools</a>
+      <a href="#">Freebies</a>
+      <a href="#">Pricing</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#" class="btn-ghost">Sign in</a>
+      <a href="#" class="btn btn-dark">Account All Access</a>
+      <a href="#" class="btn btn-outline">Sign in</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- Hero gallery -->
+  <section class="hero-gallery" aria-label="Featured work">
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=240&auto=format&q=75" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/049e1bd30f2e282b746512ef9ca70cc6d50c19c1-2000x1500.webp?w=240&auto=format&q=75" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=240&auto=format&q=75" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/f147dda3db9a45333bf99606f8e7fb34087c3c81-2000x1500.webp?w=240&auto=format&q=75" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=240&auto=format&q=75" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/53268b1fbe24b0e9863b4d31cbbf9f2a4640f076-2000x1500.webp?w=240&auto=format&q=75" alt=""></figure>
+  </section>
+
+  <div class="hero-offer">
+    <button class="btn btn-dark">Get the offer</button>
+  </div>
+
+  <div class="center mt-24">
+    <button class="btn btn-outline">Menu</button>
+  </div>
+
+  <section class="hero-split" aria-label="Featured templates">
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=1200&auto=format&q=80" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/ce1e64b1d280d1cef81d043fcef228edb24d377d-2880x2160.webp?w=1200&auto=format&q=80" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=1200&auto=format&q=80" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=1200&auto=format&q=80" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/4378b33e48c7be120ce1569741f170d8ffdac037-1600x1200.webp?w=700&auto=format&q=80" alt=""></figure>
+    <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/a51d351bf6393eefb7624bd54072089883ca0469-1600x1200.webp?w=700&auto=format&q=80" alt=""></figure>
+  </section>
+
+  <div class="hero-labels">
+    <span>Website templates</span>
+    <span>Motion templates</span>
+    <span>Visual stories</span>
+  </div>
+
+  <!-- Welcome / auth -->
+  <section class="auth-section">
+    <div class="auth-card">
+      <h2>Welcome to Brand</h2>
+      <p>Your templates, visuals and tools in one place. Bought before? Use that email.</p>
+      <button class="btn btn-dark">Continue with Google</button>
+      <div class="divider">or</div>
+      <button class="btn btn-outline">Send me a code</button>
+    </div>
+  </section>
+
+  <section class="auth-section" style="padding-top:0;">
+    <div class="auth-card">
+      <h2>Check your inbox</h2>
+      <p>A 6-digit code is on its way to .</p>
+      <button class="btn btn-outline">Use another email</button>
+      <button class="btn btn-dark">Send again</button>
+    </div>
+  </section>
+
+  <section class="auth-section" style="padding-top:0;">
+    <div class="auth-card">
+      <button class="btn btn-outline">Pick your creature</button>
+      <p style="margin-top:16px;">This one</p>
+    </div>
+  </section>
+
+  <section class="auth-section" style="padding-top:0;">
+    <div class="auth-card">
+      <h2>And your name?</h2>
+      <button class="btn btn-dark">Continue</button>
+      <p style="margin-top:16px;">That’s me</p>
+    </div>
+  </section>
+
+  <section class="auth-section" style="padding-top:0;">
+    <div class="auth-card">
+      <h2>Hey there , I'm Ariel</h2>
+      <p>I make everything on Brand. Want an email when something new is out?</p>
+      <button class="btn btn-dark">Yes, I'm in</button>
+      <button class="btn btn-outline">Count me in</button>
+      <button class="btn btn-ghost">Not now</button>
+    </div>
+  </section>
+
+  <!-- Account / library -->
+  <section class="section">
+    <div class="account-grid">
+      <div class="account-nav">
+        <button class="active">Library</button>
+        <button>Account</button>
+      </div>
+      <div class="empty-state">
+        <p>Nothing here yet.</p>
+        <p>What you buy with this email shows up here.</p>
+      </div>
+    </div>
+    <div class="flex-wrap mt-40">
+      <a href="mailto:hi@Brand.supply" class="btn btn-outline">hi@Brand.supply</a>
+      <button class="btn btn-outline">Change creature</button>
+      <button class="btn btn-outline">Email</button>
+      <a href="#" class="btn btn-outline">Orders and invoices</a>
+      <button class="btn btn-dark">Sign out</button>
+      <a href="#" class="btn btn-ghost">Delete account</a>
+    </div>
+  </section>
+
+  <section class="section center">
+    <h2 class="big">Pick your creature</h2>
+    <div class="creature-picker">
+      <div class="creature active">✦</div>
+      <div class="creature">✧</div>
+      <div class="creature">❋</div>
+    </div>
+  </section>
+
+  <section class="section center">
+    <h2 class="big">Your files</h2>
+  </section>
+
+  <!-- Main headline -->
+  <section class="section">
+    <h1 class="big" style="max-width:1100px;">Brand Supply: website templates for Astro, Webflow, Framer and Figma, and motion templates for Jitter</h1>
+  </section>
+
+  <!-- Notes -->
+  <section class="section" style="padding-top:0;">
+    <div class="notes">
+      <a href="#" class="note-row"><span>DVD Screensaver motion template is out Dec 4, 2026</span><span class="arrow">→</span></a>
+      <a href="#" class="note-row"><span>Bento Two motion template is out Nov 26, 2026</span><span class="arrow">→</span></a>
+      <a href="#" class="note-row"><span>Sweep Carousel motion template is out Nov 19, 2026</span><span class="arrow">→</span></a>
+    </div>
+    <a href="#" class="all-notes">All notes</a>
+    <div class="mt-24">
+      <a href="#" class="note-row" style="border-bottom:none;"><span>Dec 4 DVD Screensaver motion template is out</span><span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section intro">
+    <h2>Brand Supply makes templates and tools for designers. Good starting points for your next website a client pitch a product launch your portfolio a new brand a launch reel a slow Sunday your next website, a client pitch, a product launch, your portfolio, a new brand, a launch reel, a slow Sunday , carefully made and ready to make your own.</h2>
+    <p class="used-by">Used by designers at</p>
+    <div class="logo-row">
+      <span>Pact</span><span>Fodzyme</span><span>TENTHS</span><span>Awaken</span><span>BrandFit</span><span>while&for</span>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section">
+    <h2 class="big">Most picked. And a few favourites.</h2>
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=1200&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag new">New</span><span class="tag">Jitter</span></div>
+          <h4><a href="#">DVD Screensaver</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/ce1e64b1d280d1cef81d043fcef228edb24d377d-2880x2160.webp?w=1200&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag">Astro</span><span class="tag">Webflow</span><span class="tag">Framer</span><span class="tag">Figma</span></div>
+          <h4><a href="#">Bailey Hart</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=1200&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag">Astro</span><span class="tag">Webflow</span><span class="tag">Framer</span><span class="tag">Figma</span></div>
+          <h4><a href="#">Helios Solar</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=1200&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag">Astro</span><span class="tag">Webflow</span><span class="tag">Framer</span><span class="tag">Figma</span></div>
+          <h4><a href="#">People Work™</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/4378b33e48c7be120ce1569741f170d8ffdac037-1600x1200.webp?w=700&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag">iPhone 17 Pro</span></div>
+          <h4><a href="#">Oak stand</a></h4>
+          <div class="product-actions"><a href="#" class="primary">Open</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/a51d351bf6393eefb7624bd54072089883ca0469-1600x1200.webp?w=700&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag new">New</span><span class="tag">Collection</span><span class="tag">Jitter</span></div>
+          <h4><a href="#">Carousel Collection One</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=1200&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag">Jitter</span></div>
+          <h4><a href="#">Unfolded Orbit</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="thumb"><img src="https://cdn.sanity.io/images/ptx8bthm/production/ce1e64b1d280d1cef81d043fcef228edb24d377d-2880x2160.webp?w=1200&auto=format&q=80" alt=""></div>
+        <div class="product-body">
+          <div class="tags"><span class="tag">Jitter</span></div>
+          <h4><a href="#">Pyramid Stack</a></h4>
+          <div class="product-actions"><a href="#" class="primary">View</a><a href="#">Buy</a></div>
+        </div>
+      </article>
+    </div>
+    <a href="#" class="view-all">View all</a>
+  </section>
+
+  <!-- Mockup Gem -->
+  <section class="section">
+    <div class="gem">
+      <div>
+        <h2>Mockup Gem</h2>
+        <p>Your design in a real photo</p>
+        <a href="#" class="btn">Open Mockup Gem</a>
+        <a href="#" class="btn outline">Browse mockups</a>
+      </div>
+      <figure><img src="https://cdn.sanity.io/images/ptx8bthm/production/049e1bd30f2e282b746512ef9ca70cc6d50c19c1-2000x1500.webp?w=240&auto=format&q=75" alt=""></figure>
+    </div>
+  </section>
+
+  <!-- Details -->
+  <section class="section">
+    <h2 class="big">It's all about the details. So you don't have to sweat them.</h2>
+    <div class="details-grid">
+      <div class="detail">
+        <h3>Built as a system</h3>
+        <p>Colours, type and spacing are named variables, so you change the brand once and the whole file follows. In Jitter, the key settings sit in one place.</p>
+      </div>
+      <div class="detail">
+        <h3>Made for the next person</h3>
+        <p>Every layer has a name and the same order in every file, because someone opens it at 11 pm before a deadline.</p>
+      </div>
+      <div class="detail">
+        <h3>Calm over clever</h3>
+        <p>Motion that explains, not motion that shows off. No bounce, no glitter, nothing that looks dated in a month.</p>
+      </div>
+      <div class="detail">
+        <h3>Who makes it</h3>
+        <p>Brand Supply is made by Ariel Jędrzejczak, a designer with 15 years of client work behind him. If something's off, you'll hear back from him, not a support queue.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <h2 class="big">Kind words. 3,700+ templates in good hands.</h2>
+    <div class="badges">
+      <span>★ 12 Featured on Webflow</span>
+      <a href="#">25 Featured on Land-book</a>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>Ariel is a world-class designer, completely peerless in his abilities. I've led design teams for more than 10 years, and there's no one I trust more to see the future than him. His work with Brand Supply distills more than a decade of experience, beautifully packaged and perfectly documented.</blockquote>
+        <div class="attr">CEO, Pact · <a href="#">workwithpact.com</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>I purchased Bailey Hart and I was super impressed. The fact that it just installed with steps and I can edit it with Claude blew my mind. 30 years as a designer, I've downloaded tons of products. I have to say your process stood out for me. Really great stuff!</blockquote>
+        <div class="attr">Designer · <a href="#">davide.design</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>Quality template with a comprehensive component set. The documentation is excellent. Plenty of pages and module types, all strung together with a neat, minimalist style. I would definitely purchase from Brand again.</blockquote>
+        <div class="attr">Designer · <a href="#">karmenjayne.com</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>Your templates are always so thoughtfully put together. Brand.supply has become a little inspiration library for me. I often come back just to see what you're creating next!</blockquote>
+        <div class="attr">Digital Designer, Framer Expert · <a href="#">omikolajczak.com</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>When it comes to studio-grade craft, Brand Supply is in a league of its own.</blockquote>
+        <div class="attr">President &amp; CEO, TENTHS, Inc. · <a href="#">tenths.com</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>Ariel has an unmatched eye for detail. He brings designs to life with a level of quality that feels premium and enhances the overall experience, merging design, tech and motion to make templates feel like custom built experiences.</blockquote>
+        <div class="attr">Brand &amp; Vision Partner, BrandFit · <a href="#">brandfit.studio</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>I've worked with Ariel on several projects, and he brings thoughtful design, a great eye for detail and a collaborative approach to each one. He takes feedback on board and turns ideas into high converting &amp; polished designs.</blockquote>
+        <div class="attr">Founder, while and for · <a href="#">whileandfor.com</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>I've worked with Ariel on a few website projects, and I'm always impressed by what he can create from a single conversation. He has an exceptional eye, goes the extra mile on every detail, and is so easy to work with.</blockquote>
+        <div class="attr">Founder, Awaken Studio · <a href="#">awakenstudio.nyc</a></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <blockquote>Ariel is one of the best designers I’ve ever worked with. He’s also extremely well-rounded: aside from his keen eye for design, he’s a pro at creating AI imagery, illustrations, animations, and video editing. I’ve partnered with him on web design, branding, social, email, and packaging, and I truly can’t think of a better creative partner!</blockquote>
+        <div class="attr">Erin Lipsman · Head of CX &amp; Retention, Fodzyme</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section">
+    <div class="pricing">
+      <div>
+        <span class="pill">Limited offer</span>
+        <h2>One payment. Own it all.</h2>
+        <ul>
+          <li>Every Astro template, with the setup</li>
+          <li>Every website and motion template</li>
+          <li>Every Visual pack</li>
+          <li>Mockup Gem Pro included</li>
+          <li>Everything released later</li>
+        </ul>
+      </div>
+      <div class="price-cta">
+        <a href="#" class="btn btn-dark">Get All Access $399</a>
+        <a href="#" class="btn btn-outline">Get All Access $399</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div>
+      <h2>Get 10% off your first template</h2>
+      <form onsubmit="return false;">
+        <input type="email" placeholder="you@studio.com" aria-label="Email">
+        <button class="btn btn-dark" type="submit">Subscribe</button>
+      </form>
+      <p class="privacy">By subscribing you agree to our <a href="#">Privacy</a> policy.</p>
+    </div>
+    <div>
+      <a href="#" class="btn btn-outline">@Brand.supply</a>
+    </div>
+  </section>
+
+  <!-- Device / grid widget -->
+  <section class="section center">
+    <div class="flex-wrap">
+      <button class="btn btn-outline">Your device Windows · 1440x900</button>
+      <button class="btn btn-outline">Show me the grid</button>
+      <button class="btn btn-ghost">Hide the grid</button>
+    </div>
+    <div class="flex-wrap mt-24">
+      <a href="#" class="btn btn-ghost">Diatype</a>
+      <a href="#" class="btn btn-ghost">Geist Mono</a>
+    </div>
+  </section>
+
+  <!-- Feedback -->
+  <section class="section">
+    <div class="banner">
+      <h2>Hi, I’m Ariel.</h2>
+      <p>I built Brand myself, evening after evening. It would mean a lot to know how it feels to you. I read every word.</p>
+      <button class="btn btn-dark">Your feedback would make my day</button>
+      <button class="btn btn-outline">Rate Brand</button>
+    </div>
+  </section>
+
+  <!-- Black Friday -->
+  <section class="section">
+    <div class="offer-banner">
+      <div>
+        <p style="color:#aaa;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;">Black Friday · Everything 50% off Until Dec 1</p>
+        <h2>50% off until Dec 1, 1:08am</h2>
+      </div>
+      <a href="#" class="btn">Browse all products</a>
+    </div>
+  </section>
+
+  <!-- Welcome from Landbook -->
+  <section class="section">
+    <div class="banner">
+      <p style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:12px;">Welcome from Landbook · 10% off</p>
+      <h2>Hi, Landbook friend.</h2>
+      <p>Landbook holds 25 of my websites, so it is a special place for me. Thanks for coming over. Everything here is 10% off for you.</p>
+    </div>
+  </section>
+
+  <!-- Welcome from name -->
+  <section class="section" style="padding-top:0;">
+    <div class="banner">
+      <p style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:12px;">Welcome from {name}</p>
+      <h2>Hi, {name} friend.</h2>
+      <p>I’m Ariel. I make everything here myself, so it means a lot that you found your way over. Leave your email and I’ll write now and then: new templates, freebies and what I’m working on. No spam.</p>
+    </div>
+  </section>
+
+  <!-- Be the first to know -->
+  <section class="section">
+    <div class="banner">
+      <h2>Be the first to know.</h2>
+      <p>Leave your email and you’ll hear the day the next template is out. No spam.</p>
+      <form onsubmit="return false;" style="display:flex;gap:10px;max-width:420px;margin:0 auto;">
+        <input type="email" placeholder="you@studio.com" aria-label="Email" style="flex:1;padding:14px 20px;border-radius:100px;border:1px solid rgba(0,0,0,0.15);font-size:15px;font-family:inherit;">
+        <button class="btn btn-dark" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pay once -->
+  <section class="section center">
+    <h2 class="big">Pay once. Keep it all.</h2>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Brand</div>
+        <p>Templates, visuals and tools for designers. Made by Ariel Jędrzejczak.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Web</a></li>
+          <li><a href="#">Motion</a></li>
+          <li><a href="#">Mockups</a></li>
+          <li><a href="#">Visuals</a></li>
+          <li><a href="#">Tools</a></li>
+          <li><a href="#">Freebies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">All notes</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="mailto:hi@Brand.supply">hi@Brand.supply</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="#">@Brand.supply</a></li>
+          <li><a href="#">Land-book</a></li>
+          <li><a href="#">Webflow</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Brand Supply. All rights reserved.</span>
+      <div class="dev">
+        <span>Windows · 1440x900</span>
+        <a href="#">Diatype</a>
+        <a href="#">Geist Mono</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,362 @@
+{
+  "pair_id": "huehaus-design",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "h3",
+      "text": "Home"
+    },
+    {
+      "type": "h3",
+      "text": "Studio"
+    },
+    {
+      "type": "h3",
+      "text": "Works"
+    },
+    {
+      "type": "h3",
+      "text": "Pricing"
+    },
+    {
+      "type": "h3",
+      "text": "Store"
+    },
+    {
+      "type": "h3",
+      "text": "Career"
+    },
+    {
+      "type": "h3",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Socials"
+    },
+    {
+      "type": "p",
+      "text": "Behance"
+    },
+    {
+      "type": "p",
+      "text": "Instagram"
+    },
+    {
+      "type": "p",
+      "text": "Email"
+    },
+    {
+      "type": "p",
+      "text": "hello@Brand.design"
+    },
+    {
+      "type": "p",
+      "text": "Menu"
+    },
+    {
+      "type": "p",
+      "text": "Hue - the Emotion"
+    },
+    {
+      "type": "p",
+      "text": "Haus - the structure"
+    },
+    {
+      "type": "p",
+      "text": "B r a n d i n g & w e b d e s i g n s t u d i o"
+    },
+    {
+      "type": "p",
+      "text": "V a n c o u v e r , C a n a d a"
+    },
+    {
+      "type": "p",
+      "text": "H u e , V i e t n a m"
+    },
+    {
+      "type": "p",
+      "text": "W o r k i n g w o r l d w i d e"
+    },
+    {
+      "type": "h2",
+      "text": "Y o u b r i n g t h e v i s i o n . W e g i v e i t a f a c e , a v o i c e , a n d a f u t u r e t h e w o r l d c a n ’ t i g n o r e ."
+    },
+    {
+      "type": "p",
+      "text": "about"
+    },
+    {
+      "type": "h4",
+      "text": "Brand is a small studio with big intentions, crafting heart-grabbing work for hard-working companies worldwide. Built on one belief: every company deserves to be taken seriously. From your first day to your biggest milestone, we pour our heart and soul into everything we design so your brand looks ready to become the next big thing."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "services 01"
+    },
+    {
+      "type": "p",
+      "text": "Your 24/7 salesperson"
+    },
+    {
+      "type": "h1",
+      "text": "W e b s i t e"
+    },
+    {
+      "type": "p",
+      "text": "Framer solutions built to grow alongside your business, giving you a powerful online presence without the technical complexity."
+    },
+    {
+      "type": "p",
+      "text": "01"
+    },
+    {
+      "type": "p",
+      "text": "Services"
+    },
+    {
+      "type": "h4",
+      "text": "No-code design &"
+    },
+    {
+      "type": "h4",
+      "text": "development in Framer"
+    },
+    {
+      "type": "p",
+      "text": "02"
+    },
+    {
+      "type": "p",
+      "text": "Time"
+    },
+    {
+      "type": "h4",
+      "text": "3 - 6 weeks delivery"
+    },
+    {
+      "type": "p",
+      "text": "03"
+    },
+    {
+      "type": "p",
+      "text": "Starting @ 4k"
+    },
+    {
+      "type": "h4",
+      "text": "See pricing"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "services 02"
+    },
+    {
+      "type": "p",
+      "text": "Your visual identity"
+    },
+    {
+      "type": "h1",
+      "text": "B r a n d i n g"
+    },
+    {
+      "type": "p",
+      "text": "Memorable first impression for the right audience that reflects the quality of your offering and the ambitions of your company."
+    },
+    {
+      "type": "h4",
+      "text": "Brand Strategy"
+    },
+    {
+      "type": "h4",
+      "text": "Visual Identity"
+    },
+    {
+      "type": "h4",
+      "text": "Narrative & Brand Voice Development"
+    },
+    {
+      "type": "h4",
+      "text": "Digital Design"
+    },
+    {
+      "type": "h4",
+      "text": "Brand Positioning"
+    },
+    {
+      "type": "h4",
+      "text": "Copywriting"
+    },
+    {
+      "type": "h4",
+      "text": "Visual Storytelling"
+    },
+    {
+      "type": "h4",
+      "text": "Campaign"
+    },
+    {
+      "type": "h4",
+      "text": "Packaging Design"
+    },
+    {
+      "type": "h4",
+      "text": "4 weeks delivery"
+    },
+    {
+      "type": "p",
+      "text": "Starting @ 1.5k"
+    },
+    {
+      "type": "p",
+      "text": "( s e r i o u s l y )"
+    },
+    {
+      "type": "h1",
+      "text": "G o o d"
+    },
+    {
+      "type": "h1",
+      "text": "W o r k s"
+    },
+    {
+      "type": "p",
+      "text": "Website Design - branding - graphics"
+    },
+    {
+      "type": "h3",
+      "text": "Pagoda"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h3",
+      "text": "Mosaic"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Brand Identity"
+    },
+    {
+      "type": "h3",
+      "text": "Maison Annam"
+    },
+    {
+      "type": "p",
+      "text": "Comming Soon"
+    },
+    {
+      "type": "p",
+      "text": "Website Design"
+    },
+    {
+      "type": "h3",
+      "text": "Futures + Fringes"
+    },
+    {
+      "type": "h4",
+      "text": "Discover our projects"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Professional design that makes you look established and credible from day one."
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Hidden in every business is something competitors can't copy. A unique perspective. An unexpected strength. A contrarian belief. We find it and make it your visual signature."
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "We value transparency, especially when it comes to pricing. Our packages are straightforward, offering fixed rates tailored to your needs. No hidden fees, no surprises."
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Our clients see an average 472% return on investment within just 3 months. Close more clients & grow business with highly optimized design, tailored to drive purchases and engagement."
+    },
+    {
+      "type": "h2",
+      "text": "H a v e a s e a t"
+    },
+    {
+      "type": "h2",
+      "text": "R e a d y t o b u i l d s o m e t h i n g g r e a t ?"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Design by Brand"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/SZgMuweedt4W0R6AnZ8Cjwzob3A.jpg?width=5760&height=720",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/SOS9AP7HyKVYNlx5QC1OrrvCskk.jpg?width=5760&height=720",
+      "alt": ""
+    },
+    {
+      "src": "https://iili.io/qIF1PIe.png",
+      "alt": ""
+    },
+    {
+      "src": "https://iili.io/CEfhNig.png",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/3RSTkXSmakPyzpZYwWRKbFlX9w.png?width=2752&height=294",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/ErTmZ7ixKvvzSdfrpewflkfeknI.jpg?width=2752&height=294",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/GrcH0Z12bFiDWLmTl5RU2FCStE.jpg?width=2752&height=294",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/DO0TEbjLgqi7LtyI00LsjTxIQE.jpg?width=2752&height=294",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/hBXjjOOkSkkZ4g5V9mc7HYQLlE.jpg?width=4320&height=1080",
+      "alt": ""
+    }
+  ]
+}

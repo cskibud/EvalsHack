@@ -1,0 +1,34 @@
+{
+  "pair_id": "aino-agency",
+  "url": "https://aino.agency/",
+  "page_type": "agency",
+  "brand": "aino",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 6565,
+    "captured_height": 6565,
+    "blank_fraction": 0.14
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:16:04",
+    "usage": {
+      "prompt_tokens": 1393,
+      "total_tokens": 6287,
+      "completion_tokens": 4894,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 3673,
+    "captured_height": 3673,
+    "blank_fraction": 0.18
+  },
+  "length_ratio": 0.56,
+  "kept": false,
+  "qa_notes": "length ratio 0.56"
+}

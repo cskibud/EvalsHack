@@ -1,0 +1,378 @@
+{
+  "pair_id": "gusta-studio",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Menu"
+    },
+    {
+      "type": "h1",
+      "text": "F o r w a r d t h r o u g h d i g i t a l d e s i g n"
+    },
+    {
+      "type": "li",
+      "text": "Product owner Mar Luz Estrella Developer Kevin"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "We are Brand, a design studio rooted in craft, curiosity, and care."
+    },
+    {
+      "type": "p",
+      "text": "We design"
+    },
+    {
+      "type": "p",
+      "text": "products"
+    },
+    {
+      "type": "p",
+      "text": "brands"
+    },
+    {
+      "type": "p",
+      "text": "and"
+    },
+    {
+      "type": "p",
+      "text": "websites"
+    },
+    {
+      "type": "p",
+      "text": "that people love,"
+    },
+    {
+      "type": "p",
+      "text": "helping businesses thrive."
+    },
+    {
+      "type": "p",
+      "text": "Product"
+    },
+    {
+      "type": "p",
+      "text": "Fashion"
+    },
+    {
+      "type": "h4",
+      "text": "Jeanologia"
+    },
+    {
+      "type": "p",
+      "text": "End-to-end software suite for sustainable denim design and manufacturing"
+    },
+    {
+      "type": "p",
+      "text": "View case"
+    },
+    {
+      "type": "p",
+      "text": "Brand"
+    },
+    {
+      "type": "p",
+      "text": "Energy"
+    },
+    {
+      "type": "h4",
+      "text": "Oria"
+    },
+    {
+      "type": "p",
+      "text": "Brand identity and product design for a smarter way to power your home"
+    },
+    {
+      "type": "p",
+      "text": "Pharmaceutical"
+    },
+    {
+      "type": "h4",
+      "text": "Nixfarma"
+    },
+    {
+      "type": "p",
+      "text": "Accessible, intelligent pharmacy management for pharmacists throughout Spain"
+    },
+    {
+      "type": "p",
+      "text": "Corporate services"
+    },
+    {
+      "type": "h4",
+      "text": "Thanqs"
+    },
+    {
+      "type": "p",
+      "text": "Automated gifting platform that brightens someone’s day, increasing client and employee satisfaction"
+    },
+    {
+      "type": "p",
+      "text": "Infrastructure"
+    },
+    {
+      "type": "h4",
+      "text": "Moffatt & Nichol"
+    },
+    {
+      "type": "p",
+      "text": "Infrastructure inspection and operations platform for a global leader in ports and coastal engineering"
+    },
+    {
+      "type": "p",
+      "text": "View all projects"
+    },
+    {
+      "type": "p",
+      "text": "It’s not just the end result that Brand offers, it’s how they are embedded in the project to maximize the value offered in the shortest possible time."
+    },
+    {
+      "type": "p",
+      "text": "José García de la Guía"
+    },
+    {
+      "type": "p",
+      "text": "Port & Logistics IT Consultant"
+    },
+    {
+      "type": "h2",
+      "text": "How can we help you?"
+    },
+    {
+      "type": "p",
+      "text": "Choose what fits your needs"
+    },
+    {
+      "type": "p",
+      "text": "We’re the creative link between people, business, and technology."
+    },
+    {
+      "type": "p",
+      "text": "Our expertise"
+    },
+    {
+      "type": "p",
+      "text": "We’re a small team of versatile creatives,"
+    },
+    {
+      "type": "p",
+      "text": "committed to doing good work while having fun."
+    },
+    {
+      "type": "p",
+      "text": "Get to know us"
+    },
+    {
+      "type": "p",
+      "text": "Stay connected with updates, insights, and inspiration."
+    },
+    {
+      "type": "p",
+      "text": "@Brand.studio"
+    },
+    {
+      "type": "p",
+      "text": "Our newsletter with a digestible selection of inspiring finds. Sent every month, from our screen to yours."
+    },
+    {
+      "type": "p",
+      "text": "Subscribe"
+    },
+    {
+      "type": "p",
+      "text": "Previous issues"
+    },
+    {
+      "type": "p",
+      "text": "Ready to move forward?"
+    },
+    {
+      "type": "p",
+      "text": "Let’s work together!"
+    },
+    {
+      "type": "p",
+      "text": "Contact us"
+    },
+    {
+      "type": "link",
+      "text": "Work"
+    },
+    {
+      "type": "link",
+      "text": "Services"
+    },
+    {
+      "type": "link",
+      "text": "About"
+    },
+    {
+      "type": "link",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "FAQ"
+    },
+    {
+      "type": "link",
+      "text": "Playground"
+    },
+    {
+      "type": "link",
+      "text": "Shop"
+    },
+    {
+      "type": "p",
+      "text": "Studio"
+    },
+    {
+      "type": "link",
+      "text": "C/ Pintor Gisbert 4 46006 Valencia, Spain"
+    },
+    {
+      "type": "p",
+      "text": "New business"
+    },
+    {
+      "type": "link",
+      "text": "hola@Brand.studio"
+    },
+    {
+      "type": "p",
+      "text": "Connect"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "Behance"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "p",
+      "text": "Digestible selection of inspiring finds."
+    },
+    {
+      "type": "p",
+      "text": "Sent monthly, from our screen to yours."
+    },
+    {
+      "type": "link",
+      "text": "Terms & Conditions"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/9prCBNtKko6bauiIA1YQZ7vwVYg.png?width=432&height=432",
+      "alt": "White letter G in a blue circle"
+    },
+    {
+      "src": "https://framerusercontent.com/images/wOp7kEgwklDBiFJoNaU90jve3fM.png?width=920&height=580",
+      "alt": "Purple rounded 'Calculate' button on a light blue background."
+    },
+    {
+      "src": "https://framerusercontent.com/images/VxoTEviyPKo09XuXJigjmmaPcsc.jpg?width=640&height=920",
+      "alt": "Person pinning a printed design to a whiteboard, wearing a cap reading 'Final_v3_FINAL.ptsd'."
+    },
+    {
+      "src": "https://framerusercontent.com/images/xPkMQNqVicuf9ASIlzKvbEcUDY.jpg?width=1040&height=920",
+      "alt": "Person using a MacBook showing the Facilitee asset management dashboard."
+    },
+    {
+      "src": "https://framerusercontent.com/images/EMQNMW35h7D8LENGmKJJkkcKg.png?width=800&height=330",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/7ica6wKlUJMXDhYnphSaW6Jtck.png?width=600&height=618",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/0udrRToCKBSQEbIX3XVRvsMTQjY.png?width=800&height=353",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/ilyYU5SCrYYG8L0LBXGbsZYhV0.png?width=800&height=352",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/jejs9DbYjGUAuBNTfsrQiDj228.jpg?width=640&height=800",
+      "alt": "Close-up of someone holding a MacBook against an orange curtain backdrop."
+    },
+    {
+      "src": "https://framerusercontent.com/images/mgdyCzGozKhbZJNjg1Zhc4dgeU.png?width=654&height=450",
+      "alt": "Colourful gradient stripes crossing over a deep purple background."
+    },
+    {
+      "src": "https://framerusercontent.com/images/EFvgHvy3aSaDGW9vcn7sDmvsg.png?width=1040&height=1040",
+      "alt": "Bold illustration of fruits and vegetables around a calendar grid on an orange background."
+    },
+    {
+      "src": "https://framerusercontent.com/images/qYVaoPHzFIbni6dJOLvx5SAlYGk.png?width=960&height=1120",
+      "alt": "CleverMobi CRM interface in dark mode showing a customer detail view, on a green background."
+    }
+  ]
+}

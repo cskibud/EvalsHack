@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Recovery, Redefined</title>
+<style>
+  :root{
+    --ink:#0d0d0f;
+    --ink-soft:#3a3a40;
+    --muted:#6b6b73;
+    --line:#e6e6ea;
+    --bg:#ffffff;
+    --bg-soft:#f6f5f3;
+    --accent:#e5252a;
+    --accent-dark:#b81b20;
+    --radius:18px;
+    --max:1320px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    font-size:16px;
+  }
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;text-decoration:none;}
+  button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px;}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+  h1,h2,h3{letter-spacing:-.02em;line-height:1.1;font-weight:800;}
+  h2{font-size:38px;}
+  h3{font-size:26px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;
+    background:var(--ink);color:#fff;transition:.2s;
+  }
+  .btn:hover{background:#2a2a30;}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .btn.ghost:hover{background:var(--ink);color:#fff;}
+  .btn.accent{background:var(--accent);}
+  .btn.accent:hover{background:var(--accent-dark);}
+
+  /* ---------- Consent / cookie banner ---------- */
+  .consent{
+    background:#111114;color:#c9c9d1;font-size:12.5px;
+    padding:14px 32px;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between;
+  }
+  .consent .consent-links{display:flex;flex-wrap:wrap;gap:18px;align-items:center;}
+  .consent a{color:#fff;text-decoration:underline;text-underline-offset:3px;}
+  .consent a:hover{color:#ff8a8d;}
+  .consent .consent-actions{display:flex;flex-wrap:wrap;gap:10px;}
+  .consent .consent-actions button{
+    padding:8px 16px;border-radius:999px;font-size:12.5px;font-weight:600;
+    border:1px solid #3a3a42;color:#e8e8ee;transition:.2s;
+  }
+  .consent .consent-actions button:hover{border-color:#fff;color:#fff;}
+  .consent .consent-actions button.primary{background:#fff;color:#111;border-color:#fff;}
+  .consent .consent-actions button.primary:hover{background:#e5252a;border-color:#e5252a;color:#fff;}
+  .consent-detail{background:#1a1a1f;color:#a8a8b4;font-size:11.5px;padding:10px 32px;line-height:1.7;}
+  .consent-detail p{margin-bottom:6px;}
+  .consent-detail a{color:#dcdce4;text-decoration:underline;text-underline-offset:2px;}
+  .consent-detail .tag{display:inline-block;margin-right:14px;color:#ff8a8d;font-weight:600;}
+
+  /* ---------- Header ---------- */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+  .topbar{background:var(--ink);color:#fff;font-size:12.5px;padding:9px 0;text-align:center;letter-spacing:.02em;}
+  .topbar a{text-decoration:underline;text-underline-offset:3px;font-weight:600;color:#fff;}
+  .topbar a:hover{color:#ff8a8d;}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0;}
+  .logo{font-size:24px;font-weight:900;letter-spacing:-.04em;}
+  .logo span{color:var(--accent);}
+  .nav-links{display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;font-weight:500;color:var(--ink-soft);}
+  .nav-links a{position:relative;padding:4px 0;transition:.2s;}
+  .nav-links a:hover{color:var(--accent);}
+  .nav-tools{display:flex;align-items:center;gap:10px;}
+  .nav-tools .pill{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:600;transition:.2s;}
+  .nav-tools .pill:hover{border-color:var(--ink);}
+  .icon-btn{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);transition:.2s;}
+  .icon-btn:hover{border-color:var(--ink);background:var(--bg-soft);}
+  .icon-btn svg{width:18px;height:18px;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:#0a0a0c;color:#fff;}
+  .hero picture img{width:100%;height:auto;object-fit:cover;display:block;}
+  .hero .hero-content{
+    position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:56px 56px 64px;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 100%);
+  }
+  .hero h3{font-size:clamp(34px,4.6vw,64px);max-width:720px;letter-spacing:-.03em;}
+  .hero .hero-cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;}
+  .hero .hero-cta .btn{background:#fff;color:#111;}
+  .hero .hero-cta .btn:hover{background:var(--accent);color:#fff;}
+
+  /* ---------- Section base ---------- */
+  section{padding:80px 0;}
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap;}
+  .section-head p{color:var(--muted);max-width:520px;font-size:15px;}
+
+  /* ---------- Trending carousel ---------- */
+  .carousel{position:relative;}
+  .carousel-track{
+    display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);
+    gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;
+    scrollbar-width:none;
+  }
+  .carousel-track::-webkit-scrollbar{display:none;}
+  .product{
+    scroll-snap-align:start;background:var(--bg-soft);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:.25s;border:1px solid transparent;
+  }
+  .product:hover{border-color:var(--line);transform:translateY(-3px);}
+  .product .thumb{aspect-ratio:1/1;overflow:hidden;background:#ecebe8;}
+  .product .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+  .product:hover .thumb img{transform:scale(1.04);}
+  .product .meta{padding:16px 18px 20px;}
+  .product .name{font-size:14px;font-weight:600;margin-bottom:8px;min-height:2.6em;}
+  .product .price{font-size:14px;color:var(--muted);}
+  .product .price .old{text-decoration:line-through;margin-right:8px;}
+  .product .price .new{color:var(--accent);font-weight:700;}
+  .carousel-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:6px;}
+  .carousel-nav button{
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+    display:grid;place-items:center;transition:.2s;background:#fff;
+  }
+  .carousel-nav button:hover{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .carousel-nav svg{width:18px;height:18px;}
+
+  /* ---------- Gifting banner ---------- */
+  .gifting{background:var(--bg-soft);border-radius:28px;padding:56px;display:flex;gap:40px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+  .gifting h2{max-width:640px;}
+  .gifting p{color:var(--muted);margin-top:14px;max-width:520px;}
+
+  /* ---------- Social proof strip ---------- */
+  .proof{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .proof-item{font-size:13.5px;color:var(--ink-soft);font-weight:600;display:flex;align-items:center;gap:8px;}
+  .proof-item .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);}
+
+  /* ---------- Pain grid ---------- */
+  .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .pain-card{background:var(--bg-soft);border-radius:var(--radius);padding:26px;transition:.25s;border:1px solid transparent;}
+  .pain-card:hover{border-color:var(--line);background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.05);}
+  .pain-card .num{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.1em;margin-bottom:12px;display:block;}
+  .pain-card p{font-size:14.5px;color:var(--ink-soft);}
+  .pain-pager{display:flex;gap:8px;justify-content:center;margin-top:34px;flex-wrap:wrap;}
+  .pain-pager button{
+    min-width:44px;height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);
+    font-weight:600;font-size:14px;transition:.2s;
+  }
+  .pain-pager button:hover,.pain-pager button.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+
+  /* ---------- Ten years products ---------- */
+  .ten-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .ten-grid .product .name{min-height:3.4em;}
+
+  /* ---------- Beyond limits ---------- */
+  .beyond{background:var(--ink);color:#fff;border-radius:28px;padding:72px 56px;display:flex;gap:48px;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+  .beyond h2{font-size:clamp(34px,4vw,54px);max-width:520px;}
+  .beyond p{color:#b8b8c2;max-width:480px;margin-top:18px;font-size:15.5px;}
+  .beyond .btn{background:#fff;color:#111;}
+  .beyond .btn:hover{background:var(--accent);color:#fff;}
+
+  /* ---------- Athletes ---------- */
+  .athletes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .athlete{background:var(--bg-soft);border-radius:var(--radius);padding:34px;display:flex;flex-direction:column;gap:14px;min-height:220px;justify-content:flex-end;position:relative;overflow:hidden;}
+  .athlete::before{content:"";position:absolute;top:-40px;right:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,#ffd0d1,transparent 70%);opacity:.7;}
+  .athlete .tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent);}
+  .athlete p{font-size:16px;font-weight:600;max-width:340px;position:relative;}
+
+  /* ---------- Ten years flow ---------- */
+  .tenyears{display:flex;gap:48px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:56px;background:linear-gradient(120deg,#f6f5f3,#fff5f5);border-radius:28px;}
+  .tenyears h2{max-width:480px;}
+  .tenyears p{color:var(--muted);margin-top:14px;max-width:440px;}
+
+  /* ---------- Therapies ---------- */
+  .therapies{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .therapy{background:var(--bg-soft);border-radius:var(--radius);padding:34px;transition:.25s;border:1px solid transparent;}
+  .therapy:hover{border-color:var(--line);background:#fff;}
+  .therapy .idx{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.12em;margin-bottom:14px;display:block;}
+  .therapy h3{font-size:20px;margin-bottom:12px;}
+  .therapy p{font-size:14.5px;color:var(--ink-soft);}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:#b8b8c2;padding:64px 0 32px;margin-top:40px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px;}
+  .footer-grid h4{color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;font-weight:700;}
+  .footer-grid ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:14px;}
+  .footer-grid ul a:hover{color:#fff;}
+  .footer-brand .logo{color:#fff;margin-bottom:14px;}
+  .footer-brand p{font-size:14px;max-width:280px;line-height:1.6;}
+  .footer-bottom{border-top:1px solid #26262c;margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13px;color:#7c7c88;}
+  .footer-bottom .links{display:flex;gap:20px;flex-wrap:wrap;}
+  .footer-bottom a:hover{color:#fff;}
+
+  /* ---------- Utility ---------- */
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;color:#111;padding:12px 20px;z-index:100;border-radius:0 0 8px 0;font-weight:600;}
+  .skip:focus{left:0;}
+  .external-note{font-size:12px;color:var(--muted);margin-top:8px;}
+
+  @media (max-width:1100px){
+    .pain-grid{grid-template-columns:repeat(2,1fr);}
+    .ten-grid{grid-template-columns:repeat(3,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:760px){
+    .pain-grid,.ten-grid,.therapies,.athletes{grid-template-columns:1fr;}
+    .nav-links{display:none;}
+    .hero .hero-content{padding:28px;}
+    .gifting,.beyond,.tenyears{padding:34px;}
+    h2{font-size:30px;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- ================= CONSENT BAR ================= -->
+<div class="consent" role="region" aria-label="Cookie consent">
+  <div class="consent-links">
+    <a href="#">Consent</a>
+    <a href="#">Details</a>
+    <a href="#">[#IABV2SETTINGS#]</a>
+    <a href="#">About</a>
+  </div>
+  <div class="consent-actions">
+    <button type="button">Show more</button>
+    <a href="#" style="align-self:center;">Show details</a>
+    <button type="button">Deny</button>
+    <button type="button">Allow selection</button>
+    <button type="button">Customize</button>
+    <button type="button" class="primary">Allow all</button>
+  </div>
+</div>
+
+<div class="consent-detail">
+  <p>
+    <span class="tag">Necessary 13</span>
+    <a href="#">Google 1</a> · <a href="#">Learn more about this provider</a>
+  </p>
+  <p>
+    Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.
+  </p>
+  <p>
+    <a href="#">Hotjar 1</a> · <a href="#">LinkedIn 2</a> · <a href="#">OpenAI 2</a> · <a href="#">Pinterest 1</a> ·
+    <a href="#">bzr.openai.com linkedin.com 3</a> · <a href="#">collect.Brand.com consent.cookiebot.com 2</a> ·
+    <a href="#">helloretailcdn.com 1</a>
+  </p>
+  <p>
+    <span class="tag">Preferences 2</span>
+    <a href="#">Klaviyo 1</a> · <a href="#">LinkedIn 1</a>
+  </p>
+  <p>
+    <span class="tag">Statistics 17</span>
+    <a href="#">Hotjar 10</a> · <a href="#">TikTok 1</a> · <a href="#">assets.voyado.com 1</a> · <a href="#">Brand.com 4</a>
+  </p>
+  <p>
+    <span class="tag">Marketing 45</span>
+    <a href="#">Meta Platforms, Inc. 4</a> · <a href="#">Google 6</a> · <a href="#">Klaviyo 5</a> · <a href="#">Microsoft 7</a> ·
+    <a href="#">Myvisitors.se 3</a> · <a href="#">OpenAI 3</a> · <a href="#">Pinterest 3</a> · <a href="#">TikTok 7</a> ·
+    <a href="#">collect.Brand.com 1</a> · <a href="#">Brand.com 1</a> · <a href="#">ojrq.net pxf.io 2</a> ·
+    <a href="#">utt.impactcdn.com 2</a>
+  </p>
+  <p>
+    <span class="tag">Unclassified 20</span>
+    <a href="#">Impact 1</a> · <a href="#">Impact Radius 1</a> · <a href="#">Myvisitors.se 5</a> ·
+    <a href="#">app.socialproofy.io 2</a> · <a href="#">Brand.com 6</a> · <a href="#">utt.impactcdn.com 1</a>
+  </p>
+  <p>
+    <a href="#">Cross-domain consent [#BULK_CONSENT_DOMAINS_COUNT#]</a> · <a href="#">Cookiebot</a>
+  </p>
+  <p>
+    <button type="button" style="color:#dcdce4;text-decoration:underline;">[#IABV2_LABEL_PURPOSES#]</button> ·
+    <button type="button" style="color:#dcdce4;text-decoration:underline;">[#IABV2_LABEL_FEATURES#]</button> ·
+    <button type="button" style="color:#dcdce4;text-decoration:underline;">[#IABV2_LABEL_PARTNERS#]</button>
+  </p>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site">
+  <div class="topbar">
+    Last chance. Black Friday prices, up to 40% off. &nbsp;·&nbsp;
+    <a href="#">Up to 10,000 SEK off red light panels.</a> &nbsp;·&nbsp;
+    <a href="#" target="_blank" rel="noopener">This external link will open in a new tab: This external link will open in a new tab: 8 out of 10 give Brand 5 stars.</a>
+  </div>
+  <div class="wrap">
+    <nav class="nav" aria-label="Primary">
+      <a href="#" class="logo">Brand<span>.</span></a>
+      <div class="nav-links">
+        <a href="#">All Products</a>
+        <a href="#">Black Friday</a>
+        <a href="#">Gifting Season</a>
+        <a href="#">Bundle Deals</a>
+        <a href="#">Bestsellers</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Massage</a>
+        <a href="#">Red Light</a>
+        <a href="#">Vagus Stimulation</a>
+        <a href="#">Pemf</a>
+      </div>
+      <div class="nav-tools">
+        <button class="pill" type="button">Help center</button>
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Basket">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" style="padding:0;">
+    <picture>
+      <source media="(max-width:760px)" srcset="https://a.storyblok.com/f/287548624629656/930x1500/733a518870/hero-lc26-woman_mobile_en.jpg/m/1920x0/filters:quality(75)">
+      <img src="https://a.storyblok.com/f/287548624629656/1200x1500/2eba6eb949/hero-lc26-woman_desktop_en.jpg/m/1920x0/filters:quality(75)" alt="A woman in sunglasses in red light. Text: Last chance, Black Friday prices.">
+    </picture>
+    <div class="hero-content">
+      <h3>SAVE UP TO 40%.</h3>
+      <div class="hero-cta">
+        <a class="btn" href="#">TO BLACK FRIDAY SAVE UP TO 40%.</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RED LIGHT BANNER ================= -->
+  <section style="padding:0;">
+    <div class="wrap">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px;">
+        <div style="border-radius:22px;overflow:hidden;position:relative;background:#111;">
+          <img src="https://a.storyblok.com/f/287548624629656/1600x2000/0fab73da67/hero-lc26-red-light-pilates_desktop_en.jpg/m/1920x0/filters:quality(75)" alt="A woman training on a mat in front of a red light panel. Text: Last chance, Black Friday prices." style="width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;">
+          <div style="position:absolute;inset:auto 0 0 0;padding:32px;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent);color:#fff;">
+            <h3>RED LIGHT FOR DAILY RECOVERY</h3>
+            <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap;">
+              <a class="btn" href="#" style="background:#fff;color:#111;font-size:13px;padding:10px 18px;">RED LIGHT PANELS RED LIGHT FOR DAILY RECOVERY</a>
+              <a class="btn ghost" href="#" style="border-color:#fff;color:#fff;font-size:13px;padding:10px 18px;">ALL RED LIGHT RED LIGHT FOR DAILY RECOVERY</a>
+            </div>
+          </div>
+        </div>
+        <div style="border-radius:22px;overflow:hidden;background:#111;">
+          <img src="https://a.storyblok.com/f/287548624629656/1080x1742/5a96eda865/hero-lc26-red-light-pilates_mobile_en.jpg/m/1920x0/filters:quality(75)" alt="A woman training on a mat in front of a red light panel. Text: Last chance, Black Friday prices." style="width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRENDING ================= -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Bestsellers</span>
+          <h2 style="margin-top:10px;max-width:640px;">Trending now. Most bought, at the year's best prices.</h2>
+        </div>
+        <div class="carousel-nav">
+          <button type="button" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg>
+          </button>
+          <button type="button" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel">
+        <div class="carousel-track">
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F354_flowlymph-roller-go_product_2-original.jpg&w=1920&q=75" alt="Flowlymph Roller Go"></div>
+            <div class="meta">
+              <p class="name">Flowlymph Roller Go</p>
+              <p class="price"><span class="old">1 499 SEK</span><span class="new">1 199 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F349_flowfeet-pro_product_1-original.jpg&w=1920&q=75" alt="Flowfeet Pro"></div>
+            <div class="meta">
+              <p class="name">Flowfeet Pro</p>
+              <p class="price"><span class="old">2 999 SEK</span><span class="new">2 399 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F177_9155091756-flowgun-heat_product_website_3-original.jpg&w=1920&q=75" alt="Flowgun Heat"></div>
+            <div class="meta">
+              <p class="name">Flowgun Heat</p>
+              <p class="price"><span class="old">1 999 SEK</span><span class="new">1 499 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F226_18c8670bb9-flowlight-4300_product_1-original.jpg&w=1920&q=75" alt="Flowlight Panel 4300 Eight Waves"></div>
+            <div class="meta">
+              <p class="name">Flowlight Panel 4300 Eight Waves</p>
+              <p class="price"><span class="old">39 999 SEK</span><span class="new">29 999 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F305_ddbf0d8cf2-flowpression-boots-ultra-red-light_product_6-original.jpg&w=1920&q=75" alt="Flowpression Boots Ultra Red Light S/M"></div>
+            <div class="meta">
+              <p class="name">Flowpression Boots Ultra Red Light S/M</p>
+              <p class="price"><span class="old">9 999 SEK</span><span class="new">7 999 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F191_aaaf8fd2a2-flowlight-seven-1500-original.jpg&w=1920&q=75" alt="Flowlight Panel 1500 Seven Waves"></div>
+            <div class="meta">
+              <p class="name">Flowlight Panel 1500 Seven Waves</p>
+              <p class="price"><span class="old">14 999 SEK</span><span class="new">11 499 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F358_20128abbf7_flowplate_vibe_pro_product_4-original.jpg&w=1920&q=75" alt="Flowplate Vibe Pro"></div>
+            <div class="meta">
+              <p class="name">Flowplate Vibe Pro</p>
+              <p class="price"><span class="old">5 999 SEK</span><span class="new">4 999 SEK</span></p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F2_91f7562760-flowpillow-heat-red-black-original.jpg&w=1920&q=75" alt="Flowpillow Heat"></div>
+            <div class="meta">
+              <p class="name">Flowpillow Heat</p>
+              <p class="price"><span class="old">1 299 SEK</span><span class="new">899 SEK</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:26px;">
+        <div class="product" style="background:transparent;border:none;">
+          <div class="meta" style="padding:0;">
+            <p class="name">Flowpillow Pro</p>
+          </div>
+        </div>
+        <div class="product" style="background:transparent;border:none;">
+          <div class="meta" style="padding:0;">
+            <p class="name">Flowfeet Heat</p>
+          </div>
+        </div>
+        <div class="product" style="background:transparent;border:none;">
+          <div class="meta" style="padding:0;">
+            <p class="name">Flowlight Panel 300 Seven Waves</p>
+            <p class="price"><span class="old">6 999 SEK</span><span class="new">4 999 SEK</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GIFTING ================= -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="gifting">
+        <div>
+          <span class="eyebrow">Gifting Season</span>
+          <h2 style="margin-top:12px;">Gifting Season. Give recovery.</h2>
+          <p>Gifts they will use every day. With a 100-day money-back guarantee.</p>
+        </div>
+        <a class="btn accent" href="#">Shop gifts Gifting Season. Give recovery.</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOCIAL PROOF ================= -->
+  <section style="padding:0;">
+    <div class="wrap">
+      <div class="proof">
+        <div class="proof-item"><span class="dot"></span>Trusted by +300 000 Athletes</div>
+        <div class="proof-item"><span class="dot"></span>8 out of 10 give Brand 5 stars</div>
+        <div class="proof-item"><span class="dot"></span>Featured in Vogue</div>
+        <div class="proof-item"><span class="dot"></span>Best Cold Plunge 2026</div>
+        <div class="proof-item"><span class="dot"></span>Tested and loved by Women's Health</div>
+        <div class="proof-item"><span class="dot"></span>Best rehab product in Runners world</div>
+        <div class="proof-item"><span class="dot"></span>Up to 100-days money-back guarantee</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAIN ================= -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Find your relief</span>
+          <h2 style="margin-top:10px;">Are you in pain? Read about what helps.</h2>
+        </div>
+      </div>
+
+      <div class="pain-grid">
+        <div class="pain-card"><span class="num">01</span><p>Tension and stiffness in the lower and upper back after long days at the desk or heavy training.</p></div>
+        <div class="pain-card"><span class="num">02</span><p>Aching knees after running, squats and jumps, when the joint takes the load of every step.</p></div>
+        <div class="pain-card"><span class="num">03</span><p>Stiffness and tension that build up from screen time, training and a neck that never gets to rest.</p></div>
+        <div class="pain-card"><span class="num">04</span><p>Sore heels and tired feet after long days on the move. The foot absorbs the force of every step.</p></div>
+        <div class="pain-card"><span class="num">05</span><p>Tight, aching hips from running, lifting and long hours of sitting.</p></div>
+        <div class="pain-card"><span class="num">06</span><p>Stiff, sore shoulders after training, overhead work and long hours at the screen.</p></div>
+        <div class="pain-card"><span class="num">07</span><p>Tight calves and cramps after running and hard training sessions.</p></div>
+        <div class="pain-card"><span class="num">08</span><p>Tired hands and wrists from gripping, typing and repetitive movement.</p></div>
+        <div class="pain-card"><span class="num">09</span><p>Jaw tension and tired facial muscles from stress, clenching and long days.</p></div>
+        <div class="pain-card"><span class="num">10</span><p>Sore elbows from gripping, pulling and lifting.</p></div>
+        <div class="pain-card"><span class="num">11</span><p>Heavy, sore arms after training and repetitive work.</p></div>
+        <div class="pain-card"><span class="num">12</span><p>Tight glutes that affect running, squatting and sitting.</p></div>
+        <div class="pain-card"><span class="num">13</span><p>Tight chest muscles after pressing, heavy lifting and a forward-leaning posture.</p></div>
+        <div class="pain-card"><span class="num">14</span><p>A tight, overloaded core that affects almost every movement the body makes.</p></div>
+      </div>
+
+      <div class="pain-pager">
+        <button type="button" class="active">10</button>
+        <button type="button">11</button>
+        <button type="button">12</button>
+        <button type="button">13</button>
+        <button type="button">14</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TEN YEARS PRODUCTS ================= -->
+  <section style="background:var(--bg-soft);">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Anniversary drop</span>
+          <h2 style="margin-top:10px;max-width:720px;">10 Years of Flow. 10 New Products. At Black Friday Prices.</h2>
+        </div>
+      </div>
+
+      <div class="ten-grid">
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F226_18c8670bb9-flowlight-4300_product_1-original.jpg&w=1920&q=75" alt="Flowlight LED Mask Pro+ Three Waves"></div>
+          <div class="meta">
+            <p class="name">Flowlight LED Mask Pro+ Three Waves</p>
+            <p class="price"><span class="old">4 999 SEK</span><span class="new">3 499 SEK</span></p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F191_aaaf8fd2a2-flowlight-seven-1500-original.jpg&w=1920&q=75" alt="Flowlight Laser Mask Ultra+ Four Waves"></div>
+          <div class="meta">
+            <p class="name">Flowlight Laser Mask Ultra+ Four Waves</p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F305_ddbf0d8cf2-flowpression-boots-ultra-red-light_product_6-original.jpg&w=1920&q=75" alt="Flowpression Boots Ultra Red Light L/XL"></div>
+          <div class="meta">
+            <p class="name">Flowpression Boots Ultra Red Light L/XL</p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F177_9155091756-flowgun-heat_product_website_3-original.jpg&w=1920&q=75" alt="Flowlight Wearable Knee 60 Two Waves (excl motor)"></div>
+          <div class="meta">
+            <p class="name">Flowlight Wearable Knee 60 Two Waves (excl motor)</p>
+            <p class="price"><span class="old">1 499 SEK</span><span class="new">1 299 SEK</span></p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F349_flowfeet-pro_product_1-original.jpg&w=1920&q=75" alt="Flowlight Wearable Foot 60 Two Waves (excl motor)"></div>
+          <div class="meta">
+            <p class="name">Flowlight Wearable Foot 60 Two Waves (excl motor)</p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F354_flowlymph-roller-go_product_2-original.jpg&w=1920&q=75" alt="Flowlight Wearable Motor"></div>
+          <div class="meta">
+            <p class="name">Flowlight Wearable Motor</p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F358_20128abbf7_flowplate_vibe_pro_product_4-original.jpg&w=1920&q=75" alt="Flowlight Wearable Foot & Knee + Motor Kit"></div>
+          <div class="meta">
+            <p class="name">Flowlight Wearable Foot &amp; Knee + Motor Kit</p>
+            <p class="price"><span class="old">4 497 SEK</span><span class="new">3 497 SEK</span></p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F2_91f7562760-flowpillow-heat-red-black-original.jpg&w=1920&q=75" alt="Flowlight Wearable Knee + Motor Kit"></div>
+          <div class="meta">
+            <p class="name">Flowlight Wearable Knee + Motor Kit</p>
+            <p class="price"><span class="old">2 998 SEK</span><span class="new">2 498 SEK</span></p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F177_9155091756-flowgun-heat_product_website_3-original.jpg&w=1920&q=75" alt="Flowlight Wearable Foot + Motor Kit"></div>
+          <div class="meta">
+            <p class="name">Flowlight Wearable Foot + Motor Kit</p>
+          </div>
+        </article>
+        <article class="product" style="background:#fff;">
+          <div class="thumb"><img src="https://flowlife.com/_next/image?url=https%3A%2F%2Fflowlife.centracdn.net%2Fclient%2Fdynamic%2Foriginals%2F226_18c8670bb9-flowlight-4300_product_1-original.jpg&w=1920&q=75" alt="Flownerve Neck Pro"></div>
+          <div class="meta">
+            <p class="name">Flownerve Neck Pro</p>
+            <p class="price"><span class="old">3 999 SEK</span><span class="new">2 999 SEK</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BEYOND LIMITS ================= -->
+  <section>
+    <div class="wrap">
+      <div class="beyond">
+        <div>
+          <h2>Beyond Limits.</h2>
+          <p>We exist for those who refuse to settle. For the ones who push further, recover smarter, and demand more from themselves. This is Brand. Made Possible.</p>
+        </div>
+        <a class="btn" href="#">About us Beyond Limits.</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ATHLETES ================= -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Team Brand</span>
+          <h2 style="margin-top:10px;">Our athletes. See how they recover.</h2>
+        </div>
+      </div>
+      <div class="athletes">
+        <div class="athlete">
+          <span class="tag">Tennis</span>
+          <p>Professional tennis player and Brand global ambassador.</p>
+        </div>
+        <div class="athlete">
+          <span class="tag">Football</span>
+          <p>Professional footballer and Brand ambassador.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TEN YEARS FLOW ================= -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="tenyears">
+        <div>
+          <span class="eyebrow">Anniversary</span>
+          <h2 style="margin-top:12px;">Ten Years of flow</h2>
+          <p>Ten years of building what recovery actually looks like. 10 Products. In 10 weeks.</p>
+        </div>
+        <a class="btn" href="#">Read more Ten Years of flow</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= THERAPIES ================= -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The science</span>
+          <h2 style="margin-top:10px;">Our Therapies</h2>
+        </div>
+      </div>
+      <div class="therapies">
+        <div class="therapy">
+          <span class="idx">01 — Red Light</span>
+          <h3>Red Light</h3>
+          <p>Red light therapy with both red and near-infrared wavelengths. Supports skin, muscle recovery, and inflammation reduction.</p>
+        </div>
+        <div class="therapy">
+          <span class="idx">02 — Lymphatic Drainage</span>
+          <h3>Lymphatic Drainage</h3>
+          <p>Lymphatic drainage therapy uses rhythmic external pressure to move fluid the body cannot move on its own. Reduces swelling and relieves heaviness in the legs.</p>
+        </div>
+        <div class="therapy">
+          <span class="idx">03 — Vagus Stimulation</span>
+          <h3>Vagus Stimulation</h3>
+          <p>Vagus nerve stimulation uses a gentle electrical signal to activate the body's recovery system. Lowers the stress response and supports sleep and recovery.</p>
+        </div>
+        <div class="therapy">
+          <span class="idx">04 — PEMF</span>
+          <h3>PEMF</h3>
+          <p>PEMF therapy with pulsed electromagnetic fields. Supports circulation, muscle recovery, and inflammation reduction.</p>
+        </div>
+        <div class="therapy">
+          <span class="idx">05 — Percussion</span>
+          <h3>Percussion</h3>
+          <p>Percussion therapy stimulates muscles and fascia with rhythmic pulses. Enhance circulation, alleviate stiffness, and expedite recovery.</p>
+        </div>
+        <div class="therapy">
+          <span class="idx">06 — Compression</span>
+          <h3>Compression</h3>
+          <p>Compression therapy enhances circulation, reduces swelling, and accelerates recovery. A proven method for athletes and individuals with active lifestyles.</p>
+        </div>
+        <div class="therapy">
+          <span class="idx">07 — Cold</span>
+          <h3>Cold</h3>
+          <p>Cold therapy triggers vasoconstriction and reduces inflammation at the tissue level. Supports faster recovery, pain relief, and nervous system resilience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEARCH SUGGESTIONS ================= -->
+  <section style="background:var(--bg-soft);">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:26px;">
+        <h2>Suggested searches</h2>
+        <button class="btn ghost" type="button">Search</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Energy in the dark</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Lower back pain</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Neck pain</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Tense shoulders</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Stiff after training</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Tired legs</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Massage pillow</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Foot massage</button>
+      </div>
+
+      <h2 style="margin-top:56px;font-size:26px;">Choose language and country</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;">
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">Sweden (SEK) +</button>
+        <button class="pill" type="button" style="border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:14px;font-weight:600;background:#fff;">English +</button>
+      </div>
+
+      <div style="margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+        <div>
+          <h3 style="font-size:20px;">Delivery &amp; Returns</h3>
+          <p style="margin-top:12px;color:var(--ink-soft);font-size:14.5px;">We ship fast from our warehouse in Sweden. Orders placed before 11:00 AM CET/CEST are dispatched the same day in 90% of cases. All other orders ship within one business day. Choose between express, home delivery, parcel, parcel locker or business delivery and enjoy free shipping on orders over 500 SEK.</p>
+        </div>
+        <div>
+          <h3 style="font-size:20px;">Your basket is empty</h3>
+          <p style="margin-top:12px;color:var(--muted);font-size:14.5px;">Explore our bestsellers and find your next recovery ritual.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Brand<span style="color:var(--accent);">.</span></div>
+        <p>Recovery engineered for people who refuse to settle. Made Possible.</p>
+        <div style="margin-top:18px;display:flex;gap:14px;font-size:14px;">
+          <a href="#">SE / SEK</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">All Products</a></li>
+          <li><a href="#">Black Friday</a></li>
+          <li><a href="#">Gifting Season</a></li>
+          <li><a href="#">Bundle Deals</a></li>
+          <li><a href="#">Bestsellers</a></li>
+          <li><a href="#">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Therapies</h4>
+        <ul>
+          <li><a href="#">Massage</a></li>
+          <li><a href="#">Red Light</a></li>
+          <li><a href="#">Vagus Stimulation</a></li>
+          <li><a href="#">Pemf</a></li>
+          <li><a href="#">Compression</a></li>
+          <li><a href="#">Cold</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help center</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Order &amp; Payment</a></li>
+          <li><a href="#">Shipping &amp; Delivery</a></li>
+          <li><a href="#">Delivery &amp; Returns</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Our Athletes</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Science</a></li>
+          <li><a href="#">Pain</a></li>
+          <li><a href="#">Other</a></li>
+          <li><a href="#">Upper Body</a></li>
+          <li><a href="#">Lower Body</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Brand</span>
+      <div class="links">
+        <a href="#">Consent</a>
+        <a href="#">Details</a>
+        <a href="#">[#IABV2SETTINGS#]</a>
+        <a href="#">About</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "pair_id": "metajive-com",
+  "url": "https://www.metajive.com/",
+  "page_type": "agency",
+  "brand": "metajive",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.0
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

@@ -1,0 +1,314 @@
+{
+  "pair_id": "astapable-com",
+  "page_type": "portfolio",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Ev's Pages"
+    },
+    {
+      "type": "p",
+      "text": "Index"
+    },
+    {
+      "type": "p",
+      "text": "Work"
+    },
+    {
+      "type": "p",
+      "text": "Live Apps"
+    },
+    {
+      "type": "p",
+      "text": "Playground"
+    },
+    {
+      "type": "p",
+      "text": "About"
+    },
+    {
+      "type": "p",
+      "text": "Open Resume"
+    },
+    {
+      "type": "p",
+      "text": "Email Me"
+    },
+    {
+      "type": "p",
+      "text": "Ev Astapov"
+    },
+    {
+      "type": "p",
+      "text": "Product Designer"
+    },
+    {
+      "type": "p",
+      "text": "Ask Ev AI"
+    },
+    {
+      "type": "p",
+      "text": "Close AI"
+    },
+    {
+      "type": "p",
+      "text": "Ask Ev is an AI chatbot and may make mistakes. Conversations are logged for R&D purposes."
+    },
+    {
+      "type": "button",
+      "text": "Play Pause"
+    },
+    {
+      "type": "p",
+      "text": "Paused"
+    },
+    {
+      "type": "p",
+      "text": "Vibing with Ev Vibing with Ev"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Evgenii Astapovs"
+    },
+    {
+      "type": "p",
+      "text": "I’m a product designer who loves making things that help others do their thing"
+    },
+    {
+      "type": "h2",
+      "text": "/* Featured Work */"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Product Design"
+    },
+    {
+      "type": "p",
+      "text": "Design System"
+    },
+    {
+      "type": "p",
+      "text": "Vibe coding"
+    },
+    {
+      "type": "h3",
+      "text": "Amboras (soon)"
+    },
+    {
+      "type": "p",
+      "text": "Building AI ecommerce platform"
+    },
+    {
+      "type": "p",
+      "text": "Vibe Coding"
+    },
+    {
+      "type": "p",
+      "text": "Branding"
+    },
+    {
+      "type": "h3",
+      "text": "Captures"
+    },
+    {
+      "type": "p",
+      "text": "A 0→1 mobile app build to enable AI-powered screenshot analysis and semantic search"
+    },
+    {
+      "type": "h3",
+      "text": "Discord"
+    },
+    {
+      "type": "p",
+      "text": "Giving new life to one of Discord’s most overlooked features"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h3",
+      "text": "Pier Two"
+    },
+    {
+      "type": "p",
+      "text": "Challenged the core logic of a staking platform and reshaped its architecture to support 15+ networks"
+    },
+    {
+      "type": "p",
+      "text": "Motion"
+    },
+    {
+      "type": "h3",
+      "text": "TADE GO"
+    },
+    {
+      "type": "p",
+      "text": "Turning a generic Bootstrap dashboard into a scalable brand-native system"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Website"
+    },
+    {
+      "type": "h3",
+      "text": "Minémal"
+    },
+    {
+      "type": "p",
+      "text": "Breaking away from dental clichés without losing trust"
+    },
+    {
+      "type": "h2",
+      "text": "/* Live Apps */"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "h3",
+      "text": "TidyBo"
+    },
+    {
+      "type": "p",
+      "text": "This roomba organizes desktop files. It creates a folder on your desktop and moves them inside."
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "h3",
+      "text": "Tendril"
+    },
+    {
+      "type": "p",
+      "text": "Chrome browser extension that turns any website into a quick design reference"
+    },
+    {
+      "type": "p",
+      "text": "Coming Soon"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "h3",
+      "text": "Variables Broom"
+    },
+    {
+      "type": "p",
+      "text": "Plugin that helps clean up your Figma file by finding used and unused variables"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "h3",
+      "text": "404 the Game"
+    },
+    {
+      "type": "p",
+      "text": "A platformer built for 404 — instead of a boring \"Page Not Found,\" race to the top in 3 tries"
+    },
+    {
+      "type": "p",
+      "text": "Let’s discuss your"
+    },
+    {
+      "type": "p",
+      "text": "next"
+    },
+    {
+      "type": "p",
+      "text": "Book a Call"
+    },
+    {
+      "type": "p",
+      "text": "v.2.1. Updated 11/12/2026"
+    },
+    {
+      "type": "p",
+      "text": "Founding Product Designer"
+    },
+    {
+      "type": "p",
+      "text": "Studied at Parsons School of Design"
+    },
+    {
+      "type": "p",
+      "text": "Based in San Francisco"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "p",
+      "text": "13 : 03 : 30 EST"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a5686c5fbd871c42cdfb4a0_d73c368d6ccdf888cfc1274e422a44af_Subtract.png",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6b064049f2543077169194f3_Amboras_cover%20(1).jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a567d549eb5a8b26922c48a_Pier%20Two_cover.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a5e49d3321e9440ec4f5cff_Cover%20Minemal%20(1).jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6af619e5fa75ce7042fede4b_Captures%20App%20Cover%20(1).jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a5556a75cfa56d7e2d6ce26_Tendril%20Extension%20Cover.jpg",
+      "alt": "Tendril is a chrome browser extension that turns any website into a quick design reference"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a5556a7dac024524a6f6667_Captures%20App%20Cover.jpg",
+      "alt": "Captures is a mobile app build to enable AI-powered screenshot analysis and semantic search"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a5556a758e2450ddf407aa5_Var%20Broom%20Figma%20Plugin%20Cover.jpg",
+      "alt": "Variables Broom is a Figma plugin that helps clean up your Figma file by finding used and unused variables"
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a6ca8e592cf364e87fdcab1_404%20The%20Game.jpg",
+      "alt": "A platformer built for 404 — instead of a boring \"Page Not Found,\" race to the top in 3 tries."
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/6a53b1d08ae596f96eb79185/6a595dda557fcf5c1435f728_Vector%20(9).svg",
+      "alt": ""
+    }
+  ]
+}

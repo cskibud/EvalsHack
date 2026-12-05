@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Your website should be working harder than you are.</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --ink: #0b0b0f;
+    --muted: #55555f;
+    --line: #e6e6ea;
+    --bg: #ffffff;
+    --soft: #f6f6f8;
+    --accent: #ff4d2e;
+    --accent-soft: #fff0ec;
+    --radius: 16px;
+    --maxw: 1200px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  ul { list-style: none; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 32px; }
+
+  /* ---------- Top bar ---------- */
+  .topbar {
+    border-bottom: 1px solid var(--line);
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    height: 68px;
+  }
+  .logo {
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.03em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo .dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+  }
+  .nav-group {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .nav-btn {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background .15s ease;
+  }
+  .nav-btn:hover { background: var(--soft); }
+  .nav-btn .caret { font-size: 10px; color: var(--muted); }
+  .nav-spacer { flex: 1; }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .cta {
+    background: var(--ink);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .cta:hover { background: #1c1c26; transform: translateY(-1px); }
+  .cta-ghost {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+  .cta-ghost:hover { background: var(--soft); }
+
+  /* secondary nav row */
+  .subnav {
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+  }
+  .subnav-inner {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    height: 44px;
+    font-size: 13px;
+    color: var(--muted);
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .subnav-inner a:hover { color: var(--ink); }
+
+  /* ---------- Announcement ---------- */
+  .announce {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 4px;
+  }
+  .announce a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    color: var(--muted);
+    background: var(--soft);
+    border: 1px solid var(--line);
+    padding: 8px 16px;
+    border-radius: 999px;
+    transition: background .15s ease;
+  }
+  .announce a:hover { background: #efeff2; }
+  .announce .pill {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    letter-spacing: .02em;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 56px 0 40px;
+    text-align: center;
+  }
+  .hero-media {
+    max-width: 960px;
+    margin: 0 auto 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    box-shadow: 0 30px 60px -30px rgba(11,11,15,0.25);
+    background: #000;
+  }
+  .hero-media img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+  h1 {
+    font-size: 62px;
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    font-weight: 800;
+    max-width: 900px;
+    margin: 0 auto 24px;
+  }
+  .hero p.lead {
+    font-size: 20px;
+    color: var(--muted);
+    max-width: 640px;
+    margin: 0 auto 32px;
+  }
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 56px;
+  }
+  .btn-lg {
+    padding: 14px 26px;
+    font-size: 15px;
+    border-radius: 12px;
+  }
+  .trusted {
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: #9a9aa5;
+    margin-bottom: 22px;
+    font-weight: 600;
+  }
+  .logo-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .logo-row li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #8a8a95;
+    letter-spacing: -0.01em;
+  }
+  .logo-row img { height: 22px; width: auto; opacity: .75; filter: grayscale(1); }
+  .logo-row li:hover img { opacity: 1; filter: none; }
+  .logo-row li:hover { color: var(--ink); }
+
+  /* ---------- Section shell ---------- */
+  section.block { padding: 96px 0; }
+  .section-head {
+    max-width: 720px;
+    margin-bottom: 56px;
+  }
+  .kicker {
+    font-size: 12.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+  h2 {
+    font-size: 44px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  h3 {
+    font-size: 22px;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .section-head p { color: var(--muted); font-size: 18px; }
+
+  /* ---------- Monitor / Act / Surface ---------- */
+  .three-col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .card {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 20px 40px -24px rgba(11,11,15,.2); }
+  .card .num {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: .1em;
+    margin-bottom: 4px;
+  }
+  .card p { color: var(--muted); font-size: 15.5px; }
+
+  .quote-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 2px;
+  }
+  .quote-link:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* ---------- Night section ---------- */
+  .night {
+    background: #0b0b0f;
+    color: #fff;
+    border-radius: 28px;
+    padding: 72px 56px;
+    margin: 0 auto;
+    max-width: var(--maxw);
+  }
+  .night h2 { color: #fff; max-width: 640px; }
+  .night .night-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 56px;
+    align-items: center;
+    margin-top: 40px;
+  }
+  .night .night-copy p { color: #b9b9c4; font-size: 17px; }
+  .night .night-media img { border-radius: 18px; width: 100%; }
+  .marquee {
+    font-family: "SF Mono", ui-monospace, Menlo, monospace;
+    letter-spacing: .3em;
+    color: #6b6b78;
+    font-size: 13px;
+    margin-top: 28px;
+  }
+
+  /* ---------- Stats dashboard ---------- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .stat {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .stat .big {
+    font-family: "SF Mono", ui-monospace, Menlo, monospace;
+    font-size: 15px;
+    letter-spacing: .06em;
+    color: var(--ink);
+    font-weight: 600;
+    margin-bottom: 6px;
+    word-break: break-word;
+  }
+  .stat .label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: #9a9aa5;
+    font-weight: 600;
+  }
+  .stat .note {
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px dashed var(--line);
+    padding-top: 10px;
+  }
+  .dashboard-panel {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 40px;
+    margin-top: 48px;
+  }
+
+  /* ---------- Chat / emBrandee ---------- */
+  .chat-section {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .chat-media img { border-radius: 20px; border: 1px solid var(--line); }
+  .chat-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-height: 720px;
+    overflow-y: auto;
+    padding-right: 8px;
+  }
+  .chat-msg {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .chat-msg .time {
+    font-family: "SF Mono", ui-monospace, Menlo, monospace;
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: .08em;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .chat-msg .who {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  .chat-msg .body { font-size: 14px; color: var(--muted); }
+
+  /* ---------- BrandBooks ---------- */
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .book {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px;
+    background: #fff;
+    transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .book:hover {
+    border-color: var(--ink);
+    transform: translateY(-3px);
+    box-shadow: 0 20px 40px -28px rgba(11,11,15,.3);
+  }
+  .book h3 { font-size: 17px; }
+  .book p { font-size: 14px; color: var(--muted); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 56px 0 40px;
+    margin-top: 40px;
+  }
+  .foot-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .foot-inner .logo { font-size: 18px; }
+
+  @media (max-width: 1100px) {
+    h1 { font-size: 48px; }
+    h2 { font-size: 36px; }
+    .three-col, .books-grid { grid-template-columns: 1fr 1fr; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .chat-section, .night .night-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#"><span class="dot"></span>Brand</a>
+    <div class="nav-group">
+      <button class="nav-btn">Product <span class="caret">▾</span></button>
+      <button class="nav-btn">Solutions <span class="caret">▾</span></button>
+      <button class="nav-btn">Resources <span class="caret">▾</span></button>
+      <button class="nav-btn">Customers <span class="caret">▾</span></button>
+    </div>
+    <div class="nav-spacer"></div>
+    <nav class="nav-links">
+      <a href="#">Pricing</a>
+      <a href="#">Get Demo</a>
+      <a href="#">Log in</a>
+    </nav>
+    <button class="cta">Start Free</button>
+  </div>
+</header>
+
+<div class="subnav">
+  <div class="wrap subnav-inner">
+    <a href="#">Website Builder</a>
+    <a href="#">Agentic CMS</a>
+    <a href="#">Hosting</a>
+    <a href="#">SEO/AEO</a>
+    <a href="#">ABM</a>
+    <a href="#">Visitor de-anonymization</a>
+  </div>
+</div>
+
+<div class="announce">
+  <a href="#">
+    <span class="pill">New</span>
+    Announcement Brand raises $27M seed to build the first website platform that grows your business.
+  </a>
+</div>
+
+<section class="hero wrap">
+  <div class="hero-media">
+    <img src="https://i.ytimg.com/vi/NONVS2IoDQE/mqdefault.jpg" alt="Brand product preview">
+  </div>
+  <h1>Your website should be working harder than you are.</h1>
+  <p class="lead">Brand is the marketing platform that turns your website into your company's growth engine.</p>
+  <div class="hero-actions">
+    <button class="cta btn-lg">Watch trailer</button>
+  </div>
+
+  <p class="trusted">Trusted by high-horsepower teams at</p>
+  <ul class="logo-row">
+    <li>Avoca <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/7db83973-avoca-mark.webp" alt="Avoca"></li>
+    <li>Nursa <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/bc046a5b-nursa-mark.webp" alt="Nursa"></li>
+    <li>Banyan Software <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/d1541367-banyan-mark.webp" alt="Banyan Software"></li>
+    <li>Attention <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/b4901e13-attention-mark.webp" alt="Attention"></li>
+    <li><a href="#">Clay</a> <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/32265885-clay-mark.webp" alt="Clay"></li>
+    <li>Together AI <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/6692b617-together-ai-mark.webp" alt="Together AI"></li>
+    <li>Adaptive <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/c18f1c7a-adaptive-mark.webp" alt="Adaptive"></li>
+    <li><a href="#">Hex</a></li>
+    <li>Leadbay</li>
+    <li><a href="#">Volca</a></li>
+    <li>Once</li>
+    <li>Indie Health</li>
+    <li>TNT Growth <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/379451b5-tnt-growth-icon.svg" alt="TNT Growth"></li>
+    <li>Tonik</li>
+  </ul>
+</section>
+
+<section class="block wrap">
+  <div class="section-head">
+    <h2>Your website launched. Then it stopped.</h2>
+    <p>Brand takes what you have and puts it on autopilot.</p>
+  </div>
+
+  <div class="three-col">
+    <div class="card">
+      <div class="num">01 — MONITOR</div>
+      <h3>Monitor</h3>
+      <p>Brand watches your site and your competitors' — continuously. Rankings, traffic, content gaps, conversion drops. Nothing slips through.</p>
+    </div>
+    <div class="card">
+      <div class="num">02 — ACT</div>
+      <h3>Act</h3>
+      <p>Brand doesn't just report back. Its agents write content, fix what's broken, and run experiments — automatically, while you focus on the product.</p>
+    </div>
+    <div class="card">
+      <div class="num">03 — SURFACE</div>
+      <h3>Surface</h3>
+      <p>Every insight becomes a clear next step. Know who's visiting, what's working, and where your biggest opportunities are.</p>
+    </div>
+  </div>
+
+  <a class="quote-link" href="#">Ship site updates from any chat →</a>
+</section>
+
+<section class="block wrap">
+  <div class="night">
+    <h2>You slept 8 hours. Brand didn't.</h2>
+    <div class="night-grid">
+      <div class="night-copy">
+        <p>Brand Web builds and optimizes. Brand Grow identifies and reaches. Brand Ads creates and attributes. All three act on what the others find.</p>
+        <p class="marquee">0 1 2 3 4 5 6 7 8 9</p>
+        <p style="font-size:13px; color:#8a8a95; margin-top:6px; text-transform:uppercase; letter-spacing:.1em; font-weight:600;">pages built</p>
+      </div>
+      <div class="night-media">
+        <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/f7d53b84-pink-balloon-poster.webp" alt="Brand overnight activity">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap">
+  <div class="dashboard-panel">
+    <div class="stats">
+      <div class="stat">
+        <div class="big">Competitor launched pricing page → auto-built 3 counter-pages + 2 ABM landing pages</div>
+        <div class="label">Traffic</div>
+        <div class="big">+ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 %</div>
+      </div>
+      <div class="stat">
+        <div class="label">SEO fixes</div>
+        <div class="big">0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9</div>
+        <div class="label" style="margin-top:10px;">Vitals score</div>
+      </div>
+      <div class="stat">
+        <div class="big">Building case study</div>
+        <div class="big">0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9</div>
+        <div class="label">visitors identified</div>
+        <div class="note">Web → Pricing page spike from Web → identified 12 enterprise visitors, queued outreach</div>
+      </div>
+      <div class="stat">
+        <div class="label">ICP matches</div>
+        <div class="label" style="margin-top:6px;">Outreach</div>
+        <div class="label" style="margin-top:6px;">Replies</div>
+        <div class="note">Syncing intent signals to CRM</div>
+      </div>
+    </div>
+
+    <div class="stats" style="margin-top:20px;">
+      <div class="stat">
+        <div class="big">$ 0 1 2 3 4 5 6 7 8 9 K</div>
+        <div class="label">pipeline attributed</div>
+        <div class="note">Grow flagged high-intent segment → created campaign → traced to 3 closed deals</div>
+      </div>
+      <div class="stat">
+        <div class="label">Creatives made</div>
+        <div class="label" style="margin-top:6px;">Deals traced</div>
+        <div class="label" style="margin-top:6px;">Ads flagged</div>
+        <div class="note">Tracking impression → close</div>
+      </div>
+      <div class="stat" style="grid-column: span 2; display:flex; align-items:center; padding:0; overflow:hidden; background:#0b0b0f;">
+        <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/7193d190-pasted-image-1775832091224.webp" alt="SEO Audit Blueprint results panel — overview of parallel agent findings" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap">
+  <div class="chat-section">
+    <div>
+      <h2>An emBrandee</h2>
+      <div class="chat-media" style="margin-top:28px;">
+        <img src="https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/d3abd16c-yellow-balloon-poster.webp" alt="Brand assistant">
+      </div>
+    </div>
+    <div class="chat-feed">
+      <div class="chat-msg">
+        <div class="time">11:42PM</div>
+        <div class="who">@ads found a competitor positioning shift</div>
+        <div class="body">Pricing page changed. New comparison opportunity.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">01:15AM</div>
+        <div class="who">@grow drafted a new landing page variant</div>
+        <div class="body">Variant B targeting "alternative to [competitor]" — ready for review.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">03:08AM</div>
+        <div class="who">@web fixed 3 technical SEO issues</div>
+        <div class="body">Broken OG URL on blog, missing XML sitemap entry, 404 bug patched.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">04:33AM</div>
+        <div class="who">@web discovered 12 new backlink prospects</div>
+        <div class="body">High-authority sites in your niche. Outreach drafts ready.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">05:01AM</div>
+        <div class="who">@ads spotted a traffic anomaly on /pricing</div>
+        <div class="body">Bounce rate spiked 40% after yesterday's deBrand. Investigating.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">05:47AM</div>
+        <div class="who">@grow mapped 28 low-competition keywords</div>
+        <div class="body">Content briefs generated for top 5. Estimated 2.4k monthly traffic.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">06:22AM</div>
+        <div class="who">@web cut page load time by 1.2s</div>
+        <div class="body">Lazy-loaded hero images, deferred 3 scripts. Core Web Vitals now green.</div>
+      </div>
+      <div class="chat-msg">
+        <div class="time">07:55AM</div>
+        <div class="who">@web improved AI overview presence</div>
+        <div class="body">Added structured FAQ schema to 8 pages. ChatGPT now cites your docs.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap">
+  <div class="section-head">
+    <h2>that never sleeps</h2>
+    <h2>expert strategies, deBranded for you.</h2>
+    <p>BrandBooks are pre-built growth strategies executed by specialized agents. Run them on a schedule, trigger them from an event, or let Brand decide.</p>
+  </div>
+
+  <div class="books-grid">
+    <div class="book">
+      <h3>Create a Homepage from Scratch</h3>
+      <p>A lookbook-first, composition-obsessed workflow for shipping a production-ready homepage — section by section, on-brand from the first paint.</p>
+    </div>
+    <div class="book">
+      <h3>Build a Content Page</h3>
+      <p>Two-phase workflow for shipping content-driven pages — comparison guides, listicles, how-tos, pillar pages — with the research baked into the page.</p>
+    </div>
+    <div class="book">
+      <h3>Build a Content Library</h3>
+      <p>Build a complete messaging and content library for your company. Gather web content and call transcripts, approve what to keep, and build one indexable context library.</p>
+    </div>
+    <div class="book">
+      <h3>Optimize Above-the-Fold Content</h3>
+      <p>Audit and rewrite the most expensive section of any site — the hero a visitor sees before scrolling — then ship a fold that names one benefit and drives one action.</p>
+    </div>
+    <div class="book">
+      <h3>Conversion Copywriting</h3>
+      <p>Turn product truth, customer language, and one conversion goal into clear page copy for homepages, landing pages, pricing, features, and About pages.</p>
+    </div>
+    <div class="book">
+      <h3>Turn a video into landing pages & newsletters</h3>
+      <p>Turn one video, podcast, webinar, talk, transcript, or article into a matched landing page, newsletter mockup, and sendable email exports.</p>
+    </div>
+    <div class="book">
+      <h3>Publish Readiness</h3>
+      <p>Take a Brand site live on a custom domain the right way — a technical SEO audit, routing and redirects, robots and sitemap, then a clean greenfield or cutover go-live.</p>
+    </div>
+    <div class="book">
+      <h3>SEO & AEO Strategy System</h3>
+      <p>The full APTK framework — keyword research, topic clustering, technical audits, on-page optimization, and AI-search visibility — for dedicated SEO engagements.</p>
+    </div>
+    <div class="book">
+      <h3>AEO Comparison Pages</h3>
+      <p>Build vs / alternatives / best-of pages engineered to be cited by AI Overviews, Perplexity, ChatGPT, and Google SGE — using the narrow-concession framing.</p>
+    </div>
+    <div class="book">
+      <h3>GSC Keyword Optimization</h3>
+      <p>Use Google Search Console to find relevant queries an existing page appears for but does not address clearly. Get a prioritized list and focused copy edits.</p>
+    </div>
+    <div class="book">
+      <h3>Programmatic SEO at Scale</h3>
+      <p>Research, design, build, and monitor useful programmatic SEO page systems without generating thin, duplicative, or orphaned pages.</p>
+    </div>
+    <div class="book">
+      <h3>Analyse Web Traffic & Visitor Engagement</h3>
+      <p>Brand reads your traffic, visitor quality, and engagement signals — and tells you what's working, what's weak, and what to fix next.</p>
+    </div>
+    <div class="book">
+      <h3>Company Swarm</h3>
+      <p>Turn one high-fit visitor or named account into a coordinated, persona-tailored outreach motion — qualified, drafted, and staggered for review before a single send.</p>
+    </div>
+    <div class="book">
+      <h3>Email ICP Website Visitors</h3>
+      <p>Rank identified visitors by ICP fit, resolve one verified contact each, and stage reviewable Gmail drafts ready to export to your CRM.</p>
+    </div>
+    <div class="book">
+      <h3>ABM Page for SDRs & AEs</h3>
+      <p>Research, plan, build, and verify a private account-based landing page for one named account, one buyer, and one clear sales next step.</p>
+    </div>
+    <div class="book">
+      <h3>Make your website agent-ready with WebMCP</h3>
+      <p>Expose selected website actions to compatible AI assistants through WebMCP while preserving your existing interface, permissions, and application logic.</p>
+    </div>
+    <div class="book">
+      <h3>Post-Discovery Business Case Follow-Up</h3>
+      <p>Turn customer call transcripts and notes into a sourced enterprise business case with honest value ranges, ranked open asks, and owned next steps.</p>
+    </div>
+    <div class="book">
+      <h3>Migrate a CMS into BrandDB</h3>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <a class="logo" href="#"><span class="dot"></span>Brand</a>
+    <span>© 2025 Brand. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>

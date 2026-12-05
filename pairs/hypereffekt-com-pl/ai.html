@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Wiodąca agencja Shopify Plus w Polsce</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0a0a0a;
+    --bg-soft: #111111;
+    --panel: #161616;
+    --line: #262626;
+    --text: #f2f2f0;
+    --muted: #8d8d8a;
+    --accent: #d9ff4b;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  .wrap { width: 1440px; margin: 0 auto; padding: 0 64px; }
+
+  /* ---------- HERO ---------- */
+  .hero { position: relative; padding: 48px 0 96px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding-bottom: 56px; }
+  .logo { font-size: 26px; font-weight: 700; letter-spacing: -0.03em; }
+  .logo span { color: var(--accent); }
+  .nav-cta {
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 12px 22px; font-size: 14px; color: var(--text); text-decoration: none;
+    background: rgba(255,255,255,0.02);
+  }
+  .nav-cta::after { content: "↗"; color: var(--accent); }
+
+  .hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: center; }
+  .hero h1 {
+    font-size: 76px; line-height: 0.98; letter-spacing: -0.045em; font-weight: 600;
+    margin-bottom: 40px;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero-img {
+    width: 100%; height: 560px; object-fit: cover; border-radius: 18px; display: block;
+  }
+  .hero-sub { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+
+  /* ---------- MENU BLOCKS ---------- */
+  .menu { border-top: 1px solid var(--line); padding: 72px 0; }
+  .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+  .menu-col h4 {
+    font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted); font-weight: 500; margin-bottom: 22px;
+    padding-bottom: 14px; border-bottom: 1px solid var(--line);
+  }
+  .menu-col p {
+    font-size: 19px; padding: 9px 0; color: #dcdcd8; letter-spacing: -0.01em;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .menu-col p::after { content: ""; width: 0; height: 1px; background: var(--accent); transition: width .25s; }
+  .menu-col p:hover::after { width: 22px; }
+
+  /* ---------- ABOUT ---------- */
+  .about { padding: 120px 0; border-top: 1px solid var(--line); }
+  .about-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 80px; }
+  .eyebrow { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 24px; }
+  .about h2 {
+    font-size: 54px; line-height: 1.02; letter-spacing: -0.04em; font-weight: 600; max-width: 460px;
+  }
+  .about-copy p { font-size: 20px; color: #c9c9c5; margin-bottom: 22px; max-width: 560px; }
+  .about-copy p:last-child { margin-bottom: 0; }
+  .about-foot { display: flex; align-items: center; gap: 20px; margin-top: 48px; }
+  .about-foot img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+  .about-foot p { font-size: 15px; color: var(--muted); }
+  .about-foot strong { color: var(--text); display: block; font-size: 16px; }
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band {
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    padding: 56px 0; display: flex; align-items: center; justify-content: space-between;
+  }
+  .cta-band p { font-size: 34px; letter-spacing: -0.03em; font-weight: 500; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: var(--accent); color: #0a0a0a; text-decoration: none;
+    padding: 18px 32px; border-radius: 999px; font-size: 16px; font-weight: 600;
+  }
+  .btn::after { content: "↗"; }
+
+  /* ---------- WORK ---------- */
+  .work { padding: 110px 0; }
+  .work-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 48px; }
+  .work-head h2 { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .project { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  .project img { width: 100%; height: 520px; object-fit: cover; border-radius: 16px; display: block; }
+  .project-meta { padding: 28px 4px; }
+  .project-meta h3 { font-size: 34px; letter-spacing: -0.03em; font-weight: 600; margin-bottom: 10px; }
+  .project-meta p { font-size: 18px; color: var(--muted); max-width: 460px; }
+  .tags { display: flex; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
+  .tag {
+    font-size: 13px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; color: #cfcfcb;
+  }
+  .tag-label { font-size: 13px; color: var(--muted); margin-top: 26px; }
+
+  /* ---------- PROCESS ---------- */
+  .process { padding: 110px 0; border-top: 1px solid var(--line); }
+  .process-top { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-bottom: 72px; }
+  .process-top h2 { font-size: 54px; line-height: 1.02; letter-spacing: -0.04em; font-weight: 600; }
+  .process-top p { font-size: 20px; color: #c9c9c5; max-width: 520px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .step {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 36px 32px 40px;
+  }
+  .step .num { font-size: 13px; color: var(--accent); letter-spacing: 0.16em; margin-bottom: 28px; display: block; }
+  .step h3 { font-size: 26px; letter-spacing: -0.02em; font-weight: 600; margin-bottom: 14px; }
+  .step p { font-size: 16px; color: var(--muted); }
+
+  .marquee {
+    margin-top: 72px; padding: 26px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    font-size: 22px; letter-spacing: -0.01em; color: #b9b9b5; white-space: nowrap; overflow: hidden;
+  }
+  .marquee span { color: var(--muted); }
+
+  /* ---------- ADVANTAGE ---------- */
+  .advantage { padding: 120px 0; }
+  .adv-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; align-items: start; }
+  .advantage h2 { font-size: 54px; line-height: 1.02; letter-spacing: -0.04em; font-weight: 600; margin-bottom: 32px; max-width: 520px; }
+  .advantage p { font-size: 20px; color: #c9c9c5; margin-bottom: 22px; max-width: 560px; }
+  .adv-media { display: flex; flex-direction: column; gap: 20px; }
+  .adv-media img:first-child { width: 100%; height: 460px; object-fit: cover; border-radius: 16px; }
+  .adv-media img:last-child { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; border: 1px solid var(--line); }
+  .adv-foot { display: flex; align-items: center; gap: 24px; margin-top: 8px; }
+  .adv-foot a { color: var(--text); text-decoration: none; font-size: 16px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+
+  /* ---------- RATINGS ---------- */
+  .ratings { padding: 0 0 110px; }
+  .ratings-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .rating { border: 1px solid var(--line); border-radius: 16px; padding: 32px; }
+  .rating .big { font-size: 40px; letter-spacing: -0.03em; font-weight: 600; }
+  .rating .small { font-size: 14px; color: var(--muted); margin-top: 6px; }
+  .rating .stars { color: var(--accent); letter-spacing: 3px; margin-top: 18px; font-size: 15px; }
+  .rating a { color: #cfcfcb; font-size: 14px; text-decoration: none; border-bottom: 1px solid var(--line); }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testimonials { padding: 110px 0; border-top: 1px solid var(--line); }
+  .t-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 56px; }
+  .t-head h2 { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .t-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 40px 36px;
+    display: flex; flex-direction: column; justify-content: space-between; min-height: 320px;
+  }
+  .card .idx { font-size: 13px; color: var(--accent); letter-spacing: 0.16em; margin-bottom: 26px; }
+  .card h3 { font-size: 21px; line-height: 1.4; font-weight: 400; letter-spacing: -0.01em; color: #e8e8e4; }
+  .card h4 { font-size: 14px; color: var(--muted); font-weight: 500; margin-top: 28px; letter-spacing: 0.04em; }
+
+  /* ---------- FOOTER ---------- */
+  footer { border-top: 1px solid var(--line); padding: 64px 0 80px; }
+  .foot-grid { display: flex; justify-content: space-between; align-items: flex-end; }
+  .foot-grid .logo { font-size: 40px; }
+  .foot-meta { text-align: right; color: var(--muted); font-size: 14px; }
+  .foot-meta a { color: var(--text); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo">Brand<span>.</span></div>
+      <a class="nav-cta" href="#">Umów rozmowę</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <p class="hero-sub">Shopify Plus Partner</p>
+        <h1 style="margin-top:24px;">Wiodąca agencja <em>Shopify Plus</em> w Polsce</h1>
+      </div>
+      <img class="hero-img" src="https://framerusercontent.com/images/JrxJhZCpPE4fBC1Xq9106aorRA.jpg?width=1280&height=720" alt="Zbliżenie na nadgarstek modelki z nałożonymi na siebie złotymi bransoletkami">
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu">
+  <div class="wrap">
+    <div class="menu-grid">
+      <div class="menu-col">
+        <h4>Rozwiązania</h4>
+        <p>Realizacje</p>
+        <p>Insighty</p>
+        <p>O nas</p>
+        <p>Shopify Plus</p>
+        <p>Kontakt</p>
+      </div>
+      <div class="menu-col">
+        <h4>Design</h4>
+        <p>Architektura e-commerce</p>
+        <p>Kreacja i UX Design</p>
+      </div>
+      <div class="menu-col">
+        <h4>Build</h4>
+        <p>Wdrożenie i rozwój Shopify</p>
+        <p>Konfiguracja Shopify POS</p>
+        <p>Migracja do Shopify</p>
+      </div>
+    </div>
+    <div class="menu-grid" style="margin-top:48px;">
+      <div class="menu-col">
+        <h4>Grow</h4>
+        <p>Optymalizacja konwersji</p>
+        <p>Płatne kampanie reklamowe</p>
+        <p>E-mail i SMS marketing</p>
+      </div>
+      <div class="menu-col"></div>
+      <div class="menu-col"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">Nasza firma</p>
+        <h2>Wnosimy świeżość do świata e-commerce</h2>
+      </div>
+      <div class="about-copy">
+        <p>Brand to niezależna agencja e-commerce. Pomagamy markom DTC i omnichannel tworzyć wyjątkowe doświadczenia zakupowe online. Specjalizujemy się w budowie i rozwoju sklepów na platformie Shopify.</p>
+        <p>Stawiamy na bliską współpracę i indywidualne podejście. Wierzymy, że kreatywność i jakość zawsze zaczynają się od ludzi.</p>
+        <div class="about-foot">
+          <img src="https://framerusercontent.com/images/s4UYxjrtJwSa9zfFSwj4zf2w.png?width=128&height=128" alt="Portret konsultanta Brand">
+          <p><strong>Porozmawiajmy o Twoim sklepie</strong>Odpowiemy na każde pytanie</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%;">
+    <p>Umów się na rozmowę</p>
+    <a class="btn" href="#">Umów rozmowę</a>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work">
+  <div class="wrap">
+    <div class="work-head">
+      <h2>Realizacje</h2>
+      <p style="font-size:14px;color:var(--muted);">Wybrane projekty</p>
+    </div>
+
+    <div class="project">
+      <img src="https://framerusercontent.com/images/Nq1eoaroPKn44lDcJKG79BH7Q.jpg?width=1500&height=1080" alt="Dłoń ze złotą bransoletką oparta o czerwone rajstopy Gabriella obok torebki w pepitkę">
+      <img src="https://framerusercontent.com/images/Ym59ektBUfMbsGvww7giGo87c0I.jpg?width=1502&height=1077" alt="Sklep internetowy Gabriella z listą bestsellerowych rajstop">
+    </div>
+    <div class="project-meta">
+      <h3>Gabriella</h3>
+      <p>Polska marka dziewiarska, która od 30 lat łączy rzemiosło z modą.</p>
+      <p class="tag-label">Branża</p>
+      <div class="tags">
+        <span class="tag">Fashion &amp; Apparel</span>
+        <span class="tag">Platform Migration</span>
+      </div>
+    </div>
+
+    <div class="project" style="margin-top:64px;">
+      <img src="https://framerusercontent.com/images/dmnEwaOij2z7nXep2ttyxFrRJiI.jpg?width=1500&height=1080" alt="Rozmyty ruchem portret sportowca ze zdjęcia kampanijnego Purely Athletics">
+      <img src="https://framerusercontent.com/images/RCMoqApDwYllZxrrnpXlQtPOi7U.jpg?lossless=1&width=1500&height=1072" alt="Karta produktu Sleep &amp; Recovery Tonic w sklepie Purely Athletics z opcją subskrypcji">
+    </div>
+    <div class="project-meta">
+      <h3>Purely Athletics</h3>
+      <p>Suplementy dla sportowców tworzone z obsesyjną dbałością o jakość.</p>
+      <div class="tags">
+        <span class="tag">Health &amp; Beauty</span>
+        <span class="tag">New Build</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="wrap">
+    <div class="process-top">
+      <h2>Pracujemy z Tobą na każdym etapie</h2>
+      <p>Łączymy strategię, design, technologię i marketing, aby móc w pełni wspierać marki konsumenckie.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>Design</h3>
+        <p>Planujemy, projektujemy i dobieramy odpowiednie technologie, aby e-commerce stał się skutecznym i rentownym kanałem sprzedaży.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>Build</h3>
+        <p>Tworzymy nowe sklepy na Shopify, przenosimy je z innych platform i przebudowujemy istniejące wdrożenia, przygotowując je do rozwoju.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Grow</h3>
+        <p>Optymalizujemy sklepy Shopify i prowadzimy działania digital marketingowe, aby poprawiać wyniki całego biznesu.</p>
+      </div>
+    </div>
+    <div class="marquee">
+      Fashion &amp; Apparel – Food &amp; Beverage – Health &amp; Beauty – Home &amp; Furniture – Jewelry &amp; Accessories – Entertainment – <span>Fashion &amp; Apparel – Food &amp; Beverage – Health &amp; Beauty – Home &amp; Furniture – Jewelry &amp; Accessories – Entertainment –</span>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGE -->
+<section class="advantage">
+  <div class="wrap">
+    <p class="eyebrow">Przewaga</p>
+    <div class="adv-grid">
+      <div>
+        <h2>Sklep internetowy to dopiero początek</h2>
+        <p>W modelu DTC marka bezpośrednio odpowiada za doświadczenie klienta. To oznacza, że własny sklep przestaje być tylko kanałem sprzedaży, a staje się miejscem budowania relacji z klientami. To filozofia, która stoi za każdym sklepem, który tworzymy na Shopify.</p>
+        <p>Utrzymanie relacji wymaga spójnych działań w obrębie całej ścieżki zakupowej. Dlatego oprócz działań związanych z Shopify, wspieramy marki również w marketingu.</p>
+        <div class="adv-foot">
+          <a href="#">Zobacz nasze realizacje</a>
+        </div>
+      </div>
+      <div class="adv-media">
+        <img src="https://framerusercontent.com/images/G6aEeMY06tlbSFOZATBNUL6SQo.jpg?width=2000&height=2000" alt="Dwie kobiety biegnące przez łąkę pełną mniszków, trzymając się za ręce">
+        <img src="https://framerusercontent.com/images/rLczuBoSG6SBmeCYESPgulzCS8Q.png?width=512&height=512" alt="Sygnet Mother of Gut">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RATINGS -->
+<section class="ratings">
+  <div class="wrap">
+    <div class="ratings-grid">
+      <div class="rating">
+        <div class="big">(15)</div>
+        <div class="small">Realizacje</div>
+      </div>
+      <div class="rating">
+        <div class="big">1/</div>
+        <div class="small">Pozycja</div>
+      </div>
+      <div class="rating">
+        <div class="big">21</div>
+        <div class="small">Projekty</div>
+      </div>
+      <div class="rating">
+        <div class="big">5,0</div>
+        <div class="stars">★★★★★</div>
+        <a href="#">Shopify Partner Directory</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="t-head">
+      <h2>Opinie klientów</h2>
+      <p style="font-size:14px;color:var(--muted);">20 rekomendacji</p>
+    </div>
+    <div class="t-grid">
+
+      <div class="card">
+        <div>
+          <div class="idx">1/</div>
+          <h3>"Brand did an amazing job with our new Shopify site for Purely Athletics. They took our vision and turned it into a high-quality, fast, and clean store"</h3>
+        </div>
+        <h4>Purely Athletics</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">2/</div>
+          <h3>“They designed our Shopify redesign and handled the migration from our previous platform. Thanks to their strong skills and clear communication, I’ve never had any issues.”</h3>
+        </div>
+        <h4>Gabriella</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">3/</div>
+          <h3>“Brand built a great custom feature/product selector for our store. They were quick and thorough, and sent very clear instructions for implementation.”</h3>
+        </div>
+        <h4>Juve Naturals</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">4/</div>
+          <h3>“Strona wyszła świetnie — od strony technicznej wszystko dopięte na ostatni guzik, zarówno frontend, jak i backend. Na duży plus, że można było na nich liczyć: pisaliśmy, oni odpisywali szybko, a poprawki nanosili od ręki.”</h3>
+        </div>
+        <h4>Bio Medical Pharma</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">5/</div>
+          <h3>“So so happy with the contact from the start. We needed a subscription for our store. They helped us with the vision, with the tweaks and to make sure everything was working well in lightning speed.”</h3>
+        </div>
+        <h4>Theey</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">6/</div>
+          <h3>“We are very happy with the quality and speed of the work completed by Brand. They built us a custom theme to our designer's specs in about 1 month and it looks great.”</h3>
+        </div>
+        <h4>Alpha Bidet</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">7/</div>
+          <h3>“What we especially value is that they truly understand our business and actively propose solutions that are aligned with it. Their strategic input and hands-on execution were instrumental in our successful transition to Shopify.”</h3>
+        </div>
+        <h4>myLINE</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">8/</div>
+          <h3>“Brand supported us through a full Shopify store migration: they advised on solution choices, verified data and integrations, kept the schedule, and safeguarded quality.”</h3>
+        </div>
+        <h4>Primabiotic</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">9/</div>
+          <h3>“They set up our store on Shopify and saved our theme after a poor job done by the previous company. They did an outstanding job, which has allowed us to grow.”</h3>
+        </div>
+        <h4>Ed Red</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">10/</div>
+          <h3>“Brand went beyond simply building our website — they laid the digital foundation for our business. Their deep understanding of both the technical details and our brand vision brought to life a smooth, intuitive shopping experience.”</h3>
+        </div>
+        <h4>Mother of Gut</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">11/</div>
+          <h3>“Working with this web developer was a great experience. They are professional, responsive, and really know Shopify inside and out. All tasks were completed on time and the results exceeded my expectations.”</h3>
+        </div>
+        <h4>Beller</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">12/</div>
+          <h3>“The team delivers fast, communicates clearly, and always provides great quality. Highly recommended if you're looking for a reliable Shopify partner who goes beyond coding.”</h3>
+        </div>
+        <h4>Hugup</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">13/</div>
+          <h3>“Dominik has a deep understanding of business needs, offers optimal technical solutions, and independently resolves any challenges that arise. Communication with him is exemplary.”</h3>
+        </div>
+        <h4>Fonobo</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">14/</div>
+          <h3>“Their team implemented the option to easily switch from a one-time purchase to a subscription directly in the cart and checkout. The process was smooth, communication was clear, and the solution works flawlessly.”</h3>
+        </div>
+        <h4>Nutridome</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">15/</div>
+          <h3>“Their communication is seamless, they deliver fast without compromising on detail, and their professionalism stands out. It's rare to find an agency that you can trust so completely.”</h3>
+        </div>
+        <h4>Underhance</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">16/</div>
+          <h3>“They are the perfect example of an ideal partner in the creation and management of online stores. Their professionalism and availability are of the highest standard.”</h3>
+        </div>
+        <h4>Lavu</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">17/</div>
+          <h3>“We chose Brand for their years of experience in building Shopify stores and providing e-commerce consulting for successful brands. For us, it was a perfect match.”</h3>
+        </div>
+        <h4>MOST Elements</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">18/</div>
+          <h3>“After several years of working together, I can confidently say we're very happy with the cooperation. The team is extremely helpful and takes a comprehensive approach to every project.”</h3>
+        </div>
+        <h4>Ekogram</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">19/</div>
+          <h3>“Great, direct communication and business understanding — technology should serve business goals, not the other way around, and unfortunately that had not always been clear with other providers.”</h3>
+        </div>
+        <h4>Your KAYA</h4>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="idx">20/</div>
+          <h3>“From the very beginning, the team demonstrated a deep understanding of our brand vision and e-commerce goals. They were proactive in their approach, offering valuable insights on UX/UI design and overall customer experience.”</h3>
+        </div>
+        <h4>Brand</h4>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="logo">Brand<span style="color:var(--accent);">.</span></div>
+      <div class="foot-meta">
+        <p>Wiodąca agencja Shopify Plus w Polsce</p>
+        <p style="margin-top:8px;"><a href="#">Umów rozmowę ↗</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

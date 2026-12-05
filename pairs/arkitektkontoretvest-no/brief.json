@@ -1,0 +1,826 @@
+{
+  "pair_id": "arkitektkontoretvest-no",
+  "page_type": "architecture",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Kontoret"
+    },
+    {
+      "type": "link",
+      "text": "Folkene"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "link",
+      "text": "Skeilunden 2004"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "link",
+      "text": "Viglesdalen STF 2019"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "link",
+      "text": "Bryne Mølle 2002-2018"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "link",
+      "text": "Villa Eikeveien 2021"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "link",
+      "text": "Øksnevad Næringspark 2021"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "link",
+      "text": "Y-huset 2022"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "link",
+      "text": "Vågen pumpestasjon 2019"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "link",
+      "text": "Line 2005"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "link",
+      "text": "Nygårdstunet 2021"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "Refsnesskogen 2023"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "link",
+      "text": "Ullandhaug – BS5 2022"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "Fritidsbolig Refsnes 2012"
+    },
+    {
+      "type": "link",
+      "text": "Alle prosjekter"
+    },
+    {
+      "type": "link",
+      "text": "Filter"
+    },
+    {
+      "type": "link",
+      "text": "Alle"
+    },
+    {
+      "type": "link",
+      "text": "Boligprosjekt"
+    },
+    {
+      "type": "link",
+      "text": "Interiør"
+    },
+    {
+      "type": "link",
+      "text": "Næring"
+    },
+    {
+      "type": "link",
+      "text": "Offentlig"
+    },
+    {
+      "type": "link",
+      "text": "Privat bolig"
+    },
+    {
+      "type": "link",
+      "text": "Regulering"
+    },
+    {
+      "type": "link",
+      "text": "Transformasjon"
+    },
+    {
+      "type": "link",
+      "text": "Lukk"
+    },
+    {
+      "type": "link",
+      "text": "Kontakt"
+    },
+    {
+      "type": "link",
+      "text": "Grid"
+    },
+    {
+      "type": "link",
+      "text": "Liste"
+    },
+    {
+      "type": "link",
+      "text": "Skeilunden Sandnes Enebolig 2004"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Skeilunden"
+    },
+    {
+      "type": "link",
+      "text": "Y-huset Stavanger Enebolig 2022"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Y-huset"
+    },
+    {
+      "type": "link",
+      "text": "Biosynth Foss-Eikeland Næring 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Biosynth"
+    },
+    {
+      "type": "link",
+      "text": "Skeilunden 2 Sandnes Enebolig 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Skeilunden 2"
+    },
+    {
+      "type": "link",
+      "text": "Løyningsveien Egersund Enebolig 2003"
+    },
+    {
+      "type": "link",
+      "text": "Nygårdstunet Sandnes 3 eneboliger 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Nygårdstunet"
+    },
+    {
+      "type": "link",
+      "text": "Bryne Mølle Bryne Kafé 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Bryne Mølle"
+    },
+    {
+      "type": "link",
+      "text": "Studentboliger Gosenmyrå Stavanger Offentlig 2020"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Studentboliger Gosenmyrå"
+    },
+    {
+      "type": "link",
+      "text": "Refsnes Refsnes Hytte 2011"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Refsnes"
+    },
+    {
+      "type": "link",
+      "text": "Øksnevad Næringspark Klepp Industri 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Øksnevad Næringspark"
+    },
+    {
+      "type": "link",
+      "text": "Godalen VGS Bygg E Godalen, Stavanger Offentlig 2023"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Godalen VGS Bygg E"
+    },
+    {
+      "type": "link",
+      "text": "Vågen pumpestasjon Sandnes Offentlig 2019"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Vågen pumpestasjon"
+    },
+    {
+      "type": "link",
+      "text": "Bjerkreimshallen Bjerkreim Flerbrukshall 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Bjerkreimshallen"
+    },
+    {
+      "type": "link",
+      "text": "Brand lokaler Sandnes Interiør 2023"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Brand lokaler"
+    },
+    {
+      "type": "link",
+      "text": "Kvålevegen Bryne Enebolig 2007"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Kvålevegen"
+    },
+    {
+      "type": "link",
+      "text": "Villa Hellestø Hellestø Enebolig 2016"
+    },
+    {
+      "type": "link",
+      "text": "[1]"
+    },
+    {
+      "type": "link",
+      "text": "[2]"
+    },
+    {
+      "type": "link",
+      "text": "[3]"
+    },
+    {
+      "type": "link",
+      "text": "[4]"
+    },
+    {
+      "type": "link",
+      "text": "[5]"
+    },
+    {
+      "type": "link",
+      "text": "[6]"
+    },
+    {
+      "type": "link",
+      "text": "Ullandhaug – BS5 Stavanger Interiør 2022"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Ullandhaug – BS5"
+    },
+    {
+      "type": "link",
+      "text": "Villa Eikeveien Sandnes Enebolig 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Villa Eikeveien"
+    },
+    {
+      "type": "link",
+      "text": "Viglesdalen Hjelmeland Offentlig 2019"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Viglesdalen"
+    },
+    {
+      "type": "link",
+      "text": "Vigdelveien Hellestø Enebolig 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Vigdelveien"
+    },
+    {
+      "type": "link",
+      "text": "Refsnesskogen Refsnes Hytte 2023"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Refsnesskogen"
+    },
+    {
+      "type": "link",
+      "text": "Line Time Enebolig 2005"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Line"
+    },
+    {
+      "type": "link",
+      "text": "Refsnes Wiig Refsnes Hytte 2019"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Refsnes Wiig"
+    },
+    {
+      "type": "link",
+      "text": "Husabø ungdomsskole interiør Egersund Interiør 2024"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Husabø ungdomsskole interiør"
+    },
+    {
+      "type": "link",
+      "text": "Lyse Blokk D Stavanger Interiør 2022-"
+    },
+    {
+      "type": "link",
+      "text": "Lervigskvartalet – detaljprosjekt Stavanger Barnehage 2021-"
+    },
+    {
+      "type": "link",
+      "text": "Aase Gård Sandnes Boligområde 2025 -"
+    },
+    {
+      "type": "link",
+      "text": "Stokkavik Sola Boligområde 2025 -"
+    },
+    {
+      "type": "link",
+      "text": "Hetlandsgata Bryne Boligblokk 2024-"
+    },
+    {
+      "type": "link",
+      "text": "Husabø ungdomsskole Egersund Offentlig 2024"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Husabø ungdomsskole"
+    },
+    {
+      "type": "link",
+      "text": "Lagård aktivitetssenter Egersund Dagsenter 2024"
+    },
+    {
+      "type": "link",
+      "text": "Hinna Klubbhus og tribuneanlegg Stavanger Klubbhus 2024"
+    },
+    {
+      "type": "link",
+      "text": "Godalen Bygg F Godalen, Stavanger Interiør 2024"
+    },
+    {
+      "type": "link",
+      "text": "Kodlidalen rekkehus Ålgård - Sandnes Boligprosjekt 2024"
+    },
+    {
+      "type": "link",
+      "text": "Vassbakk og stol Gismarvik Kontor 2023-"
+    },
+    {
+      "type": "link",
+      "text": "Frelsesarmeen Egersund Rehabilitering 2023"
+    },
+    {
+      "type": "link",
+      "text": "Trallfa Bryne Bryne Boligområde 2023"
+    },
+    {
+      "type": "link",
+      "text": "Oremovegen Bjerkreim Enebolig 2023"
+    },
+    {
+      "type": "link",
+      "text": "Kringsjå Bryne Enebolig 2022"
+    },
+    {
+      "type": "link",
+      "text": "BDO Tvillinggården Stavanger Interiør 2022"
+    },
+    {
+      "type": "link",
+      "text": "Klepp avlastningsbolig og bofellesskap Klepp Interiør 2022"
+    },
+    {
+      "type": "link",
+      "text": "Hommersåk brygge Hommersåk Boligområde 2021-"
+    },
+    {
+      "type": "link",
+      "text": "Bore surfesenter Time Næring 2021-"
+    },
+    {
+      "type": "link",
+      "text": "Gamle Hognestadvei Bryne Boligblokk 2021-"
+    },
+    {
+      "type": "link",
+      "text": "Husmorskolen Sandnes Rehabilitering 2021"
+    },
+    {
+      "type": "link",
+      "text": "Hoveveien Sandnes Bolig 2021"
+    },
+    {
+      "type": "link",
+      "text": "Rovik brygge Sandnes Boligblokk 2021"
+    },
+    {
+      "type": "link",
+      "text": "Biosynth Interiør Foss-Eikeland Interiør 2021"
+    },
+    {
+      "type": "link",
+      "text": "Se mer Biosynth Interiør"
+    },
+    {
+      "type": "link",
+      "text": "Peder Saxes gate Stavanger Boligblokker 2020-"
+    },
+    {
+      "type": "link",
+      "text": "Eikeskog Sandnes Privat bolig 2020"
+    },
+    {
+      "type": "link",
+      "text": "Brynegården Bryne Boligområde 2019-"
+    },
+    {
+      "type": "link",
+      "text": "Midtfjell Ålgård Boligområde 2019-"
+    },
+    {
+      "type": "link",
+      "text": "Villa Mergelbakken Sandnes Enebolig 2019"
+    },
+    {
+      "type": "link",
+      "text": "Hadland Brusand Hytte 2019"
+    },
+    {
+      "type": "link",
+      "text": "Måltidets hus Stavanger Kontor 2019"
+    },
+    {
+      "type": "link",
+      "text": "Sandskaret Sandnes Enebolig 2019"
+    },
+    {
+      "type": "link",
+      "text": "Kleivane BK1 Sandnes Boligprosjekt 2019"
+    },
+    {
+      "type": "link",
+      "text": "Storgata Bryne Boligblokk 2018-"
+    },
+    {
+      "type": "link",
+      "text": "Jåttå vgs tilrettelagt avd. Stavanger Interiør 2018"
+    },
+    {
+      "type": "link",
+      "text": "NAV Sandnes Kontor 2018"
+    },
+    {
+      "type": "link",
+      "text": "Stokkelandsvatnet Panorama Ganddal Bolig 2017-"
+    },
+    {
+      "type": "link",
+      "text": "Brekkevegen Anda Kvernaland Boligområde 2017"
+    },
+    {
+      "type": "link",
+      "text": "Mostun park Sola Boligblokk 2016-"
+    },
+    {
+      "type": "link",
+      "text": "Langgata 74 Sandnes Barnehage 2016"
+    },
+    {
+      "type": "link",
+      "text": "Sandnes Sykehus Sandnes Rehabilitering 2016"
+    },
+    {
+      "type": "link",
+      "text": "Buggeland barnehage Sandnes Barnehage 2016"
+    },
+    {
+      "type": "link",
+      "text": "Kvitlen Bjerkreim Offentlig 2015"
+    },
+    {
+      "type": "link",
+      "text": "Hotell Sverre Sandnes Hotell 2015"
+    },
+    {
+      "type": "link",
+      "text": "Nye Tou – Atelierhuset Stavanger Ombygg 2014"
+    },
+    {
+      "type": "link",
+      "text": "Jåtunet Stavanger Boligblokk 2014"
+    },
+    {
+      "type": "link",
+      "text": "Kanalsletta Stavanger Kontor 2012"
+    },
+    {
+      "type": "link",
+      "text": "Torjå Bryne Boligblokk 2012"
+    },
+    {
+      "type": "link",
+      "text": "Dykjeltunet Stavanger Boligfelt 2011"
+    },
+    {
+      "type": "link",
+      "text": "Fjellanger Bryne Enebolig 2010"
+    },
+    {
+      "type": "link",
+      "text": "Tvillinggården Stavanger Kontor 2010"
+    },
+    {
+      "type": "link",
+      "text": "AS Norske Shell Sola Kontor 2009"
+    },
+    {
+      "type": "link",
+      "text": "Hestnes Egersund Enebolig 2008"
+    },
+    {
+      "type": "link",
+      "text": "Trallfagården Stavanger Administrasjon 2008"
+    },
+    {
+      "type": "link",
+      "text": "Jærbarnehagen Time Barnehage 2007"
+    },
+    {
+      "type": "link",
+      "text": "Egersund Musikk og Kulturskole Egersund Kultur 2003"
+    },
+    {
+      "type": "link",
+      "text": "Mån gård Frafjord Nybygg 2003"
+    },
+    {
+      "type": "link",
+      "text": "Hytte Holmen Randøy Rehabilitering 2003"
+    },
+    {
+      "type": "link",
+      "text": "Grødem kirke Randaberg Kirke 2003"
+    },
+    {
+      "type": "link",
+      "text": "Tronsholen Sandnes Boligområde 2016-"
+    },
+    {
+      "type": "link",
+      "text": "Jofo Stavanger Kontor 2003"
+    },
+    {
+      "type": "link",
+      "text": "Grødemtoppen Randaberg Regulering 2022-"
+    },
+    {
+      "type": "link",
+      "text": "2004 Skeilunden Sandnes Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2022 Y-huset Stavanger Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2021 Biosynth Foss-Eikeland Næring"
+    },
+    {
+      "type": "link",
+      "text": "2021 Skeilunden 2 Sandnes Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2003 Løyningsveien Egersund Enebolig"
+    },
+    {
+      "type": "link",
+      "text": "2021 Nygårdstunet Sandnes 3 eneboliger Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2021 Bryne Mølle Bryne Kafé Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2020 Studentboliger Gosenmyrå Stavanger Offentlig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2011 Refsnes Refsnes Hytte Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2021 Øksnevad Næringspark Klepp Industri Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2023 Godalen VGS Bygg E Godalen, Stavanger Offentlig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2019 Vågen pumpestasjon Sandnes Offentlig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2021 Bjerkreimshallen Bjerkreim Flerbrukshall"
+    },
+    {
+      "type": "link",
+      "text": "2023 Brand lokaler Sandnes Interiør Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2007 Kvålevegen Bryne Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2016 Villa Hellestø Hellestø Enebolig"
+    },
+    {
+      "type": "link",
+      "text": "2022 Ullandhaug – BS5 Stavanger Interiør Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2021 Villa Eikeveien Sandnes Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2019 Viglesdalen Hjelmeland Offentlig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2021 Vigdelveien Hellestø Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2023 Refsnesskogen Refsnes Hytte Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2005 Line Time Enebolig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2019 Refsnes Wiig Refsnes Hytte Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2024 Husabø ungdomsskole interiør Egersund Interiør"
+    },
+    {
+      "type": "link",
+      "text": "2022- Lyse Blokk D Stavanger Interiør"
+    },
+    {
+      "type": "link",
+      "text": "2021- Lervigskvartalet – detaljprosjekt Stavanger Barnehage"
+    },
+    {
+      "type": "link",
+      "text": "2025 - Aase Gård Sandnes Boligområde"
+    },
+    {
+      "type": "link",
+      "text": "2025 - Stokkavik Sola Boligområde"
+    },
+    {
+      "type": "link",
+      "text": "2024- Hetlandsgata Bryne Boligblokk"
+    },
+    {
+      "type": "link",
+      "text": "2024 Husabø ungdomsskole Egersund Offentlig Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2024 Lagård aktivitetssenter Egersund Dagsenter Foto: Einar Aslaksen"
+    },
+    {
+      "type": "link",
+      "text": "2024 Hinna Klubbhus og tribuneanlegg Stavanger Klubbhus"
+    },
+    {
+      "type": "link",
+      "text": "2024 Godalen Bygg F Godalen, Stavanger Interiør"
+    },
+    {
+      "type": "link",
+      "text": "2024 Kodlidalen rekkehus Ålgård - Sandnes Boligprosjekt"
+    },
+    {
+      "type": "link",
+      "text": "2023- Vassbakk og stol Gismarvik Kontor"
+    },
+    {
+      "type": "link",
+      "text": "2023 Frelsesarmeen Egersund Rehabilitering Foto: Einar Aslaksen"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/11/ArkVest_Skeilunden-Photo_Einar_Aslaksen-00054-Pano_web.jpg",
+      "alt": "Photo: Einar Aslaksen"
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2024/09/ArkVest_2024-Vigdalshytta-Photo_Einar_Aslaksen-09082_web.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/08/ArkVest_Bryne_Molle-Photo_Einar_Aslaksen-04131_web-scaled.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/11/Arkitektkontoret_Vest-Eikeveien-Photo_Einar_Aslaksen-5238_webV02-scaled.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/02/c_Arkitektkontoret_Vest-Oksnevad-Photo_Einar_Aslaksen-5421_webV02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/10/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01175_webV02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/09/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00542_webV02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/07/c_Arkitektkontoret_Vest-Line-Photo_Einar_Aslaksen-6045_webV02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/06/c_Arkitektkontoret_Vest-Nygardstunet-Photo_Einar_Aslaksen-5147_webV02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/05/c_Arkitektkontoret_Vest-Photo_Einar_Aslaksen-01088_webV02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2023/04/Arkitektkontoret_Vest-Photo_Einar_Aslaksen-00242V02-scaled.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://arkitektkontoretvest.b-cdn.net/wp-content/uploads/2025/09/ArkVest_Vardal-Photo_Einar_Aslaksen-03101_web.jpg",
+      "alt": ""
+    }
+  ]
+}

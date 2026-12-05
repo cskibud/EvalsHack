@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Online zorg voor mannen</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --ink: #0e1b1a;
+    --deep: #0f2e2b;
+    --teal: #0f4d47;
+    --mint: #cfe8dd;
+    --cream: #f6f3ec;
+    --sand: #eae4d6;
+    --accent: #d8f26a;
+    --muted: #5b6b68;
+    --white: #ffffff;
+    --radius: 18px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+  p { color: var(--muted); }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .wrap { width: 1240px; max-width: calc(100% - 80px); margin: 0 auto; }
+
+  /* ---------- Cookie banner ---------- */
+  .cookie-banner {
+    position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+    width: 720px; max-width: calc(100% - 48px);
+    background: var(--white); border-radius: var(--radius);
+    box-shadow: 0 24px 60px rgba(15,46,43,.22);
+    padding: 26px 28px; z-index: 1000; border: 1px solid var(--sand);
+  }
+  .cookie-banner .cookie-close {
+    position: absolute; top: 14px; right: 14px; width: 22px; height: 22px;
+    opacity: .5; cursor: pointer;
+  }
+  .cookie-banner h4 { font-size: 17px; margin-bottom: 8px; color: var(--ink); }
+  .cookie-banner > p { font-size: 13.5px; margin-bottom: 16px; padding-right: 20px; }
+  .cookie-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .cookie-actions button {
+    font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
+    padding: 10px 18px; border-radius: 999px; border: 1px solid var(--teal);
+    background: transparent; color: var(--teal); transition: .2s;
+  }
+  .cookie-actions button:hover { background: var(--teal); color: #fff; }
+  .cookie-actions button.primary { background: var(--teal); color: #fff; }
+  .cookie-actions button.primary:hover { background: var(--deep); }
+  .cookie-detail { margin-top: 18px; border-top: 1px solid var(--sand); padding-top: 16px; display: grid; gap: 10px; }
+  .cookie-detail details { border: 1px solid var(--sand); border-radius: 12px; padding: 10px 14px; }
+  .cookie-detail summary {
+    list-style: none; cursor: pointer; font-weight: 600; font-size: 13.5px;
+    color: var(--teal); display: flex; align-items: center; justify-content: space-between;
+  }
+  .cookie-detail summary::-webkit-details-marker { display: none; }
+  .cookie-detail summary::after { content: "+"; font-size: 16px; }
+  .cookie-detail details[open] summary::after { content: "–"; }
+  .cookie-detail details p { font-size: 12.5px; margin-top: 8px; }
+  .cookie-detail .save { margin-top: 4px; }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky; top: 0; z-index: 900;
+    background: rgba(246,243,236,.88); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--sand);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+  .logo { font-size: 24px; font-weight: 700; letter-spacing: -0.04em; color: var(--deep); }
+  .logo span { color: var(--teal); }
+  .nav-links { display: flex; gap: 34px; align-items: center; }
+  .nav-links a { font-size: 15px; font-weight: 500; color: var(--ink); transition: color .2s; }
+  .nav-links a:hover { color: var(--teal); }
+  .nav-links a.login {
+    background: var(--deep); color: #fff; padding: 10px 22px; border-radius: 999px;
+    font-weight: 600; transition: .2s;
+  }
+  .nav-links a.login:hover { background: var(--teal); }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 60px 0 30px; }
+  .hero-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px; }
+  .hero-badges { display: flex; gap: 10px; }
+  .pill {
+    font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    padding: 7px 16px; border-radius: 999px; background: var(--sand); color: var(--deep);
+  }
+  .pill.solid { background: var(--accent); }
+  .lang { display: flex; gap: 14px; font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
+  .lang .active { color: var(--deep); border-bottom: 2px solid var(--deep); padding-bottom: 2px; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+  .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: 20px 0; }
+  .hero-copy .kicker { font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); margin-bottom: 18px; }
+  h1.hero-title { font-size: 52px; color: var(--deep); max-width: 560px; }
+  .hero-copy p { margin-top: 22px; font-size: 17px; max-width: 480px; }
+  .hero-cta { margin-top: 30px; display: flex; gap: 14px; }
+  .btn {
+    display: inline-block; font-size: 15px; font-weight: 600; padding: 15px 30px;
+    border-radius: 999px; transition: .2s; cursor: pointer; border: none; font-family: inherit;
+  }
+  .btn-dark { background: var(--deep); color: #fff; }
+  .btn-dark:hover { background: var(--teal); }
+  .btn-ghost { background: transparent; color: var(--deep); border: 1.5px solid var(--deep); }
+  .btn-ghost:hover { background: var(--deep); color: #fff; }
+
+  .hero-media { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; }
+  .hero-media .tile { border-radius: var(--radius); overflow: hidden; background: var(--sand); }
+  .hero-media .tile img { width: 100%; height: 100%; object-fit: cover; }
+  .hero-media .tile.tall { grid-row: span 2; }
+
+  /* ---------- Category strip ---------- */
+  .cats { padding: 70px 0 30px; }
+  .cats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .cat {
+    background: var(--white); border-radius: var(--radius); overflow: hidden;
+    border: 1px solid var(--sand); transition: transform .25s, box-shadow .25s;
+  }
+  .cat:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(15,46,43,.1); }
+  .cat .thumb { height: 220px; overflow: hidden; background: var(--mint); }
+  .cat .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .cat .label { padding: 18px 20px; display: flex; align-items: center; justify-content: space-between; }
+  .cat .label span { font-weight: 600; color: var(--deep); font-size: 16px; }
+  .cat .label .arrow { color: var(--teal); font-size: 18px; }
+
+  /* ---------- Section heading ---------- */
+  .section-head { text-align: center; margin-bottom: 48px; }
+  .section-head .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--teal); display: block; margin-bottom: 14px;
+  }
+  .section-head h2 { font-size: 40px; color: var(--deep); }
+
+  /* ---------- How it works ---------- */
+  .how { padding: 90px 0; background: var(--white); border-top: 1px solid var(--sand); border-bottom: 1px solid var(--sand); }
+  .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .step { padding: 32px 28px; border-radius: var(--radius); background: var(--cream); border: 1px solid var(--sand); }
+  .step .num { font-size: 14px; font-weight: 700; color: var(--teal); letter-spacing: .1em; margin-bottom: 18px; display: block; }
+  .step h3 { font-size: 21px; color: var(--deep); margin-bottom: 12px; }
+  .step p { font-size: 15px; }
+
+  /* ---------- Treatments ---------- */
+  .treatments { padding: 90px 0; }
+  .treat-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 22px; }
+  .treat {
+    background: var(--white); border: 1px solid var(--sand); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .treat .media { height: 300px; overflow: hidden; background: var(--mint); }
+  .treat .media img { width: 100%; height: 100%; object-fit: cover; }
+  .treat .body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+  .treat .body p { font-size: 15px; flex: 1; }
+  .treat .body a.link { margin-top: 16px; font-weight: 600; color: var(--teal); font-size: 14px; }
+  .treat.feature { grid-row: span 1; }
+  .treat.feature .media { height: 300px; }
+  .treat-list { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; grid-column: span 2; }
+  .treat-list .treat .media { height: 190px; }
+
+  /* ---------- Testimonials ---------- */
+  .quotes { padding: 90px 0; background: var(--deep); color: #fff; }
+  .quotes .section-head h2 { color: #fff; }
+  .quotes .section-head .eyebrow { color: var(--accent); }
+  .quote-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .quote {
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+    border-radius: var(--radius); padding: 30px;
+  }
+  .quote .stars { color: var(--accent); letter-spacing: 3px; margin-bottom: 14px; font-size: 14px; }
+  .quote p.text { color: rgba(255,255,255,.9); font-size: 17px; margin-bottom: 22px; }
+  .quote .who { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.14); padding-top: 16px; }
+  .quote .who .tag { font-size: 11px; font-weight: 700; letter-spacing: .14em; color: var(--accent); text-transform: uppercase; }
+  .quote .who h3 { font-size: 16px; color: #fff; font-weight: 600; }
+
+  /* ---------- Doctors ---------- */
+  .doctors { padding: 90px 0; }
+  .doc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  .doc {
+    background: var(--white); border: 1px solid var(--sand); border-radius: var(--radius);
+    padding: 28px 24px; text-align: center;
+  }
+  .doc .avatar {
+    width: 84px; height: 84px; border-radius: 50%; margin: 0 auto 18px;
+    background: var(--mint); display: flex; align-items: center; justify-content: center;
+    font-size: 26px; font-weight: 700; color: var(--teal);
+  }
+  .doc h3 { font-size: 18px; color: var(--deep); margin-bottom: 4px; }
+  .doc p { font-size: 14px; margin-bottom: 10px; }
+  .doc a.link { font-size: 12px; font-weight: 600; color: var(--teal); letter-spacing: .04em; }
+
+  /* ---------- Knowledge ---------- */
+  .knowledge { padding: 90px 0; background: var(--white); border-top: 1px solid var(--sand); }
+  .know-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .article {
+    border-radius: var(--radius); overflow: hidden; background: var(--cream);
+    border: 1px solid var(--sand); display: flex; flex-direction: column;
+  }
+  .article .meta { display: flex; align-items: center; justify-content: space-between; padding: 20px 22px 0; }
+  .article .meta .cat-tag { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); }
+  .article .meta .time { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .article .body { padding: 14px 22px 26px; flex: 1; display: flex; flex-direction: column; }
+  .article h3 { font-size: 19px; color: var(--deep); margin-bottom: 10px; }
+  .article p { font-size: 14px; flex: 1; }
+
+  /* ---------- CTA ---------- */
+  .cta { padding: 100px 0; background: var(--accent); }
+  .cta-inner { text-align: center; max-width: 720px; margin: 0 auto; }
+  .cta .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--deep); display: block; margin-bottom: 16px; }
+  .cta h2 { font-size: 54px; color: var(--deep); }
+  .cta p { color: var(--deep); opacity: .8; font-size: 18px; margin-top: 18px; }
+  .cta .btn-dark { margin-top: 30px; }
+
+  /* ---------- FAQ ---------- */
+  .faq { padding: 90px 0; }
+  .faq h2 { font-size: 34px; color: var(--deep); text-align: center; margin-bottom: 40px; max-width: 760px; margin-left: auto; margin-right: auto; }
+  .faq-list { max-width: 900px; margin: 0 auto; display: grid; gap: 14px; }
+  .faq-item { background: var(--white); border: 1px solid var(--sand); border-radius: var(--radius); padding: 26px 30px; }
+  .faq-item h3 { font-size: 19px; color: var(--deep); margin-bottom: 10px; }
+  .faq-item p { font-size: 15px; }
+
+  /* ---------- Footer ---------- */
+  footer.site { background: var(--deep); color: #fff; padding: 54px 0; }
+  .foot { display: flex; align-items: center; justify-content: space-between; }
+  .foot .logo { color: #fff; }
+  .foot .logo span { color: var(--accent); }
+  .foot nav { display: flex; gap: 28px; }
+  .foot nav a { font-size: 14px; color: rgba(255,255,255,.75); }
+  .foot nav a:hover { color: #fff; }
+  .foot .copy { font-size: 12.5px; color: rgba(255,255,255,.5); }
+</style>
+</head>
+<body>
+
+<!-- Cookie banner -->
+<div class="cookie-banner" role="dialog" aria-label="Cookievoorkeuren">
+  <img class="cookie-close" src="https://cdn-cookieyes.com/assets/images/close.svg" alt="">
+  <h4>We waarderen uw privacy</h4>
+  <p>We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies.</p>
+  <div class="cookie-actions">
+    <button type="button">Aanpassen</button>
+    <button type="button" class="primary">Accepteer alles</button>
+  </div>
+  <div class="cookie-detail">
+    <p>We gebruiken cookies om u te helpen efficiënt te navigeren en bepaalde functies uit te voeren. U vindt gedetailleerde informatie over alle cookies onder de relevante toestemmingscategorie hieronder.</p>
+    <details>
+      <summary>Noodzakelijk</summary>
+      <p>Noodzakelijke cookies zijn cruciaal voor de basisfuncties van de website en zonder deze werkt de website niet op de beoogde manier.Deze cookies slaan geen persoonlijk identificeerbare gegevens op.</p>
+    </details>
+    <details>
+      <summary>Functioneel</summary>
+      <p>Functionele cookies helpen bepaalde functionaliteiten uit te voeren, zoals het delen van de inhoud van de website op sociale mediaplatforms, het verzamelen van feedback en andere functies van derden.</p>
+    </details>
+    <details>
+      <summary>Analytics</summary>
+      <p>Analytische cookies worden gebruikt om te begrijpen hoe bezoekers omgaan met de website. Deze cookies helpen informatie te verstrekken over de statistieken van het aantal bezoekers, het bouncepercentage, de verkeersbron, enz.</p>
+    </details>
+    <details>
+      <summary>Prestatie</summary>
+      <p>Prestatiecookies worden gebruikt om de belangrijkste prestatie-indexen van de website te begrijpen en te analyseren, wat helpt bij het leveren van een betere gebruikerservaring voor de bezoekers.</p>
+    </details>
+    <details>
+      <summary>Advertentie</summary>
+      <p>Advertentiecookies worden gebruikt om bezoekers gepersonaliseerde advertenties te bezorgen op basis van de eerder bezochte pagina's en om de effectiviteit van de advertentiecampagne te analyseren.</p>
+    </details>
+    <details>
+      <summary>Niet-gecategoriseerd</summary>
+      <p>Andere niet-gecategoriseerde cookies zijn cookies die worden geanalyseerd en die nog niet in een categorie zijn ingedeeld.</p>
+    </details>
+    <div class="cookie-actions save">
+      <button type="button" class="primary">Bewaar mijn voorkeuren</button>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">Brand<span>.</span></div>
+    <nav class="nav-links">
+      <a href="#kennis">Kennis</a>
+      <a href="#over">Over Brand</a>
+      <a href="#login" class="login">Login</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="hero-badges">
+        <span class="pill">Behandelingen</span>
+        <span class="pill solid">online zorg · voor mannen</span>
+      </div>
+      <div class="lang">
+        <span class="active">NL</span>
+        <span>ENG</span>
+      </div>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">100% online · discreet thuisbezorgd</span>
+        <h1 class="hero-title">Start een online intake, een Nederlandse arts beoordeelt je aanvraag en je medicatie wordt gratis en discreet thuisbezorgd. Niet geschikt? Geld terug.</h1>
+        <p>Persoonlijke zorg voor mannen, zonder wachtkamers. Van intake tot levering — alles geregeld via één platform.</p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-dark">Start de intake</a>
+          <a href="#hoe" class="btn btn-ghost">Hoe werkt het</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="tile tall"><img src="https://framerusercontent.com/images/SvMLRewnVOP8MSEBRevgOhs9E.png?width=3712&height=4608" alt=""></div>
+        <div class="tile"><img src="https://framerusercontent.com/images/oiObVMqY4pTA4OapkmFhAMexHn0.png?width=1856&height=1484" alt=""></div>
+        <div class="tile"><img src="https://framerusercontent.com/images/VZsPBzvEH42ycR5scyChVMlUU.png?width=3712&height=4608" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Category strip -->
+<section class="cats">
+  <div class="wrap">
+    <div class="cats-grid">
+      <div class="cat">
+        <div class="thumb"><img src="https://framerusercontent.com/images/yJUWktDbksuaa4hV1iHqOfvw.png?width=4096&height=4096" alt=""></div>
+        <div class="label"><span>Gewichtsverlies</span><span class="arrow">→</span></div>
+      </div>
+      <div class="cat">
+        <div class="thumb"><img src="https://framerusercontent.com/images/EHpLq67oDvyBqmQO2iVybZR9OHc.png?width=5056&height=3392" alt=""></div>
+        <div class="label"><span>Erectieproblemen</span><span class="arrow">→</span></div>
+      </div>
+      <div class="cat">
+        <div class="thumb"><img src="https://framerusercontent.com/images/mFN78WUAlfqQENvmw6j8LZSkIhk.png?width=4096&height=5373" alt=""></div>
+        <div class="label"><span>Vroegtijdig klaarkomen</span><span class="arrow">→</span></div>
+      </div>
+      <div class="cat">
+        <div class="thumb"><img src="https://framerusercontent.com/images/GPWqntO0lZCYfRxMfkZ1gE2Pw.png?width=1567&height=1959" alt=""></div>
+        <div class="label"><span>Haarverlies</span><span class="arrow">→</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="how" id="hoe">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Hoe werkt het</span>
+      <h2>Starten in drie stappen</h2>
+    </div>
+    <div class="how-grid">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>Vul de online vragenlijst in</h3>
+        <p>Beantwoord online in een paar minuten enkele vragen over je gezondheid en kies je voorkeursbehandeling.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>Beoordeling door een arts</h3>
+        <p>Een Nederlandse arts beoordeelt je situatie, stelt een persoonlijk behandelplan op inclusief (online) recept - vaak binnen 24-48 uur.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Discrete bezorging en doorlopende zorg</h3>
+        <p>Je medicatie wordt snel, gratis en discreet thuisbezorgd door onze apotheek. Je arts blijft beschikbaar voor vragen en begeleiding.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Treatments -->
+<section class="treatments">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Persoonlijke behandelingen</span>
+      <h2>Voor mannen</h2>
+    </div>
+    <div class="treat-grid">
+      <div class="treat feature">
+        <div class="media"><img src="https://framerusercontent.com/images/BBHBDUWhIm3LJS4yLxxMl7GHz9s.png?width=1800&height=2238" alt=""></div>
+        <div class="body">
+          <p>Bereik een gezond gewicht met klinisch bewezen medicatie en een persoonlijk behandelplan.</p>
+          <a href="#" class="link">Toon meer →</a>
+        </div>
+      </div>
+      <div class="treat-list">
+        <div class="treat">
+          <div class="media"><img src="https://framerusercontent.com/images/56iCfizgzEaC73FNfpZ2EN11w.png?width=4096&height=6144" alt=""></div>
+          <div class="body">
+            <p>Verbeter je seksleven met effectieve behandeling. Discreet thuisbezorgd, snel resultaat.</p>
+          </div>
+        </div>
+        <div class="treat">
+          <div class="media"><img src="https://framerusercontent.com/images/f4XG7AK2VM5PTclVbqKuQkfUnVY.jpeg?width=2048&height=2148" alt=""></div>
+          <div class="body">
+            <p>Langer genieten van seks met medicatie. Eenvoudig te gebruiken en discreet geleverd.</p>
+          </div>
+        </div>
+        <div class="treat">
+          <div class="media"><img src="https://framerusercontent.com/images/GPWqntO0lZCYfRxMfkZ1gE2Pw.png?width=1567&height=1959" alt=""></div>
+          <div class="body">
+            <p>Stop haarverlies en stimuleer haargroei met medicatie op recept. Werkt bij 9 van de 10 mannen.</p>
+          </div>
+        </div>
+        <div class="treat">
+          <div class="media"><img src="https://framerusercontent.com/images/yJUWktDbksuaa4hV1iHqOfvw.png?width=4096&height=4096" alt=""></div>
+          <div class="body">
+            <p>Persoonlijk behandelplan met klinisch bewezen medicatie, afgestemd op jouw situatie.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="quotes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Vertrouwd door mannen zoals jij</span>
+      <h2>Ervaringen</h2>
+    </div>
+    <div class="quote-grid">
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p class="text">Ik stond er echt versteld van hoe professioneel deze service is. Ik ben er enorm mee geholpen. Aanrader!</p>
+        <div class="who">
+          <h3>Otto</h3>
+          <span class="tag">Erectieproblemen</span>
+        </div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p class="text">Hele proces was soepel. Goed voorgelicht, prettige communicatie, directe lijn met arts bij vragen.</p>
+        <div class="who">
+          <h3>Bas</h3>
+          <span class="tag">Vroegtijdig klaarkomen</span>
+        </div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p class="text">Ik ben erg tevreden. Eindelijk iets dat werkt. Geen food noise meer in mijn hoofd!</p>
+        <div class="who">
+          <h3>Michiel</h3>
+          <span class="tag">Gewichtsverlies</span>
+        </div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p class="text">Werkt zoals beloofd. Je moet geduld hebben maar het is het waard. Fijn dat er altijd contact mogelijk is.</p>
+        <div class="who">
+          <h3>Maarten</h3>
+          <span class="tag">Haarverlies</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Doctors -->
+<section class="doctors" id="over">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Medische professionals</span>
+      <h2>Ons team</h2>
+    </div>
+    <div class="doc-grid">
+      <div class="doc">
+        <div class="avatar">BS</div>
+        <h3>Bibian Schäffer</h3>
+        <p>Huisarts</p>
+        <a href="#" class="link">BIG: 19925487901</a>
+      </div>
+      <div class="doc">
+        <div class="avatar">RB</div>
+        <h3>Romke Brada</h3>
+        <p>Arts</p>
+        <a href="#" class="link">BIG: 49922690801</a>
+      </div>
+      <div class="doc">
+        <div class="avatar">CL</div>
+        <h3>Carolien Linnemann</h3>
+        <p>Leefstijlcoach</p>
+      </div>
+      <div class="doc">
+        <div class="avatar">MV</div>
+        <h3>Marieke Vinken</h3>
+        <p>Apotheker</p>
+        <a href="#" class="link">BIG: 09909199817</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Knowledge -->
+<section class="knowledge" id="kennis">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Mannengezondheid uitgelegd</span>
+      <h2>Kennis</h2>
+    </div>
+    <div class="know-grid">
+      <article class="article">
+        <div class="meta"><span class="cat-tag">Kennis</span><span class="time">6 min</span></div>
+        <div class="body">
+          <h3>Waarom mannen en vrouwen verschillend afvallen: wat je moet weten</h3>
+          <p>Mannen en vrouwen vallen op verschillende manieren af. Hormonen, vetverdeling en stofwisseling spelen allemaal een rol.</p>
+        </div>
+      </article>
+      <article class="article">
+        <div class="meta"><span class="cat-tag">Kennis</span><span class="time">7 min</span></div>
+        <div class="body">
+          <h3>Finasteride: alles wat je moet weten</h3>
+          <p>Finasteride is een wetenschappelijk bewezen behandeling tegen mannelijk haarverlies die werkt door DHT te blokkeren - het hormoon dat haarzakjes laat krimpen1.</p>
+        </div>
+      </article>
+      <article class="article">
+        <div class="meta"><span class="cat-tag">Kennis</span><span class="time">7 min</span></div>
+        <div class="body">
+          <h3>Wegovy: Alles over dit afslankmedicijn</h3>
+          <p>Wegovy is een wekelijkse injectie voor gewichtsverlies met semaglutide als werkzame stof.</p>
+        </div>
+      </article>
+      <article class="article">
+        <div class="meta"><span class="cat-tag">Kennis</span><span class="time">6 min</span></div>
+        <div class="body">
+          <h3>Generieke ED-medicatie: net zo effectief, maar goedkoper?</h3>
+          <p>Generieke erectiemedicatie bevat exact dezelfde werkzame stof als merkproducten zoals Viagra en Cialis, maar is aanzienlijk goedkoper.</p>
+        </div>
+      </article>
+      <article class="article">
+        <div class="meta"><span class="cat-tag">Kennis</span><span class="time">5 min</span></div>
+        <div class="body">
+          <h3>Te snel klaarkomen: wanneer is het een probleem?</h3>
+          <p>Premature ejaculatie is een van de meest voorkomende seksuele klachten bij mannen – ongeveer 1 op de 3 mannen ervaart het.¹</p>
+        </div>
+      </article>
+      <article class="article">
+        <div class="meta"><span class="cat-tag">Kennis</span><span class="time">6 min</span></div>
+        <div class="body">
+          <h3>Mannengezondheid, uitgelegd</h3>
+          <p>Van hormonen tot leefstijl: begrijp wat er in je lichaam gebeurt en welke stappen je kunt zetten.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="cta">
+  <div class="wrap cta-inner">
+    <span class="eyebrow">Klaar om aan de slag te gaan</span>
+    <h2>Start de online intake voor jouw persoonlijke behandelplan.</h2>
+    <a href="#" class="btn btn-dark">Start de intake</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <h2>Vragen? Bekijk onze FAQ voor antwoorden op veelgestelde vragen.</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Hoe werkt het?</h3>
+        <p>Brand is een online zorgplatform voor mannen. We bieden behandelingen voor erectieproblemen, vroegtijdig klaarkomen, haarverlies en gewichtsverlies. 100% online, maar altijd persoonlijk. Zo werkt het: Je vult online een vragenlijst in over je gezondheid – dat duurt ongeveer 5 minuten. Je kiest jouw voorkeursbehandeling, rond de betaling af en verifieert je ID. Zo kunnen de arts en partnerapotheek je aanvraag in behandeling nemen. Een Nederlandse arts bekijkt je antwoorden en stelt in de meeste gevallen binnen 24-48 uur een behandelplan op inclusief (online) recept. De keuze voor de medicatie wordt bepaald aan de hand van jouw voorkeur en de beslissing door een van onze artsen. Bij goedkeuring van je aanvraag wordt je medicatie binnen enkele werkdagen gratis en discreet door onze partnerapotheek thuisbezorgd. Je arts blijft beschikbaar via het platform voor vragen en aanpassingen aan je behandeling. Ben je niet geschikt voor behandeling? Dan krijg je het volledige bedrag terug.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Wat kost het?</h3>
+        <p>De kosten hangen af van de gekozen behandeling en het behandelplan dat de arts voorstelt. Je ziet de prijs voordat je de betaling afrondt — geen verborgen kosten.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site">
+  <div class="wrap foot">
+    <div class="logo">Brand<span>.</span></div>
+    <nav>
+      <a href="#kennis">Kennis</a>
+      <a href="#over">Over Brand</a>
+      <a href="#login">Login</a>
+    </nav>
+    <div class="copy">© 2024 Brand. Alle rechten voorbehouden.</div>
+  </div>
+</footer>
+
+</body>
+</html>

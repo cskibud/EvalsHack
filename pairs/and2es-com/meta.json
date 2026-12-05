@@ -1,0 +1,14 @@
+{
+  "pair_id": "and2es-com",
+  "url": "https://www.and2es.com/",
+  "page_type": "agency",
+  "brand": "and2es",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 1.0
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

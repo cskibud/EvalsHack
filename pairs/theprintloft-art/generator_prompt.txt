@@ -1,0 +1,307 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: Brand, Table Manners New, La Siesta, Limited Editions, Table Manners, Ground Notes, Letters From Elsewhere, The Edits, Craft, Journal
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+h2: Your Collection
+p: Your cart is empty.
+link: Browse all art
+link: Send a gift card
+button: A gift for you
+p: First look at every new collection, and $5 $23 off your first piece from $21 $56 .
+button: Get the code
+p: That didn't go through. Try again.
+p: Use WELCOME FIRSTLOOK at checkout for $5 $23 off orders from $21 $56
+button: copy
+button: [ ]
+button: ART
+button: Collectibles Hot
+button: Series
+button: Inspiration
+button: Light
+button: cart [ 0 ]
+button: Artworks
+p: WELCOME TO THE LOFT • WE ship worldwide
+h2: Country/region
+button: India | INR ₹
+link: Australia INR ₹
+link: Austria INR ₹
+link: Belgium INR ₹
+link: Bulgaria INR ₹
+link: Canada INR ₹
+link: Croatia INR ₹
+link: Cyprus INR ₹
+link: Czechia INR ₹
+link: Denmark INR ₹
+link: Estonia INR ₹
+link: Finland INR ₹
+link: France INR ₹
+link: Germany INR ₹
+link: Greece INR ₹
+link: Hungary INR ₹
+link: India INR ₹
+link: Ireland INR ₹
+link: Italy INR ₹
+link: Japan INR ₹
+link: Latvia INR ₹
+link: Lithuania INR ₹
+link: Luxembourg INR ₹
+link: Malta INR ₹
+link: Netherlands INR ₹
+link: New Zealand INR ₹
+link: Norway INR ₹
+link: Poland INR ₹
+link: Portugal INR ₹
+link: Romania INR ₹
+link: Singapore INR ₹
+link: Slovakia INR ₹
+link: Slovenia INR ₹
+link: South Africa INR ₹
+link: Spain INR ₹
+link: Sweden INR ₹
+link: Switzerland INR ₹
+link: United Arab Emirates INR ₹
+link: United Kingdom INR ₹
+link: United States INR ₹
+h2: Language
+button: English
+link: Français
+h1: Brand: fine art prints on Hahnemühle paper
+[IMAGE 0]
+[IMAGE 1]
+button: Sound Mute
+p: Spain, slowed down.
+link: Shop La Siesta
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+link: Homies from $21
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+link: Sea You On The Next Wave from $32
+link: Dressed To The Nines from $21
+link: Bridging The Distance from $21
+link: Here's To Us from $21
+link: Say Mozzarella from $21
+link: Al Fresco from $16
+link: La Cena from $32
+link: Al Dente from $21
+link: One More Hour from $32
+link: Shop the collection
+link: La Família from $43
+link: Solana from $43
+link: Mirador from $43
+link: Faro from $43
+link: Campanas from $43
+link: Siesta from $43
+link: Camino from $43
+link: Ensanche from $43
+link: Portal from $43
+link: Al Fondo from $43
+link: Laberinto from $43
+link: Resaca from $43
+link: Paseo from $43
+link: Calima from $43
+link: Buenas from $43
+link: Finca from $43
+link: Despedida from $43
+link: Shop collectibles
+p: Shop the feed
+link: Follow
+link: Play video: Laberinto
+button: Shop the look 3
+link: Play video: Une P'tite Pause?
+link: Shop the look : Une P'tite Pause?
+link: Play video: Buenas
+link: Play video: After Afterworks
+link: Shop the look : After Afterworks
+link: Play video: Bridging The Distance
+button: Shop the look 2
+link: Play video: When the Clock Hits 10
+link: Shop the look : When the Clock Hits 10
+link: Play video: One More Hour
+link: Shop the look : One More Hour
+link: Play video: Dressed To The Nines
+link: Shop the look : Dressed To The Nines
+link: Play video: Happy Tortoise
+link: Shop the look : Happy Tortoise
+link: Play video: Al Fondo
+link: Play video: Symbiotic Relationship I
+link: Shop the look : Symbiotic Relationship I
+link: Play video: Sur le Pont
+link: Play video: Where Rivers Rest
+link: Shop the look : Where Rivers Rest
+link: Laberinto From $43 Shop
+link: Campanas From $43 Shop
+link: Al Fondo From $43 Shop
+link: Une P'tite Pause? From $16 Shop
+link: Buenas From $43 Shop
+link: Mirador From $43 Shop
+link: Ensanche From $43 Shop
+link: After Afterworks From $16 Shop
+link: Bridging The Distance From $21 Shop
+link: Dressed To The Nines From $21 Shop
+link: When the Clock Hits 10 From $16 Shop
+link: One More Hour From $32 Shop
+link: Happy Tortoise From $97 Shop
+link: Symbiotic Relationship I From $21 Shop
+link: Sur le Pont From $16 Shop
+link: Paname From $97 Shop
+link: Where Rivers Rest From $32 Shop
+h2: Shop by category
+link: See all
+h2: Shop by wall
+p: One tap adds the whole wall.
+link: View piece →
+p: 4× Burgundy mat + Walnut frame
+p: $172 $258 for the wall
+button: Add this wall
+p: 4× Marine mat + Black frame
+p: 5× Burgundy mat + Black frame
+p: $215 $215 for the wall
+p: 4× Silver mat + Black frame
+p: $172 $172 for the wall
+p: 6× Marine mat + White frame
+p: $258 $387 for the wall
+p: 2× Burgundy mat + Walnut frame
+p: $86 $129 for the wall
+p: $172 $258
+p: $215 $215
+p: $172 $172
+p: $258 $387
+p: $86 $129
+link: All 17 walls
+link: Shop single pieces
+p: from $16
+link: Shop all →
+p: The archive
+h2: All prints
+button: Filter 0
+button: All
+button: Photographs
+button: Collectibles
+button: Featured
+button: Price low to high
+button: Price high to low
+button: A–Z
+button: Show 8 works
+button: Artwork
+button: In Room
+link: Faro From $43
+link: La Família From $43
+link: Homies From $21
+link: Bridging The Distance From $21
+link: Al Dente From $21
+link: Mirador From $43
+link: Dusk Over Ridge From $97
+link: Where Rivers Rest From $32
+link: See all prints
+p: Our collectors’ homes
+button: See the artworks in this room
+link: Dusk Over Ridge
+link: Where Rivers Rest
+link: Happy Tortoise
+link: Mirador
+link: Solana
+link: Spring II
+link: Shop the look : Spring II
+link: Campanas
+link: Portal
+link: When the Clock Hits 10
+link: After Afterworks
+link: À Vélo
+link: La Família
+link: Laberinto
+link: 324 Metres
+link: Shop the look : 324 Metres
+link: Faro
+button: Shop the look 4
+link: Symbiotic Relationship I
+link: Symbiotic Relationship II
+link: Siesta
+link: Une P'tite Pause?
+link: Resaca
+link: Finca
+link: After the Ashes
+link: Sur le Pont
+link: Shop the look : Sur le Pont
+link: Irrational Fiction Called Life
+link: Paname
+p: In this room
+link: Dusk Over Ridge From $97 View
+link: Where Rivers Rest From $32 View
+link: Happy Tortoise From $97 View
+link: Mirador From $43 View
+link: Solana From $43 View
+link: Campanas From $43 View
+link: Portal From $43 View
+link: When the Clock Hits 10 From $16 View
+link: After Afterworks From $16 View
+link: À Vélo From $16 View
+link: La Família From $43 View
+link: Laberinto From $43 View
+link: Faro From $43 View
+link: Symbiotic Relationship I From $21 View
+link: Symbiotic Relationship II From $21 View
+link: Siesta From $43 View
+link: Resaca From $43 View
+link: Finca From $43 View
+link: After the Ashes From $97 View
+link: Une P'tite Pause? From $16 View
+link: Irrational Fiction Called Life From $32 View
+link: Paname From $97 View
+link: Sur le Pont From $16 View
+h2: Loft Reviews
+p: ★★★★★
+p: 4.95 / 5 · 150 reviews
+blockquote: “My partner kept asking which dealer I'd bought it from. The depth and texture feel like an original painting better than any gallery prints we have owned.”
+figcaption: ★★★★★ Anika Z. · Dusk Over Ridge →
+blockquote: “I have bought framed prints before, and this feels different. The artwork sits completely flat and clean, without the waviness or air gaps I have seen in cheaper framing. Highly Recommend.”
+figcaption: ★★★★★ Lea B. · 324 Metres →
+blockquote: “Can't recommend enough. Eveyone asks me about this picture when they come home. Glad i discovered this. Loved the unboxing experience too. Cheersss”
+figcaption: ★★★★★ Rececca · After Afterworks →
+blockquote: “So Happy, I got the first edition. It was a gift from my husband, we had recently traveled to Paris. Such a beautiful memory. Will forever cherish it and the First edition!! Thank you Brand”
+figcaption: ★★★★★ Neha V. · 324 Metres →
+blockquote: “Loved the quality of print. Looks very expensive.”
+figcaption: ★★★★★ Ankita · Une P'tite Pause? →
+blockquote: “Absolutely Loved it! It's in my home bar. Will buy more definitely.”
+figcaption: ★★★★★ Abhinav · À Vélo →
+blockquote: “It is subtle at first and then you notice more each time you walk past. Very happy I went with it.”
+figcaption: ★★★★ ★ Aarushi D. · Dusk Over Ridge →
+li: Ships worldwide
+li: Free shipping over ₹3,999
+li: Made to order
+li: Cash on delivery
+li: 7-day damage exchange
+li: Hahnemühle paper
+li: 12-colour giclée
+li: Real artists. No AI
+button: ❚❚
+
+Images:
+IMAGE 0: https://theprintloft.art/cdn/shop/files/camino-2-room.jpg?v=1793352886&width=1100  (alt: Camino in a room: on a brushed steel side table)
+IMAGE 1: https://theprintloft.art/cdn/shop/files/la-siesta-tw-ls21.jpg?v=1793352657&width=1100  (alt: Siesta in hand: carried in a concrete studio, sand trousers)
+IMAGE 2: https://theprintloft.art/cdn/shop/files/camino-2-room.jpg?v=1793352886&width=600  (alt: Camino in a room: on a brushed steel side table)
+IMAGE 3: https://theprintloft.art/cdn/shop/files/la-siesta-tw-ls21.jpg?v=1793352657&width=600  (alt: Siesta in hand: carried in a concrete studio, sand trousers)
+IMAGE 4: https://theprintloft.art/cdn/shop/files/la-siesta-tw-ls14.jpg?v=1793353015&width=600  (alt: Resaca in hand: held against a navy shirt)
+IMAGE 5: https://theprintloft.art/cdn/shop/files/la-siesta-tu-ls17.jpg?v=1793353015&width=600  (alt: Portal in hand: held up against burnt orange paper)
+IMAGE 6: https://theprintloft.art/cdn/shop/files/tpl-home-ls-side-calima-pavement.jpg?v=1793433680&width=600  (alt: Calima carried under the arm along a pavement)
+IMAGE 7: https://theprintloft.art/cdn/shop/files/tpl-home-ls-side-mirador-tissue.jpg?v=1793433680&width=600  (alt: Mirador being unwrapped from tissue)
+IMAGE 8: https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-print-homies.webp?v=1229636708761670201792588516  (alt: none)
+IMAGE 9: https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-guest-dogs-1.webp?v=79301752425975693591792579079  (alt: none)
+IMAGE 10: https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-guest-dogs-2.webp?v=76207116555859843611792579079  (alt: none)
+IMAGE 11: https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-guest-dogs-3.webp?v=126132489508366954851792579079  (alt: none)

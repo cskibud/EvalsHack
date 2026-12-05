@@ -1,0 +1,173 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: Home, All cards, Browse sets, Abi Go Lucky, Agathe Singer, Alice Humphreys, Ana Popescu, Andy Welland, Archivist, Graphic Factory
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+h2: Your cart is empty
+link: Continue shopping
+h2: Your cart
+p: Loading...
+h2: Estimated total
+p: £0.00
+button: Check out
+p: Free delivery for 5 cards or more
+link: Featured
+[IMAGE 0]
+p: Angel
+p: £3.50
+[IMAGE 1]
+p: Peace & Love
+p: £3.75
+[IMAGE 2]
+p: The Nuts
+[IMAGE 3]
+p: Folky Elves
+[IMAGE 4]
+p: Ship Snowglobe
+[IMAGE 5]
+p: Let It Snow
+[IMAGE 6]
+p: Christmas House
+p: £4.00
+[IMAGE 7]
+[IMAGE 8]
+p: Huge Star
+[IMAGE 9]
+p: Ominous Terror
+p: Sold out
+[IMAGE 10]
+p: Flower
+[IMAGE 11]
+p: Good Times
+p: Cat and Balloon
+p: Good egg
+p: Whatever
+p: You are in my thoughts
+p: Countryside
+p: The Grumpy Frog
+p: Joy To You
+p: You Lovely Soul
+p: Throw Some Shapes
+p: Let's Celebrate
+p: You’re My Cuppa Tea
+p: To The Happy Couple
+p: Lucky Black Cat
+p: Seabird
+p: Pears
+p: Crow
+p: Dinosaur Suit
+p: Kraken
+p: Wave
+p: Feet
+p: Hug
+p: Best Friend
+p: Thanks A Bunch!
+p: Another Year Flew By
+p: Push Me Pull You
+p: Shark Tank
+p: T Rex
+p: With Love
+p: Fishbone Cactus
+p: Hydrangea
+p: Green Man
+p: Flora
+p: Nuisance
+p: Sister
+p: Applause
+link: Browse sets 20 sets
+p: Brand is an independent online card shop, selling screenprinted, riso and digitally printed greetings cards by artists and illustrators across the UK.
+p: Winter Sports
+p: Niki designed this collection to be as beautiful to hold as it is to look at. Each card is printed right here in the UK on premium, acid-free, and FSC-certified paper with a gorgeous matt...
+p: Record Shop
+p: Obsessed with beautiful shop fronts, Louise has made this series of shop themed cards. This one would be perfect to send to a music lover. Printed by offset lithograpy onto 350gsm card, ...
+p: Occasion
+p: Print method
+link: Screen-printed cards
+link: Riso printed cards
+h2: Image banner
+p: Give customers details about the banner image(s) or content on the template.
+link: Shop all
+p: Collection
+h2: Christmas cards
+p: Christmas Shop
+p: Holly Jolly Christmas
+link: Browse Christmas cards 18 cards
+p: Pressed & Folded are a creative studio based in Somerset. From their background in textile and surface pattern design, they now design and print cards in small batches on their Stephenson Blake galley proofing press.
+p: Thank You
+p: Knots
+p: Moon Phases
+p: Magic
+p: Brother
+p: Solstices
+p: Beaufort Scale
+link: Browse Pressed & Folded 21 cards
+p: Originally from Budapest, Niki Usagi now lives and works in London. She's drawn to crafting bold contrasts, playing with bright and striking colours, light and shadow, and experimenting with textures to bring her vision to life.
+p: Fancy A Cuppa?
+p: Happy Bday, Darling!
+p: Cat On The Table!
+p: Garden Love
+p: Cake & Marg?
+p: Happy Birthday, You Big Fluff!
+p: Dancing Flowers
+link: Browse Niki Usagi 14 cards
+p: Along with her husband Russell, Petra runs a small studio with craft and sustainability at its heart. With a fondness for risograph printing, her inspiration comes from her vast collection of 1950's fabrics, knick knacks and ephemera.
+p: Tomatoes
+p: Chard
+p: Butterfly
+p: Gooseberry
+p: Beetroot
+p: Rhubarb
+p: Tiger
+p: Peas
+p: Beans
+link: Browse Petra Boase 11 cards
+p: A Perfect Match
+p: Court 1
+p: Flying Birds
+p: I Like Holding Your Hand
+p: Marathon - Red
+p: Merman
+p: You Are My Sunshine
+p: Twinkly-eyed Smiling Face
+p: The Fox
+p: Congrats
+p: Suspension
+p: Good Luck
+p: Bats
+p: Cat Pyramids
+link: Browse all cards 155 cards
+p: Curated greeting cards that steer clear of the mainstream. From British illustrators and makers, each design brings its own character – whether that’s bold, playful or quietly different.
+p: A handwritten card cuts through the noise. Taking the time to put pen to paper and write something for someone is a gesture that says you care, and it’s one they’ll remember.
+p: We champion independent artists and illustrators who bring their own art to every design – screenprinted, riso, letterpress or digital, often handmade in small batches.
+p: Subscribe to our newsletter
+p: Get new cards, limited drops, and occasional offers straight to your inbox. No spam, just the good stuff.
+link: Returns & refunds
+link: Postage
+link: Terms & conditions
+link: Privacy policy
+link: Brand
+li: Choosing a selection results in a full page refresh.
+li: Opens in a new window.
+
+Images:
+IMAGE 0: https://blankinside.co.uk/cdn/shop/files/abigolucky_angel.jpg?v=1791160253&width=1200  (alt: Angel)
+IMAGE 1: https://blankinside.co.uk/cdn/shop/files/pressed_peace.jpg?v=1779280539&width=1200  (alt: Peace & Love)
+IMAGE 2: https://blankinside.co.uk/cdn/shop/files/abigolucky_nuts.jpg?v=1791160408&width=1200  (alt: The Nuts)
+IMAGE 3: https://blankinside.co.uk/cdn/shop/files/littleblackcat_elves.jpg?v=1792871032&width=1200  (alt: Folky Elves)
+IMAGE 4: https://blankinside.co.uk/cdn/shop/files/printedpeanut_ahoy.jpg?v=1792882095&width=1200  (alt: Ship Snowglobe)
+IMAGE 5: https://blankinside.co.uk/cdn/shop/files/imranjogee_snow.jpg?v=1791039309&width=1200  (alt: Let It Snow)
+IMAGE 6: https://blankinside.co.uk/cdn/shop/files/archivist_christmashouse.jpg?v=1792872682&width=1200  (alt: Christmas House)
+IMAGE 7: https://blankinside.co.uk/cdn/shop/t/4/assets/featuredsets.svg?v=115443111543462197401786250989  (alt: Featured sets)
+IMAGE 8: https://blankinside.co.uk/cdn/shop/files/normaldaypress_hugestar.jpg?v=1782740505&width=1600  (alt: Huge Star)
+IMAGE 9: https://blankinside.co.uk/cdn/shop/files/normaldaypress_ominous.jpg?v=1782740679&width=800  (alt: Ominous Terror)
+IMAGE 10: https://blankinside.co.uk/cdn/shop/files/normaldaypress_flower.jpg?v=1782741922&width=800  (alt: Flower)
+IMAGE 11: https://blankinside.co.uk/cdn/shop/files/normaldaypress_goodtimes.jpg?v=1783002903&width=800  (alt: Good Times)

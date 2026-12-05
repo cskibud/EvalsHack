@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Outbound agents for every rep</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: #0a0a0b;
+    color: #f4f4f5;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 64px; }
+
+  /* ---------- NAV ---------- */
+  header {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10,10,11,0.82);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+  .nav {
+    display: flex; align-items: center; gap: 40px;
+    height: 72px;
+  }
+  .logo {
+    font-size: 22px; font-weight: 700; letter-spacing: -0.03em;
+    display: flex; align-items: center; gap: 10px;
+    flex-shrink: 0;
+  }
+  .logo-mark {
+    width: 30px; height: 30px; border-radius: 8px;
+    background: linear-gradient(135deg, #7c5cff, #4ad6c4);
+    display: inline-block;
+  }
+  .nav-links {
+    display: flex; align-items: center; gap: 26px;
+    list-style: none; font-size: 14px; color: #b6b6bd;
+    flex-wrap: wrap;
+  }
+  .nav-links a { transition: color .18s ease; white-space: nowrap; }
+  .nav-links a:hover { color: #fff; }
+  .nav-cta {
+    margin-left: auto;
+    background: #fff; color: #0a0a0b;
+    padding: 10px 20px; border-radius: 999px;
+    font-size: 14px; font-weight: 600;
+    transition: transform .18s ease, box-shadow .18s ease;
+    white-space: nowrap;
+  }
+  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(255,255,255,0.15); }
+
+  /* ---------- HERO ---------- */
+  .hero { padding: 72px 0 40px; position: relative; overflow: hidden; }
+  .hero::before {
+    content: ""; position: absolute; top: -260px; left: 50%; transform: translateX(-50%);
+    width: 1100px; height: 700px;
+    background: radial-gradient(ellipse at center, rgba(124,92,255,0.22), transparent 62%);
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; display: grid; grid-template-columns: 1fr; gap: 40px; }
+  .eyebrow-link {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 13px; font-weight: 500; color: #cfcfe0;
+    border: 1px solid rgba(255,255,255,0.13);
+    background: rgba(255,255,255,0.04);
+    padding: 8px 16px; border-radius: 999px;
+    width: fit-content;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .eyebrow-link:hover { border-color: rgba(124,92,255,0.6); background: rgba(124,92,255,0.1); }
+  .eyebrow-link img { width: 16px; height: 16px; }
+
+  .hero-headline {
+    font-size: 84px; line-height: 1.02; letter-spacing: -0.045em;
+    font-weight: 700; max-width: 1080px;
+    background: linear-gradient(180deg, #ffffff 30%, #9a9aa8 130%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-headline .spaced {
+    display: inline-block;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+    color: #6f6f80;
+    -webkit-text-fill-color: #6f6f80;
+    font-size: 0.62em;
+    vertical-align: middle;
+    line-height: 1.1;
+  }
+  .hero-sub {
+    font-size: 22px; line-height: 1.5; color: #a7a7b4;
+    max-width: 760px; font-weight: 400;
+  }
+  .hero-sub strong { color: #fff; font-weight: 600; }
+
+  .hero-media {
+    display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px;
+    margin-top: 16px;
+  }
+  .hero-media .tile {
+    border-radius: 16px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: #131316;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 120px;
+    transition: transform .25s ease, border-color .25s ease;
+  }
+  .hero-media .tile:hover { transform: translateY(-3px); border-color: rgba(124,92,255,0.45); }
+  .hero-media .tile img { width: 100%; height: 100%; object-fit: contain; padding: 26px; }
+  .tile.t1 { grid-column: span 3; }
+  .tile.t2 { grid-column: span 3; }
+  .tile.t3 { grid-column: span 3; }
+  .tile.t4 { grid-column: span 3; }
+  .tile.t5 { grid-column: span 4; }
+  .tile.t6 { grid-column: span 4; }
+  .tile.t7 { grid-column: span 4; }
+  .tile.t8 { grid-column: span 4; }
+  .tile.t9 { grid-column: span 4; }
+  .tile.t10 { grid-column: span 4; }
+  .tile.t11 { grid-column: span 6; }
+  .tile.t12 { grid-column: span 6; }
+
+  /* ---------- FEATURE BAND ---------- */
+  .feature {
+    margin-top: 56px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    background:
+      radial-gradient(ellipse at 80% 0%, rgba(74,214,196,0.10), transparent 55%),
+      linear-gradient(180deg, #121216, #0c0c0f);
+    padding: 56px;
+    display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px;
+    align-items: center;
+  }
+  .feature h2 {
+    font-size: 42px; line-height: 1.12; letter-spacing: -0.035em;
+    font-weight: 700; margin-bottom: 22px; color: #fff;
+  }
+  .feature h2 .soft { color: #8b8b9b; font-weight: 600; }
+  .feature .lead {
+    font-size: 19px; color: #a7a7b4; margin-bottom: 28px; max-width: 520px;
+  }
+  .feature .kick {
+    font-size: 15px; font-weight: 600; color: #4ad6c4;
+    text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px;
+  }
+  .feature p.body { font-size: 16px; color: #9c9caa; max-width: 520px; margin-bottom: 32px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: #fff; color: #0a0a0b;
+    padding: 14px 26px; border-radius: 999px;
+    font-size: 15px; font-weight: 600;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(255,255,255,0.16); }
+  .btn img { width: 16px; height: 16px; }
+  .feature-visual {
+    border-radius: 18px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: #0e0e11;
+    aspect-ratio: 4 / 3;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .feature-visual img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ---------- PIPELINE STAT ---------- */
+  .pipeline {
+    margin-top: 56px; text-align: center;
+    padding: 72px 48px;
+    border-radius: 24px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(124,92,255,0.16), transparent 60%),
+      #0d0d10;
+  }
+  .pipeline h2 {
+    font-size: 34px; line-height: 1.35; font-weight: 600;
+    letter-spacing: -0.02em; color: #cfcfda;
+    max-width: 1060px; margin: 0 auto;
+  }
+  .pipeline .digits {
+    display: inline;
+    color: #4a4a58;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    font-size: 0.86em;
+    word-break: break-all;
+  }
+  .pipeline .big {
+    color: #fff; font-weight: 700;
+    background: linear-gradient(90deg, #7c5cff, #4ad6c4);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* ---------- PURPOSE BUILT ---------- */
+  .purpose { padding: 96px 0 24px; }
+  .purpose-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    gap: 32px; margin-bottom: 40px; flex-wrap: wrap;
+  }
+  .purpose-head h2 {
+    font-size: 46px; letter-spacing: -0.035em; line-height: 1.08; font-weight: 700;
+  }
+  .tabs { display: flex; gap: 10px; }
+  .tabs a {
+    padding: 10px 22px; border-radius: 999px; font-size: 14px; font-weight: 600;
+    border: 1px solid rgba(255,255,255,0.14); color: #b6b6bd;
+    transition: all .2s ease;
+  }
+  .tabs a:hover { color: #fff; border-color: rgba(255,255,255,0.35); }
+  .tabs a.active { background: #fff; color: #0a0a0b; border-color: #fff; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card {
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 18px;
+    padding: 32px 30px;
+    background: linear-gradient(180deg, #121216, #0c0c0f);
+    min-height: 190px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    transition: transform .22s ease, border-color .22s ease, background .22s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(124,92,255,0.45);
+    background: linear-gradient(180deg, #16161c, #0d0d11);
+  }
+  .card .idx { font-size: 12px; font-weight: 600; color: #55555f; letter-spacing: 0.14em; }
+  .card h3 {
+    font-size: 23px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 600;
+    margin-top: 18px;
+  }
+
+  /* ---------- TESTIMONIAL / LOGOS ---------- */
+  .teams { padding: 96px 0 24px; }
+  .teams h2 {
+    font-size: 46px; letter-spacing: -0.035em; line-height: 1.08; font-weight: 700;
+    margin-bottom: 44px; max-width: 720px;
+  }
+  .quote-block {
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: 56px;
+    background:
+      radial-gradient(ellipse at 0% 100%, rgba(74,214,196,0.10), transparent 55%),
+      #0d0d10;
+  }
+  .quote-block blockquote {
+    font-size: 27px; line-height: 1.45; letter-spacing: -0.02em;
+    color: #e6e6ee; font-weight: 500;
+  }
+  .quote-block .story {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 28px; font-size: 15px; font-weight: 600; color: #4ad6c4;
+  }
+  .quote-block .story img { width: 14px; height: 14px; filter: invert(1); }
+  .logo-wall {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+  }
+  .logo-wall .cell {
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 14px; background: #101014;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 84px; padding: 16px;
+  }
+  .logo-wall .cell img { max-height: 26px; width: auto; opacity: 0.85; }
+
+  .stat-links {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px;
+    margin-top: 20px;
+  }
+  .stat-links a {
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+    padding: 22px 20px;
+    font-size: 15px; font-weight: 600; color: #d3d3de;
+    background: #101014;
+    display: flex; align-items: center; gap: 10px;
+    transition: all .2s ease;
+    min-height: 84px;
+  }
+  .stat-links a:hover { border-color: rgba(74,214,196,0.5); color: #fff; transform: translateY(-2px); }
+  .stat-links a::before {
+    content: ""; width: 6px; height: 6px; border-radius: 50%;
+    background: #4ad6c4; flex-shrink: 0;
+  }
+  .more-link {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 32px; font-size: 15px; font-weight: 600; color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 4px;
+  }
+  .more-link:hover { border-color: #4ad6c4; color: #4ad6c4; }
+
+  /* ---------- TOOLKIT ---------- */
+  .toolkit { padding: 96px 0 24px; }
+  .toolkit h2 {
+    font-size: 46px; letter-spacing: -0.035em; line-height: 1.1; font-weight: 700;
+    max-width: 780px; margin-bottom: 44px;
+  }
+  .tool-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  }
+  .tool-grid a {
+    display: flex; align-items: center; gap: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 24px 26px;
+    background: #101014;
+    font-size: 17px; font-weight: 600; color: #e2e2ea;
+    transition: all .2s ease;
+  }
+  .tool-grid a:hover {
+    border-color: rgba(124,92,255,0.5);
+    background: #14141a;
+    transform: translateY(-3px);
+  }
+  .tool-grid a img { width: 26px; height: 26px; flex-shrink: 0; }
+
+  /* ---------- PROMPT TO PIPELINE ---------- */
+  .prompt {
+    margin-top: 56px;
+    border-radius: 24px;
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 64px;
+    background:
+      radial-gradient(ellipse at 70% 20%, rgba(124,92,255,0.16), transparent 60%),
+      #0d0d10;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+  }
+  .prompt h3 {
+    font-size: 44px; letter-spacing: -0.035em; line-height: 1.08; font-weight: 700;
+    margin-bottom: 26px;
+  }
+  .prompt .visual {
+    border-radius: 16px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    aspect-ratio: 16 / 11;
+    background: #0a0a0d;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .prompt .visual img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    margin-top: 96px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 64px 0 40px;
+  }
+  .foot-grid {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr; gap: 40px;
+  }
+  .foot-brand .logo { margin-bottom: 18px; }
+  .foot-brand p { font-size: 14px; color: #7c7c8a; max-width: 260px; }
+  .foot-col h4 {
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: #5e5e6b; font-weight: 700; margin-bottom: 18px;
+  }
+  .foot-col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .foot-col ul li { font-size: 14px; color: #a7a7b4; }
+  .foot-col ul li a { transition: color .18s ease; }
+  .foot-col ul li a:hover { color: #fff; }
+  .foot-col ul li.contact a { color: #fff; font-weight: 600; }
+  .foot-col ul li.heading {
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: #5e5e6b; font-weight: 700; margin-top: 6px;
+  }
+
+  .case-logos {
+    margin-top: 56px;
+    display: flex; flex-wrap: wrap; gap: 12px;
+  }
+  .case-logos a {
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 999px;
+    padding: 9px 20px;
+    font-size: 13px; font-weight: 600; color: #b6b6bd;
+    transition: all .2s ease;
+  }
+  .case-logos a:hover { color: #fff; border-color: rgba(74,214,196,0.5); }
+
+  .foot-articles {
+    margin-top: 48px;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+  }
+  .foot-articles a {
+    font-size: 15px; line-height: 1.45; font-weight: 500; color: #c2c2cf;
+    transition: color .18s ease;
+  }
+  .foot-articles a:hover { color: #4ad6c4; }
+
+  .foot-bottom {
+    margin-top: 48px; padding-top: 28px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 24px; flex-wrap: wrap;
+    font-size: 13px; color: #6f6f7d;
+  }
+  .legal { display: flex; gap: 24px; flex-wrap: wrap; }
+  .legal a:hover { color: #fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#" class="logo"><span class="logo-mark"></span>Brand</a>
+      <ul class="nav-links">
+        <li><a href="#">Agents</a></li>
+        <li><a href="#">B2B Data</a></li>
+        <li><a href="#">Signals &amp; Intent</a></li>
+        <li><a href="#">Sequencing</a></li>
+        <li><a href="#">Deliverability</a></li>
+        <li><a href="#">Dialer</a></li>
+        <li><a href="#">Plays</a></li>
+        <li><a href="#">Reporting</a></li>
+        <li><a href="#">BDRs</a></li>
+        <li><a href="#">Account Executives</a></li>
+      </ul>
+      <a href="#" class="nav-cta">Get a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <a href="#" class="eyebrow-link">
+        <img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a287de46be3435b8e7dfb55_3ba1f033badc9db338781c4b0d51dd56_Icon%20-%20AI%20Agents.svg" alt="">
+        Meet the Unify Dialer. Watch it in action
+      </a>
+
+      <h1 class="hero-headline">
+        Outbound agents <span class="spaced">O u t b o u n d&nbsp;a g e n t s</span> for every rep
+      </h1>
+
+      <div class="hero-media">
+        <div class="tile t1"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7634907e4909fb932_Icon%3DSales.svg" alt=""></div>
+        <div class="tile t2"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2854a788b2e671294f5c93_arrow-right-icon.svg" alt=""></div>
+        <div class="tile t3"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a28541c586afc0473c35f95_Frame%202147232988.avif" alt=""></div>
+        <div class="tile t4"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855e5adf1957b476ddfcd_e9afe8185516e1babbc8ba68c65c5e8b_Branded%20White.svg" alt=""></div>
+        <div class="tile t5"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855c142a023c59e2cc7aa_af149ea193669127b79a519a51b793bc_Icon%20-%20Signals.svg" alt=""></div>
+        <div class="tile t6"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285588e2390698e4186ba4_a4e9253ab58df8170fd957393e7d7cf4_Vector.svg" alt=""></div>
+        <div class="tile t7"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285567948a06b79eb1714a_3e1db78f3b47c21c4b1a7f8cdd8a083d_Branded.svg" alt=""></div>
+        <div class="tile t8"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855729533d11469ee7eb1_3fd8426b4fb38accc8c78e5fa0bf42b7_Group%202147211610.svg" alt=""></div>
+        <div class="tile t9"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855502739eec20a9153c8_d3a542858b0f6662b6432bac58025f94_Reportingicon.svg" alt=""></div>
+        <div class="tile t10"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7fd34452190d71b82_Icon%3DExpansion.svg" alt=""></div>
+        <div class="tile t11"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7bf19fd2357eb05b7_Icon%3DGrowth.svg" alt=""></div>
+        <div class="tile t12"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a287de46be3435b8e7dfb55_3ba1f033badc9db338781c4b0d51dd56_Icon%20-%20AI%20Agents.svg" alt=""></div>
+      </div>
+
+      <!-- FEATURE BAND -->
+      <div class="feature">
+        <div>
+          <h2>Escape tab hell with a unified platform for <span class="soft">prospecting</span>, <span class="soft">research</span>, and <span class="soft">sequencing</span> all backed by frontier AI models.</h2>
+          <p class="kick">Hit the ground running</p>
+          <p class="body">Unify understands your business like you do. Use the latest frontier models to generate new creative outbound ideas.</p>
+          <a href="#" class="btn">
+            Explore the interactive demo
+            <img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2854a788b2e671294f5c93_arrow-right-icon.svg" alt="">
+          </a>
+        </div>
+        <div class="feature-visual">
+          <img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a28541c586afc0473c35f95_Frame%202147232988.avif" alt="">
+        </div>
+      </div>
+
+      <!-- PIPELINE -->
+      <div class="pipeline">
+        <h2>
+          Unify has powered $<span class="digits">1, 0 1 2 3 4 5 6 7 8 9 0 1 0 1 2 3 4 5 6 7 8 9 0 1 2 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5</span>
+          <span class="big">of pipeline</span> and counting for hundreds of the fastest-growing companies.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- PURPOSE BUILT -->
+  <section class="purpose">
+    <div class="wrap">
+      <div class="purpose-head">
+        <h2>Purpose-built for sellers</h2>
+        <div class="tabs">
+          <a href="#" class="active">SDRs</a>
+          <a href="#">AEs</a>
+        </div>
+      </div>
+      <div class="cards">
+        <div class="card"><span class="idx">01</span><h3>A new way to prospect</h3></div>
+        <div class="card"><span class="idx">02</span><h3>Pipegen with zero pain</h3></div>
+        <div class="card"><span class="idx">03</span><h3>Stop relying on RevOps</h3></div>
+        <div class="card"><span class="idx">04</span><h3>Turn intent to pipeline</h3></div>
+        <div class="card"><span class="idx">05</span><h3>Be why they hit quota</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAMS -->
+  <section class="teams">
+    <div class="wrap">
+      <h2>The best sales teams win with Unify</h2>
+
+      <div class="quote-block">
+        <div>
+          <blockquote>It used to take us three tools and a lot of manual work just to keep up the outbound momentum. Now, we do everything in Unify, and we’re capitalizing on far more opportunities.”</blockquote>
+          <a href="#" class="story">
+            Read their story
+            <img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2854a788b2e671294f5c93_arrow-right-icon.svg" alt="">
+          </a>
+        </div>
+        <div class="logo-wall">
+          <div class="cell"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855e5adf1957b476ddfcd_e9afe8185516e1babbc8ba68c65c5e8b_Branded%20White.svg" alt=""></div>
+          <div class="cell"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285567948a06b79eb1714a_3e1db78f3b47c21c4b1a7f8cdd8a083d_Branded.svg" alt=""></div>
+          <div class="cell"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855729533d11469ee7eb1_3fd8426b4fb38accc8c78e5fa0bf42b7_Group%202147211610.svg" alt=""></div>
+          <div class="cell"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285588e2390698e4186ba4_a4e9253ab58df8170fd957393e7d7cf4_Vector.svg" alt=""></div>
+          <div class="cell"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855502739eec20a9153c8_d3a542858b0f6662b6432bac58025f94_Reportingicon.svg" alt=""></div>
+          <div class="cell"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855c142a023c59e2cc7aa_af149ea193669127b79a519a51b793bc_Icon%20-%20Signals.svg" alt=""></div>
+        </div>
+      </div>
+
+      <div class="stat-links">
+        <a href="#">2x outbound pipeline</a>
+        <a href="#">$100K+ in pipeline in &lt;10 days</a>
+        <a href="#">5 tools into 1 outbound engine</a>
+        <a href="#">4.2x ROI</a>
+        <a href="#">$2.5M in pipeline in 7 months</a>
+        <a href="#">$3M in ENT pipeline</a>
+        <a href="#">$1.7M pipeline in 3 months</a>
+        <a href="#">Meeting with F100 in first 30 mins</a>
+        <a href="#">6.8X ROI in the 5 months</a>
+        <a href="#">$250K+ in pipeline in 2 hours</a>
+      </div>
+
+      <a href="#" class="more-link">Hear more from our customers →</a>
+
+      <!-- TOOLKIT -->
+      <div style="margin-top: 88px;">
+        <h2 style="font-size:46px;letter-spacing:-0.035em;line-height:1.1;font-weight:700;max-width:780px;margin-bottom:44px;">One agent with the whole outbound toolkit at its disposal</h2>
+        <div class="tool-grid">
+          <a href="#"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855c142a023c59e2cc7aa_af149ea193669127b79a519a51b793bc_Icon%20-%20Signals.svg" alt="">B2B contact &amp; company data</a>
+          <a href="#"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285588e2390698e4186ba4_a4e9253ab58df8170fd957393e7d7cf4_Vector.svg" alt="">Multi-channel Sequencing</a>
+          <a href="#"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a285567948a06b79eb1714a_3e1db78f3b47c21c4b1a7f8cdd8a083d_Branded.svg" alt="">Automated plays</a>
+          <a href="#"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/69c2d1b7fd34452190d71b82_Icon%3DExpansion.svg" alt="">Intent signals</a>
+          <a href="#"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855729533d11469ee7eb1_3fd8426b4fb38accc8c78e5fa0bf42b7_Group%202147211610.svg" alt="">Managed deliverability</a>
+          <a href="#"><img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2855502739eec20a9153c8_d3a542858b0f6662b6432bac58025f94_Reportingicon.svg" alt="">Reporting &amp; analytics</a>
+        </div>
+      </div>
+
+      <!-- PROMPT TO PIPELINE -->
+      <div class="prompt">
+        <div>
+          <h3>From prompt to pipeline</h3>
+          <a href="#" class="btn">
+            Explore the interactive demo
+            <img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a2854a788b2e671294f5c93_arrow-right-icon.svg" alt="">
+          </a>
+        </div>
+        <div class="visual">
+          <img src="https://cdn.prod.website-files.com/69ab6e0360675acdbd1f014f/6a28541c586afc0473c35f95_Frame%202147232988.avif" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#" class="logo"><span class="logo-mark"></span>Brand</a>
+        <p>The unified outbound platform for modern sales teams.</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#">Signals</a></li>
+          <li><a href="#">Analytics</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="#">Agents</a></li>
+          <li><a href="#">B2B Data</a></li>
+          <li><a href="#">Sequencing</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Case studies</a></li>
+          <li><a href="#">Reporting</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Partner Program</a></li>
+          <li><a href="#">Partner Directory</a></li>
+          <li class="heading">Contact Sales</li>
+          <li class="contact"><a href="tel:+14158945886">(415) 894 5886</a></li>
+          <li class="heading">Follow Us</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="case-logos">
+      <a href="#">Perplexity</a>
+      <a href="#">Juicebox</a>
+      <a href="#">Campfire</a>
+      <a href="#">Spellbook</a>
+      <a href="#">Pylon</a>
+      <a href="#">HyperComply</a>
+      <a href="#">Navattic</a>
+      <a href="#">Justworks</a>
+    </div>
+
+    <div class="foot-articles">
+      <a href="#">Announcing Unify's Next Chapter</a>
+      <a href="#">Unify Raises $40M Series B to Transform Growth into a Science</a>
+      <a href="#">Our New Business Reps are on track to make 1.6x industry standard. Here's why it’s well worth it.</a>
+      <a href="#">You Can Vibe Code Anything. Here's What You Actually Should.</a>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2025 Brand. All rights reserved.</span>
+      <div class="legal">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">DPA</a>
+        <a href="#">Trust</a>
+        <a href="#">Cookie settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

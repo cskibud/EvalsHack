@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Comunicación, PR & Influencia</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f4f1ec;
+    --muted:#6b6660;
+    --line:#d8d2c9;
+    --accent:#111111;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+
+  /* ---------- Layout ---------- */
+  .wrap{width:1440px;max-width:100%;margin:0 auto;padding:0 80px;}
+  section{width:1440px;max-width:100%;margin:0 auto;padding:0 80px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,241,236,.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    height:76px;
+  }
+  .brandmark{
+    font-size:22px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;
+  }
+  .brandmark span{font-weight:300;letter-spacing:.1em;}
+  .menu-toggle{
+    display:flex;align-items:center;gap:10px;
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;
+    cursor:pointer;
+  }
+  .menu-toggle .bars{display:inline-flex;flex-direction:column;gap:4px;}
+  .menu-toggle .bars i{display:block;width:22px;height:1.5px;background:var(--ink);}
+
+  /* ---------- Hero / Intro ---------- */
+  .hero{padding-top:110px;padding-bottom:80px;}
+  .hero .kicker{
+    font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:36px;
+  }
+  .hero h1{
+    font-size:56px;line-height:1.08;font-weight:500;letter-spacing:-.02em;
+    max-width:1080px;
+  }
+  .hero h1 em{font-style:italic;font-weight:400;}
+  .hero .sub{
+    margin-top:44px;max-width:640px;font-size:19px;line-height:1.6;color:#2a2825;
+  }
+
+  /* ---------- Editorial image block ---------- */
+  .feature{
+    margin-top:70px;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:end;
+  }
+  .feature .frame{
+    position:relative;overflow:hidden;background:#ddd7cd;
+    aspect-ratio:4/5;
+  }
+  .feature .frame img{width:100%;height:100%;object-fit:cover;}
+  .feature .side{padding-bottom:24px;}
+  .feature .side .num{
+    font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:22px;
+  }
+  .feature .side p{font-size:16px;color:#2a2825;max-width:420px;}
+
+  /* ---------- Info link ---------- */
+  .infolink{
+    display:inline-flex;align-items:center;gap:12px;
+    font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;
+    border-bottom:1px solid var(--ink);padding-bottom:6px;
+    transition:opacity .25s ease, gap .25s ease;
+  }
+  .infolink:hover{opacity:.55;gap:18px;}
+  .infolink .arrow{font-size:14px;}
+
+  .info-row{padding:44px 0 30px;}
+
+  /* ---------- Gallery ---------- */
+  .gallery{
+    display:grid;grid-template-columns:repeat(6,1fr);gap:18px;
+    padding-bottom:20px;
+  }
+  .gallery figure{
+    position:relative;overflow:hidden;background:#ddd7cd;
+    aspect-ratio:3/4;
+  }
+  .gallery figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);}
+  .gallery figure:hover img{transform:scale(1.05);}
+  .gallery .span2{grid-column:span 2;}
+  .gallery .span3{grid-column:span 3;aspect-ratio:3/2;}
+  .gallery .tall{aspect-ratio:3/4.6;}
+
+  .gallery-row2{padding-top:18px;}
+
+  /* ---------- Testimonials ---------- */
+  .testimonials{padding-top:120px;padding-bottom:110px;border-top:1px solid var(--line);margin-top:80px;}
+  .testimonials h2{
+    font-size:40px;font-weight:500;letter-spacing:-.02em;line-height:1.1;
+    max-width:820px;margin-bottom:70px;
+  }
+  .quotes{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px;}
+  .quote{
+    border-top:1px solid var(--line);padding-top:26px;
+  }
+  .quote .mark{font-size:40px;line-height:1;font-weight:700;color:#b9b2a7;margin-bottom:14px;font-family:Georgia,serif;}
+  .quote p{font-size:16px;line-height:1.7;color:#2a2825;}
+  .quote .who{
+    margin-top:22px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- Footer ---------- */
+  footer{background:#111111;color:#efece6;padding:100px 0 50px;margin-top:40px;}
+  footer .wrap{padding:0 80px;}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr;gap:80px;padding-bottom:70px;border-bottom:1px solid #2c2c2c;}
+  .foot-top h2{
+    font-size:44px;line-height:1.06;font-weight:500;letter-spacing:-.02em;max-width:640px;
+  }
+  .foot-top .cta{
+    display:inline-flex;align-items:center;gap:12px;margin-top:34px;
+    font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;
+    border-bottom:1px solid #efece6;padding-bottom:6px;
+    transition:opacity .25s ease, gap .25s ease;
+  }
+  .foot-top .cta:hover{opacity:.6;gap:18px;}
+
+  .nav-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  .nav-cols ul{list-style:none;}
+  .nav-cols li{margin-bottom:14px;}
+  .nav-cols a{
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#c9c4bb;
+    transition:color .2s ease;
+  }
+  .nav-cols a:hover{color:#fff;}
+  .nav-cols .col-title{
+    font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#6f6a63;margin-bottom:22px;
+  }
+
+  .newsletter{padding:60px 0;border-bottom:1px solid #2c2c2c;display:flex;justify-content:space-between;align-items:center;gap:40px;}
+  .newsletter p{font-size:14px;letter-spacing:.06em;color:#c9c4bb;}
+  .newsletter .field{display:flex;align-items:center;border-bottom:1px solid #3a3a3a;padding-bottom:8px;min-width:360px;}
+  .newsletter .field span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#6f6a63;}
+
+  .foot-bottom{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:60px;padding:60px 0 0;}
+  .addr{font-size:13px;line-height:1.9;color:#a9a49c;}
+  .addr strong{display:block;color:#efece6;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:11px;margin-bottom:10px;}
+  .addr .blk{margin-bottom:26px;}
+  .social{display:flex;flex-direction:column;gap:12px;}
+  .social a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#c9c4bb;transition:color .2s;}
+  .social a:hover{color:#fff;}
+  .legal{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6f6a63;line-height:2;}
+  .legal a{color:#8f8a82;border-bottom:1px solid #3a3a3a;}
+  .legal a:hover{color:#fff;}
+  .copyright{
+    margin-top:60px;padding-top:26px;border-top:1px solid #2c2c2c;
+    display:flex;justify-content:space-between;align-items:center;gap:30px;
+    font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#6f6a63;
+  }
+  .copyright .credits{display:flex;gap:26px;}
+  .copyright a{color:#8f8a82;}
+  .copyright a:hover{color:#fff;}
+
+  @media (max-width:1100px){
+    .wrap,section{padding:0 40px;}
+    footer .wrap{padding:0 40px;}
+    .hero h1{font-size:42px;}
+    .feature{grid-template-columns:1fr;}
+    .quotes{grid-template-columns:1fr;}
+    .foot-top{grid-template-columns:1fr;}
+    .foot-bottom{grid-template-columns:1fr 1fr;}
+    .gallery{grid-template-columns:repeat(3,1fr);}
+    .gallery .span3{grid-column:span 3;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head-inner">
+    <div class="brandmark">Brand<span>.</span></div>
+    <div class="menu-toggle">
+      <span class="bars"><i></i><i></i></span>
+      <span>[Menú]</span>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="kicker">Comunicación · PR · Influencia</div>
+  <h1>Construimos reputación y generamos deseo para convertir la marca en el mejor activo de las empresas con las que trabajamos.</h1>
+  <p class="sub">Nacimos con una vocación: ayudar a compañías del mundo de la moda, la belleza y el estilo de vida a expandir su mensaje y hacer crecer su negocio.</p>
+</section>
+
+<section class="feature">
+  <div class="frame">
+    <img src="https://fabracomunicacion.com/wp-content/uploads/2026/02/fabra-comunicacion-agencia-pr-prensa-comunicacion-vogue-juan-vidal.webp" alt="">
+  </div>
+  <div class="side">
+    <div class="num">01 — Estrategia &amp; Relaciones Públicas</div>
+    <p>Marcas presentes en los principales medios, en alfombras rojas y en las portadas que importan.</p>
+  </div>
+</section>
+
+<div class="wrap info-row">
+  <a class="infolink" href="#">[+ info] <span class="arrow">→</span></a>
+</div>
+
+<section class="gallery">
+  <figure class="span2"><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-ana-rujas.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-milena-smit.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-elle-editorial.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-cecili-gomez.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/02/Alexandra-Pereira-x-Hispanitas-1.jpg" alt=""></figure>
+</section>
+
+<section class="gallery gallery-row2">
+  <figure class="tall"><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-rita-montezuma-scaled.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-maribel-verdu.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-najwa.milena-olivia.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-emilia.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-gabriel-gevara.jpg" alt=""></figure>
+  <figure><img src="https://fabracomunicacion.com/wp-content/uploads/2026/03/fabra-comunicacion-agencia-pr-prensa-comunicacion-home-editorial-juan-vidal.jpg" alt=""></figure>
+</section>
+
+<div class="wrap info-row">
+  <a class="infolink" href="#">[+ Info] <span class="arrow">→</span></a>
+</div>
+
+<section class="testimonials">
+  <h2>Nuestros clientes, nuestro mejor aval</h2>
+  <div class="quotes">
+    <div class="quote">
+      <div class="mark">“</div>
+      <p>Desde que trabajamos con Bruno, nuestras marcas están presentes en los principales medios de comunicación, con más de 300 impactos mensuales. Nuestros productos han pasado a formar parte de alfombras rojas y programas de televisión. Un día te subes a un avión y te encuentras tu producto en la portada de HOLA. Bruno y su equipo han convertido en realidad lo que antes parecía imposible.</p>
+      <div class="who">Cliente — Moda &amp; Estilo de vida</div>
+    </div>
+    <div class="quote">
+      <div class="mark">“</div>
+      <p>Desde que empezamos a trabajar con Fabra, nuestro crecimiento ha sido exponencial. Hemos pasado de ser una empresa pequeña a convertirnos en una marca reconocida en múltiples ámbitos, gracias a las colaboraciones estratégicas y a las oportunidades que Fabra ha sabido generar para nosotros.</p>
+      <div class="who">Cliente — Belleza</div>
+    </div>
+    <div class="quote">
+      <div class="mark">“</div>
+      <p>Nuestra colaboración surgió con la ambición de impulsar la marca en el mercado español a través de una estrategia sólida de relaciones públicas, organización de eventos, generación de presencia en medios y anticipación de tendencias. Lo que más hemos disfrutado del proceso ha sido el trabajo en equipo, la experiencia y el conocimiento estratégico aportado, así como el dinamismo y la excelencia con los que se ha abordado cada proyecto.</p>
+      <div class="who">Cliente — Estilo de vida</div>
+    </div>
+    <div class="quote">
+      <div class="mark">“</div>
+      <p>Mantenemos una colaboración a largo plazo centrada en reforzar la visibilidad y el posicionamiento de la marca en prensa y medios. La actitud del equipo ha sido clave desde el primer día: desde dirección hasta el equipo de cuentas, la ilusión y la implicación se perciben en cada reunión. Esa energía y compromiso son, sin duda, la razón por la que nuestra colaboración sigue creciendo día a día.</p>
+      <div class="who">Cliente — Moda</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <h2>¿IMPULSAMOS EL POSICIONAMIENTO DE TU MARCA?</h2>
+        <a class="cta" href="#">[Contáctanos] <span>→</span></a>
+      </div>
+      <div class="nav-cols">
+        <div>
+          <div class="col-title">Navegación</div>
+          <ul>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Comunicación</a></li>
+            <li><a href="#">Influencia</a></li>
+            <li><a href="#">Eventos</a></li>
+            <li><a href="#">Contenidos</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-title">Más</div>
+          <ul>
+            <li><a href="#">Case studies</a></li>
+            <li><a href="#">The Journal</a></li>
+            <li><a href="#">Contacto</a></li>
+            <li><a href="#">[es]</a></li>
+            <li><a href="#">en</a></li>
+            <li><a href="#">pt</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="newsletter">
+      <p>Suscríbete a nuestra newsletter:</p>
+      <div class="field"><span>tu@email.com</span></div>
+    </div>
+
+    <div class="foot-bottom">
+      <div class="addr">
+        <div class="blk">
+          <strong>Madrid</strong>
+          C/ de Fuencarral, 70, 3º dcha. 28004 - Madrid<br>
+          +34 658 38 53 24
+        </div>
+        <div class="blk">
+          <strong>Lisboa</strong>
+          Praça dos Restauradores 47 - 1º<br>
+          1250-187 Lisboa
+        </div>
+      </div>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+      <div class="legal">
+        <a href="#">Testimonios</a><br>
+        <a href="#">Aviso Legal</a><br>
+        <a href="#">Política de Privacidad</a><br>
+        <a href="#">Política de Cookies</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <span>© FABRA COMUNICACIÓN 2026. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span class="credits">
+        <a href="#">GARBO STUDIOS.</a>
+        <a href="#">OBRA.</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

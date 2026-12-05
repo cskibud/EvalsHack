@@ -1,0 +1,36 @@
+{
+  "pair_id": "kaanarchitecten-com",
+  "url": "https://kaanarchitecten.com/",
+  "page_type": "architecture",
+  "brand": "kaanarchitecten",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 3205,
+    "captured_height": 3205,
+    "blank_fraction": 0.1
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:19:14",
+    "usage": {
+      "prompt_tokens": 1491,
+      "total_tokens": 5235,
+      "completion_tokens": 3744,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4077,
+    "captured_height": 4077,
+    "blank_fraction": 0.34
+  },
+  "length_ratio": 1.27,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "KAAN Architecten",
+  "brand_stripped": false
+}

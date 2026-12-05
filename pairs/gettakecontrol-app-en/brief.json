@@ -1,0 +1,653 @@
+{
+  "pair_id": "gettakecontrol-app-en",
+  "page_type": "finance",
+  "brand_name": "Brand",
+  "navigation": [
+    "About",
+    "PRO",
+    "Tools",
+    "Blog",
+    "FAQs",
+    "Português (Brasil)",
+    "Português (Portugal)",
+    "Español",
+    "Deutsch",
+    "Français"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "EN"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Download TakeControl and organize your shared expenses"
+    },
+    {
+      "type": "li",
+      "text": "1 Open your phone's camera app ."
+    },
+    {
+      "type": "li",
+      "text": "2 Point the camera at the QR Code ."
+    },
+    {
+      "type": "li",
+      "text": "3 Tap the link that appears!"
+    },
+    {
+      "type": "h1",
+      "text": "Shared expenses as a couple or on a trip, all in one place."
+    },
+    {
+      "type": "p",
+      "text": "Type an expense, say it aloud or photograph the receipt. Choose how to split it and see your balance update. Works offline and supports 75 currencies."
+    },
+    {
+      "type": "p",
+      "text": "2 friends owe you a total of $500.10."
+    },
+    {
+      "type": "p",
+      "text": "You owe $64.90 to Rafael."
+    },
+    {
+      "type": "p",
+      "text": "All debts have been settled."
+    },
+    {
+      "type": "p",
+      "text": "You owe $187.40 to Maria Carolina."
+    },
+    {
+      "type": "p",
+      "text": "Maria Carolina owes you $320.00."
+    },
+    {
+      "type": "p",
+      "text": "Everything organized in 3 steps :"
+    },
+    {
+      "type": "h2",
+      "text": "Create a group"
+    },
+    {
+      "type": "p",
+      "text": "For shared expenses as a couple, your next trip or any group."
+    },
+    {
+      "type": "h2",
+      "text": "Log each expense"
+    },
+    {
+      "type": "p",
+      "text": "Type it, say it or photograph the receipt. Then choose how to split it."
+    },
+    {
+      "type": "h2",
+      "text": "Settle up"
+    },
+    {
+      "type": "p",
+      "text": "The app does the math and shows who owes whom."
+    },
+    {
+      "type": "h2",
+      "text": "More control every day and on every trip."
+    },
+    {
+      "type": "p",
+      "text": "Features for organizing everyday expenses as a couple and keeping travel spending under control."
+    },
+    {
+      "type": "h3",
+      "text": "Budgets"
+    },
+    {
+      "type": "p",
+      "text": "The group in control of spending. Set daily, monthly or total group spending limits and stay in control of how much you spend."
+    },
+    {
+      "type": "h3",
+      "text": "Voice entry"
+    },
+    {
+      "type": "p",
+      "text": "\"I paid $180 at the grocery store. Split it between Marina and me.\" Done. The expense is recorded without typing."
+    },
+    {
+      "type": "h3",
+      "text": "Works offline"
+    },
+    {
+      "type": "p",
+      "text": "On the plane, on the road or anywhere without a signal. Log expenses as usual and the app syncs everything when you are back online."
+    },
+    {
+      "type": "h3",
+      "text": "Recurring & installments"
+    },
+    {
+      "type": "p",
+      "text": "Rent, utilities, subscriptions and installments. Set it up once and let the app record it automatically in the following months."
+    },
+    {
+      "type": "h3",
+      "text": "Full transparency"
+    },
+    {
+      "type": "p",
+      "text": "See who created, edited or deleted an expense. Every change is recorded with the date and time. That is real security."
+    },
+    {
+      "type": "h3",
+      "text": "Receipt scanner"
+    },
+    {
+      "type": "p",
+      "text": "Photograph the receipt from the grocery store, restaurant or hotel. The app automatically identifies the amount, date and other details."
+    },
+    {
+      "type": "h2",
+      "text": "Inside the TakeControl app."
+    },
+    {
+      "type": "p",
+      "text": "See how to log expenses, choose how to split them and track balances without doing the math manually."
+    },
+    {
+      "type": "button",
+      "text": "Overview"
+    },
+    {
+      "type": "p",
+      "text": "Track total spending, recent activity and what still needs to be settled."
+    },
+    {
+      "type": "button",
+      "text": "Groups"
+    },
+    {
+      "type": "p",
+      "text": "Create one group for household expenses and another for each trip. That way, every expense stays in the right place."
+    },
+    {
+      "type": "button",
+      "text": "Add expenses"
+    },
+    {
+      "type": "p",
+      "text": "Split equally, by percentage or by the exact amount for each person. The app calculates everything instantly."
+    },
+    {
+      "type": "button",
+      "text": "Balances"
+    },
+    {
+      "type": "p",
+      "text": "See who paid, who owes and the simplest way to settle up."
+    },
+    {
+      "type": "h2",
+      "text": "Features that simplify every expense."
+    },
+    {
+      "type": "p",
+      "text": "Get more control over household, travel and group expenses."
+    },
+    {
+      "type": "h3",
+      "text": "Import from Splitwise"
+    },
+    {
+      "type": "p",
+      "text": "Bring over your groups and full Splitwise history. Pick up exactly where you left off."
+    },
+    {
+      "type": "h3",
+      "text": "Split your way"
+    },
+    {
+      "type": "p",
+      "text": "Split equally, by income percentage or fixed amount. Choose the fairest option and let the app do the math."
+    },
+    {
+      "type": "h3",
+      "text": "Convert between currencies"
+    },
+    {
+      "type": "p",
+      "text": "Automatically convert travel expenses and track the balance in your preferred currency."
+    },
+    {
+      "type": "h3",
+      "text": "Encrypted data"
+    },
+    {
+      "type": "p",
+      "text": "Your data stays protected with encryption and restricted access. Only you see what is yours."
+    },
+    {
+      "type": "h3",
+      "text": "Biometric lock"
+    },
+    {
+      "type": "p",
+      "text": "Face ID or fingerprint to open the app. Extra security if you share your phone."
+    },
+    {
+      "type": "h3",
+      "text": "Smart notifications"
+    },
+    {
+      "type": "p",
+      "text": "Send friendly reminders from the app and skip awkward payment requests in the group chat."
+    },
+    {
+      "type": "h3",
+      "text": "Group notes"
+    },
+    {
+      "type": "p",
+      "text": "Record notes and agreements on each expense. That way, nothing gets lost in the chat history."
+    },
+    {
+      "type": "h3",
+      "text": "Simplify settlements"
+    },
+    {
+      "type": "p",
+      "text": "Make fewer transfers at the end of the month or trip. The app finds the simplest way to settle up."
+    },
+    {
+      "type": "h3",
+      "text": "Automatic categories"
+    },
+    {
+      "type": "p",
+      "text": "Groceries, rent, restaurants and flights automatically go into the right category."
+    },
+    {
+      "type": "h3",
+      "text": "Built-in calculator"
+    },
+    {
+      "type": "p",
+      "text": "Do all the calculations you need without leaving the app when logging expenses."
+    },
+    {
+      "type": "h3",
+      "text": "Export to CSV"
+    },
+    {
+      "type": "p",
+      "text": "Download the full history whenever you want in a file compatible with any spreadsheet."
+    },
+    {
+      "type": "h3",
+      "text": "Insights"
+    },
+    {
+      "type": "p",
+      "text": "See a group overview with totals, trends and useful information about activity."
+    },
+    {
+      "type": "h3",
+      "text": "Full control right on your home screen."
+    },
+    {
+      "type": "p",
+      "text": "Track group balances, recent expenses and budgets straight from your home screen."
+    },
+    {
+      "type": "h2",
+      "text": "Why people are switching from Splitwise to TakeControl."
+    },
+    {
+      "type": "p",
+      "text": "Features"
+    },
+    {
+      "type": "li",
+      "text": "Expenses per day"
+    },
+    {
+      "type": "li",
+      "text": "Default group split"
+    },
+    {
+      "type": "li",
+      "text": "Receipt scanning"
+    },
+    {
+      "type": "li",
+      "text": "Group budget"
+    },
+    {
+      "type": "li",
+      "text": "Widgets"
+    },
+    {
+      "type": "p",
+      "text": "TakeControl 2026"
+    },
+    {
+      "type": "li",
+      "text": "Yes"
+    },
+    {
+      "type": "li",
+      "text": "Free"
+    },
+    {
+      "type": "li",
+      "text": "PRO plan (4 free)"
+    },
+    {
+      "type": "li",
+      "text": "Total, monthly and daily"
+    },
+    {
+      "type": "link",
+      "text": "Download free"
+    },
+    {
+      "type": "p",
+      "text": "Your group ready in 2 minutes"
+    },
+    {
+      "type": "p",
+      "text": "Splitwise 2026"
+    },
+    {
+      "type": "li",
+      "text": "Unavailable"
+    },
+    {
+      "type": "li",
+      "text": "Pro plan"
+    },
+    {
+      "type": "p",
+      "text": "The comparison data above was collected from public information on October 1, 2026 and reflects the services as they were on that date."
+    },
+    {
+      "type": "h2",
+      "text": "Some frequently asked questions."
+    },
+    {
+      "type": "button",
+      "text": "What is the TakeControl app?"
+    },
+    {
+      "type": "p",
+      "text": "TakeControl is an app for recording, splitting, and tracking shared expenses for couples, trips, friends, and other groups. Each expense shows who paid and who took part, while the app calculates the balances to show who owes whom."
+    },
+    {
+      "type": "button",
+      "text": "Is the app free?"
+    },
+    {
+      "type": "link",
+      "text": "Compare the Free and PRO plans."
+    },
+    {
+      "type": "button",
+      "text": "Can I log expenses without internet while traveling?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. Log expenses on the plane, on the road or anywhere without a signal. The app automatically syncs everything when you are back online."
+    },
+    {
+      "type": "button",
+      "text": "Does everyone in the group need to download the app?"
+    },
+    {
+      "type": "p",
+      "text": "No. You can log expenses for people who do not use the app. But when everyone has it, tracking and settling up is even easier."
+    },
+    {
+      "type": "button",
+      "text": "Can I split expenses in proportion to income?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. Split equally, by percentage or enter a specific amount for each person. This lets you choose the split you consider fairest."
+    },
+    {
+      "type": "button",
+      "text": "Is my data secure?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. Your data is stored with encryption and access protected by biometrics. Only you see what is yours."
+    },
+    {
+      "type": "button",
+      "text": "Can I import my data from Splitwise?"
+    },
+    {
+      "type": "link",
+      "text": "Follow the step-by-step import guide."
+    },
+    {
+      "type": "button",
+      "text": "Does the app work with different currencies?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. TakeControl supports 75 currencies and keeps each expense in the currency it was paid in. With PRO, it also converts balances automatically so you can track them in the currency that makes the most sense for your trip."
+    },
+    {
+      "type": "link",
+      "text": "See all questions"
+    },
+    {
+      "type": "h2",
+      "text": "Your next trip or month as a couple, without the mental math."
+    },
+    {
+      "type": "p",
+      "text": "Download for free and create your first group in under 2 minutes."
+    },
+    {
+      "type": "p",
+      "text": "The simplest way to organize expenses as a couple, split travel costs and settle group expenses."
+    },
+    {
+      "type": "h3",
+      "text": "TakeControl"
+    },
+    {
+      "type": "link",
+      "text": "iOS App"
+    },
+    {
+      "type": "link",
+      "text": "Android App"
+    },
+    {
+      "type": "h3",
+      "text": "Use cases"
+    },
+    {
+      "type": "link",
+      "text": "For couples"
+    },
+    {
+      "type": "link",
+      "text": "For travel & trips"
+    },
+    {
+      "type": "link",
+      "text": "For living together"
+    },
+    {
+      "type": "link",
+      "text": "For events"
+    },
+    {
+      "type": "h3",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "hello@Brand.app"
+    },
+    {
+      "type": "h3",
+      "text": "Follow us"
+    },
+    {
+      "type": "button",
+      "text": "English"
+    },
+    {
+      "type": "h3",
+      "text": "Ask your AI about TakeControl"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "link",
+      "text": "Terms"
+    },
+    {
+      "type": "link",
+      "text": "Cookies"
+    },
+    {
+      "type": "button",
+      "text": "Settings"
+    },
+    {
+      "type": "link",
+      "text": "Sitemap"
+    },
+    {
+      "type": "link",
+      "text": "LLMS"
+    },
+    {
+      "type": "link",
+      "text": "Learn more"
+    },
+    {
+      "type": "button",
+      "text": "Decline"
+    },
+    {
+      "type": "button",
+      "text": "Accept"
+    },
+    {
+      "type": "button",
+      "text": "Back"
+    },
+    {
+      "type": "h2",
+      "text": "Cookie preferences"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://gettakecontrol.app/assets/flags/us.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/br.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/pt.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/es.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/de.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/fr.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/it.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/nl.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/se.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/pl.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/dk.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://gettakecontrol.app/assets/flags/no.svg",
+      "alt": ""
+    }
+  ]
+}

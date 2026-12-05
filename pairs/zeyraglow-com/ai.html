@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Body care you'll actually keep using</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #1e1c1a;
+    background: #faf7f2;
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3 { font-weight: 400; margin: 0; letter-spacing: -0.02em; }
+  p { margin: 0; }
+
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 64px; }
+
+  /* ---------- Announcement bar ---------- */
+  .announce {
+    background: #1e1c1a;
+    color: #f3ede4;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .announce .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .announce .skip { text-decoration: underline; text-underline-offset: 3px; opacity: 0.85; }
+  .announce .skip:hover { opacity: 1; }
+  .announce .close {
+    background: none;
+    border: 1px solid rgba(243,237,228,0.4);
+    color: #f3ede4;
+    font: inherit;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .announce .close:hover { background: rgba(243,237,228,0.12); border-color: rgba(243,237,228,0.7); }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(250,247,242,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e7dfd3;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+  .brand-mark {
+    font-size: 26px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    font-size: 14px;
+    letter-spacing: 0.03em;
+  }
+  .nav-links a { position: relative; padding-bottom: 3px; }
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: #1e1c1a;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+  }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  .nav-links .cart { font-weight: 500; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+    padding-top: 72px;
+    padding-bottom: 96px;
+  }
+  .hero-copy { max-width: 560px; }
+  .hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #8a7d6b;
+    margin-bottom: 26px;
+  }
+  .hero-eyebrow img { width: 18px; height: 18px; object-fit: contain; }
+  .hero h1 {
+    font-size: 68px;
+    line-height: 1.02;
+    margin-bottom: 26px;
+  }
+  .hero p {
+    font-size: 18px;
+    color: #5a5348;
+    max-width: 440px;
+    margin-bottom: 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #1e1c1a;
+    color: #faf7f2;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 16px 34px;
+    border-radius: 999px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .btn:hover { background: #3a352e; transform: translateY(-1px); }
+  .hero-media {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #efe7db;
+    aspect-ratio: 4 / 5;
+  }
+  .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+
+  .scroll-down {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #8a7d6b;
+    padding-bottom: 64px;
+  }
+  .scroll-down span.line { display: block; width: 48px; height: 1px; background: #c9bda9; }
+
+  /* ---------- Products ---------- */
+  .products {
+    padding-top: 24px;
+    padding-bottom: 96px;
+  }
+  .section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 44px;
+  }
+  .section-head h2 { font-size: 40px; line-height: 1.1; max-width: 620px; }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+  }
+  .product-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .product-media {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #efe7db;
+    aspect-ratio: 1 / 1;
+  }
+  .product-media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease, transform 0.6s ease;
+  }
+  .product-media img.alt { opacity: 0; }
+  .product-card:hover .product-media img.alt { opacity: 1; }
+  .product-card:hover .product-media img.main { transform: scale(1.03); }
+  .product-name {
+    font-size: 17px;
+    letter-spacing: 0.01em;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+    align-self: flex-start;
+  }
+  .product-name:hover { border-color: #1e1c1a; }
+  .product-desc { font-size: 14px; color: #6b6357; }
+
+  /* ---------- Statement ---------- */
+  .statement {
+    background: #1e1c1a;
+    color: #f3ede4;
+    padding-top: 104px;
+    padding-bottom: 104px;
+  }
+  .statement-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .statement h2 { font-size: 52px; line-height: 1.06; margin-bottom: 24px; }
+  .statement p { font-size: 17px; color: #bdb3a4; max-width: 420px; }
+  .statement-media {
+    border-radius: 6px;
+    overflow: hidden;
+    aspect-ratio: 5 / 4;
+    background: #2c2822;
+  }
+  .statement-media img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ---------- Ingredients ---------- */
+  .ingredients {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    padding-top: 104px;
+    padding-bottom: 104px;
+  }
+  .ingredients h2 { font-size: 46px; line-height: 1.08; margin-bottom: 22px; }
+  .ingredients h2 + h2 { font-size: 20px; letter-spacing: 0.02em; color: #8a7d6b; margin-bottom: 22px; }
+  .ingredients p { font-size: 17px; color: #5a5348; max-width: 440px; margin-bottom: 34px; }
+  .link-underline {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #1e1c1a;
+    padding-bottom: 4px;
+    transition: opacity 0.2s;
+  }
+  .link-underline:hover { opacity: 0.6; }
+  .ingredients-media {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .ingredients-media .tile {
+    border-radius: 6px;
+    overflow: hidden;
+    background: #efe7db;
+    aspect-ratio: 3 / 4;
+  }
+  .ingredients-media .tile:nth-child(2) { margin-top: 56px; }
+  .ingredients-media img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ---------- Social ---------- */
+  .social {
+    padding-top: 88px;
+    padding-bottom: 96px;
+    border-top: 1px solid #e7dfd3;
+  }
+  .social-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-bottom: 44px;
+  }
+  .social-head .handle {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #8a7d6b;
+    margin-bottom: 14px;
+    display: block;
+  }
+  .social-head h2 { font-size: 40px; line-height: 1.1; }
+  .social-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .social-item {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #efe7db;
+    aspect-ratio: 1 / 1;
+  }
+  .social-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .social-item:hover img { transform: scale(1.04); }
+  .social-item .tag {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+    background: rgba(250,247,242,0.94);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: #1e1c1a;
+  }
+  .social-item.plain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #efe7db;
+  }
+  .social-item.plain .tag {
+    position: static;
+    background: #1e1c1a;
+    color: #faf7f2;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    transition: background 0.2s;
+  }
+  .social-item.plain:hover .tag { background: #3a352e; }
+
+  /* ---------- Footer ---------- */
+  footer.site {
+    background: #1e1c1a;
+    color: #d8cfc1;
+    padding-top: 72px;
+    padding-bottom: 36px;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.4fr;
+    gap: 48px;
+    padding-bottom: 56px;
+    border-bottom: 1px solid rgba(216,207,193,0.18);
+  }
+  .footer-brand {
+    font-size: 26px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #f3ede4;
+    margin-bottom: 18px;
+  }
+  .footer-col h3 {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #8a7d6b;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .footer-col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px; }
+  .footer-col a:hover { color: #f3ede4; }
+  .footer-col .contact-line { display: flex; gap: 10px; }
+  .footer-col .contact-line .label { color: #8a7d6b; min-width: 76px; }
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-top: 28px;
+    font-size: 13px;
+    color: #8a7d6b;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Announcement -->
+  <div class="announce">
+    <div class="wrap">
+      <a href="#main" class="skip">Skip to content</a>
+      <p>Taxes, shipping and promos are calculated at checkout.</p>
+      <button class="close" type="button">Close</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site">
+    <div class="wrap nav">
+      <a href="#" class="brand-mark">Brand</a>
+      <nav class="nav-links">
+        <a href="#story">Our story</a>
+        <a href="#shop">Shop</a>
+        <a href="#" class="cart">Cart ( 0 )</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/07/star.png" alt="">
+          <span>Moroccan beauty rituals</span>
+        </div>
+        <h1>Body care you'll actually keep using</h1>
+        <p>Inspired by Moroccan beauty rituals and crafted with natural ingredients for soft, radiant skin.</p>
+        <a href="#shop" class="btn">Shop now</a>
+      </div>
+      <div class="hero-media">
+        <img src="https://zeyraglow.com/wp-content/uploads/2026/07/front.png" alt="">
+      </div>
+    </section>
+
+    <div class="wrap">
+      <a href="#shop" class="scroll-down"><span class="line"></span>Scroll down</a>
+    </div>
+
+    <!-- Products -->
+    <section class="wrap products" id="shop">
+      <div class="section-head">
+        <h2>Shop our products</h2>
+      </div>
+      <div class="product-grid">
+
+        <article class="product-card">
+          <div class="product-media">
+            <img class="main" src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_jar.webp" alt="Glow Nila Body Cream">
+            <img class="alt" src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_texture.webp" alt="">
+          </div>
+          <a href="#" class="product-name">Glow Nila Body Cream</a>
+          <p class="product-desc">Soft daily moisture, with argan</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img class="main" src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-scrub_jar.webp" alt="Glow Nila Body Scrub">
+            <img class="alt" src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page_texture.webp" alt="">
+          </div>
+          <a href="#" class="product-name">Glow Nila Body Scrub</a>
+          <p class="product-desc">A rinse-off body scrub with argan, for uneven-feeling</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img class="main" src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_jar.webp" alt="Glow Nila Powder">
+            <img class="alt" src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_texture.webp" alt="">
+          </div>
+          <a href="#" class="product-name">Glow Nila Powder</a>
+          <p class="product-desc">A traditional beauty powder with Moroccan roots</p>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img class="main" src="https://zeyraglow.com/wp-content/uploads/2026/06/bag.webp" alt="The Zeyra Ritual Bag">
+            <img class="alt" src="https://zeyraglow.com/wp-content/uploads/2026/06/products.webp" alt="">
+          </div>
+          <a href="#" class="product-name">The Zeyra Ritual Bag</a>
+          <p class="product-desc">Elevate your order with our signature Brand</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Statement -->
+    <section class="statement" id="story">
+      <div class="wrap statement-grid">
+        <div>
+          <h2>Some days are quick. Some aren't</h2>
+          <p>Our products work individually, and they also sit well together.</p>
+        </div>
+        <div class="statement-media">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/06/woodygphoto_1728458946_3474887954097108156_201706637-1.png" alt="Blue ingredient powder">
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section class="wrap ingredients">
+      <div>
+        <h2>Natural ingredients for everyday rituals</h2>
+        <h2>Natural ingredients for everyday rituals.</h2>
+        <p>Inspired by Moroccan Nila, argan oil and botanicals for soft, radiant skin.</p>
+        <a href="#" class="link-underline">Learn more</a>
+      </div>
+      <div class="ingredients-media">
+        <div class="tile">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-powder_texture.webp" alt="">
+        </div>
+        <div class="tile">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_texture.webp" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- Social -->
+    <section class="wrap social">
+      <div class="social-head">
+        <div>
+          <span class="handle">@Brand</span>
+          <h2>Let's connect through #HonestBeauty</h2>
+        </div>
+      </div>
+      <div class="social-grid">
+        <a href="#" class="social-item">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/06/Instagram-post-6.png" alt="Social post">
+          <span class="tag">@tsulangeyor</span>
+        </a>
+        <a href="#" class="social-item">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-cream_jar.webp" alt="Glow Nila Body Cream">
+          <span class="tag">@38fuel</span>
+        </a>
+        <a href="#" class="social-item">
+          <img src="https://zeyraglow.com/wp-content/uploads/2026/06/product-page-scrub_jar.webp" alt="Glow Nila Body Scrub">
+          <span class="tag">@ringailedemsyte</span>
+        </a>
+      </div>
+      <div style="margin-top: 36px;">
+        <a href="#" class="link-underline">See more</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">Brand</div>
+          <p style="font-size: 14px; color: #8a7d6b; max-width: 260px;">Inspired by Moroccan beauty rituals and crafted with natural ingredients.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="#">Shop our products</a></li>
+            <li><a href="#">Home</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="#">Shipping &amp; returns</a></li>
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms &amp; conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacts Phone Email Instagram</h3>
+          <ul>
+            <li class="contact-line"><span class="label">Phone</span><a href="tel:+971505127936">+971 50 512 7936</a></li>
+            <li class="contact-line"><span class="label">Email</span><a href="mailto:enquiries@Brand.com">enquiries@Brand.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© Brand, All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

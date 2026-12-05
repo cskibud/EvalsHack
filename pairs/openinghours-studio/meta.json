@@ -1,0 +1,14 @@
+{
+  "pair_id": "openinghours-studio",
+  "url": "https://openinghours.studio/",
+  "page_type": "agency",
+  "brand": "openinghours",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 7313,
+    "captured_height": 7313,
+    "blank_fraction": 0.43
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

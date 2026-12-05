@@ -1,0 +1,97 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: Brand – home, E n g l i s h, G r e e k, A b o u t, S e r v i c e s, W o r k, C l i e n t s, B l o g, J o b s, A r c h i v e
+
+Content, in order (images are referenced as IMAGE n):
+button: S t a r t a p r o j e c t
+button: Close
+link: V i e w A l l
+button: Grid
+button: List
+button: Start a project Start a project Start a project Start a project
+h2: Get in touch with us
+link: Privacy Policy
+button: Send
+link: Terms of Service
+h2: Want to start a project?
+[IMAGE 0]
+link: Brand Is Now an Official Laravel Partner
+link: ( R E A D M O R E )
+button: look
+h2: Good Afternoon!
+p: Dec 5
+[IMAGE 1]
+p: #Oct Playlist 2026
+p: Your thought is ready.
+button: C o p y L i n k
+button: Send another one
+h3: Our Latest Project
+[IMAGE 2]
+p: OLON Energy
+h3: What's New
+[IMAGE 3]
+h4: AI-Built Websites: Why a Demo Isn't Ready for Production
+[IMAGE 4]
+[IMAGE 5]
+link: View the project
+h1: W e B u i l d W h a t M a t t e r s
+p: Η Brand είναι digital agency στη Θεσσαλονίκη, με αντικείμενο το custom web design & development, την ανάπτυξη digital platforms και portals, το e-Commerce, το branding και το digital marketing. Σχεδιάζουμε και αναπτύσσουμε websites και συστήματα από το μηδέν, συνδυάζοντας UI/UX design, custom development, στρατηγική και τεχνολογία σε κάθε project. Έχουμε συνεργαστεί με επιχειρήσεις και brands από διαφορετικούς κλάδους, αναπτύσσοντας από εταιρικά websites και e-shops μέχρι μεγάλα ειδησεογραφικά portals, custom platforms και performance marketing στρατηγικές. Η προσέγγισή μας βασίζεται στη σωστή κατανόηση του project, στη λεπτομέρεια του design και σε τεχνικές λύσεις που μπορούν να εξελίσσονται μαζί με τις ανάγκες κάθε επιχείρησης.
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+p: About Us
+p: We design what matters from identity and content to technology and development creating work with clear direction and real value.
+h2: Trusted By
+h3: Logo Design & Visual Identity
+h3: Web Design & Development
+h3: Digital Marketing
+h3: Social Media Content
+h2: What’s New
+p: Brand has joined the official Laravel Partner Program as a Laravel Community Partner. We are the first and only com...
+link: Yannis Elpidis
+p: AI has made building a website a matter of minutes. Architecture, security and maintenance still take real engineering.
+link: Matteo Bretsa
+h3: The Details We Don't Notice: How Micro-interactions Build Trust
+p: Small details we barely notice, but they shape how trustworthy a website feels.
+link: Anastasia Rentzou
+h3: Matomo Analytics vs GA4: Your Data, in Europe, Yours
+p: Matomo Analytics: your website statistics, hosted in Europe and 100% yours
+h3: The Strategic Value of Newsletters in Modern Marketing
+p: Why an email list is one of the most stable and measurable channels a brand can have.
+link: Nasia Plati
+h3: Do You Still Need Sass? How Modern CSS Made Preprocessors Redundant
+p: 4 Min Read
+link: Thanos Gkomisis
+p: Right now, it’s 19:47 in Thessaloniki. We are currently fixing things before anyone notices they needed fixing.
+link: i n f o @ Brand . g r
+link: I n s t a g r a m
+link: F a c e b o o k
+link: L i n k e d i n
+link: T e r m s o f U s e
+link: C o o k i e P o l i c y
+link: P r i v a c y P o l i c y
+
+Images:
+IMAGE 0: https://cdn.dontmatter.gr/portal-img/card/1/h-dontmatter-inai-pleon-episimos-laravel-partner.png?w=1920&fm=webp&q=82  (alt: Brand Is Now an Official Laravel Partner)
+IMAGE 1: https://dontmatter.eu/portal-img/default/1/frame-1208.png  (alt: Brand Spotify playlist)
+IMAGE 2: https://cdn.dontmatter.gr/portal-img/card/1/olon-energy.jpg?w=1920&fm=webp&q=82  (alt: OLON Energy)
+IMAGE 3: https://cdn.dontmatter.gr/portal-img/card/1/kataskefi-website-me-ai-osa-den-fainontai-stin-othoni.png?w=1920&fm=webp&q=82  (alt: AI-Built Websites: Why a Demo Isn&#x27;t Ready for Production)
+IMAGE 4: https://cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=1920&fm=webp&q=82  (alt: Kasparian Jewels)
+IMAGE 5: https://cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=1920&fm=webp&q=82  (alt: OLON Energy)
+IMAGE 6: https://cdn.dontmatter.gr/portal-img/blog/1/eat-out-skg-branding-development.png?w=198&fm=webp&q=82  (alt: Eat Out SKG)
+IMAGE 7: https://cdn.dontmatter.gr/portal-img/blog/1/pbx20-2.png?w=198&fm=webp&q=82  (alt: Inalan)
+IMAGE 8: https://cdn.dontmatter.gr/portal-img/blog/1/olon-energy.jpg?w=198&fm=webp&q=82  (alt: OLON Energy)
+IMAGE 9: https://cdn.dontmatter.gr/portal-img/blog/1/frame-1291.png?w=198&fm=webp&q=82  (alt: Kasparian Jewels)
+IMAGE 10: https://cdn.dontmatter.gr/portal-img/blog/1/odioanopolis.jpg?w=198&fm=webp&q=82  (alt: ODIO ANO POLIS)
+IMAGE 11: https://cdn.dontmatter.gr/portal-img/blog/1/beton-iphone-15-pro-animated-photoshop-1.jpg?w=198&fm=webp&q=82  (alt: Athletiko.gr)

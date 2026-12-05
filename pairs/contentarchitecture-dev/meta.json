@@ -1,0 +1,14 @@
+{
+  "pair_id": "contentarchitecture-dev",
+  "url": "https://www.contentarchitecture.dev/",
+  "page_type": "ai",
+  "brand": "contentarchitecture",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 20532,
+    "captured_height": 8000,
+    "blank_fraction": 0.46
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

@@ -1,0 +1,109 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: Brand®, Shop, About, Stories, Wall Refill+Wall, Plan, Wall, View all, Two wolves within me., Things ripen within me.
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+h2: Your cart 0
+h2: Your cart is empty
+p: Maybe it is a good moment to plan something great?
+button: Continue shopping
+p: Loading...
+h2: Total:
+p: 0,00 zł
+link: shipping
+link: terms
+link: privacy policy
+p: To continue, please consent.
+button: Check out
+button: Toggle menu
+h2: Search
+h2: Suggestions
+p: Calendars
+p: Notebooks
+h2: Bestsellers
+li: Bundle
+[IMAGE 0]
+[IMAGE 1]
+p: Wall calendar refill + wall calendar
+li: White
+[IMAGE 2]
+[IMAGE 3]
+p: Personal calendar
+li: Dated
+li: Icon
+[IMAGE 4]
+[IMAGE 5]
+p: Wall calendar
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+h2: Country/region
+button: Poland PLN
+h2: Language
+button: English
+h3: The wait is over. Shop now.
+link: SEE PRODUCTS
+h2: Got an idea? We’ve got paper for it.
+link: notebooks
+link: refillable
+p: 15% cheaper when bundled Buy two or more products to get automatic 15%.
+p: 20% in a duet Buy a bundle of two products to get automatic 20%.
+h2: This section speaks for itself.
+h4: Replace the refills
+p: The refill system lets you return to your favorite format every year. That's it.
+link: See products
+h2: Discover our bestsellers.
+link: Wall Refill
+p: Wall calendar refill
+h4: Keep one, gift one. Double the plans for less.
+p: Order a ready-made bundle of two products and get 20% off. That's it.
+link: get bundle
+h2: Nothing to add. They’ll take it from here.
+link: Discover more stories
+h2: Get 10% off the first order
+p: Sign up for our monthly newsletter. That’s it!
+button: Subscribe
+link: terms and conditions
+p: The discount code cannot be combined with other promotions.
+h2: newsletter
+link: Refills & accessories
+link: Contact
+link: Shipping
+link: Refunds
+h4: Social media
+link: Facebook
+link: LinkedIn
+link: Instagram
+link: Pinterest
+h4: Payment methods
+link: TB
+link: PW
+link: fragment
+li: Choosing a selection results in a full page refresh.
+li: Opens in a new window.
+
+Images:
+IMAGE 0: https://kalstore.com/cdn/shop/files/Kalstore__WALL_WALL_Refill_UK_Front_Mobile_2027.jpg?v=1788443462&width=800  (alt: Wall Refill+Wall)
+IMAGE 1: https://kalstore.com/cdn/shop/files/Kalstore__Wall_Lifestyle_Listing_2.jpg?v=1761576001&width=800  (alt: none)
+IMAGE 2: https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?v=1788543758&width=800  (alt: Plan)
+IMAGE 3: https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Lifestyle_1.jpg?v=1761659320&width=800  (alt: none)
+IMAGE 4: https://kalstore.com/cdn/shop/files/Kalstore__WALL_Front_Mobile_2027.jpg?v=1788438422&width=800  (alt: Wall)
+IMAGE 5: https://kalstore.com/cdn/shop/files/Kalstore__Wall_Lifestyle_Listing_1.jpg?v=1761574078&width=800  (alt: none)
+IMAGE 6: https://kalstore.com/cdn/shop/files/Kalstore__Menu_Main.jpg?crop=center&height=800&v=1760964129&width=600  (alt: none)
+IMAGE 7: https://kalstore.com/cdn/shop/files/Kalstore__WALL_Front_Mobile_2027.jpg?crop=center&height=800&v=1788438422&width=600  (alt: none)
+IMAGE 8: https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?crop=center&height=800&v=1788543758&width=600  (alt: none)
+IMAGE 9: https://kalstore.com/cdn/shop/files/Kalstore__Desk_Front_Mobile.jpg?crop=center&height=800&v=1760711011&width=600  (alt: none)
+IMAGE 10: https://kalstore.com/cdn/shop/collections/Kalstore__Product_Categories_Notebooks_2.jpg?crop=center&height=800&v=1761648261&width=600  (alt: Notebooks)
+IMAGE 11: https://kalstore.com/cdn/shop/files/Kalstore__Refills_Accessories_Front.jpg?crop=center&height=800&v=1760963693&width=600  (alt: none)

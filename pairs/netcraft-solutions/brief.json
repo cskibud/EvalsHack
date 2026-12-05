@@ -1,0 +1,486 @@
+{
+  "pair_id": "netcraft-solutions",
+  "page_type": "consulting",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Book a consultation"
+    },
+    {
+      "type": "p",
+      "text": "MENU"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h1",
+      "text": "Cybersecurity & Network Architecture That Outsmarts Complexity"
+    },
+    {
+      "type": "p",
+      "text": "0://HERO"
+    },
+    {
+      "type": "p",
+      "text": "Your network isn’t just technology — it’s the backbone of your business. With fearless engineering and AI-driven insight, we design infrastructures that adapt to change, resist threats, and drive business performance."
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "explore"
+    },
+    {
+      "type": "h2",
+      "text": "Why companies choose Brand Solutions"
+    },
+    {
+      "type": "p",
+      "text": "1://USPS"
+    },
+    {
+      "type": "p",
+      "text": "1://B-FD"
+    },
+    {
+      "type": "h4",
+      "text": "Business-first design"
+    },
+    {
+      "type": "p",
+      "text": "Where technology follows strategy, not ego"
+    },
+    {
+      "type": "p",
+      "text": "2://CCDE"
+    },
+    {
+      "type": "h4",
+      "text": "Cisco-certified architects"
+    },
+    {
+      "type": "p",
+      "text": "Mastering complexity, not bowing to it"
+    },
+    {
+      "type": "p",
+      "text": "3://AIIA"
+    },
+    {
+      "type": "h4",
+      "text": "AI infrastructure audit"
+    },
+    {
+      "type": "p",
+      "text": "Intelligence that sees what humans miss"
+    },
+    {
+      "type": "p",
+      "text": "4://SITP"
+    },
+    {
+      "type": "h4",
+      "text": "Strategic IT planning"
+    },
+    {
+      "type": "p",
+      "text": "Bold decisions backed by real expertise"
+    },
+    {
+      "type": "p",
+      "text": "5://CSBD"
+    },
+    {
+      "type": "h4",
+      "text": "Cybersecurity by design"
+    },
+    {
+      "type": "p",
+      "text": "Resilience engineered from the ground up"
+    },
+    {
+      "type": "h4",
+      "text": "our clients"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "h4",
+      "text": "Technologies we trust"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h2",
+      "text": "Our Services"
+    },
+    {
+      "type": "p",
+      "text": "2://SERVICES"
+    },
+    {
+      "type": "h3",
+      "text": "AI Infrastructure Audit"
+    },
+    {
+      "type": "p",
+      "text": "Assessing whether your enterprise network is ready for AI - and upgrading it if it’s not"
+    },
+    {
+      "type": "h3",
+      "text": "Network Design & Architecture"
+    },
+    {
+      "type": "p",
+      "text": "Secure, scalable infrastructures built with fearless precision - designed to support growth and resilience."
+    },
+    {
+      "type": "h3",
+      "text": "Network Audit & Optimization"
+    },
+    {
+      "type": "p",
+      "text": "We identify performance bottlenecks, cut inefficiencies, and strengthen reliability across your IT environment."
+    },
+    {
+      "type": "h3",
+      "text": "IT Consulting & Support"
+    },
+    {
+      "type": "p",
+      "text": "Strategic consulting and 24/7 operational support for enterprise networks"
+    },
+    {
+      "type": "p",
+      "text": "(2)"
+    },
+    {
+      "type": "p",
+      "text": "No matter how hard you push and no matter what the priority, you can't increase the speed of light."
+    },
+    {
+      "type": "link",
+      "text": "The Twelve Networking Truths ↗"
+    },
+    {
+      "type": "p",
+      "text": "3://PROCESS"
+    },
+    {
+      "type": "h2",
+      "text": "How We Work"
+    },
+    {
+      "type": "p",
+      "text": "1. STRATEGY 2. DESIGN 3. IMPLEMENTATION"
+    },
+    {
+      "type": "h3",
+      "text": "Strategic consultation"
+    },
+    {
+      "type": "p",
+      "text": "Understanding your business and technical goals"
+    },
+    {
+      "type": "h3",
+      "text": "Solution design"
+    },
+    {
+      "type": "p",
+      "text": "Architecture aligned with performance, security, and ROI"
+    },
+    {
+      "type": "h3",
+      "text": "Implementation"
+    },
+    {
+      "type": "p",
+      "text": "Reliable, fearless, zero downtime"
+    },
+    {
+      "type": "h2",
+      "text": "ARTICLES"
+    },
+    {
+      "type": "p",
+      "text": "All articles"
+    },
+    {
+      "type": "p",
+      "text": "4://BLOG"
+    },
+    {
+      "type": "p",
+      "text": "Cybersecurity Is Not a Cost, but a Survival Tool"
+    },
+    {
+      "type": "p",
+      "text": "READ MORE"
+    },
+    {
+      "type": "p",
+      "text": "NIS2: A Regulation That No Longer Affects Only the Big Players"
+    },
+    {
+      "type": "p",
+      "text": "Cyber Insurance: Protection That Might Leave You Stranded"
+    },
+    {
+      "type": "h2",
+      "text": "FAQ"
+    },
+    {
+      "type": "p",
+      "text": "5://FAQ"
+    },
+    {
+      "type": "h3",
+      "text": "Did you know that 60% of companies go bankrupt within six months after a cyberattack?"
+    },
+    {
+      "type": "p",
+      "text": "Cybersecurity isn’t just an IT issue – it’s a matter of survival. Our solutions protect you from the threats most businesses never see coming."
+    },
+    {
+      "type": "h3",
+      "text": "How much does a day of network downtime really cost you?"
+    },
+    {
+      "type": "p",
+      "text": "Every outage means lost productivity, lost revenue, and lost trust. We build networks engineered for reliability – because downtime isn’t an option."
+    },
+    {
+      "type": "h3",
+      "text": "What if your competitors start using AI before you do?"
+    },
+    {
+      "type": "p",
+      "text": "Our AI Infrastructure audit reveals if your network is ready for the future – and gets you there first."
+    },
+    {
+      "type": "h3",
+      "text": "Are you sure your data isn’t already on the darknet?"
+    },
+    {
+      "type": "p",
+      "text": "We identify security gaps and deploy protection that stops data leaks before they happen. You stay secure – not surprised."
+    },
+    {
+      "type": "h3",
+      "text": "Do you know who actually has access to your most sensitive information?"
+    },
+    {
+      "type": "p",
+      "text": "We design network architecture and access control that keep your data exactly where it should be – and nowhere else."
+    },
+    {
+      "type": "h3",
+      "text": "How much are you overpaying for a network that’s not optimized?"
+    },
+    {
+      "type": "p",
+      "text": "Our network audit uncovers inefficiencies and wasted costs – and eliminates them fast."
+    },
+    {
+      "type": "h3",
+      "text": "How quickly could your company recover after a cyberattack?"
+    },
+    {
+      "type": "p",
+      "text": "With us, you’ve got a recovery plan, 24/7 support, and engineers who get you back online before it hurts."
+    },
+    {
+      "type": "h3",
+      "text": "Can your network handle growth or a surge in traffic from a new e-commerce launch?"
+    },
+    {
+      "type": "p",
+      "text": "We design scalable networks built to grow with your business – no bottlenecks, no surprises."
+    },
+    {
+      "type": "h3",
+      "text": "Who in your company is truly responsible for cybersecurity today?"
+    },
+    {
+      "type": "p",
+      "text": "The ultimate responsibility always lies with your management. We don’t replace it – we help you meet it."
+    },
+    {
+      "type": "h3",
+      "text": "How much time does your team waste fixing IT problems instead of growing the business?"
+    },
+    {
+      "type": "p",
+      "text": "Brand Solutions handles the tech. Your people focus on what actually drives revenue."
+    },
+    {
+      "type": "p",
+      "text": "Explore"
+    },
+    {
+      "type": "link",
+      "text": "Home"
+    },
+    {
+      "type": "link",
+      "text": "About us"
+    },
+    {
+      "type": "link",
+      "text": "Services"
+    },
+    {
+      "type": "link",
+      "text": "References"
+    },
+    {
+      "type": "link",
+      "text": "Articles"
+    },
+    {
+      "type": "link",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Kladská 1489/5"
+    },
+    {
+      "type": "p",
+      "text": "120 00 Praha 2 - Vinohrady"
+    },
+    {
+      "type": "p",
+      "text": "CIN: 0466"
+    },
+    {
+      "type": "p",
+      "text": "2601"
+    },
+    {
+      "type": "p",
+      "text": "VAT: CZ04662601"
+    },
+    {
+      "type": "p",
+      "text": "File number: C 251672 registered at the Municipal Court in Prague"
+    },
+    {
+      "type": "p",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "p",
+      "text": "LAST://FOOTER"
+    },
+    {
+      "type": "p",
+      "text": "Brand Solutions s.r.o."
+    },
+    {
+      "type": "button",
+      "text": "Cookie Settings"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Slow&Rat"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/pfA2L5Z0IBzKWZImZVVYmnfY.svg?width=278&height=141",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/g0i7SRRXETxHlFyly44mXp1Z1DY.png?width=4000&height=353",
+      "alt": "Brand Solutions"
+    },
+    {
+      "src": "https://framerusercontent.com/images/O9NB6qNpLfpZzw6cQoPnmuuOUQ.jpg?width=5898&height=548",
+      "alt": "Back image"
+    },
+    {
+      "src": "https://framerusercontent.com/images/VJulTbNGhyEFm2p65iOp1kjks.svg?width=138&height=29",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/WsU9Ajmp4YcaApa1mOXd3fOhY.svg?width=268&height=77",
+      "alt": "Crown Worldwide Group"
+    },
+    {
+      "src": "https://framerusercontent.com/images/2sCASx14ATLIfEgbaebLBjpbu4.svg?width=124&height=27",
+      "alt": "DHL"
+    },
+    {
+      "src": "https://framerusercontent.com/images/4T43deKYw4a7zXSDrXVazPQoP4.svg?width=300&height=40",
+      "alt": "Commerzbank"
+    },
+    {
+      "src": "https://framerusercontent.com/images/hIo2xLQR6Wzq5Aj4QEl6bcMHrQ.svg?width=134&height=17",
+      "alt": "PKP Cargo"
+    },
+    {
+      "src": "https://framerusercontent.com/images/87hs5zQxcbAxAWR3Y47AFwMu4w.svg?width=300&height=54",
+      "alt": "Nature’s Care"
+    },
+    {
+      "src": "https://framerusercontent.com/images/LfnrcIVrI0IiTGJcnwkpMM5udc.svg?width=1280&height=285",
+      "alt": "Purtex"
+    },
+    {
+      "src": "https://framerusercontent.com/images/9M1hKJnyRexzgs7M7CIBZf6dPCI.svg?width=661&height=81",
+      "alt": "Juta Agency"
+    },
+    {
+      "src": "https://framerusercontent.com/images/u9T7rpPmeT9zaf2qhb3BXlY7zXM.svg?width=72&height=38",
+      "alt": "Cisco"
+    }
+  ]
+}

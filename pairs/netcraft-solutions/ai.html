@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Cybersecurity & Network Architecture</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --bg: #0a0a0a;
+    --bg-soft: #111111;
+    --bg-card: #151515;
+    --line: #262626;
+    --text: #f2f2f2;
+    --muted: #8a8a8a;
+    --accent: #c8ff3d;
+    --accent-dim: #9ccf1f;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    width: 1440px;
+    margin: 0 auto;
+    overflow-x: hidden;
+  }
+
+  img { display: block; max-width: 100%; }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { padding: 0 80px; }
+
+  /* ============ TOP BAR ============ */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 80px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .topbar-left { display: flex; align-items: center; gap: 40px; }
+  .topbar-left img { height: 32px; width: auto; }
+  .topbar-cta {
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    color: var(--muted);
+  }
+  .topbar-menu {
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .topbar-strip {
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, var(--accent) 0%, var(--accent-dim) 40%, #1c1c1c 40%, #1c1c1c 100%);
+  }
+  .hero-banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* ============ HERO ============ */
+  .hero { padding: 90px 80px 70px; position: relative; }
+  .hero-label {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-size: 74px;
+    line-height: 1.02;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    max-width: 1080px;
+    margin-bottom: 40px;
+  }
+  .hero p.lead {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 640px;
+    margin-bottom: 44px;
+  }
+  .hero-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text);
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 6px;
+  }
+  .hero-explore::after { content: "→"; color: var(--accent); }
+  .hero-img-wrap {
+    margin-top: 70px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    border-radius: 2px;
+  }
+  .hero-img-wrap img { width: 100%; height: 260px; object-fit: cover; }
+
+  /* ============ SECTION HEADER ============ */
+  .sec { padding: 100px 80px; border-top: 1px solid var(--line); }
+  .sec-label {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .sec h2 {
+    font-size: 46px;
+    line-height: 1.08;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    max-width: 900px;
+    margin-bottom: 60px;
+  }
+
+  /* ============ USP GRID ============ */
+  .usp-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .usp-item {
+    background: var(--bg);
+    padding: 44px 40px;
+    position: relative;
+    transition: background 0.25s ease;
+  }
+  .usp-item:hover { background: var(--bg-card); }
+  .usp-code {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    margin-bottom: 26px;
+    display: block;
+  }
+  .usp-item h4 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+  }
+  .usp-item p {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 340px;
+  }
+  .usp-item:first-child { grid-column: span 2; }
+  .usp-item:first-child p { max-width: 520px; }
+
+  /* ============ CLIENTS ============ */
+  .clients-sec { padding: 80px 80px; border-top: 1px solid var(--line); }
+  .clients-sec h4 {
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+    margin-bottom: 44px;
+  }
+  .clients-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .client-cell {
+    background: var(--bg);
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .client-cell img {
+    max-height: 40px;
+    max-width: 160px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(1) brightness(1.6);
+    opacity: 0.65;
+    transition: opacity 0.25s ease, filter 0.25s ease;
+  }
+  .client-cell:hover img { opacity: 1; filter: grayscale(0) brightness(1); }
+
+  /* ============ TECHNOLOGIES ============ */
+  .tech-sec {
+    padding: 70px 80px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .tech-sec h4 {
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .tech-sec img { height: 44px; width: auto; opacity: 0.8; }
+
+  /* ============ SERVICES ============ */
+  .services-list { border-top: 1px solid var(--line); }
+  .service-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 1fr;
+    gap: 40px;
+    padding: 46px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+    transition: padding-left 0.3s ease;
+  }
+  .service-row:hover { padding-left: 12px; }
+  .service-num {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 12px;
+    color: var(--accent);
+    padding-top: 6px;
+  }
+  .service-row h3 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  .service-row p {
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.6;
+    max-width: 460px;
+  }
+
+  /* ============ QUOTE ============ */
+  .quote-sec {
+    padding: 110px 80px;
+    border-top: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  .quote-num {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 13px;
+    color: var(--muted);
+    padding-top: 14px;
+  }
+  .quote-body blockquote {
+    font-size: 34px;
+    line-height: 1.3;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    max-width: 900px;
+    margin-bottom: 30px;
+  }
+  .quote-body a {
+    font-size: 15px;
+    color: var(--accent);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+  }
+  .quote-body a:hover { border-color: var(--accent); }
+
+  /* ============ PROCESS ============ */
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 20px;
+  }
+  .process-step {
+    border-top: 2px solid var(--accent);
+    padding-top: 28px;
+  }
+  .process-step h3 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+  }
+  .process-step p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ============ ARTICLES ============ */
+  .articles-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 50px;
+  }
+  .articles-head h2 { margin-bottom: 0; }
+  .articles-head a {
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .articles-head a:hover { color: var(--accent); border-color: var(--accent); }
+  .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+  .article-card {
+    border: 1px solid var(--line);
+    background: var(--bg-card);
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 260px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+  }
+  .article-card:hover { border-color: #3a3a3a; transform: translateY(-3px); }
+  .article-card h3 {
+    font-size: 21px;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 30px;
+  }
+  .article-card span {
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  /* ============ FAQ ============ */
+  .faq-list { border-top: 1px solid var(--line); }
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+    padding: 32px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .faq-item h3 {
+    font-size: 19px;
+    line-height: 1.4;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .faq-item p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 80px 80px 40px;
+    background: var(--bg-soft);
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 70px;
+    border-bottom: 1px solid var(--line);
+  }
+  .footer-explore-label {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 26px;
+  }
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .footer-links a {
+    font-size: 16px;
+    color: var(--text);
+    transition: color 0.2s ease;
+    width: fit-content;
+  }
+  .footer-links a:hover { color: var(--accent); }
+  .footer-addr p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+  .footer-addr p:first-child { color: var(--text); }
+  .footer-social a {
+    display: inline-block;
+    font-size: 15px;
+    color: var(--accent);
+    margin-top: 20px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+  }
+  .footer-social a:hover { border-color: var(--accent); }
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 34px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .footer-bottom-left { display: flex; align-items: center; gap: 30px; }
+  .footer-bottom button {
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  .footer-bottom button:hover { border-color: var(--accent); color: var(--accent); }
+  .footer-bottom a { transition: color 0.2s ease; }
+  .footer-bottom a:hover { color: var(--accent); }
+  .footer-code {
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: #3a3a3a;
+  }
+</style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <img src="https://framerusercontent.com/images/pfA2L5Z0IBzKWZImZVVYmnfY.svg?width=278&height=141" alt="">
+      <span class="topbar-cta">Book a consultation</span>
+    </div>
+    <span class="topbar-menu">MENU</span>
+  </header>
+  <div class="topbar-strip"></div>
+
+  <img class="hero-banner-img" src="https://framerusercontent.com/images/g0i7SRRXETxHlFyly44mXp1Z1DY.png?width=4000&height=353" alt="Brand Solutions">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="hero-label">0://HERO</p>
+    <h1>Cybersecurity &amp; Network Architecture That Outsmarts Complexity</h1>
+    <p class="lead">Your network isn’t just technology — it’s the backbone of your business. With fearless engineering and AI-driven insight, we design infrastructures that adapt to change, resist threats, and drive business performance.</p>
+    <div class="hero-img-wrap">
+      <img src="https://framerusercontent.com/images/O9NB6qNpLfpZzw6cQoPnmuuOUQ.jpg?width=5898&height=548" alt="Back image">
+    </div>
+    <p class="hero-explore" style="margin-top:44px;">explore</p>
+  </section>
+
+  <!-- WHY US -->
+  <section class="sec wrap">
+    <p class="sec-label">1://USPS</p>
+    <h2>Why companies choose Brand Solutions</h2>
+    <div class="usp-grid">
+      <div class="usp-item">
+        <span class="usp-code">1://B-FD</span>
+        <h4>Business-first design</h4>
+        <p>Where technology follows strategy, not ego</p>
+      </div>
+      <div class="usp-item">
+        <span class="usp-code">2://CCDE</span>
+        <h4>Cisco-certified architects</h4>
+        <p>Mastering complexity, not bowing to it</p>
+      </div>
+      <div class="usp-item">
+        <span class="usp-code">3://AIIA</span>
+        <h4>AI infrastructure audit</h4>
+        <p>Intelligence that sees what humans miss</p>
+      </div>
+      <div class="usp-item">
+        <span class="usp-code">4://SITP</span>
+        <h4>Strategic IT planning</h4>
+        <p>Bold decisions backed by real expertise</p>
+      </div>
+      <div class="usp-item">
+        <span class="usp-code">5://CSBD</span>
+        <h4>Cybersecurity by design</h4>
+        <p>Resilience engineered from the ground up</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="clients-sec wrap">
+    <h4>our clients</h4>
+    <div class="clients-grid">
+      <div class="client-cell"><img src="https://framerusercontent.com/images/VJulTbNGhyEFm2p65iOp1kjks.svg?width=138&height=29" alt=""></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/WsU9Ajmp4YcaApa1mOXd3fOhY.svg?width=268&height=77" alt="Crown Worldwide Group"></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/2sCASx14ATLIfEgbaebLBjpbu4.svg?width=124&height=27" alt="DHL"></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/4T43deKYw4a7zXSDrXVazPQoP4.svg?width=300&height=40" alt="Commerzbank"></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/hIo2xLQR6Wzq5Aj4QEl6bcMHrQ.svg?width=134&height=17" alt="PKP Cargo"></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/87hs5zQxcbAxAWR3Y47AFwMu4w.svg?width=300&height=54" alt="Nature’s Care"></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/LfnrcIVrI0IiTGJcnwkpMM5udc.svg?width=1280&height=285" alt="Purtex"></div>
+      <div class="client-cell"><img src="https://framerusercontent.com/images/9M1hKJnyRexzgs7M7CIBZf6dPCI.svg?width=661&height=81" alt="Juta Agency"></div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGIES -->
+  <section class="tech-sec">
+    <h4>Technologies we trust</h4>
+    <img src="https://framerusercontent.com/images/u9T7rpPmeT9zaf2qhb3BXlY7zXM.svg?width=72&height=38" alt="Cisco">
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec wrap">
+    <p class="sec-label">2://SERVICES</p>
+    <h2>Our Services</h2>
+    <div class="services-list">
+      <div class="service-row">
+        <span class="service-num">01</span>
+        <h3>AI Infrastructure Audit</h3>
+        <p>Assessing whether your enterprise network is ready for AI - and upgrading it if it’s not</p>
+      </div>
+      <div class="service-row">
+        <span class="service-num">02</span>
+        <h3>Network Design &amp; Architecture</h3>
+        <p>Secure, scalable infrastructures built with fearless precision - designed to support growth and resilience.</p>
+      </div>
+      <div class="service-row">
+        <span class="service-num">03</span>
+        <h3>Network Audit &amp; Optimization</h3>
+        <p>We identify performance bottlenecks, cut inefficiencies, and strengthen reliability across your IT environment.</p>
+      </div>
+      <div class="service-row">
+        <span class="service-num">04</span>
+        <h3>IT Consulting &amp; Support</h3>
+        <p>Strategic consulting and 24/7 operational support for enterprise networks</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-sec wrap">
+    <span class="quote-num">(2)</span>
+    <div class="quote-body">
+      <blockquote>No matter how hard you push and no matter what the priority, you can't increase the speed of light.</blockquote>
+      <a href="#">The Twelve Networking Truths ↗</a>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec wrap">
+    <p class="sec-label">3://PROCESS</p>
+    <h2>How We Work</h2>
+    <p style="font-size:13px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;margin-bottom:40px;">1. STRATEGY 2. DESIGN 3. IMPLEMENTATION</p>
+    <div class="process-steps">
+      <div class="process-step">
+        <h3>Strategic consultation</h3>
+        <p>Understanding your business and technical goals</p>
+      </div>
+      <div class="process-step">
+        <h3>Solution design</h3>
+        <p>Architecture aligned with performance, security, and ROI</p>
+      </div>
+      <div class="process-step">
+        <h3>Implementation</h3>
+        <p>Reliable, fearless, zero downtime</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section class="sec wrap">
+    <p class="sec-label">4://BLOG</p>
+    <div class="articles-head">
+      <h2>ARTICLES</h2>
+      <a href="#">All articles</a>
+    </div>
+    <div class="articles-grid">
+      <div class="article-card">
+        <h3>Cybersecurity Is Not a Cost, but a Survival Tool</h3>
+        <span>READ MORE</span>
+      </div>
+      <div class="article-card">
+        <h3>NIS2: A Regulation That No Longer Affects Only the Big Players</h3>
+        <span>READ MORE</span>
+      </div>
+      <div class="article-card">
+        <h3>Cyber Insurance: Protection That Might Leave You Stranded</h3>
+        <span>READ MORE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec wrap">
+    <p class="sec-label">5://FAQ</p>
+    <h2>FAQ</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Did you know that 60% of companies go bankrupt within six months after a cyberattack?</h3>
+        <p>Cybersecurity isn’t just an IT issue – it’s a matter of survival. Our solutions protect you from the threats most businesses never see coming.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much does a day of network downtime really cost you?</h3>
+        <p>Every outage means lost productivity, lost revenue, and lost trust. We build networks engineered for reliability – because downtime isn’t an option.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if your competitors start using AI before you do?</h3>
+        <p>Our AI Infrastructure audit reveals if your network is ready for the future – and gets you there first.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Are you sure your data isn’t already on the darknet?</h3>
+        <p>We identify security gaps and deploy protection that stops data leaks before they happen. You stay secure – not surprised.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you know who actually has access to your most sensitive information?</h3>
+        <p>We design network architecture and access control that keep your data exactly where it should be – and nowhere else.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much are you overpaying for a network that’s not optimized?</h3>
+        <p>Our network audit uncovers inefficiencies and wasted costs – and eliminates them fast.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How quickly could your company recover after a cyberattack?</h3>
+        <p>With us, you’ve got a recovery plan, 24/7 support, and engineers who get you back online before it hurts.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can your network handle growth or a surge in traffic from a new e-commerce launch?</h3>
+        <p>We design scalable networks built to grow with your business – no bottlenecks, no surprises.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Who in your company is truly responsible for cybersecurity today?</h3>
+        <p>The ultimate responsibility always lies with your management. We don’t replace it – we help you meet it.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much time does your team waste fixing IT problems instead of growing the business?</h3>
+        <p>Brand Solutions handles the tech. Your people focus on what actually drives revenue.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <p class="footer-explore-label">Explore</p>
+        <div class="footer-links">
+          <a href="#">Home</a>
+          <a href="#">About us</a>
+          <a href="#">Services</a>
+          <a href="#">References</a>
+          <a href="#">Articles</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <div class="footer-addr">
+        <p>Kladská 1489/5</p>
+        <p>120 00 Praha 2 - Vinohrady</p>
+        <p>CIN: 0466</p>
+        <p>2601</p>
+        <p>VAT: CZ04662601</p>
+        <p>File number: C 251672 registered at the Municipal Court in Prague</p>
+      </div>
+      <div class="footer-social">
+        <p class="footer-explore-label">LAST://FOOTER</p>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">
+        <span>Brand Solutions s.r.o.</span>
+        <button>Cookie Settings</button>
+      </div>
+      <div class="footer-bottom-left">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Slow&amp;Rat</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

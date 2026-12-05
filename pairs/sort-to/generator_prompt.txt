@@ -1,0 +1,61 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: startup
+Navigation links: Brand, Features, Pricing, Log in, Contact, Legal notice, Privacy
+
+Content, in order (images are referenced as IMAGE n):
+button: Apps
+button: Toggle theme
+p: Available on Web & MacOS – iOS & Android soon
+h1: Your distraction-free reader
+p: Add your favorite sources. Save articles to read later. Bringing RSS into the modern age.
+link: Start 7 day free trial
+h3: You choose your sources
+p: Add your favourite news sources, blogs, Substacks – anything that supports RSS.
+h3: Works on every device
+p: Use across all devices with the MacOS and web app. iOS and Android coming soon.
+h3: Chronological feed
+p: All your news aggregated in one feed. Check the latest articles whenever you like.
+h3: No ads, no cookies, no sketchy tracking
+p: We charge money instead of showing ads and selling your data.
+h3: Search and filter
+p: Filter by feed, mark articles to read later, find anything with our search.
+h3: Keyboard shortcuts
+p: Navigate and read faster with simple keyboard shortcuts.
+h3: placeholder
+p: The new findings suggest a quieter shift in how readers actually consume long-form journalism — one that has been building for years across newsrooms, even as headline metrics kept telling a different story about engagement and time on page.
+h3: No excerpts
+p: Many feeds only show an excerpt. Brand can load the full article, so you can read everything in one place.
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+h3: Import your feeds
+p: Already using another reader? Import your OPML file and continue without starting over.
+h2: Simple pricing
+button: Monthly
+button: Yearly 2 months free
+p: Per month , including VAT
+h2: Get Brand on your devices
+p: Read on the web, on your Mac, save articles from any browser. iPhone coming soon.
+h3: Mac app
+p: A focused desktop reader, right in your dock.
+h3: Browser extension
+p: Save articles and subscribe to feeds with one click.
+h3: iPhone app
+p: Brand in your pocket. Sync across every device.
+h2: Roadmap
+p: What we’re working on next. Vote and share what you want to see.
+
+Images:
+IMAGE 0: https://sort.to/__l5e/assets-v1/0e4d59a6-2dbc-420d-a4a6-c0505f13921f/LcocfHfZAUbaVZ9yS0MCN8eHA.png  (alt: none)
+IMAGE 1: https://sort.to/__l5e/assets-v1/0ef78887-ec4a-4823-be50-50503b5d55f3/2oTuvzfJiZ7K2hmlI46ljlXDFNI.png  (alt: none)
+IMAGE 2: https://sort.to/__l5e/assets-v1/d2812141-0128-4c16-88e9-b25c364c3c98/rxf6zfVRs5VkYDExEaMvJRLOJiw.png  (alt: none)
+IMAGE 3: https://sort.to/__l5e/assets-v1/d93ce73c-cb07-4946-b702-c0e34b124ad8/iDcE1Yumpb7Qzc615po6kxrY98.png  (alt: none)

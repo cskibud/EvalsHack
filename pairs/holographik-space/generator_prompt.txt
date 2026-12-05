@@ -1,0 +1,95 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: workshop
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+button: Space
+button: Bar
+button: Events
+button: More
+link: B o o k t h e S p a c e B o o k
+link: The Space
+link: Showroom
+link: Photo Studio
+[IMAGE 0]
+link: Book the Space
+link: Objects Rental
+link: The Bar
+link: Menu
+[IMAGE 1]
+p: Mon-Thu 8-22 · Fri 8-24 · Sat 9-24 · Sun 10-18
+link: Upcoming events
+link: Past events
+link: DJ Sets
+link: Organize an event
+link: Next up POMA from Copenhagen, first time in Croatia Sat 12 and Sun 13 Dec · Cupping Sat 15:00
+[IMAGE 2]
+link: News
+link: About
+link: Gallery
+[IMAGE 3]
+link: FAQ
+link: House Rules
+link: Contact
+link: Newsletter
+h1: Brand Space, a 180 m² space in Zagreb for events, exhibitions and photo shoots
+p: 180 m² in Zagreb, built for vision and production. Brands rent it for events: showroom presentations, brand nights, exhibitions, concerts and shoots, in a space rebuilt for every idea. The bar is open to everyone, every day: specialty coffee from the morning, cocktails from 17:00. No booking, just walk in.
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+h2: Bottone, Three Days of Furniture and Sound from Berlin
+h2: Eddie Chacon and John Carroll Kirby, One Night in the Main Room
+h2: Lucas Zito, Collectible Design from Paris and a Dinner with the Artist
+h2: New Works, an Evening with the Brand and the Design Community
+h2: Sonic Twins, a Neoclassical Concert Performed Live in the Space
+h2: Audo Copenhagen, a Brand Experience with Architects and Designers
+h2: RAPRAVE Collective, DJ Sessions from New York and Paris to Zagreb
+h2: Movie Talks, an Evening of Film, Conversation and Good Company
+h2: Audio Spaces, a New Kind of Listening Session in the Space
+h2: BOIR Studio, a Product Showcase in Our Window Gallery
+h2: Drop Co. & VIRAGO, a Fashion Showroom and Talk
+[IMAGE 10]
+[IMAGE 11]
+h2: ALTO x BURO. x HW Studio, a Limited Edition Pop-Up
+h2: Interspace, an Exhibition Rethinking the Gallery Experience
+h2: Matter of Time by Vida Meić
+h2: Our First Coffee Bean Selection
+p: Brand Space
+link: Ulica Franje Petračića 3 10000 Zagreb, Croatia
+link: hello@Brand.space
+link: +385 (95) 582 01 75
+link: Contact us
+p: Opening hours
+p: Talks, exhibitions and DJ nights. One email a month, in time to actually come.
+link: Legal
+link: Instagram
+link: Happening soon POMA from Copenhagen: first time in Croatia Sat 12. and Sun 13.12. Cupping: Sat 15:00
+p: The space is open every day, and there is always something new in it. Once a month we write about what is new at the bar, the events and DJ nights we put on, and the evenings worth coming out for.
+link: Learn more
+button: Accept
+button: Decline
+
+Images:
+IMAGE 0: https://holographik.space/photos/about/about-07-1600.webp  (alt: none)
+IMAGE 1: https://holographik.space/photos/about/about-09-1600.webp  (alt: none)
+IMAGE 2: https://holographik.space/photos/news-poma/poma-poster-1200.webp?v=2612033  (alt: none)
+IMAGE 3: https://holographik.space/photos/news-cocktails/news-cocktails-03-1200.webp  (alt: none)
+IMAGE 4: https://holographik.space/photos/bottone-showroom/bottone-showroom-wide-1600.webp  (alt: Bottone, Objects and Frequencies at Brand Space, Zagreb)
+IMAGE 5: https://holographik.space/photos/bottone-showroom/bottone-showroom-hero-1600.webp  (alt: Bottone founders with the Bonbon floor cushions in the showroom)
+IMAGE 6: https://holographik.space/photos/bottone-showroom/bottone-showroom-wide2-1600.webp  (alt: Bottone chair and table in the showroom at Brand Space)
+IMAGE 7: https://holographik.space/photos/bottone-showroom/bottone-showroom-wide-320.webp  (alt: none)
+IMAGE 8: https://holographik.space/photos/bottone-showroom/bottone-showroom-hero-320.webp  (alt: none)
+IMAGE 9: https://holographik.space/photos/bottone-showroom/bottone-showroom-wide2-320.webp  (alt: none)
+IMAGE 10: https://holographik.space/photos/alto-popup/alto-slide-1-1600.webp  (alt: ALTO x BURO. x HW Studio, a Limited Edition Pop-Up)
+IMAGE 11: https://holographik.space/photos/alto-popup/alto-slide-2-1600.webp  (alt: Guests at the ALTO x BURO. x HW Studio pop-up evening)

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Move fast, build to last.</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f4f2ee;
+    --paper-2:#eae7e1;
+    --muted:#6b6862;
+    --line:#d8d4cc;
+    --accent:#ff4d1c;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+    width:1440px;
+    margin:0 auto;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  ul{list-style:none;}
+  .wrap{width:1240px;margin:0 auto;}
+
+  /* ---------- utility ---------- */
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--line);border-radius:999px;
+    padding:9px 18px;font-size:13px;background:#fff;
+    transition:.2s;
+  }
+  .pill:hover{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .dot{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.6;}
+
+  /* ---------- skip link ---------- */
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;
+    padding:12px 20px;z-index:9999;border-radius:0 0 8px 0;
+  }
+  .skip:focus{left:0;}
+
+  /* ---------- cookie banner ---------- */
+  .cookie{
+    background:var(--ink);color:#fff;font-size:13px;
+    padding:14px 0;
+  }
+  .cookie .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+  .cookie p{opacity:.85;}
+  .cookie a{text-decoration:underline;opacity:.85;}
+  .cookie .spacer{flex:1;}
+  .cookie button{
+    border:1px solid rgba(255,255,255,.3);border-radius:999px;
+    padding:8px 16px;font-size:13px;transition:.2s;color:#fff;
+  }
+  .cookie button:hover{background:#fff;color:var(--ink);}
+  .cookie .primary{background:var(--accent);border-color:var(--accent);}
+  .cookie .primary:hover{background:#fff;color:var(--ink);border-color:#fff;}
+
+  /* ---------- manage cookies panel ---------- */
+  .manage{
+    background:var(--paper-2);border-bottom:1px solid var(--line);
+    padding:18px 0;font-size:13px;
+  }
+  .manage .wrap{display:flex;align-items:center;gap:18px;}
+  .manage h3{font-size:13px;font-weight:600;}
+  .manage .spacer{flex:1;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:100;
+    background:rgba(244,242,238,.86);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{display:flex;align-items:center;gap:26px;height:74px;}
+  .logo{font-size:24px;font-weight:800;letter-spacing:-.03em;}
+  .logo span{color:var(--accent);}
+  .topbar nav{display:flex;gap:22px;font-size:14px;margin-left:12px;}
+  .topbar nav a{position:relative;padding:6px 0;color:var(--muted);transition:.2s;}
+  .topbar nav a:hover{color:var(--ink);}
+  .topbar .spacer{flex:1;}
+  .topbar .actions{display:flex;align-items:center;gap:10px;}
+  .lang{display:flex;gap:6px;font-size:13px;color:var(--muted);}
+  .lang a:hover{color:var(--ink);}
+  .lang .active{color:var(--ink);font-weight:600;}
+
+  /* ---------- hero ---------- */
+  .hero{padding:70px 0 40px;}
+  .hero .wrap{display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:end;}
+  .hero h1{
+    font-size:104px;line-height:.94;letter-spacing:-.045em;font-weight:800;
+    max-width:820px;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero-side p{font-size:16px;color:var(--muted);margin-bottom:26px;max-width:340px;}
+  .hero-side .case{
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:#fff;padding:20px;display:flex;gap:16px;align-items:center;
+  }
+  .hero-side .case img{width:64px;height:64px;border-radius:12px;object-fit:cover;}
+  .hero-side .case .meta{font-size:12px;color:var(--muted);letter-spacing:.08em;}
+  .hero-side .case .name{font-weight:700;font-size:16px;margin-top:2px;}
+
+  /* ---------- marquee strip ---------- */
+  .strip{padding:18px 0 60px;}
+  .strip .wrap{display:flex;gap:14px;align-items:center;}
+  .strip .thumbs{display:flex;gap:10px;flex:1;}
+  .strip .thumbs img{width:100px;height:56px;border-radius:8px;object-fit:cover;filter:grayscale(1);opacity:.7;transition:.3s;}
+  .strip .thumbs img:hover{filter:none;opacity:1;transform:translateY(-3px);}
+  .strip .arrow{
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+    display:grid;place-items:center;background:#fff;font-size:16px;
+  }
+
+  /* ---------- featured projects ---------- */
+  .featured{padding:40px 0 80px;}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:34px;}
+  .section-head h2{font-size:15px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+  .section-head a{font-size:14px;color:var(--muted);}
+  .section-head a:hover{color:var(--ink);}
+  .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+  .project{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:.25s;
+  }
+  .project:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08);}
+  .project .thumb{position:relative;aspect-ratio:1/1;overflow:hidden;}
+  .project .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+  .project:hover .thumb img{transform:scale(1.05);}
+  .project .thumb .code{
+    position:absolute;top:14px;right:14px;background:rgba(255,255,255,.9);
+    font-size:11px;letter-spacing:.1em;padding:5px 10px;border-radius:999px;
+  }
+  .project .body{padding:20px 22px 24px;}
+  .project .name{font-size:20px;font-weight:700;display:flex;align-items:center;gap:8px;}
+  .project .name .dot{background:var(--accent);}
+  .project .desc{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5;}
+  .all-work{margin-top:40px;text-align:center;}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--ink);color:#fff;padding:90px 0;border-radius:40px 40px 0 0;}
+  .contact .wrap{display:grid;grid-template-columns:1fr 420px;gap:70px;align-items:start;}
+  .contact h2{font-size:56px;line-height:1.02;letter-spacing:-.03em;font-weight:800;max-width:620px;}
+  .contact .lead{color:rgba(255,255,255,.6);font-size:16px;margin-top:22px;max-width:480px;}
+  .contact .card{
+    background:#1b1b1b;border:1px solid #2c2c2c;border-radius:var(--radius);
+    padding:26px;
+  }
+  .contact .card .person{display:flex;gap:16px;align-items:center;margin-bottom:22px;}
+  .contact .card .person img{width:64px;height:64px;border-radius:50%;object-fit:cover;}
+  .contact .card .person .n{font-weight:700;font-size:16px;}
+  .contact .card .person .r{font-size:13px;color:rgba(255,255,255,.55);}
+  .contact .card .email{
+    display:block;width:100%;text-align:left;background:var(--accent);color:#fff;
+    padding:14px 18px;border-radius:12px;font-weight:600;font-size:15px;margin-bottom:20px;
+    transition:.2s;
+  }
+  .contact .card .email:hover{background:#fff;color:var(--ink);}
+  .contact .card .socials{display:flex;gap:10px;flex-wrap:wrap;}
+  .contact .card .socials a{
+    border:1px solid #333;border-radius:999px;padding:8px 14px;font-size:12px;
+    color:rgba(255,255,255,.7);transition:.2s;
+  }
+  .contact .card .socials a:hover{background:#fff;color:var(--ink);border-color:#fff;}
+  .contact .card .info{
+    margin-top:20px;padding-top:20px;border-top:1px solid #2c2c2c;
+    font-size:14px;color:rgba(255,255,255,.7);
+  }
+  .contact .card .info button{color:#fff;text-decoration:underline;font-size:14px;}
+
+  /* ---------- about ---------- */
+  .about{padding:110px 0 90px;}
+  .about .wrap{display:grid;grid-template-columns:220px 1fr;gap:60px;}
+  .about h2{font-size:15px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+  .about p{font-size:34px;line-height:1.25;letter-spacing:-.02em;max-width:820px;font-weight:500;}
+
+  /* ---------- work section ---------- */
+  .work{padding:20px 0 100px;}
+  .work .head{display:grid;grid-template-columns:220px 1fr;gap:60px;margin-bottom:50px;}
+  .work .head h2{font-size:15px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+  .work .head p{font-size:34px;line-height:1.25;letter-spacing:-.02em;max-width:820px;font-weight:500;}
+  .capabilities{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;}
+  .cap{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;display:flex;gap:22px;align-items:flex-start;transition:.25s;
+  }
+  .cap:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.07);}
+  .cap img{width:96px;height:96px;border-radius:14px;object-fit:cover;flex-shrink:0;}
+  .cap h3{font-size:20px;font-weight:700;margin-bottom:8px;}
+  .cap p{font-size:14px;color:var(--muted);line-height:1.5;}
+
+  /* ---------- capabilities pills ---------- */
+  .cap-pills{padding:10px 0 100px;}
+  .cap-pills .wrap{display:flex;gap:12px;flex-wrap:wrap;}
+  .cap-pills h3{
+    border:1px solid var(--line);border-radius:999px;padding:12px 22px;
+    font-size:14px;font-weight:500;background:#fff;display:flex;align-items:center;gap:8px;
+    transition:.2s;
+  }
+  .cap-pills h3:hover{background:var(--ink);color:#fff;border-color:var(--ink);}
+
+  /* ---------- services ---------- */
+  .services{padding:80px 0 100px;border-top:1px solid var(--line);}
+  .services .wrap{display:grid;grid-template-columns:220px 1fr;gap:60px;}
+  .services h2{font-size:15px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+  .services p{font-size:34px;line-height:1.25;letter-spacing:-.02em;max-width:820px;font-weight:500;}
+
+  /* ---------- footer ---------- */
+  footer{padding:40px 0 60px;border-top:1px solid var(--line);}
+  footer .wrap{display:flex;align-items:center;gap:26px;flex-wrap:wrap;}
+  footer .logo{font-size:20px;font-weight:800;letter-spacing:-.03em;}
+  footer .spacer{flex:1;}
+  footer a{font-size:13px;color:var(--muted);}
+  footer a:hover{color:var(--ink);}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- Cookie banner -->
+<div class="cookie" role="region" aria-label="Cookies">
+  <div class="wrap">
+    <p>Cookies</p>
+    <p>We use cookies on this site</p>
+    <a href="#">terms of use</a>
+    <span class="spacer"></span>
+    <button class="primary">Allow all cookies Allow all cookies</button>
+    <button>Allow necessary cookies Allow necessary cookies</button>
+    <button>Manage cookies Manage cookies</button>
+  </div>
+</div>
+
+<!-- Manage cookies panel -->
+<div class="manage" role="region" aria-label="Manage cookies">
+  <div class="wrap">
+    <button>Back Back</button>
+    <h3>Manage cookies</h3>
+    <span class="spacer"></span>
+    <button class="pill">Confirm my choice</button>
+  </div>
+</div>
+
+<!-- Top bar -->
+<header class="topbar">
+  <div class="wrap">
+    <div class="logo">Brand<span>.</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Services</a>
+      <a href="#careers">Careers</a>
+      <a href="#websites">Website 8</a>
+      <a href="#mobile">Mobile App 4</a>
+      <a href="#experiential">Experiential 4</a>
+      <a href="#ecommerce">E-commerce 4</a>
+    </nav>
+    <span class="spacer"></span>
+    <div class="actions">
+      <div class="lang"><a href="#" class="active">fr</a><a href="#">Français</a></div>
+      <button class="pill">Work Work</button>
+      <button class="pill">Contact Contact</button>
+      <button class="pill">Stop animations .</button>
+      <button class="pill">Menu Close [ ]</button>
+      <button class="pill">Work</button>
+      <a class="pill" href="#about">About</a>
+      <a class="pill" href="#work">Services</a>
+      <a class="pill" href="#careers">Careers</a>
+      <button class="pill">Contact</button>
+      <button class="pill">Main menu Main menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Move fast,<br>build to <em>last.</em></h1>
+      <div class="hero-side">
+        <p>Some say move fast, break things. Brand is a digital agency that believes we’ve broken enough things already.</p>
+        <div class="case">
+          <img src="https://ref.digital/cdn-cgi/image/g=0.47x0.46,w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1680x1680/f7c2f22b9b/halo_preview_grid.jpg" alt="">
+          <div>
+            <div class="meta">PHD PHD 0524 0524</div>
+            <div class="name">Halo Dental</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image strip -->
+  <section class="strip">
+    <div class="wrap">
+      <div class="thumbs">
+        <img src="https://ref.digital/cdn-cgi/image/g=0.47x0.46,w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1680x1680/f7c2f22b9b/halo_preview_grid.jpg" alt="">
+        <img src="https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1920x1080/20d97ea675/cellart_09_elevated-process.jpg" alt="">
+        <img src="https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1920x1080/f62a0a6393/ref_mission2035_04_thumb.jpg" alt="">
+        <img src="https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1400x1400/088fa7669c/halo_list02.jpg" alt="">
+        <img src="https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/3840x2160/1176805b4c/ref_cellart_02-museum-inspired-brand.jpg" alt="">
+        <img src="https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2880x1620/7df61ee83c/ref_mission2035_01-3d-global.jpg" alt="">
+      </div>
+      <button class="arrow" aria-label="Next">→</button>
+    </div>
+  </section>
+
+  <!-- Featured projects -->
+  <section class="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Featured projects</h2>
+        <a href="#">See what Brand is all about</a>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="thumb">
+            <img src="https://ref.digital/cdn-cgi/image/w=240,h=240,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/0e15b784ec/ref_dime_thumbnail-tuile.jpg" alt="">
+            <span class="code">PDM-1025</span>
+          </div>
+          <div class="body">
+            <div class="name"><span class="dot"></span>Dime</div>
+            <p class="desc">Modernizing an iconic streetwear brand</p>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb">
+            <img src="https://ref.digital/cdn-cgi/image/w=240,h=240,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2002/19496adb4d/ref_sopfeu_redirectionpleineecran-module.png" alt="">
+            <span class="code">PSF-0325</span>
+          </div>
+          <div class="body">
+            <div class="name"><span class="dot"></span>Sopfeu</div>
+            <p class="desc">Harnessing real-time data to create the ultimate prevention tool</p>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb">
+            <img src="https://ref.digital/cdn-cgi/image/w=240,h=240,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/88bf31eac6/halo_thumb.jpg" alt="">
+            <span class="code">PHD-0524</span>
+          </div>
+          <div class="body">
+            <div class="name"><span class="dot"></span>Halo Dental</div>
+            <p class="desc">Building trust to propel a new player in dentistry</p>
+          </div>
+        </article>
+      </div>
+      <div class="all-work">
+        <a class="pill" href="#">See all work [19]</a>
+        <button class="pill" style="margin-left:10px;">Close [ ]</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Get in touch. And let’s get to work.</h2>
+        <p class="lead">If you have a project in mind, we’d love to hear about it. We typically respond within 5 business days.</p>
+      </div>
+      <div class="card">
+        <div class="person">
+          <img src="https://ref.digital/cdn-cgi/image/w=200,h=200,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1200x1380/884d05ef5a/juliepilon_ref.jpg" alt="">
+          <div>
+            <div class="n">Julie Pilon</div>
+            <div class="r">Partner, President</div>
+          </div>
+        </div>
+        <button class="email">dvlp@Brand.digital</button>
+        <div class="socials">
+          <a href="#">See Linkedin profile</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Bluesky</a>
+          <a href="#">Awwwards</a>
+        </div>
+        <div class="info">
+          <button>info@Brand.digital</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>We help businesses navigate the digital-first economy with quick wins and long games. Because it’s by doing good that we do well.</p>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="head">
+        <h2>work</h2>
+        <p>Instead of adapting to change, we shape it.</p>
+      </div>
+      <div class="capabilities">
+        <div class="cap" id="ecommerce">
+          <img src="https://ref.digital/cdn-cgi/image/w=400,h=400,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/48f73d339e/ref_mint_thumbnail-tuile.jpg" alt="">
+          <div>
+            <h3>E-commerce</h3>
+            <p>Drive and sustain growth with platforms that mean business.</p>
+          </div>
+        </div>
+        <div class="cap" id="mobile">
+          <img src="https://ref.digital/cdn-cgi/image/w=400,h=400,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/4c12bcd989/hiloapp_thumb.jpg" alt="">
+          <div>
+            <h3>Mobile Apps</h3>
+            <p>Build purpose-driven apps that stick.</p>
+          </div>
+        </div>
+        <div class="cap" id="websites">
+          <div>
+            <h3>Websites</h3>
+            <p>Deliver immediate impact. Keep scaling from there.</p>
+          </div>
+        </div>
+        <div class="cap" id="experiential">
+          <div>
+            <h3>Experiential</h3>
+            <p>Create memorable journeys, online and off.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capability pills -->
+  <section class="cap-pills">
+    <div class="wrap">
+      <h3><span class="dot"></span>E-commerce E-commerce</h3>
+      <h3><span class="dot"></span>Mobile Apps Mobile Apps</h3>
+      <h3><span class="dot"></span>Websites Websites</h3>
+      <h3><span class="dot"></span>Experiential Experiential</h3>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="careers">
+    <div class="wrap">
+      <h2>SERVICES</h2>
+      <p>At the intersection of strategy and business, tech and design, we’ll create your best work yet.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Brand<span style="color:var(--accent)">.</span></div>
+    <span class="spacer"></span>
+    <a href="#">Privacy policy</a>
+    <a href="#">Terms and conditions</a>
+    <a href="#">Cookies settings</a>
+  </div>
+</footer>
+
+</body>
+</html>

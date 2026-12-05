@@ -1,0 +1,34 @@
+{
+  "pair_id": "bleibtgleich-dev",
+  "url": "https://bleibtgleich.dev/",
+  "page_type": "portfolio",
+  "brand": "bleibtgleich",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 6713,
+    "captured_height": 6713,
+    "blank_fraction": 0.37
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:04:13",
+    "usage": {
+      "prompt_tokens": 1199,
+      "total_tokens": 5381,
+      "completion_tokens": 4182,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4122,
+    "captured_height": 4122,
+    "blank_fraction": 0.18
+  },
+  "length_ratio": 0.61,
+  "kept": false,
+  "qa_notes": "length ratio 0.61"
+}

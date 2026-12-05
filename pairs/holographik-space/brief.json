@@ -1,0 +1,330 @@
+{
+  "pair_id": "holographik-space",
+  "page_type": "workshop",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Space"
+    },
+    {
+      "type": "button",
+      "text": "Bar"
+    },
+    {
+      "type": "button",
+      "text": "Events"
+    },
+    {
+      "type": "button",
+      "text": "More"
+    },
+    {
+      "type": "link",
+      "text": "B o o k t h e S p a c e B o o k"
+    },
+    {
+      "type": "link",
+      "text": "The Space"
+    },
+    {
+      "type": "link",
+      "text": "Showroom"
+    },
+    {
+      "type": "link",
+      "text": "Photo Studio"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "link",
+      "text": "Book the Space"
+    },
+    {
+      "type": "link",
+      "text": "Objects Rental"
+    },
+    {
+      "type": "link",
+      "text": "The Bar"
+    },
+    {
+      "type": "link",
+      "text": "Menu"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Mon-Thu 8-22 · Fri 8-24 · Sat 9-24 · Sun 10-18"
+    },
+    {
+      "type": "link",
+      "text": "Upcoming events"
+    },
+    {
+      "type": "link",
+      "text": "Past events"
+    },
+    {
+      "type": "link",
+      "text": "DJ Sets"
+    },
+    {
+      "type": "link",
+      "text": "Organize an event"
+    },
+    {
+      "type": "link",
+      "text": "Next up POMA from Copenhagen, first time in Croatia Sat 12 and Sun 13 Dec · Cupping Sat 15:00"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "link",
+      "text": "News"
+    },
+    {
+      "type": "link",
+      "text": "About"
+    },
+    {
+      "type": "link",
+      "text": "Gallery"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "link",
+      "text": "FAQ"
+    },
+    {
+      "type": "link",
+      "text": "House Rules"
+    },
+    {
+      "type": "link",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "Newsletter"
+    },
+    {
+      "type": "h1",
+      "text": "Brand Space, a 180 m² space in Zagreb for events, exhibitions and photo shoots"
+    },
+    {
+      "type": "p",
+      "text": "180 m² in Zagreb, built for vision and production. Brands rent it for events: showroom presentations, brand nights, exhibitions, concerts and shoots, in a space rebuilt for every idea. The bar is open to everyone, every day: specialty coffee from the morning, cocktails from 17:00. No booking, just walk in."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h2",
+      "text": "Bottone, Three Days of Furniture and Sound from Berlin"
+    },
+    {
+      "type": "h2",
+      "text": "Eddie Chacon and John Carroll Kirby, One Night in the Main Room"
+    },
+    {
+      "type": "h2",
+      "text": "Lucas Zito, Collectible Design from Paris and a Dinner with the Artist"
+    },
+    {
+      "type": "h2",
+      "text": "New Works, an Evening with the Brand and the Design Community"
+    },
+    {
+      "type": "h2",
+      "text": "Sonic Twins, a Neoclassical Concert Performed Live in the Space"
+    },
+    {
+      "type": "h2",
+      "text": "Audo Copenhagen, a Brand Experience with Architects and Designers"
+    },
+    {
+      "type": "h2",
+      "text": "RAPRAVE Collective, DJ Sessions from New York and Paris to Zagreb"
+    },
+    {
+      "type": "h2",
+      "text": "Movie Talks, an Evening of Film, Conversation and Good Company"
+    },
+    {
+      "type": "h2",
+      "text": "Audio Spaces, a New Kind of Listening Session in the Space"
+    },
+    {
+      "type": "h2",
+      "text": "BOIR Studio, a Product Showcase in Our Window Gallery"
+    },
+    {
+      "type": "h2",
+      "text": "Drop Co. & VIRAGO, a Fashion Showroom and Talk"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h2",
+      "text": "ALTO x BURO. x HW Studio, a Limited Edition Pop-Up"
+    },
+    {
+      "type": "h2",
+      "text": "Interspace, an Exhibition Rethinking the Gallery Experience"
+    },
+    {
+      "type": "h2",
+      "text": "Matter of Time by Vida Meić"
+    },
+    {
+      "type": "h2",
+      "text": "Our First Coffee Bean Selection"
+    },
+    {
+      "type": "p",
+      "text": "Brand Space"
+    },
+    {
+      "type": "link",
+      "text": "Ulica Franje Petračića 3 10000 Zagreb, Croatia"
+    },
+    {
+      "type": "link",
+      "text": "hello@Brand.space"
+    },
+    {
+      "type": "link",
+      "text": "+385 (95) 582 01 75"
+    },
+    {
+      "type": "link",
+      "text": "Contact us"
+    },
+    {
+      "type": "p",
+      "text": "Opening hours"
+    },
+    {
+      "type": "p",
+      "text": "Talks, exhibitions and DJ nights. One email a month, in time to actually come."
+    },
+    {
+      "type": "link",
+      "text": "Legal"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "Happening soon POMA from Copenhagen: first time in Croatia Sat 12. and Sun 13.12. Cupping: Sat 15:00"
+    },
+    {
+      "type": "p",
+      "text": "The space is open every day, and there is always something new in it. Once a month we write about what is new at the bar, the events and DJ nights we put on, and the evenings worth coming out for."
+    },
+    {
+      "type": "link",
+      "text": "Learn more"
+    },
+    {
+      "type": "button",
+      "text": "Accept"
+    },
+    {
+      "type": "button",
+      "text": "Decline"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://holographik.space/photos/about/about-07-1600.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/about/about-09-1600.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/news-poma/poma-poster-1200.webp?v=2612033",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/news-cocktails/news-cocktails-03-1200.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/bottone-showroom/bottone-showroom-wide-1600.webp",
+      "alt": "Bottone, Objects and Frequencies at Brand Space, Zagreb"
+    },
+    {
+      "src": "https://holographik.space/photos/bottone-showroom/bottone-showroom-hero-1600.webp",
+      "alt": "Bottone founders with the Bonbon floor cushions in the showroom"
+    },
+    {
+      "src": "https://holographik.space/photos/bottone-showroom/bottone-showroom-wide2-1600.webp",
+      "alt": "Bottone chair and table in the showroom at Brand Space"
+    },
+    {
+      "src": "https://holographik.space/photos/bottone-showroom/bottone-showroom-wide-320.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/bottone-showroom/bottone-showroom-hero-320.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/bottone-showroom/bottone-showroom-wide2-320.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://holographik.space/photos/alto-popup/alto-slide-1-1600.webp",
+      "alt": "ALTO x BURO. x HW Studio, a Limited Edition Pop-Up"
+    },
+    {
+      "src": "https://holographik.space/photos/alto-popup/alto-slide-2-1600.webp",
+      "alt": "Guests at the ALTO x BURO. x HW Studio pop-up evening"
+    }
+  ]
+}

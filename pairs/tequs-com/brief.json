@@ -1,0 +1,477 @@
+{
+  "pair_id": "tequs-com",
+  "page_type": "product",
+  "brand_name": "Brand",
+  "navigation": [
+    "C O ₂ H e a t p u m p s",
+    "R e f e r e n c e s",
+    "A b o u t",
+    "G e t i n t o u c h",
+    "CO₂ Heat pumps",
+    "Configurator",
+    "Aqua Series",
+    "Air Series Soon",
+    "References",
+    "About"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h2",
+      "text": "For industry, hospitality, healthcare and public buildings. Heating, cooling and hot water, all at once."
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Proven across Norway"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "Environmental Product Declaration"
+    },
+    {
+      "type": "link",
+      "text": "C o n f i g u r e p u m p"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "Cooling Post"
+    },
+    {
+      "type": "p",
+      "text": "EnergiAktuelt"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Natural Refrigerants"
+    },
+    {
+      "type": "p",
+      "text": "Aqua series"
+    },
+    {
+      "type": "p",
+      "text": "Proven through the coldest winters and the most extreme summers. Decades of CO₂ engineering."
+    },
+    {
+      "type": "p",
+      "text": "One unit heats through winter and cools through summer, no equipment swap needed. Built by engineers who have run CO₂ systems for decades."
+    },
+    {
+      "type": "li",
+      "text": "• Supply temperatures up to 90°C"
+    },
+    {
+      "type": "li",
+      "text": "• Preconfigured"
+    },
+    {
+      "type": "li",
+      "text": "• Remote access and monitoring with 5G and Ethernet"
+    },
+    {
+      "type": "li",
+      "text": "• Cooling, heating, and domestic hot water simultaneously"
+    },
+    {
+      "type": "p",
+      "text": "D i s c o v e r A q u a s e r i e s"
+    },
+    {
+      "type": "p",
+      "text": "kWh saved."
+    },
+    {
+      "type": "p",
+      "text": "Equivalent to the energy consumption of ~ European homes per year."
+    },
+    {
+      "type": "p",
+      "text": "kg CO₂ reduced."
+    },
+    {
+      "type": "p",
+      "text": "Equivalent to the annual CO₂ absorption of ~ trees."
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "h2",
+      "text": "Feel the comfort."
+    },
+    {
+      "type": "p",
+      "text": "One unit handles it all, in any climate: simultaneous heating, cooling and domestic hot water production."
+    },
+    {
+      "type": "p",
+      "text": "S e e w h e r e i t r u n s"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "h2",
+      "text": "Feel the precision."
+    },
+    {
+      "type": "p",
+      "text": "Every unit is tuned by engineers with years of hands-on CO₂ experience."
+    },
+    {
+      "type": "p",
+      "text": "R e a d m o r e a b o u t u s"
+    },
+    {
+      "type": "h2",
+      "text": "References."
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "link",
+      "text": "Ado Arena"
+    },
+    {
+      "type": "p",
+      "text": "Pool heating saving up to 750,000 kWh a year, through the coldest winter in 20 years."
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "link",
+      "text": "Oslo University Hospital"
+    },
+    {
+      "type": "p",
+      "text": "Three units, field COP 3.2, around 105 tonnes of CO₂ avoided per year."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "link",
+      "text": "Statkraft, Meråker,"
+    },
+    {
+      "type": "p",
+      "text": "Three units in a greenhouse, COP 4.8, around 750 tonnes of CO₂ avoided per year."
+    },
+    {
+      "type": "h2",
+      "text": "Backed to scale."
+    },
+    {
+      "type": "p",
+      "text": "Brand is backed by Eviny, Momentum, Kongsberg Innovation, StartupLab and Hafslund, alongside a 1 MEUR Research Council grant. Our sales pipeline has grown 7.5x in twelve months, with €15M in active deals."
+    },
+    {
+      "type": "p",
+      "text": "The goal is straightforward: take the platform from Norway to Europe and the US, and make burning obsolete as the way the world makes heat."
+    },
+    {
+      "type": "p",
+      "text": "V i e w i n v e s t o r r e l a t i o n s"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h2",
+      "text": "Recognition."
+    },
+    {
+      "type": "p",
+      "text": "A world first in CO₂ heat pump technology"
+    },
+    {
+      "type": "p",
+      "text": "Brand becomes the first manufacturer to achieve Ecodesign certification for high-temperature, water-to-water CO₂ heat pumps."
+    },
+    {
+      "type": "p",
+      "text": "R e a d m o r e"
+    },
+    {
+      "type": "p",
+      "text": "Cutting district heating consumption by 36%"
+    },
+    {
+      "type": "p",
+      "text": "A Brand CO₂ heat pump combined with hybrid solar panels is helping AdO Arena produce approximately 700,000 kWh of thermal energy annually."
+    },
+    {
+      "type": "p",
+      "text": "Award-winning zero-emission energy system"
+    },
+    {
+      "type": "p",
+      "text": "Brand heat pumps are at the heart of Norway’s first zero-emission energy system for greenhouse production."
+    },
+    {
+      "type": "p",
+      "text": "Key features."
+    },
+    {
+      "type": "h2",
+      "text": "Supply temperatures up to 90°C."
+    },
+    {
+      "type": "h2",
+      "text": "Cooling, heating, and domestic hot water simultaneously."
+    },
+    {
+      "type": "h2",
+      "text": "High return-temperature tolerance."
+    },
+    {
+      "type": "h2",
+      "text": "Retrofit-ready through standard doors."
+    },
+    {
+      "type": "h2",
+      "text": "Natural CO₂ with zero F-gas exposure."
+    },
+    {
+      "type": "h2",
+      "text": "Remote access and monitoring with 5G."
+    },
+    {
+      "type": "p",
+      "text": "High enough to replace a fossil boiler outright, with no electric top-up needed to reach the last degrees."
+    },
+    {
+      "type": "p",
+      "text": "A single industrial unit covers all three thermal loads at the same time, removing the need for separate systems and duplicate pipework."
+    },
+    {
+      "type": "p",
+      "text": "Accepts return water up to 50 °C without losing high supply temperatures, solving the main bottleneck where conventional heat pump retrofits fail."
+    },
+    {
+      "type": "p",
+      "text": "Every unit is skid-mounted and 68 to 89 cm wide. It reaches existing plant rooms through standard doors without structural work."
+    },
+    {
+      "type": "p",
+      "text": "Operates on pure R744 with a GWP of 1. Non-flammable, PFAS-free, and permanently compliant with EU regulations beyond 2030."
+    },
+    {
+      "type": "p",
+      "text": "Factory-configured with integrated telemetry and touchscreen control, enabling remote diagnostics, continuous COP tracking, and rapid commissioning."
+    },
+    {
+      "type": "h2",
+      "text": "Latest news."
+    },
+    {
+      "type": "p",
+      "text": "World's first EcoDesign certification for high-temperature CO₂"
+    },
+    {
+      "type": "p",
+      "text": "New investors on board"
+    },
+    {
+      "type": "p",
+      "text": "Expanding to the U.S. market"
+    },
+    {
+      "type": "h2",
+      "text": "See how we compare."
+    },
+    {
+      "type": "p",
+      "text": "Swipe the table sideways to see all columns."
+    },
+    {
+      "type": "h2",
+      "text": "Frequently asked questions."
+    },
+    {
+      "type": "p",
+      "text": "A few of the questions we get most before switching to Brand."
+    },
+    {
+      "type": "button",
+      "text": "What makes Brand different from other heat pumps?"
+    },
+    {
+      "type": "button",
+      "text": "Can a Brand unit replace our existing gas, oil or electric boiler?"
+    },
+    {
+      "type": "button",
+      "text": "How much energy can we expect to save?"
+    },
+    {
+      "type": "button",
+      "text": "What size of building or facility is this suited for?"
+    },
+    {
+      "type": "h3",
+      "text": "Cookies and privacy"
+    },
+    {
+      "type": "p",
+      "text": "We use cookies to make the website work as well as possible, and to give you relevant content and a better experience."
+    },
+    {
+      "type": "link",
+      "text": "Read our privacy policy"
+    },
+    {
+      "type": "button",
+      "text": "Accept all"
+    },
+    {
+      "type": "button",
+      "text": "Reject all"
+    },
+    {
+      "type": "button",
+      "text": "Settings"
+    },
+    {
+      "type": "p",
+      "text": "Heated by Nature."
+    },
+    {
+      "type": "link",
+      "text": "Air Series"
+    },
+    {
+      "type": "link",
+      "text": "Markets"
+    },
+    {
+      "type": "link",
+      "text": "Public buildings"
+    },
+    {
+      "type": "link",
+      "text": "Healthcare"
+    },
+    {
+      "type": "link",
+      "text": "Industry"
+    },
+    {
+      "type": "link",
+      "text": "Hospitality"
+    },
+    {
+      "type": "link",
+      "text": "Other"
+    },
+    {
+      "type": "p",
+      "text": "Stay updated. Be the first to receive the latest news."
+    },
+    {
+      "type": "button",
+      "text": "S u b s c r i b e"
+    },
+    {
+      "type": "p",
+      "text": "By clicking Subscribe, I agree to receive the newsletter with news. You can unsubscribe at any time via the link in each email. See our Privacy Policy for how we handle your data."
+    },
+    {
+      "type": "link",
+      "text": "+47 221 72 000"
+    },
+    {
+      "type": "link",
+      "text": "Cookies"
+    },
+    {
+      "type": "link",
+      "text": "Privacy policy"
+    },
+    {
+      "type": "p",
+      "text": "Brand© 2026. All rights reserved."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.tequs.com/images/hero-brand-film-poster.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.tequs.com/images/proven-across-norway.svg",
+      "alt": "Globe icon with a star"
+    },
+    {
+      "src": "https://www.tequs.com/images/recycle-2-streamline-sharp-f8174783.svg",
+      "alt": "Mountain peak with a star"
+    },
+    {
+      "src": "https://www.tequs.com/images/icons-small-dark-f1eaa1f2.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.tequs.com/images/union-4c66ab77.svg",
+      "alt": "Letter C in gray on dark background"
+    },
+    {
+      "src": "https://www.tequs.com/images/union-c7e30248.svg",
+      "alt": "Dark curved arc on gray background"
+    },
+    {
+      "src": "https://files.cure.no/media/_agency/2026/10/1790941199422_Klippede_filmer_02_Kunder_thumb.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://www.tequs.com/images/feel-precision-poster.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://www.tequs.com/images/ado-arena.webp",
+      "alt": "Indoor swimming pool with water slides reflected in the water"
+    },
+    {
+      "src": "https://www.tequs.com/images/left-image-548f9942.webp",
+      "alt": "Doctor in a white coat holding a tablet"
+    },
+    {
+      "src": "https://www.tequs.com/images/left-image-73998c3d.webp",
+      "alt": "Green plants under the glass roof of a greenhouse"
+    },
+    {
+      "src": "https://www.tequs.com/images/left-image-dc65d43e.webp",
+      "alt": ""
+    }
+  ]
+}

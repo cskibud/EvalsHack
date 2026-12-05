@@ -1,0 +1,14 @@
+{
+  "pair_id": "noteworthy-studio",
+  "url": "https://noteworthy.studio/",
+  "page_type": "agency",
+  "brand": "noteworthy",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.93
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

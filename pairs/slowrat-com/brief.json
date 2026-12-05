@@ -1,0 +1,426 @@
+{
+  "pair_id": "slowrat-com",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "SERVICES"
+    },
+    {
+      "type": "p",
+      "text": "WORK"
+    },
+    {
+      "type": "p",
+      "text": "ABOUT"
+    },
+    {
+      "type": "p",
+      "text": "CONTACT"
+    },
+    {
+      "type": "p",
+      "text": "Your company has evolved, but your brand hasn't?"
+    },
+    {
+      "type": "link",
+      "text": "We should talk."
+    },
+    {
+      "type": "h1",
+      "text": "We make brands and websites for companies ready to be taken seriously."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Strategy, design, and code. No middlemen, no handoffs, no gap between what’s designed and what goes live."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Red Dot Award 2026"
+    },
+    {
+      "type": "p",
+      "text": "4× Awwwards Honorable Mention"
+    },
+    {
+      "type": "h2",
+      "text": "Selected work"
+    },
+    {
+      "type": "h3",
+      "text": "Netcraft Solutions"
+    },
+    {
+      "type": "p",
+      "text": "A cybersecurity firm that went from blending in with competitors to winning enterprise clients on first impression."
+    },
+    {
+      "type": "p",
+      "text": "Logo design"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Branding"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Web design"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "p",
+      "text": "Framer dev"
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h3",
+      "text": "Oh My Bean"
+    },
+    {
+      "type": "p",
+      "text": "A specialty coffee roastery that more than doubled its roasting volume within a year of its rebrand – and won a Red Dot Award for its packaging."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Packaging"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h3",
+      "text": "Foxdeli"
+    },
+    {
+      "type": "p",
+      "text": "A SaaS scale-up that stopped looking like a startup and started closing like a category leader. Revenue up 52%."
+    },
+    {
+      "type": "h3",
+      "text": "Adam Mirek"
+    },
+    {
+      "type": "p",
+      "text": "A science communicator whose new digital presence opened doors to collaborations and projects beyond his existing audience."
+    },
+    {
+      "type": "p",
+      "text": "UX design"
+    },
+    {
+      "type": "p",
+      "text": "UI design"
+    },
+    {
+      "type": "p",
+      "text": "Webflow dev"
+    },
+    {
+      "type": "p",
+      "text": "View all projects →"
+    },
+    {
+      "type": "p",
+      "text": "What we do"
+    },
+    {
+      "type": "h3",
+      "text": "We design brands & build websites"
+    },
+    {
+      "type": "p",
+      "text": "← OUR CLIENTS →"
+    },
+    {
+      "type": "p",
+      "text": "Strategy"
+    },
+    {
+      "type": "p",
+      "text": "Every project starts here. We define who you are, who you're for, and how your brand should show up. Positioning, messaging, visual direction – the decisions that make everything else make sense. Without this, design is guesswork."
+    },
+    {
+      "type": "h4",
+      "text": "Brand identity"
+    },
+    {
+      "type": "p",
+      "text": "Logo, typography, colour system, visual language, brand book. We build identities that hold up across touchpoints, markets, and languages – systems, not just logos. Everything your brand needs to show up consistently, wherever it shows up."
+    },
+    {
+      "type": "p",
+      "text": "Websites designed for clarity and conversion. We structure the experience, design every screen, and make sure it works across devices and contexts. Whether it's a full corporate site, a product page, or a campaign landing – designed to perform, not just to look good."
+    },
+    {
+      "type": "h4",
+      "text": "Development"
+    },
+    {
+      "type": "p",
+      "text": "We build what we design. Framer, Webflow, custom solutions – responsive, fast, and easy to manage without a developer. Because we handle both design and code, what you approve is exactly what goes live. No handoff. No reinterpretation. No surprises."
+    },
+    {
+      "type": "h2",
+      "text": "How we work"
+    },
+    {
+      "type": "p",
+      "text": "Every project follows the same four steps. We call them the 4 D's — not the most original name, but the process itself makes up for it."
+    },
+    {
+      "type": "h3",
+      "text": "Discovery"
+    },
+    {
+      "type": "p",
+      "text": "We start with a conversation. We want to understand your company, your market, and what isn't working about your current brand or website. If we're the right fit, we follow up with a proposal tailored to your situation. No templates, no generic decks."
+    },
+    {
+      "type": "h3",
+      "text": "Direction"
+    },
+    {
+      "type": "p",
+      "text": "Before any design work begins, we define the foundation: positioning, audience, visual direction. You'll see our thinking, our references, and our rationale before we move forward. Nothing is designed without a reason."
+    },
+    {
+      "type": "h3",
+      "text": "Design"
+    },
+    {
+      "type": "p",
+      "text": "This is where the work becomes visible. Brand identity, website layouts, visual systems – developed through a structured process with clear rounds of revision. You work directly with us throughout. No handoffs to juniors, no surprises."
+    },
+    {
+      "type": "h3",
+      "text": "Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Websites go live in Framer or Webflow – built by the same team that designed them. Brand assets arrive in a comprehensive brand book with guidelines for consistent use. We don't disappear after launch – if you need us, we're here."
+    },
+    {
+      "type": "p",
+      "text": "KIND WORDS →"
+    },
+    {
+      "type": "h2",
+      "text": "What our clients say"
+    },
+    {
+      "type": "p",
+      "text": "Working with you guys was a smooth ride from start to finish – you nailed the vision and made the whole process feel effortless. Can only recommend to anyone looking for a brand identity or website that actually stands out."
+    },
+    {
+      "type": "h3",
+      "text": "Vladislav Bartošík"
+    },
+    {
+      "type": "p",
+      "text": "CEO, Netcraft Solutions"
+    },
+    {
+      "type": "p",
+      "text": "Highly recommended! Thanks to their creativity and expertise, we now have a fresh new brand and a clear direction that nothing and no one can stop!"
+    },
+    {
+      "type": "h3",
+      "text": "Petr Chlup"
+    },
+    {
+      "type": "p",
+      "text": "CRO, Foxdeli"
+    },
+    {
+      "type": "p",
+      "text": "Working with Brand gave us far more than a new visual identity – they helped us clarify what we want to communicate, to whom, and how. Matt and Pavel were remarkably attentive to everything we shared with them, and the results reflected that immediately. The entire process was an enriching experience for us."
+    },
+    {
+      "type": "h3",
+      "text": "Lucia Tóthová"
+    },
+    {
+      "type": "p",
+      "text": "Curator, CAT"
+    },
+    {
+      "type": "p",
+      "text": "Pavel and Matt helped bring Slovak post-war modernist architecture closer to both local and international audiences. Their dedication, sense for current trends, and great personal energy led to a unique online platform that remains unmatched in the local digital space."
+    },
+    {
+      "type": "h3",
+      "text": "Adam Gajdoš"
+    },
+    {
+      "type": "p",
+      "text": "Co-founder, Archtung"
+    },
+    {
+      "type": "p",
+      "text": "Matt and Pavel instantly won me over with their unique, colorful, and stylish approach. I keep coming back with new projects, and the results are always outstanding."
+    },
+    {
+      "type": "p",
+      "text": "Science Communicator"
+    },
+    {
+      "type": "p",
+      "text": "I have been working with the guys for years and it has always been inspiring. I really appreciate their style of work, the ability to look from a broad perspective, and the conversation we have."
+    },
+    {
+      "type": "h3",
+      "text": "Gabriela Warzycka-Tutak"
+    },
+    {
+      "type": "p",
+      "text": "Head of the Gdańsk City Gallery 1"
+    },
+    {
+      "type": "p",
+      "text": "Meet Matt & Pavel"
+    },
+    {
+      "type": "p",
+      "text": "Your move"
+    },
+    {
+      "type": "h2",
+      "text": "Let’s talk about your brand"
+    },
+    {
+      "type": "p",
+      "text": "If your company has outgrown the way it looks, we'd like to hear about it. Tell us what you're working on."
+    },
+    {
+      "type": "p",
+      "text": "Start a conversation"
+    },
+    {
+      "type": "p",
+      "text": "Book a video call"
+    },
+    {
+      "type": "p",
+      "text": "Brand Identity & Web Design Studio"
+    },
+    {
+      "type": "link",
+      "text": "hello@Brand.com"
+    },
+    {
+      "type": "link",
+      "text": "@Brand_design"
+    },
+    {
+      "type": "link",
+      "text": "Brand"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand"
+    },
+    {
+      "type": "button",
+      "text": "Cookie Settings"
+    },
+    {
+      "type": "p",
+      "text": "We use cookies to personalize content, run ads, and analyze traffic."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/7HtKQ7jTNApaphGDLN723IDLi8.svg?width=44&height=28",
+      "alt": "English"
+    },
+    {
+      "src": "https://framerusercontent.com/images/I3JyM8oEuXgbVs6xO2tVUn3hddg.svg?width=44&height=28",
+      "alt": "Polish"
+    },
+    {
+      "src": "https://framerusercontent.com/images/iW5kRLlwr2gj1ezkLq3SrJkGYoE.svg?width=44&height=28",
+      "alt": "Czech"
+    },
+    {
+      "src": "https://framerusercontent.com/images/QwTt6LD3xTDQOuFNdBXSBJXYTto.svg?width=45&height=14",
+      "alt": "Prague-based"
+    },
+    {
+      "src": "https://framerusercontent.com/images/YDSN7o9RxdZ6VFdGQ4WiS51sVNE.svg?width=98&height=81",
+      "alt": "Red Dot Award 2026 – Packaging Design"
+    },
+    {
+      "src": "https://framerusercontent.com/images/t0rT87sEX7Wk9YvE3Tl01eScRjs.svg?width=49&height=8",
+      "alt": "Awwwards Honorable Mention"
+    },
+    {
+      "src": "https://framerusercontent.com/images/vWIX4XuaTxZc895XN4QW1F6Q1w.svg?width=12&height=16",
+      "alt": "Branding"
+    },
+    {
+      "src": "https://framerusercontent.com/images/sf8LlzHanA6hSXHuFCy1QmKrBs.svg?width=12&height=16",
+      "alt": "Web design"
+    },
+    {
+      "src": "https://framerusercontent.com/images/xalCpTMWTG8ZSpkFzZMLc5aZDPQ.svg?width=7&height=16",
+      "alt": "Framer development"
+    },
+    {
+      "src": "https://framerusercontent.com/images/NOKmfgZ5rujPPtTwZi7FkKcaIVU.jpg?width=1280&height=854",
+      "alt": "Netcraft Solutions cybersecurity team photographed for their new brand identity by Brand"
+    },
+    {
+      "src": "https://framerusercontent.com/images/OGeVYoroKTQSTlby8Zxlddo7oI.svg?width=12&height=16",
+      "alt": "Packaging design"
+    },
+    {
+      "src": "https://framerusercontent.com/images/v4G0UddM0qVodUi7IPfP0A9jOak.jpg?width=1280&height=1280",
+      "alt": "Oh My Bean Colombia Geisha coffee packaging with floral flavour profile, designed by Brand"
+    }
+  ]
+}

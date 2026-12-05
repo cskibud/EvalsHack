@@ -1,0 +1,525 @@
+{
+  "pair_id": "anekdotestudio-dk",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "AUTOR",
+    "FRUE PLADS MARKED",
+    "GENERATOR",
+    "RESONATOR",
+    "ECOCARE",
+    "RYTMISK CENTER"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "p",
+      "text": "Projects"
+    },
+    {
+      "type": "p",
+      "text": "Services"
+    },
+    {
+      "type": "p",
+      "text": "About"
+    },
+    {
+      "type": "p",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Reach me"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Warming up the circle."
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Small studio. Serious systems."
+    },
+    {
+      "type": "h1",
+      "text": "I make Identity systems for growing brands."
+    },
+    {
+      "type": "p",
+      "text": "You leave with a mark, a visual language and the rules that hold them. Built once. Still compounding."
+    },
+    {
+      "type": "p",
+      "text": "See the work"
+    },
+    {
+      "type": "p",
+      "text": "Brand Studio, Copenhagen"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "HOME RUN"
+    },
+    {
+      "type": "p",
+      "text": "Nice swing. Now call me."
+    },
+    {
+      "type": "link",
+      "text": "+45 26321316"
+    },
+    {
+      "type": "p",
+      "text": "What an identity system is"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Sprint"
+    },
+    {
+      "type": "p",
+      "text": "Execution"
+    },
+    {
+      "type": "p",
+      "text": "Always On"
+    },
+    {
+      "type": "p",
+      "text": "A mark, a language and the rules behind them, built as one. Your team runs it every day. It holds when the business grows."
+    },
+    {
+      "type": "link",
+      "text": "Logo"
+    },
+    {
+      "type": "link",
+      "text": "Branding"
+    },
+    {
+      "type": "link",
+      "text": "Expression"
+    },
+    {
+      "type": "link",
+      "text": "Web"
+    },
+    {
+      "type": "link",
+      "text": "Art Direction"
+    },
+    {
+      "type": "link",
+      "text": "Foundation"
+    },
+    {
+      "type": "p",
+      "text": "Our services"
+    },
+    {
+      "type": "p",
+      "text": "Three ways in."
+    },
+    {
+      "type": "p",
+      "text": "Direction before execution. Two routes, one mandate. A foundation to build from."
+    },
+    {
+      "type": "p",
+      "text": "How a sprint runs"
+    },
+    {
+      "type": "p",
+      "text": "Mark to campaign, every piece built on one system. The one you have, or the one we make."
+    },
+    {
+      "type": "p",
+      "text": "How we work"
+    },
+    {
+      "type": "p",
+      "text": "You call, write, or slide into our DMs. We pick up, adapt, and stay close."
+    },
+    {
+      "type": "p",
+      "text": "Stay close"
+    },
+    {
+      "type": "p",
+      "text": "MOTION"
+    },
+    {
+      "type": "p",
+      "text": "3D"
+    },
+    {
+      "type": "p",
+      "text": "PHOTOGRAPHY"
+    },
+    {
+      "type": "p",
+      "text": "DEVELOPMENT"
+    },
+    {
+      "type": "p",
+      "text": "COPY"
+    },
+    {
+      "type": "p",
+      "text": "STRATEGY"
+    },
+    {
+      "type": "p",
+      "text": "Birk Kromann"
+    },
+    {
+      "type": "p",
+      "text": "Kaan Catalkaya"
+    },
+    {
+      "type": "p",
+      "text": "Marine Gastineau"
+    },
+    {
+      "type": "p",
+      "text": "Morten Duemose"
+    },
+    {
+      "type": "p",
+      "text": "Karoline Schapiro"
+    },
+    {
+      "type": "p",
+      "text": "Anne Katrine Bagai"
+    },
+    {
+      "type": "p",
+      "text": "Kamilla Sylvest"
+    },
+    {
+      "type": "p",
+      "text": "Peter Ørntoft"
+    },
+    {
+      "type": "p",
+      "text": "WHAT STAYS HUMAN"
+    },
+    {
+      "type": "p",
+      "text": "Direction, taste, every decision, and the person you call."
+    },
+    {
+      "type": "h2",
+      "text": "Small studio. Good circle."
+    },
+    {
+      "type": "p",
+      "text": "I take the brief. Agents take the boring bits. Specialists take the bits I’m not good at. You get the taste of one person and the invoice of one person."
+    },
+    {
+      "type": "p",
+      "text": "Brand STUDIO, COPENHAGEN"
+    },
+    {
+      "type": "button",
+      "text": "Rytmisk Center"
+    },
+    {
+      "type": "link",
+      "text": "Always On Stay close →"
+    },
+    {
+      "type": "p",
+      "text": "Brands we've built for"
+    },
+    {
+      "type": "p",
+      "text": "Enduring identities, ongoing relationships"
+    },
+    {
+      "type": "p",
+      "text": "Proof"
+    },
+    {
+      "type": "h2",
+      "text": "The work holds while the business scales."
+    },
+    {
+      "type": "h3",
+      "text": "One identity. Every audience. Endless variation."
+    },
+    {
+      "type": "p",
+      "text": "Course enrollments up over 30% since launch. Partnership ongoing since 2024."
+    },
+    {
+      "type": "p",
+      "text": "CLIENT: RYTMISK CENTER"
+    },
+    {
+      "type": "p",
+      "text": "See the case study"
+    },
+    {
+      "type": "h3",
+      "text": "One system. Every city. No panic."
+    },
+    {
+      "type": "p",
+      "text": "Two brothers in London, 6 people when we started. Now 20 , serving 12,000 customers a year across the UK."
+    },
+    {
+      "type": "p",
+      "text": "CLIENT: ECOCARE"
+    },
+    {
+      "type": "h3",
+      "text": "One yellow. One typeface. No exceptions."
+    },
+    {
+      "type": "p",
+      "text": "One brand guide, adapted every edition for 7 years. It still holds up."
+    },
+    {
+      "type": "p",
+      "text": "CLIENT: GENERATOR"
+    },
+    {
+      "type": "h2",
+      "text": "Let’s smash it!"
+    },
+    {
+      "type": "p",
+      "text": "Copenhagen"
+    },
+    {
+      "type": "p",
+      "text": "KOMPLEKS"
+    },
+    {
+      "type": "p",
+      "text": "Flensborggade 8, Kælderen"
+    },
+    {
+      "type": "p",
+      "text": "Vesterbro, Copenhagen"
+    },
+    {
+      "type": "p",
+      "text": "Questions"
+    },
+    {
+      "type": "p",
+      "text": "Designbureau på dansk"
+    },
+    {
+      "type": "p",
+      "text": "About the studio"
+    },
+    {
+      "type": "p",
+      "text": "01"
+    },
+    {
+      "type": "p",
+      "text": "Ecocare"
+    },
+    {
+      "type": "p",
+      "text": "2020 →"
+    },
+    {
+      "type": "p",
+      "text": "02"
+    },
+    {
+      "type": "p",
+      "text": "2024 →"
+    },
+    {
+      "type": "p",
+      "text": "03"
+    },
+    {
+      "type": "p",
+      "text": "Generator"
+    },
+    {
+      "type": "p",
+      "text": "2019 →"
+    },
+    {
+      "type": "p",
+      "text": "04"
+    },
+    {
+      "type": "p",
+      "text": "Folkeskolen"
+    },
+    {
+      "type": "p",
+      "text": "2020 – 2023"
+    },
+    {
+      "type": "p",
+      "text": "05"
+    },
+    {
+      "type": "p",
+      "text": "2020"
+    },
+    {
+      "type": "p",
+      "text": "06"
+    },
+    {
+      "type": "p",
+      "text": "Resonator"
+    },
+    {
+      "type": "p",
+      "text": "2021 – 2023"
+    },
+    {
+      "type": "p",
+      "text": "07"
+    },
+    {
+      "type": "p",
+      "text": "Frue Plads Marked"
+    },
+    {
+      "type": "p",
+      "text": "2025"
+    },
+    {
+      "type": "p",
+      "text": "All projects"
+    },
+    {
+      "type": "p",
+      "text": "Swipe file"
+    },
+    {
+      "type": "p",
+      "text": "Visual identity"
+    },
+    {
+      "type": "p",
+      "text": "All services"
+    },
+    {
+      "type": "p",
+      "text": "© 2017–2026 Brand Studio ApS · CVR 38524240"
+    },
+    {
+      "type": "button",
+      "text": "Cookie settings"
+    },
+    {
+      "type": "p",
+      "text": "Imprint"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/HwfQMdqMYw1GoNNBNBHs55NHIY.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/X7hKv2eWqpr7KfGw1rnajfo3vl8.png?width=956&height=2311",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/MkM0l31QrVt3Qo44S0902hfqba8.webp?width=956&height=2311",
+      "alt": "Chaosama, the studio mascot, standing"
+    },
+    {
+      "src": "https://framerusercontent.com/images/SuEKepqYWefKlC1N3FH4U2jAqNw.webp?width=956&height=2311",
+      "alt": "Chaosama in chrome, standing"
+    },
+    {
+      "src": "https://framerusercontent.com/images/fuc4DjURBS5qeQ8IZKoqJK24LQ.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/oywFAUU8y3jmGpqggoLL87GjZ4.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/KRhZvxnegAVbKixaJgzsrumM0jc.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/URu7yo3ZRUEjg4QdEYr7ppxtiew.webp?width=956&height=2311",
+      "alt": "Chaosama, the studio mascot, standing with green X eyes"
+    },
+    {
+      "src": "https://framerusercontent.com/images/28H6nYabuLZl9gfirVCERj7MvA.png?width=208&height=208",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/Q61BXG4TVIr661lpy8c01j6M.webp?width=320&height=320",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/98wFEmv7zxftdXZtep4ok31Ps.webp?width=320&height=320",
+      "alt": ""
+    },
+    {
+      "src": "https://framerusercontent.com/images/VmgiUkEB0Ny5SPPwRIJ4miFBxPs.webp?width=320&height=320",
+      "alt": ""
+    }
+  ]
+}

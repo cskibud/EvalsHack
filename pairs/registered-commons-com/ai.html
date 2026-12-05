@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Creative Direction, Executive Leadership & Scalable Systems</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --bg: #0e0d0b;
+    --bg-alt: #15130f;
+    --ink: #f2ede4;
+    --muted: #a39c8f;
+    --line: rgba(242, 237, 228, 0.14);
+    --accent: #c9a86a;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    width: 1440px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap {
+    padding: 0 80px;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(14, 13, 11, 0.86);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 80px;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .logo span { color: var(--accent); }
+
+  .nav-links {
+    display: flex;
+    gap: 34px;
+    list-style: none;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .nav-links a { transition: color 0.25s ease; }
+  .nav-links a:hover { color: var(--ink); }
+
+  .nav-socials {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .nav-socials a:hover { color: var(--accent); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 130px 0 90px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hero h1 {
+    font-size: 62px;
+    line-height: 1.08;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    max-width: 1180px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .hero-meta {
+    margin-top: 48px;
+    display: flex;
+    gap: 60px;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .hero-meta span { display: flex; align-items: center; gap: 10px; }
+  .hero-meta span::before {
+    content: "";
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  /* ---------- Feature image ---------- */
+  .feature {
+    margin: 0;
+    height: 720px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .feature img { transition: transform 1.2s ease; }
+  .feature:hover img { transform: scale(1.03); }
+
+  /* ---------- Intro / RCM ---------- */
+  .intro {
+    padding: 100px 0;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .intro p {
+    font-size: 30px;
+    line-height: 1.35;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------- Case studies ---------- */
+  .case {
+    padding: 100px 0;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .case.reverse .case-media { order: 2; }
+  .case.reverse .case-body { order: 1; }
+
+  .case-media {
+    height: 620px;
+    overflow: hidden;
+    border-radius: 2px;
+  }
+
+  .case-media img { transition: transform 1.2s ease; }
+  .case-media:hover img { transform: scale(1.04); }
+
+  .case-title {
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 26px;
+  }
+
+  .case-title span { color: var(--accent); }
+
+  .case-body p.lede {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 520px;
+    margin-bottom: 30px;
+  }
+
+  .case-link {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 6px;
+    margin-bottom: 40px;
+    color: var(--accent);
+    transition: opacity 0.25s ease;
+  }
+
+  .case-link:hover { opacity: 0.65; }
+
+  .deliverables-label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+
+  .deliverables {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .deliverables li {
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  /* ---------- Capabilities ---------- */
+  .capabilities {
+    padding: 130px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .section-title {
+    font-size: 44px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .section-sub {
+    text-align: center;
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 620px;
+    margin: 0 auto 80px;
+  }
+
+  .cap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+
+  .cap {
+    background: var(--bg);
+    padding: 42px 36px;
+    transition: background 0.3s ease;
+  }
+
+  .cap:hover { background: var(--bg-alt); }
+
+  .cap h4 {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+  }
+
+  .cap h4::before {
+    content: "";
+    display: block;
+    width: 26px;
+    height: 1px;
+    background: var(--accent);
+    margin-bottom: 18px;
+  }
+
+  .cap p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  /* ---------- Impacts ---------- */
+  .impacts {
+    padding: 130px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+
+  .impact {
+    background: var(--bg);
+    padding: 56px 40px;
+  }
+
+  .impact .num {
+    font-size: 58px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 18px;
+  }
+
+  .impact .label {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .impact p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ---------- Process ---------- */
+  .process {
+    padding: 130px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .process-intro {
+    max-width: 720px;
+    margin: 0 auto 80px;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+
+  .step {
+    background: var(--bg);
+    padding: 40px 28px;
+    display: flex;
+    flex-direction: column;
+    transition: background 0.3s ease;
+  }
+
+  .step:hover { background: var(--bg-alt); }
+
+  .step .n {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 24px;
+  }
+
+  .step h4 {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    letter-spacing: -0.01em;
+  }
+
+  .step p {
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  /* ---------- Mission ---------- */
+  .mission {
+    padding: 130px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+
+  .mission-card {
+    background: var(--bg);
+    padding: 70px 60px;
+  }
+
+  .mission-card .eyebrow { margin-bottom: 24px; }
+
+  .mission-card h3 {
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin-bottom: 24px;
+  }
+
+  .mission-card p {
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.65;
+    max-width: 480px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    padding: 90px 0 60px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 70px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .footer-col h5 {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 22px;
+  }
+
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 12px; font-size: 14px; }
+  .footer-col a { transition: color 0.25s ease; }
+  .footer-col a:hover { color: var(--accent); }
+
+  .footer-brand .logo { font-size: 26px; margin-bottom: 18px; }
+  .footer-brand p {
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 300px;
+    line-height: 1.6;
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 34px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+
+  .footer-bottom .legal {
+    display: flex;
+    gap: 28px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#" class="logo">Brand<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Work</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <ul class="nav-socials">
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">TikTok</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero wrap">
+    <h1>We help brands build <em>soul</em> and <em>profitability</em> with creative direction, executive leadership, and scalable systems.</h1>
+    <div class="hero-meta">
+      <span>Creative Direction</span>
+      <span>Executive Leadership</span>
+      <span>Scalable Systems</span>
+    </div>
+  </section>
+
+  <!-- IMAGE 0 -->
+  <figure class="feature">
+    <img src="https://cdn.sanity.io/images/isqfxjoj/production/c34787e5a243b4f80f9dc64d1824d37c457c92a0-3072x3840.webp?fit=max&w=2560&q=80&auto=format" alt="Water ladle held above the heater stones in an AetherHaus sauna.">
+  </figure>
+
+  <!-- Intro -->
+  <section class="intro wrap">
+    <div class="eyebrow">RCM — Growth Partner</div>
+    <p>RCM came in as a growth partner and built everything from scratch: brand infrastructure, content systems, paid and organic channels, and the full creative direction.</p>
+  </section>
+
+  <!-- Case 1 -->
+  <section class="case wrap">
+    <div class="case-media">
+      <img src="https://cdn.sanity.io/images/isqfxjoj/production/6405b8cf86c51ee61453bcb90ea88b873912340f-2200x3305.webp?fit=max&w=2560&q=80&auto=format" alt="AetherHaus Sauna and Cold Plunge">
+    </div>
+    <div class="case-body">
+      <h2 class="case-title">AetherHaus Sauna and Cold Plunge <span>Letting Authenticity Be Just That.</span></h2>
+      <a href="#" class="case-link">See Case Study</a>
+      <p class="deliverables-label">Deliverables</p>
+      <ul class="deliverables">
+        <li>CMO Leadership</li>
+        <li>Creative Direction</li>
+        <li>Photo and Video Production</li>
+        <li>Influencer Events</li>
+        <li>Funnels, Systems, and Attribution</li>
+        <li>Social Media Management</li>
+        <li>SEO</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Case 2 -->
+  <section class="case reverse wrap">
+    <div class="case-media">
+      <img src="https://cdn.sanity.io/images/isqfxjoj/production/9f062fa126a368dda14d90dc5dbeb7c875ae15f6-1536x2048.jpg?fit=max&w=2560&q=80&auto=format" alt="Guests gathered around a long dining table at an Ellipsis event.">
+    </div>
+    <div class="case-body">
+      <h2 class="case-title">Ellipsis <span>Culturally Defining Coffee, Cocktails, Dining and Events.</span></h2>
+      <p class="deliverables-label">Deliverables</p>
+      <ul class="deliverables">
+        <li>Launch Strategy</li>
+        <li>Content Production</li>
+        <li>Event Management</li>
+        <li>Buyout Management</li>
+        <li>Brand Partnerships</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Case 2 continued -->
+  <section class="case wrap">
+    <div class="case-media">
+      <img src="https://cdn.sanity.io/images/isqfxjoj/production/fdbf595f13d33e4e413d27ac33c03d57e020032d-720x540.jpg?fit=max&w=2560&q=80&auto=format" alt="Ellipsis">
+    </div>
+    <div class="case-body">
+      <p class="lede">RCM was brought in at opening and built Ellipsis from day one: launch strategy, creative direction, content production, and a full partnership and events programme. The space generated $40K on its first day.</p>
+    </div>
+  </section>
+
+  <!-- Case 3 -->
+  <section class="case reverse wrap">
+    <div class="case-media">
+      <img src="https://cdn.sanity.io/images/isqfxjoj/production/d70ca4da717e1160c0d7311b970579a78987e721-800x1000.jpg?fit=max&w=2560&q=80&auto=format" alt="Overhead view of a guest immersed in Aerth's cold plunge.">
+    </div>
+    <div class="case-body">
+      <p class="lede">RCM built the marketing infrastructure from the ground up: established full ad tracking and attribution, developed the creative direction to bring the founder's world to life, and launched an always-on evergreen campaign.</p>
+    </div>
+  </section>
+
+  <!-- Case 3 continued -->
+  <section class="case wrap">
+    <div class="case-media">
+      <img src="https://cdn.sanity.io/images/isqfxjoj/production/5981e39139ecf01df7df29ada6f1169bf4e87535-800x1000.jpg?fit=max&w=2560&q=80&auto=format" alt="Guest resting beside the stone wall in Aerth's sunlit courtyard.">
+    </div>
+    <div class="case-body">
+      <h2 class="case-title">Aerth Saunas <span>A Place Where Being You Is the Philosophy.</span></h2>
+      <p class="deliverables-label">Deliverables</p>
+      <ul class="deliverables">
+        <li>Paid Media</li>
+        <li>Ad Tracking and Attribution</li>
+        <li>Brand Voice</li>
+        <li>Content Systems</li>
+        <li>Evergreen Acquisition Strategy</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Capabilities -->
+  <section class="capabilities wrap">
+    <h2 class="section-title">O u r &nbsp; C a p a b i l i t i e s</h2>
+    <p class="section-sub">A full-stack creative and growth practice, built to move as one accountable team.</p>
+    <div class="cap-grid">
+      <div class="cap">
+        <h4>Content Creation</h4>
+        <p>We guide every visual decision from story to execution. A precise, restrained approach that ensures clarity, emotion, and impact across every touchpoint.</p>
+      </div>
+      <div class="cap">
+        <h4>Influencer Marketing</h4>
+        <p>We identify and manage aligned creators who can extend the brand with credibility. From outreach and relationship management to campaign direction and reporting, every partnership is built for relevance, reach, and measurable value.</p>
+      </div>
+      <div class="cap">
+        <h4>System Development</h4>
+        <p>We build the operational backbone that makes scale possible. Seamless internal organization, clear communication protocols, and structured production workflows so founders can lead rather than manage.</p>
+      </div>
+      <div class="cap">
+        <h4>Growth Systems</h4>
+        <p>Funnels, paid media, CRM, and automated campaigns working as one measurable infrastructure. We connect acquisition, conversion, and retention so attention compounds into revenue.</p>
+      </div>
+      <div class="cap">
+        <h4>SEO &amp; Search Visibility</h4>
+        <p>We build durable visibility across traditional search and generative engines. Technical foundations, content architecture, local search, and ongoing optimization help the right audience discover the brand when intent is highest.</p>
+      </div>
+      <div class="cap">
+        <h4>Project Management</h4>
+        <p>End-to-end oversight of every campaign, build, and deliverable. We protect timelines, manage specialist teams, and ensure nothing drops between strategy and execution.</p>
+      </div>
+      <div class="cap">
+        <h4>Team Building</h4>
+        <p>We assemble specialized creative and growth teams around the needs of the brand. Clear roles, communication systems, and accountable leadership create a structure that performs without adding management pressure to the founder.</p>
+      </div>
+      <div class="cap">
+        <h4>Web Design</h4>
+        <p>Conversion-driven environments crafted for speed, clarity, and scale. From landing pages to full builds, we design spaces where the brand speaks clearly.</p>
+      </div>
+      <div class="cap">
+        <h4>Events &amp; Buyout Management</h4>
+        <p>From intimate collaborations to full-venue buyouts, we manage outreach, negotiation, production, and execution. Every experience is designed to generate revenue while strengthening the brand's cultural position.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impacts -->
+  <section class="impacts wrap">
+    <h2 class="section-title">M e a s u r e d &nbsp; I m p a c t s</h2>
+    <p class="section-sub">Numbers that reflect the total run-rate impact of the systems we install.</p>
+    <div class="impact-grid">
+      <div class="impact">
+        <div class="num">$0.0M+</div>
+        <div class="label">Annualized Revenue</div>
+        <p>Combined Annualized Revenue Driven across featured client systems, reflecting the total run-rate impact of our growth architecture.</p>
+      </div>
+      <div class="impact">
+        <div class="num">0x-0.0x</div>
+        <div class="label">Evergreen ROAS</div>
+        <p>Consistent, month-over-month return on ad spend driven by brand-led acquisition systems.</p>
+      </div>
+      <div class="impact">
+        <div class="num">$0K</div>
+        <div class="label">Launch Day Revenue</div>
+        <p>Driven by a coordinated system of content, community, and partnerships firing at once.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process wrap">
+    <h2 class="section-title">T h e &nbsp; P r o c e s s</h2>
+    <p class="process-intro">Every engagement begins with clarity. We identify what the business needs, assemble the right people, and install the systems required to move as one accountable team.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <h4>Business Audit &amp; Strategic Direction</h4>
+        <p>We examine the business model, offer, brand, customer journey, revenue channels, marketing performance, internal workflows, and existing team. The audit reveals the highest-leverage opportunities, defines measurable priorities, and establishes the plan every decision will follow.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h4>Brand Identity &amp; Creative Direction</h4>
+        <p>We define and protect the soul of the brand. Positioning, voice, visual direction, and campaign standards create a clear point of view, ensuring every asset feels cohesive, intentional, and recognizable.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h4>Team Development &amp; Operating Systems</h4>
+        <p>We assemble a custom team around the goals set in the audit. Specialists across video, design, SEO, web, social, and paid media as needed. Clear roles, communication protocols, and production workflows let the team execute without adding management pressure to the founder.</p>
+      </div>
+      <div class="step">
+        <div class="n">04</div>
+        <h4>Content, Social &amp; Growth Execution</h4>
+        <p>Video, photography, design, social media, SEO, web, paid acquisition, funnels, and campaigns are coordinated through one delivery system. Project management connects every specialist, protects timelines, and keeps creative and commercial execution aligned.</p>
+      </div>
+      <div class="step">
+        <div class="n">05</div>
+        <h4>Executive Leadership &amp; Optimization</h4>
+        <p>CMO- and creative-director-level leadership connects strategy, team performance, campaigns, and revenue. We review results, identify constraints, refine the system, and keep every function accountable to the same growth outcome.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="mission wrap">
+    <h2 class="section-title">O u r &nbsp; M i s s i o n</h2>
+    <p class="section-sub">Two commitments that shape every engagement we take on.</p>
+    <div class="mission-grid">
+      <div class="mission-card">
+        <div class="eyebrow">Mission 01</div>
+        <h3>Return Owners to Their Highest-Value Work</h3>
+        <p>We remove founders from time-consuming marketing and operational tasks, giving them the space to lead, create, and focus on the opportunities where their judgment has the greatest impact.</p>
+      </div>
+      <div class="mission-card">
+        <div class="eyebrow">Mission 02</div>
+        <h3>Change the World by Design</h3>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="logo">Brand<span>.</span></div>
+        <p>Creative direction, executive leadership, and scalable systems for brands with soul.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Routes</h5>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Work</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Socials</h5>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Colophon</h5>
+        <ul>
+          <li>Website by Roko Gabrilo</li>
+          <li>Brand TM Reg. Commons TM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>©Brand, 2026</span>
+      <div class="legal">
+        <span>Brand TM Reg. Commons TM</span>
+        <span>Website by Roko Gabrilo</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

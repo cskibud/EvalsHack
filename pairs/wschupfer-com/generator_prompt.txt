@@ -1,0 +1,27 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: News, About, Production, Contact, Instagram, Photographers, Directors, Directors / DP's, Stylists, Casting Director
+
+Content, in order (images are referenced as IMAGE n):
+button: Artists
+button: New York
+button: Back
+button: Back to top
+button: Submit
+[IMAGE 0]
+link: Careers
+link: Privacy Policy
+link: Site Credits
+button: Previous
+button: Next
+
+Images:
+IMAGE 0: https://wschupfer.com/wp-content/plugins/wpforms/assets/images/submit-spin.svg  (alt: Loading)
