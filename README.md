@@ -122,6 +122,10 @@ rows (without the header) to `labels.csv`. Answers stay in browser localStorage 
 `uv run labeling/make_sheet.py --score labels.csv` prints each labeler's accuracy against the key.
 The same pages are in `sheet/img/`, so do not look at `key.csv` until you're done labelling.
 
+**Labelling game.** `python labeling/game.py --port 8765` serves the same pairs as a side-by-side game: pick,
+tag gap and tell, then see the answer and how the judges did. Each pick is written to `labels.csv` before the
+reveal, so seeing earlier answers may help on later pairs.
+
 ### 4. Analyse (Stream B)
 
 ```bash
