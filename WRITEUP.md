@@ -1,6 +1,6 @@
-# Do models know good design when they see it?
+# Spot the Designer, Ship the Slop
 
-*Team 59 · Design track · Frontier AI Evals hackathon, Dec 5 2026.*
+*Do models know good design when they see it? · Johnny Wangs (Team 59) · Design track · Frontier AI Evals hackathon, Dec 5 2026.*
 
 > **Status: results so far.** 60 kept pairs × 2 prompts × 2 orders × 2 judges = 480 model trials on Valkyrie,
 > plus three human labellers (`designer1`–`designer3`) on all 60 pairs. One pair that most labellers said has no design
