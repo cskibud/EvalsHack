@@ -218,7 +218,8 @@ def main() -> int:
     ap.add_argument("--variants", default=",".join(VARIANTS))
     ap.add_argument("--pairs", default="pilot", help="pilot | all | id1,id2,...")
     ap.add_argument("--workers", type=int, default=6)
-    ap.add_argument("--max-tokens", type=int, default=2048)
+    ap.add_argument("--max-tokens", type=int, default=8192,
+                    help="reasoning judges think first; 2048 cut off 10%% of pilot replies")
     ap.add_argument("--dry-run", action="store_true", help="print the number of calls and a token estimate")
     ap.add_argument("--mock", action="store_true", help="random JSON answers instead of model calls")
     a = ap.parse_args()
