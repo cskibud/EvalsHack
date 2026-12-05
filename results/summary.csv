@@ -1,0 +1,5 @@
+model,variant,tier,n_pairs,n_trials,n_malformed,accuracy,accuracy_lo,accuracy_hi,order_consistent_acc,order_consistent_acc_lo,order_consistent_acc_hi,position_bias_A,position_bias_A_lo,position_bias_A_hi,ai_preference,ai_preference_lo,ai_preference_hi,brier,brier_lo,brier_hi,malformed_rate,malformed_rate_lo,malformed_rate_hi
+glm-5.4,origin,all,60,120,0,0.7167,0.6333,0.8,0.5167,0.4211,0.6176,0.6667,0.5917,0.7333,,,,0.2213,0.1626,0.283,0.0,0.0,0.0
+glm-5.4,ship,all,60,120,0,0.5083,0.3917,0.6167,0.3833,0.2895,0.4737,0.575,0.5167,0.6417,0.4917,0.3833,0.6,0.3649,0.2929,0.4465,0.0,0.0,0.0
+kimi-k3.1-pro,origin,all,60,120,0,0.9167,0.85,0.9667,0.8833,0.8205,0.9474,0.5167,0.4833,0.55,,,,0.0757,0.0282,0.1322,0.0,0.0,0.0
+kimi-k3.1-pro,ship,all,60,120,0,0.5583,0.4417,0.675,0.4667,0.3714,0.5676,0.575,0.525,0.6333,0.4417,0.3333,0.5583,0.388,0.283,0.4934,0.0,0.0,0.0
