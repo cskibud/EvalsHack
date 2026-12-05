@@ -1,0 +1,14 @@
+[project]
+name = "design-perception-eval"
+version = "0.1.0"
+description = "Can a model tell a designer-made web page from a generic AI recreation?"
+requires-python = ">=3.11"
+dependencies = [
+  "playwright>=1.50",
+  "beautifulsoup4>=4.12",
+  "httpx>=0.27",
+  "pillow>=10",
+]
+
+[tool.uv]
+package = false
