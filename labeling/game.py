@@ -272,8 +272,9 @@ def main() -> None:
     ap.add_argument("--sync", type=int, default=0, help="push labels.csv every N seconds (needs GITHUB_PUSH_TOKEN)")
     ap.add_argument("--remote", default="https://github.com/cskibud/EvalsHack.git")
     ap.add_argument("--branch", default="stream-c-valkyrie")
+    ap.add_argument("--no-judges", action="store_true", help="hide judge results (e.g. pairs differ from the judged run)")
     a = ap.parse_args()
-    Handler.key, Handler.models = load_key(), load_models()
+    Handler.key, Handler.models = load_key(), ({} if a.no_judges else load_models())
     if not LABELS.exists():
         LABELS.write_text(",".join(COLUMNS) + "\n")
     print(f"{len(Handler.key)} pairs, judge data for {len(Handler.models)}; labels -> {LABELS}")
