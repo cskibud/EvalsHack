@@ -1,0 +1,139 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+p: Rozwiązania
+p: Realizacje
+p: Insighty
+p: O nas
+p: Shopify Plus
+p: Kontakt
+p: Umów rozmowę
+p: Design
+p: Architektura e-commerce
+p: Kreacja i UX Design
+p: Build
+p: Wdrożenie i rozwój Shopify
+p: Konfiguracja Shopify POS
+p: Migracja do Shopify
+p: Grow
+p: Optymalizacja konwersji
+p: Płatne kampanie reklamowe
+p: E-mail i SMS marketing
+[IMAGE 0]
+h1: Wiodąca agencja Shopify Plus w Polsce
+p: Nasza firma
+h2: Wnosimy świeżość do świata e-commerce
+p: Brand to niezależna agencja e-commerce. Pomagamy markom DTC i omnichannel tworzyć wyjątkowe doświadczenia zakupowe online. Specjalizujemy się w budowie i rozwoju sklepów na platformie Shopify.
+p: Stawiamy na bliską współpracę i indywidualne podejście. Wierzymy, że kreatywność i jakość zawsze zaczynają się od ludzi.
+[IMAGE 1]
+p: Umów się na rozmowę
+[IMAGE 2]
+[IMAGE 3]
+h3: Gabriella
+p: Polska marka dziewiarska, która od 30 lat łączy rzemiosło z modą.
+p: Branża
+p: Fashion & Apparel
+p: Platform Migration
+[IMAGE 4]
+[IMAGE 5]
+h3: Purely Athletics
+p: Suplementy dla sportowców tworzone z obsesyjną dbałością o jakość.
+p: Health & Beauty
+p: New Build
+h2: Pracujemy z Tobą na każdym etapie
+p: Łączymy strategię, design, technologię i marketing, aby móc w pełni wspierać marki konsumenckie.
+p: 01
+p: Planujemy, projektujemy i dobieramy odpowiednie technologie, aby e-commerce stał się skutecznym i rentownym kanałem sprzedaży.
+p: 02
+p: Tworzymy nowe sklepy na Shopify, przenosimy je z innych platform i przebudowujemy istniejące wdrożenia, przygotowując je do rozwoju.
+p: 03
+p: Optymalizujemy sklepy Shopify i prowadzimy działania digital marketingowe, aby poprawiać wyniki całego biznesu.
+p: Fashion & Apparel – Food & Beverage – Health & Beauty – Home & Furniture – Jewelry & Accessories – Entertainment –
+p: Przewaga
+h2: Sklep internetowy to dopiero początek
+p: W modelu DTC marka bezpośrednio odpowiada za doświadczenie klienta. To oznacza, że własny sklep przestaje być tylko kanałem sprzedaży, a staje się miejscem budowania relacji z klientami. To filozofia, która stoi za każdym sklepem, który tworzymy na Shopify.
+p: Utrzymanie relacji wymaga spójnych działań w obrębie całej ścieżki zakupowej. Dlatego oprócz działań związanych z Shopify, wspieramy marki również w marketingu.
+[IMAGE 6]
+[IMAGE 7]
+p: Zobacz nasze realizacje
+p: (15)
+p: 1/
+p: 21
+p: 5,0
+link: Shopify Partner Directory
+h3: "Brand did an amazing job with our new Shopify site for Purely Athletics. They took our vision and turned it into a high-quality, fast, and clean store"
+p: 2/
+h3: “They designed our Shopify redesign and handled the migration from our previous platform. Thanks to their strong skills and clear communication, I’ve never had any issues.”
+p: 3/
+h3: “Brand built a great custom feature/product selector for our store. They were quick and thorough, and sent very clear instructions for implementation.”
+h4: Juve Naturals
+p: 4/
+h3: “Strona wyszła świetnie — od strony technicznej wszystko dopięte na ostatni guzik, zarówno frontend, jak i backend. Na duży plus, że można było na nich liczyć: pisaliśmy, oni odpisywali szybko, a poprawki nanosili od ręki.”
+h4: Bio Medical Pharma
+p: 5/
+h3: “So so happy with the contact from the start. We needed a subscription for our store. They helped us with the vision, with the tweaks and to make sure everything was working well in lightning speed.”
+h4: Theey
+p: 6/
+h3: “We are very happy with the quality and speed of the work completed by Brand. They built us a custom theme to our designer's specs in about 1 month and it looks great.”
+h4: Alpha Bidet
+p: 7/
+h3: “What we especially value is that they truly understand our business and actively propose solutions that are aligned with it. Their strategic input and hands-on execution were instrumental in our successful transition to Shopify.”
+h4: myLINE
+p: 8/
+h3: “Brand supported us through a full Shopify store migration: they advised on solution choices, verified data and integrations, kept the schedule, and safeguarded quality.”
+h4: Primabiotic
+p: 9/
+h3: “They set up our store on Shopify and saved our theme after a poor job done by the previous company. They did an outstanding job, which has allowed us to grow.”
+h4: Ed Red
+p: 10/
+h3: “Brand went beyond simply building our website — they laid the digital foundation for our business. Their deep understanding of both the technical details and our brand vision brought to life a smooth, intuitive shopping experience.”
+h4: Mother of Gut
+p: 11/
+h3: “Working with this web developer was a great experience. They are professional, responsive, and really know Shopify inside and out. All tasks were completed on time and the results exceeded my expectations.”
+h4: Beller
+p: 12/
+h3: “The team delivers fast, communicates clearly, and always provides great quality. Highly recommended if you're looking for a reliable Shopify partner who goes beyond coding.”
+h4: Hugup
+p: 13/
+h3: “Dominik has a deep understanding of business needs, offers optimal technical solutions, and independently resolves any challenges that arise. Communication with him is exemplary.”
+h4: Fonobo
+p: 14/
+h3: “Their team implemented the option to easily switch from a one-time purchase to a subscription directly in the cart and checkout. The process was smooth, communication was clear, and the solution works flawlessly.”
+h4: Nutridome
+p: 15/
+h3: “Their communication is seamless, they deliver fast without compromising on detail, and their professionalism stands out. It's rare to find an agency that you can trust so completely.”
+h4: Underhance
+p: 16/
+h3: “They are the perfect example of an ideal partner in the creation and management of online stores. Their professionalism and availability are of the highest standard.”
+h4: Lavu
+p: 17/
+h3: “We chose Brand for their years of experience in building Shopify stores and providing e-commerce consulting for successful brands. For us, it was a perfect match.”
+h4: MOST Elements
+p: 18/
+h3: “After several years of working together, I can confidently say we're very happy with the cooperation. The team is extremely helpful and takes a comprehensive approach to every project.”
+h4: Ekogram
+p: 19/
+h3: “Great, direct communication and business understanding — technology should serve business goals, not the other way around, and unfortunately that had not always been clear with other providers.”
+h4: Your KAYA
+p: 20/
+h3: “From the very beginning, the team demonstrated a deep understanding of our brand vision and e-commerce goals. They were proactive in their approach, offering valuable insights on UX/UI design and overall customer experience.”
+
+Images:
+IMAGE 0: https://framerusercontent.com/images/JrxJhZCpPE4fBC1Xq9106aorRA.jpg?width=1280&height=720  (alt: Zbliżenie na nadgarstek modelki z nałożonymi na siebie złotymi bransoletkami)
+IMAGE 1: https://framerusercontent.com/images/s4UYxjrtJwSa9zfFSwj4zf2w.png?width=128&height=128  (alt: Portret konsultanta Brand)
+IMAGE 2: https://framerusercontent.com/images/Nq1eoaroPKn44lDcJKG79BH7Q.jpg?width=1500&height=1080  (alt: Dłoń ze złotą bransoletką oparta o czerwone rajstopy Gabriella obok torebki w pepitkę)
+IMAGE 3: https://framerusercontent.com/images/Ym59ektBUfMbsGvww7giGo87c0I.jpg?width=1502&height=1077  (alt: Sklep internetowy Gabriella z listą bestsellerowych rajstop)
+IMAGE 4: https://framerusercontent.com/images/dmnEwaOij2z7nXep2ttyxFrRJiI.jpg?width=1500&height=1080  (alt: Rozmyty ruchem portret sportowca ze zdjęcia kampanijnego Purely Athletics)
+IMAGE 5: https://framerusercontent.com/images/RCMoqApDwYllZxrrnpXlQtPOi7U.jpg?lossless=1&width=1500&height=1072  (alt: Karta produktu Sleep & Recovery Tonic w sklepie Purely Athletics z opcją subskrypcji)
+IMAGE 6: https://framerusercontent.com/images/G6aEeMY06tlbSFOZATBNUL6SQo.jpg?width=2000&height=2000  (alt: Dwie kobiety biegnące przez łąkę pełną mniszków, trzymając się za ręce)
+IMAGE 7: https://framerusercontent.com/images/rLczuBoSG6SBmeCYESPgulzCS8Q.png?width=512&height=512  (alt: Sygnet Mother of Gut)

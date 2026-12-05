@@ -1,0 +1,34 @@
+{
+  "pair_id": "futureagi-com",
+  "url": "https://futureagi.com/",
+  "page_type": "ai",
+  "brand": "futureagi",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 15453,
+    "captured_height": 8000,
+    "blank_fraction": 0.19
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:14:02",
+    "usage": {
+      "prompt_tokens": 1573,
+      "total_tokens": 9216,
+      "completion_tokens": 7643,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 3339,
+    "captured_height": 3339,
+    "blank_fraction": 0.14
+  },
+  "length_ratio": 0.42,
+  "kept": false,
+  "qa_notes": "length ratio 0.42"
+}

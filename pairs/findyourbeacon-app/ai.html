@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Find your financial independence date</title>
+<style>
+  :root {
+    --ink: #0e1420;
+    --ink-soft: #3c4657;
+    --muted: #6b7688;
+    --line: #e3e7ee;
+    --bg: #ffffff;
+    --bg-alt: #f6f8fb;
+    --accent: #0f5c4d;
+    --accent-soft: #e6f2ee;
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    width: 1120px;
+    max-width: calc(100% - 96px);
+    margin: 0 auto;
+  }
+
+  /* ---------- Nav ---------- */
+  header.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+  }
+
+  .brand {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .brand .dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color .15s ease;
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+
+  .nav-links a.cta {
+    background: var(--ink);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  .nav-links a.cta:hover { background: var(--accent); color: #fff; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 96px 0 84px;
+    background:
+      radial-gradient(1000px 460px at 78% -10%, #eaf3ef 0%, rgba(234,243,239,0) 70%),
+      var(--bg);
+  }
+
+  .hero .wrap { max-width: 860px; }
+
+  .hero h1 {
+    font-size: 58px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+    margin-bottom: 26px;
+  }
+
+  .hero p.lead {
+    font-size: 20px;
+    color: var(--ink-soft);
+    margin-bottom: 18px;
+    max-width: 720px;
+  }
+
+  .hero p.note {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 640px;
+    padding-left: 16px;
+    border-left: 3px solid var(--accent-soft);
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 38px;
+  }
+
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    transition: all .18s ease;
+  }
+
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: #0b473b; }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+  .btn-ghost:hover { border-color: var(--ink); }
+
+  /* ---------- Section basics ---------- */
+  section { padding: 88px 0; }
+  section.alt { background: var(--bg-alt); }
+
+  h2 {
+    font-size: 38px;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+
+  h3 {
+    font-size: 21px;
+    letter-spacing: -0.015em;
+    font-weight: 650;
+    margin-bottom: 10px;
+  }
+
+  .section-intro {
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 700px;
+    margin-bottom: 52px;
+  }
+
+  /* ---------- Three inputs ---------- */
+  .three-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 34px 30px;
+    transition: box-shadow .2s ease, transform .2s ease;
+  }
+
+  .card:hover {
+    box-shadow: 0 18px 40px -22px rgba(14,20,32,0.28);
+    transform: translateY(-2px);
+  }
+
+  .card p { color: var(--ink-soft); font-size: 16px; }
+
+  .step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  /* ---------- Enter details ---------- */
+  .details-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  .details-block p { color: var(--ink-soft); font-size: 17px; margin-bottom: 16px; }
+
+  .disclaimer {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px 24px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  /* ---------- Features ---------- */
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+  }
+
+  .feature {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 30px 28px;
+  }
+
+  .feature .label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .feature p { color: var(--ink-soft); font-size: 15.5px; }
+
+  .feature-note {
+    margin-top: 40px;
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 780px;
+  }
+
+  /* ---------- Stats ---------- */
+  .stats-head { max-width: 780px; margin-bottom: 54px; }
+  .stats-head p { font-size: 18px; color: var(--ink-soft); margin-top: 14px; }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+  }
+
+  .stat {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stat img {
+    width: 100%;
+    display: block;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg-alt);
+  }
+
+  .stat .stat-body { padding: 26px 28px 30px; }
+
+  .stat .big {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+
+  .stat .big-num {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .stat p { color: var(--ink-soft); font-size: 15.5px; }
+
+  .quote {
+    margin-top: 26px;
+    background: var(--ink);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 30px 34px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .quote p { font-size: 17px; color: #dfe4ec; }
+  .quote .who { font-weight: 600; color: #fff; font-size: 16px; }
+
+  /* ---------- FAQ ---------- */
+  .faq-list { max-width: 860px; }
+
+  .faq-item {
+    border-top: 1px solid var(--line);
+    padding: 26px 0;
+  }
+  .faq-item:last-child { border-bottom: 1px solid var(--line); }
+
+  .faq-item h3 { margin-bottom: 8px; font-size: 18px; }
+  .faq-item p { color: var(--ink-soft); font-size: 16px; }
+
+  .faq-item a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  /* ---------- Final CTA ---------- */
+  .final-cta {
+    background: var(--ink);
+    color: #fff;
+    padding: 96px 0;
+    text-align: center;
+  }
+
+  .final-cta h2 { color: #fff; margin-bottom: 32px; }
+
+  .final-cta .btn-primary { background: #fff; color: var(--ink); }
+  .final-cta .btn-primary:hover { background: var(--accent-soft); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: #fff;
+    border-top: 1px solid var(--line);
+    padding: 48px 0;
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .footer-links a:hover { color: var(--accent); }
+
+  .footer-brand {
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .footer-brand .dot {
+    width: 9px; height: 9px; border-radius: 50%; background: var(--accent);
+  }
+
+  @media (max-width: 980px) {
+    .three-grid, .feature-grid, .stats-grid, .details-block { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 42px; }
+    .nav-links { gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="dot"></span>Brand</a>
+    <ul class="nav-links">
+      <li><a href="#how-it-works">How it works</a></li>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#login">Log in</a></li>
+      <li><a class="cta" href="#get-your-date">Get your date</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Find your financial independence date.</h1>
+    <p class="lead">A transparent FI date based on the assumptions you choose. Adjust your inputs, compare scenarios, and see how each choice shapes your path.</p>
+    <p class="note">Create a private dashboard in ~2 minutes. No advisor access required. Private by design—your inputs aren’t shared with an advisor or broker.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#get-your-date">Get your date</a>
+      <a class="btn btn-ghost" href="#how-it-works">How it works</a>
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works" class="alt">
+  <div class="wrap">
+    <h2>Three inputs. One clear plan.</h2>
+    <div class="three-grid" style="margin-top:44px;">
+      <div class="card">
+        <div class="step-num">1</div>
+        <h3>Set your starting point.</h3>
+        <p>Enter the assets you can invest, your annual spending, and the amount you save. Every input stays visible.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">2</div>
+        <h3>Choose your assumptions.</h3>
+        <p>Adjust returns and withdrawal rate, then compare the paths they create without hiding the math.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">3</div>
+        <h3>See your next move.</h3>
+        <p>Get your FI date, the number behind it, and a plan you can revisit as your life and portfolio change.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dashboard">
+  <div class="wrap">
+    <div class="details-block">
+      <div>
+        <h2>Enter your details. Receive your date.</h2>
+        <p>Adjust assumptions and compare scenarios. The model recalculates instantly, with every input and result visible.</p>
+      </div>
+      <div>
+        <div class="disclaimer">
+          Illustrative only—not financial advice. This model assumes constant nominal returns and reflects the inputs you choose.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Built for the whole plan</div>
+    <h2>Go beyond your FI date.</h2>
+    <p class="section-intro">Track the trend, test the choices in front of you, and see how your retirement income could work over time.</p>
+
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="label">Scenario planner</div>
+        <h3>Test the choices in front of you.</h3>
+        <p>Compare a baseline with the decisions you are considering—from saving more to retiring sooner—without losing sight of your original plan.</p>
+      </div>
+      <div class="feature">
+        <div class="label">Net worth history</div>
+        <h3>See your progress take shape.</h3>
+        <p>Log account snapshots and follow the assets, liabilities, and long-term trend behind your number.</p>
+      </div>
+      <div class="feature">
+        <div class="label">Withdrawal runway</div>
+        <h3>Model retirement beyond day one.</h3>
+        <p>See projected withdrawals, portfolio value, and retirement cash flow over time—not just the date you first reach financial independence.</p>
+      </div>
+      <div class="feature">
+        <div class="label">Government benefits</div>
+        <h3>Include the full retirement picture.</h3>
+        <p>Bring Beacon's country estimate for government retirement benefits into your FI calculation and retirement cash-flow view.</p>
+      </div>
+      <div class="feature">
+        <div class="label">Retire by…</div>
+        <h3>Turn a target date into a saving plan.</h3>
+        <p>Choose the age or date that matters to you, then see the monthly saving it could take to get there.</p>
+      </div>
+    </div>
+
+    <p class="feature-note">Illustrative planning tools only. Government-benefit estimates are not financial advice or a guarantee of future benefits.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats-head">
+      <h2>The numbers that matter to people who've earned them</h2>
+      <p>Beacon users are serious about their money. They've built real wealth and they want to know what it means. These are the results they see when they use Beacon.</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat">
+        <img src="https://findyourbeacon.app/images/Beacon-Stat-1.png" alt="Screenshot of the Beacon dashboard showing transparent calculations">
+        <div class="stat-body">
+          <div class="big-num">2X</div>
+          <div class="big">Years earlier than expected</div>
+          <p>Average surprise when users see their actual number. Based on surveyed Beacon users.</p>
+        </div>
+      </div>
+      <div class="stat">
+        <img src="https://findyourbeacon.app/images/Beacon-Stat-2.png" alt="Screenshot of the Beacon dashboard showing transparent calculations">
+        <div class="stat-body">
+          <div class="big">Transparent calculations</div>
+          <p>Every assumption visible, every number traceable.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quote">
+      <p>- Alicia Brown</p>
+      <div class="who">2X Canadian Olympian</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2>Clear answers before you model your date.</h2>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><a href="#">private net worth tracker with no bank sync</a></h3>
+      </div>
+      <div class="faq-item">
+        <p>No. Beacon is a deterministic modeling and record-keeping tool. It is not financial, investment, tax, legal, or retirement planning advice.</p>
+      </div>
+      <div class="faq-item">
+        <p>Beacon is for people who want to manually track investable assets, test financial independence assumptions, and understand how savings, spending, returns, and withdrawal rate affect a projected FI date.</p>
+      </div>
+      <div class="faq-item">
+        <p>Beacon calculates an FI target by dividing annual spending by the withdrawal rate, then projects current investable assets plus ongoing savings at the expected return until that target is reached.</p>
+      </div>
+      <div class="faq-item">
+        <p>Investable assets are assets that can realistically support future spending, such as cash, taxable investments, retirement accounts, and other liquid or income-producing investments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="get-your-date" class="final-cta">
+  <div class="wrap">
+    <h2>Replace uncertainty with a date.</h2>
+    <a class="btn btn-primary" href="#get-your-date">Get your date</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><span class="dot"></span>Brand</div>
+    <ul class="footer-links">
+      <li><a href="#">About</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms of Service</a></li>
+      <li><a href="#">Contact Us</a></li>
+      <li><a href="#">Beacon on LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

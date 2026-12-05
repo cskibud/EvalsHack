@@ -1,0 +1,163 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: tools
+Navigation links: 5.0 stars from 105 ratings on Google Play, Skip the demo, How was your week?, EN, DE
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+p: Brand
+h1: A calm habit tracker Your whole week, on one screen.
+p: Mark what you did and move on. No streaks to break. No guilt.
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+p: No account · Privacy first · Free with three habits, no subscription
+button: Week
+button: Today
+p: Saturday, December 5, 2026 · Week 49
+p: Go ahead, tap a cell. That’s the whole interaction. Week and Today are both real.
+p: Twenty themes. Pick one and the whole page follows, the phone above included.
+p: Aurora · Free
+p: It’s week 49. Two days of this week are still open.
+p: The day, up close
+h2: One screen for the day .
+p: For everyone who has installed a habit tracker, then deleted it a week later.
+p: No tabs, no dashboards, no daily summaries. Glance at the week Monday morning, then get on with your day.
+link: Try the Today list in the phone above.
+p: Pick a color for a habit. It stays that color in every theme.
+p: Mon Tue Wed Thu Fri Sat Sun
+p: Once a day Tap and the cell fills. Miss one and the cell simply stays empty.
+p: A daily target Three glasses a day: each tap fills the cell a step further. A good day can run past the target if you let it: a quiet 4, never a demand.
+p: At most Cutting back is a goal too: at most one a day. Days inside the limit fill; one day over turns a soft gray.
+p: The three sample weeks are live, tap a day or two.
+h3: How it works
+h4: Add a few habits.
+p: Name and color are enough. Goals, amounts and reminders come when you need them.
+h4: Tap the days you did them.
+p: A tap a day is the whole job. Missed yesterday? Fill it in over coffee, the week stays open to edits.
+h4: See the whole week at a glance.
+p: One row per habit, seven columns. One look and you know where the week stands; the app leaves the rest of your day alone.
+p: No streaks, no guilt
+h2: A missed day is just a gap. Not a reset.
+p: Streaks turn habit tracking into a game you can lose. A perfect run, until one day gets in the way, and suddenly stopping feels smarter than carrying on.
+h3: With a streak counter
+p: Streak 4 · 2 days lost
+li: A chain you can break
+li: Miss one day, back to zero
+li: Skip today, start fresh tomorrow
+li: Pressure dressed up as progress
+h3: With Brand
+p: This week 6/7 · nothing lost
+li: Your whole week on one screen
+li: A missed day stays a calm gap
+li: Pick up wherever you left off
+li: Steady progress that actually stays
+p: Try it: tap a day and see what each side makes of the gap.
+p: Reading · every day
+li: Empty: missed
+li: Stroke: deliberately skipped
+p: Wednesday just stays empty. No reset, no red, no counter falling to zero. Habits form over weeks, not in a perfect chain, and one day does not erase the ones behind it.
+p: Sick, traveling, just resting? Mark the day as skipped: a quiet stroke shows it was a rest day, not a missed one, and the reminder pauses. A standing rest day works too: no gym on Fridays, set it once, and every Friday rests on its own.
+h3: The other direction
+p: Some habits are about less, not more.
+p: Coffee · at most 1 a day
+p: Flip the goal direction to At most: 1 coffee a day, takeout on 2 days a week at most. At or under the limit counts as a win. A day over just dims a little, never red, never a punishment.
+p: Study
+p: People who see their broken streak carry on measurably less often afterwards. It hits hardest when they blame themselves for the lapse.
+link: On or Off Track: How (Broken) Streaks Affect Consumer Decisions
+figcaption: Review
+p: “I’ve tried a lot of habit trackers, but Brand is the first one that actually feels calm instead of stressful.”
+link: Google Play
+p: The problem is the mechanic, never you.
+link: The longer story Why I built a habit tracker without streaks, sources included.
+link: The Streak Graveyard Bury your broken streak. It gets a proper eulogy.
+p: A year where nothing resets to zero.
+figcaption: Read
+figcaption: Walk
+figcaption: Drink water
+p: Three habits, a year each, one column per week. Every gap is still on the page, and so is every day around it.
+p: Weekly reflection
+h2: Tracking is easy. Reflection is the hard part.
+p: Habit trackers count what you did. Brand asks what it meant .
+p: When the week ends, one unhurried screen waits before the next one starts. The questions never change.
+p: Less “I tracked my habits,” more “here’s what my week was actually like.”
+p: A weekly ritual, written by you, for you. No grade at the end, just an honest look back, nothing to catch up on, and never a blank page.
+[IMAGE 3]
+[IMAGE 4]
+figcaption: Three questions, two minutes
+p: Call-center trainees who closed each day with fifteen minutes of written reflection scored 23 percent better on the final test than the group that spent the time on more practice.
+link: Learning by Thinking: How Reflection Can Spur Progress Along the Learning Curve
+p: See it in action
+h2: A look inside.
+p: Real screens, not renderings. Any of them opens full size. The reflection screen itself is up top.
+[IMAGE 5]
+[IMAGE 6]
+figcaption: The weekly grid
+[IMAGE 7]
+[IMAGE 8]
+figcaption: One habit, all year
+[IMAGE 9]
+[IMAGE 10]
+figcaption: Twenty themes
+[IMAGE 11]
+figcaption: Weekly stats Pro
+figcaption: Every week you wrote
+link: The app in 28 seconds
+p: On your home screen
+h2: Check off without opening the app.
+p: Five widgets put Brand on your home screen: the week grid, a single habit row, the Today checklist, a clock that carries the habits you pick and a history heatmap. Three of them sit here, rebuilt like the phone above. Widgets are Android-only for now.
+p: Go ahead and tap: the grid and the clock check off today’s cell. Theme, background, clock design and wallpaper are all set right here in the little control rail.
+button: Clock and history
+button: Week grid
+li: In view
+figcaption: The clock keeps real time and carries your pick, the heatmap rests
+figcaption: The week grid, today’s column checks off
+p: Theme
+p: Background
+p: Straight from the app: 0% is the solid card, 100% removes it entirely. Applies to all widgets.
+p: Clock design
+button: Plain
+button: Mono
+button: Minimal
+button: Hands
+button: Classic
+button: Stack
+p: One clock widget, six clocks. The choice also changes its shape: a band or a square, both in the widget’s top left.
+p: Wallpaper
+p: The wallpaper from the mockups, in all twenty themes, with or without the seven-dot mark at the bottom.
+link: Wallpaper with the logo
+link: Wallpaper without the logo
+p: Privacy by design
+h2: Your week is yours, and it stays yours.
+p: Open it and it runs, instantly and offline.
+p: No account. No server. No sync.
+p: There is simply nothing to sync, nowhere of mine for it to go.
+p: Stays with you
+li: Your habits
+li: Notes & reflections
+li: Your whole history
+p: Leaves it · anonymous
+li: Crash reports → Sentry EU servers, can be turned off
+li: Buying Pro → RevenueCat purchase validation
+p: Independently checked
+
+Images:
+IMAGE 0: https://sevengrid.app/assets/badges/app-store-black.svg  (alt: Download on the App Store)
+IMAGE 1: https://sevengrid.app/assets/badges/google-play-black.png  (alt: Get it on Google Play)
+IMAGE 2: https://sevengrid.app/assets/badges/qr-get-en.svg  (alt: QR code for your phone: opens the App Store or Google Play)
+IMAGE 3: https://sevengrid.app/assets/screens/reflection.webp  (alt: A saved weekly reflection in the app: the three answers, a mood scale from heavy to light, and that week's entries with their amounts and durations.)
+IMAGE 4: https://sevengrid.app/assets/screens/reflection.light.webp  (alt: A saved weekly reflection in the app: the three answers, a mood scale from heavy to light, and that week's entries with their amounts and durations.)
+IMAGE 5: https://sevengrid.app/assets/screens/grid.webp  (alt: The weekly grid screen in Brand.)
+IMAGE 6: https://sevengrid.app/assets/screens/grid.light.webp  (alt: The weekly grid screen in Brand.)
+IMAGE 7: https://sevengrid.app/assets/screens/detail.webp  (alt: A habit detail screen with its year heatmap.)
+IMAGE 8: https://sevengrid.app/assets/screens/detail.light.webp  (alt: A habit detail screen with its year heatmap.)
+IMAGE 9: https://sevengrid.app/assets/screens/themes.webp  (alt: The theme catalog, with the light, dark and OLED families.)
+IMAGE 10: https://sevengrid.app/assets/screens/themes.light.webp  (alt: The theme catalog, with the light, dark and OLED families.)
+IMAGE 11: https://sevengrid.app/assets/screens/stats.webp  (alt: The weekly stats screen: one bar per weekday, one row per habit.)

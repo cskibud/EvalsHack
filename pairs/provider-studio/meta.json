@@ -7,7 +7,7 @@
   "original": {
     "page_height": 13084,
     "captured_height": 8000,
-    "blank_fraction": 0.22
+    "blank_fraction": 0.19
   },
   "ai": {
     "generator": "deepseek-v4.1-flash",
@@ -24,11 +24,13 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 13257,
+    "page_height": 13310,
     "captured_height": 8000,
     "blank_fraction": 0.27
   },
   "length_ratio": 1.0,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "Provider Studio",
+  "brand_stripped": false
 }

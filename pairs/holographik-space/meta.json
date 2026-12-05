@@ -24,11 +24,13 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 8500,
+    "page_height": 8565,
     "captured_height": 8000,
-    "blank_fraction": 0.19
+    "blank_fraction": 0.2
   },
   "length_ratio": 1.0,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "Holographik Space",
+  "brand_stripped": false
 }

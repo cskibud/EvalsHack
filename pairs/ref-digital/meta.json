@@ -1,0 +1,36 @@
+{
+  "pair_id": "ref-digital",
+  "url": "https://ref.digital/",
+  "page_type": "agency",
+  "brand": "ref",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 4421,
+    "captured_height": 4421,
+    "blank_fraction": 0.28
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:15:04",
+    "usage": {
+      "prompt_tokens": 1761,
+      "total_tokens": 8193,
+      "completion_tokens": 6432,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 3347,
+    "captured_height": 3347,
+    "blank_fraction": 0.32
+  },
+  "length_ratio": 0.76,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Ref Digital",
+  "brand_stripped": false
+}

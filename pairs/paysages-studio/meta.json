@@ -1,0 +1,14 @@
+{
+  "pair_id": "paysages-studio",
+  "url": "https://paysages.studio/",
+  "page_type": "agency",
+  "brand": "paysages",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 19146,
+    "captured_height": 8000,
+    "blank_fraction": 0.93
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

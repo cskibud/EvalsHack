@@ -1,0 +1,597 @@
+{
+  "pair_id": "108-supply",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "v815",
+    "Web",
+    "Motion",
+    "Mockups",
+    "Visuals",
+    "Tools",
+    "Freebies",
+    "Pricing",
+    "Sign in Account All Access",
+    "Sign in"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "button",
+      "text": "Get the offer"
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Website templates"
+    },
+    {
+      "type": "p",
+      "text": "Motion templates"
+    },
+    {
+      "type": "p",
+      "text": "Visual stories"
+    },
+    {
+      "type": "h2",
+      "text": "Welcome to Brand"
+    },
+    {
+      "type": "p",
+      "text": "Your templates, visuals and tools in one place. Bought before? Use that email."
+    },
+    {
+      "type": "button",
+      "text": "Continue with Google"
+    },
+    {
+      "type": "p",
+      "text": "or"
+    },
+    {
+      "type": "button",
+      "text": "Send me a code"
+    },
+    {
+      "type": "h2",
+      "text": "Check your inbox"
+    },
+    {
+      "type": "p",
+      "text": "A 6-digit code is on its way to ."
+    },
+    {
+      "type": "button",
+      "text": "Use another email"
+    },
+    {
+      "type": "button",
+      "text": "Send again"
+    },
+    {
+      "type": "button",
+      "text": "Pick your creature This one"
+    },
+    {
+      "type": "h2",
+      "text": "And your name?"
+    },
+    {
+      "type": "button",
+      "text": "Continue That’s me"
+    },
+    {
+      "type": "h2",
+      "text": "Hey there , I'm Ariel"
+    },
+    {
+      "type": "p",
+      "text": "I make everything on Brand. Want an email when something new is out?"
+    },
+    {
+      "type": "button",
+      "text": "Yes, I'm in Count me in"
+    },
+    {
+      "type": "button",
+      "text": "Not now"
+    },
+    {
+      "type": "button",
+      "text": "Library"
+    },
+    {
+      "type": "button",
+      "text": "Account"
+    },
+    {
+      "type": "p",
+      "text": "Nothing here yet."
+    },
+    {
+      "type": "p",
+      "text": "What you buy with this email shows up here."
+    },
+    {
+      "type": "link",
+      "text": "hi@Brand.supply"
+    },
+    {
+      "type": "button",
+      "text": "Change creature"
+    },
+    {
+      "type": "button",
+      "text": "Email"
+    },
+    {
+      "type": "link",
+      "text": "Orders and invoices"
+    },
+    {
+      "type": "button",
+      "text": "Sign out"
+    },
+    {
+      "type": "link",
+      "text": "Delete account"
+    },
+    {
+      "type": "h2",
+      "text": "Pick your creature"
+    },
+    {
+      "type": "h2",
+      "text": "Your files"
+    },
+    {
+      "type": "h1",
+      "text": "Brand Supply: website templates for Astro, Webflow, Framer and Figma, and motion templates for Jitter"
+    },
+    {
+      "type": "link",
+      "text": "DVD Screensaver motion template is out Dec 4, 2026"
+    },
+    {
+      "type": "link",
+      "text": "Bento Two motion template is out Nov 26, 2026"
+    },
+    {
+      "type": "link",
+      "text": "Sweep Carousel motion template is out Nov 19, 2026"
+    },
+    {
+      "type": "link",
+      "text": "All notes"
+    },
+    {
+      "type": "link",
+      "text": "Dec 4 DVD Screensaver motion template is out"
+    },
+    {
+      "type": "h2",
+      "text": "Brand Supply makes templates and tools for designers. Good starting points for your next website a client pitch a product launch your portfolio a new brand a launch reel a slow Sunday your next website, a client pitch, a product launch, your portfolio, a new brand, a launch reel, a slow Sunday , carefully made and ready to make your own."
+    },
+    {
+      "type": "p",
+      "text": "Used by designers at"
+    },
+    {
+      "type": "h2",
+      "text": "Most picked. And a few favourites."
+    },
+    {
+      "type": "link",
+      "text": "DVD Screensaver New Jitter"
+    },
+    {
+      "type": "link",
+      "text": "View"
+    },
+    {
+      "type": "link",
+      "text": "Buy"
+    },
+    {
+      "type": "link",
+      "text": "Bailey Hart Astro Webflow Framer Figma"
+    },
+    {
+      "type": "link",
+      "text": "Helios Solar Astro Webflow Framer Figma"
+    },
+    {
+      "type": "link",
+      "text": "People Work™ Astro Webflow Framer Figma"
+    },
+    {
+      "type": "link",
+      "text": "Oak stand iPhone 17 Pro"
+    },
+    {
+      "type": "link",
+      "text": "Oak stand"
+    },
+    {
+      "type": "link",
+      "text": "Open"
+    },
+    {
+      "type": "link",
+      "text": "Carousel Collection One New Collection Jitter"
+    },
+    {
+      "type": "link",
+      "text": "Carousel Collection One"
+    },
+    {
+      "type": "link",
+      "text": "Unfolded Orbit Jitter"
+    },
+    {
+      "type": "link",
+      "text": "Pyramid Stack Jitter"
+    },
+    {
+      "type": "link",
+      "text": "View all"
+    },
+    {
+      "type": "h2",
+      "text": "Mockup Gem Your design in a real photo"
+    },
+    {
+      "type": "link",
+      "text": "Open Mockup Gem"
+    },
+    {
+      "type": "link",
+      "text": "Browse mockups"
+    },
+    {
+      "type": "h2",
+      "text": "It's all about the details. So you don't have to sweat them."
+    },
+    {
+      "type": "h3",
+      "text": "Built as a system"
+    },
+    {
+      "type": "p",
+      "text": "Colours, type and spacing are named variables, so you change the brand once and the whole file follows. In Jitter, the key settings sit in one place."
+    },
+    {
+      "type": "h3",
+      "text": "Made for the next person"
+    },
+    {
+      "type": "p",
+      "text": "Every layer has a name and the same order in every file, because someone opens it at 11 pm before a deadline."
+    },
+    {
+      "type": "h3",
+      "text": "Calm over clever"
+    },
+    {
+      "type": "p",
+      "text": "Motion that explains, not motion that shows off. No bounce, no glitter, nothing that looks dated in a month."
+    },
+    {
+      "type": "h3",
+      "text": "Who makes it"
+    },
+    {
+      "type": "p",
+      "text": "Brand Supply is made by Ariel Jędrzejczak, a designer with 15 years of client work behind him. If something's off, you'll hear back from him, not a support queue."
+    },
+    {
+      "type": "h2",
+      "text": "Kind words. 3,700+ templates in good hands."
+    },
+    {
+      "type": "li",
+      "text": "12 Featured on Webflow"
+    },
+    {
+      "type": "link",
+      "text": "25 Featured on Land-book"
+    },
+    {
+      "type": "link",
+      "text": "CEO, Pact workwithpact.com"
+    },
+    {
+      "type": "blockquote",
+      "text": "Ariel is a world-class designer, completely peerless in his abilities. I've led design teams for more than 10 years, and there's no one I trust more to see the future than him. His work with Brand Supply distills more than a decade of experience, beautifully packaged and perfectly documented."
+    },
+    {
+      "type": "link",
+      "text": "Designer davide.design"
+    },
+    {
+      "type": "blockquote",
+      "text": "I purchased Bailey Hart and I was super impressed. The fact that it just installed with steps and I can edit it with Claude blew my mind. 30 years as a designer, I've downloaded tons of products. I have to say your process stood out for me. Really great stuff!"
+    },
+    {
+      "type": "link",
+      "text": "Designer karmenjayne.com"
+    },
+    {
+      "type": "blockquote",
+      "text": "Quality template with a comprehensive component set. The documentation is excellent. Plenty of pages and module types, all strung together with a neat, minimalist style. I would definitely purchase from Brand again."
+    },
+    {
+      "type": "link",
+      "text": "Digital Designer, Framer Expert omikolajczak.com"
+    },
+    {
+      "type": "blockquote",
+      "text": "Your templates are always so thoughtfully put together. Brand.supply has become a little inspiration library for me. I often come back just to see what you're creating next!"
+    },
+    {
+      "type": "link",
+      "text": "President & CEO, TENTHS, Inc. tenths.com"
+    },
+    {
+      "type": "blockquote",
+      "text": "When it comes to studio-grade craft, Brand Supply is in a league of its own."
+    },
+    {
+      "type": "link",
+      "text": "Brand & Vision Partner, BrandFit brandfit.studio"
+    },
+    {
+      "type": "blockquote",
+      "text": "Ariel has an unmatched eye for detail. He brings designs to life with a level of quality that feels premium and enhances the overall experience, merging design, tech and motion to make templates feel like custom built experiences."
+    },
+    {
+      "type": "link",
+      "text": "Founder, while and for whileandfor.com"
+    },
+    {
+      "type": "blockquote",
+      "text": "I've worked with Ariel on several projects, and he brings thoughtful design, a great eye for detail and a collaborative approach to each one. He takes feedback on board and turns ideas into high converting & polished designs."
+    },
+    {
+      "type": "link",
+      "text": "Founder, Awaken Studio awakenstudio.nyc"
+    },
+    {
+      "type": "blockquote",
+      "text": "I've worked with Ariel on a few website projects, and I'm always impressed by what he can create from a single conversation. He has an exceptional eye, goes the extra mile on every detail, and is so easy to work with."
+    },
+    {
+      "type": "figcaption",
+      "text": "Erin Lipsman Head of CX & Retention, Fodzyme"
+    },
+    {
+      "type": "blockquote",
+      "text": "Ariel is one of the best designers I’ve ever worked with. He’s also extremely well-rounded: aside from his keen eye for design, he’s a pro at creating AI imagery, illustrations, animations, and video editing. I’ve partnered with him on web design, branding, social, email, and packaging, and I truly can’t think of a better creative partner!"
+    },
+    {
+      "type": "h2",
+      "text": "One payment. Own it all."
+    },
+    {
+      "type": "button",
+      "text": "Limited offer"
+    },
+    {
+      "type": "li",
+      "text": "Every Astro template, with the setup"
+    },
+    {
+      "type": "li",
+      "text": "Every website and motion template"
+    },
+    {
+      "type": "li",
+      "text": "Every Visual pack"
+    },
+    {
+      "type": "li",
+      "text": "Mockup Gem Pro included"
+    },
+    {
+      "type": "li",
+      "text": "Everything released later"
+    },
+    {
+      "type": "link",
+      "text": "Get All Access $399 Get All Access $399"
+    },
+    {
+      "type": "p",
+      "text": "Get 10% off your first template"
+    },
+    {
+      "type": "button",
+      "text": "Subscribe"
+    },
+    {
+      "type": "link",
+      "text": "Privacy"
+    },
+    {
+      "type": "link",
+      "text": "@Brand.supply"
+    },
+    {
+      "type": "button",
+      "text": "Your device Windows · 1440x900 Show me the grid Hide the grid"
+    },
+    {
+      "type": "link",
+      "text": "Diatype"
+    },
+    {
+      "type": "link",
+      "text": "Geist Mono"
+    },
+    {
+      "type": "h2",
+      "text": "Hi, I’m Ariel."
+    },
+    {
+      "type": "p",
+      "text": "I built Brand myself, evening after evening. It would mean a lot to know how it feels to you. I read every word."
+    },
+    {
+      "type": "button",
+      "text": "Your feedback would make my day Rate Brand"
+    },
+    {
+      "type": "button",
+      "text": "Black Friday · Everything 50% off Until Dec 1"
+    },
+    {
+      "type": "h2",
+      "text": "50% off until Dec 1, 1:08am"
+    },
+    {
+      "type": "link",
+      "text": "Browse all products"
+    },
+    {
+      "type": "button",
+      "text": "Welcome from Landbook · 10% off"
+    },
+    {
+      "type": "h2",
+      "text": "Hi, Landbook friend."
+    },
+    {
+      "type": "p",
+      "text": "Landbook holds 25 of my websites, so it is a special place for me. Thanks for coming over. Everything here is 10% off for you."
+    },
+    {
+      "type": "button",
+      "text": "Welcome from {name}"
+    },
+    {
+      "type": "h2",
+      "text": "Hi, {name} friend."
+    },
+    {
+      "type": "p",
+      "text": "I’m Ariel. I make everything here myself, so it means a lot that you found your way over. Leave your email and I’ll write now and then: new templates, freebies and what I’m working on. No spam."
+    },
+    {
+      "type": "h2",
+      "text": "Be the first to know."
+    },
+    {
+      "type": "p",
+      "text": "Leave your email and you’ll hear the day the next template is out. No spam."
+    },
+    {
+      "type": "h2",
+      "text": "Pay once. Keep it all."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=240&auto=format&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/049e1bd30f2e282b746512ef9ca70cc6d50c19c1-2000x1500.webp?w=240&auto=format&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=240&auto=format&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/f147dda3db9a45333bf99606f8e7fb34087c3c81-2000x1500.webp?w=240&auto=format&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=240&auto=format&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/53268b1fbe24b0e9863b4d31cbbf9f2a4640f076-2000x1500.webp?w=240&auto=format&q=75",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=1200&auto=format&q=80",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/ce1e64b1d280d1cef81d043fcef228edb24d377d-2880x2160.webp?w=1200&auto=format&q=80",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=1200&auto=format&q=80",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=1200&auto=format&q=80",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/4378b33e48c7be120ce1569741f170d8ffdac037-1600x1200.webp?w=700&auto=format&q=80",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/ptx8bthm/production/a51d351bf6393eefb7624bd54072089883ca0469-1600x1200.webp?w=700&auto=format&q=80",
+      "alt": ""
+    }
+  ]
+}

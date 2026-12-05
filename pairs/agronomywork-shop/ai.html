@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #faf9f7;
+    color: #1a1a1a;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; width: 100%; height: auto; }
+
+  /* Header */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 249, 247, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #e6e3de;
+  }
+  .nav {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 22px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand-mark {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .nav-links {
+    display: flex;
+    gap: 36px;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+  }
+  .nav-links a {
+    position: relative;
+    padding-bottom: 2px;
+    transition: opacity 0.2s ease;
+  }
+  .nav-links a:hover { opacity: 0.55; }
+
+  /* Hero */
+  .hero {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 24px 48px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .hero-img {
+    background: #ece9e4;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+  }
+  .hero-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .hero-img:hover img { transform: scale(1.03); }
+
+  /* Product section */
+  .product {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 80px 48px;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .product.reverse { grid-template-columns: 1fr 1.15fr; }
+  .product.reverse .product-text { order: 2; }
+  .product.reverse .product-media { order: 1; }
+
+  .product-media {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .product-media img {
+    background: #ece9e4;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  .product-text {
+    position: sticky;
+    top: 120px;
+  }
+  .product-text h2 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  .price {
+    font-size: 16px;
+    color: #6b6660;
+    margin-bottom: 28px;
+    letter-spacing: 0.01em;
+  }
+  .product-text p.desc {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #3a3733;
+    max-width: 440px;
+    margin-bottom: 16px;
+  }
+  .buy {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 14px 40px;
+    background: #1a1a1a;
+    color: #faf9f7;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: 1px solid #1a1a1a;
+    transition: background 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+  }
+  .buy:hover { background: transparent; color: #1a1a1a; }
+
+  /* Gallery strip */
+  .gallery {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 48px 80px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+  .gallery img {
+    background: #ece9e4;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+  .gallery img:nth-child(2) { grid-row: span 2; aspect-ratio: 3 / 4; }
+
+  /* Editorial */
+  .editorial {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 40px 48px 100px;
+  }
+  .editorial h2 {
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 48px;
+    line-height: 1.2;
+  }
+  .editorial .qa { margin-bottom: 40px; }
+  .editorial .qa h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: -0.01em;
+  }
+  .editorial .qa p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #4a4642;
+  }
+
+  /* Secondary products */
+  .secondary {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 48px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+  .secondary .item h2 {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  .secondary .item .desc {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #3a3733;
+    max-width: 400px;
+  }
+
+  /* Newsletter */
+  .newsletter {
+    background: #1a1a1a;
+    color: #faf9f7;
+    padding: 100px 48px;
+    text-align: center;
+  }
+  .newsletter .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #a8a29a;
+    margin-bottom: 16px;
+  }
+  .newsletter h2 {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .newsletter .sub {
+    font-size: 15px;
+    color: #b8b2aa;
+    margin-bottom: 40px;
+  }
+  .newsletter form {
+    display: flex;
+    max-width: 460px;
+    margin: 0 auto;
+    border-bottom: 1px solid #4a4642;
+  }
+  .newsletter input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #faf9f7;
+    font-size: 15px;
+    padding: 14px 4px;
+  }
+  .newsletter input::placeholder { color: #6b6660; }
+  .newsletter button {
+    background: transparent;
+    border: none;
+    color: #faf9f7;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 14px 4px;
+    transition: opacity 0.2s ease;
+  }
+  .newsletter button:hover { opacity: 0.6; }
+
+  /* Footer */
+  footer {
+    background: #1a1a1a;
+    color: #a8a29a;
+    border-top: 1px solid #2e2b28;
+    padding: 48px;
+  }
+  .footer-inner {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  .footer-brand {
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .footer-links {
+    display: flex;
+    gap: 28px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .footer-links a { transition: color 0.2s ease; }
+  .footer-links a:hover { color: #faf9f7; }
+
+  @media (max-width: 900px) {
+    .nav, .hero, .product, .gallery, .editorial, .secondary { padding-left: 20px; padding-right: 20px; }
+    .hero, .product, .secondary { grid-template-columns: 1fr; gap: 40px; }
+    .product.reverse .product-text, .product.reverse .product-media { order: initial; }
+    .product-text { position: static; }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+    .gallery img:nth-child(2) { grid-row: auto; aspect-ratio: 1 / 1; }
+    .nav-links { gap: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#" class="brand-mark">Brand</a>
+    <div class="nav-links">
+      <a href="#">Index</a>
+      <a href="#">Shop</a>
+      <a href="#">Newsletter</a>
+      <a href="#">Bag</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-img">
+    <img src="https://framerusercontent.com/images/NuVeLwnJL5f1FXnx04xV7Z2YQU.png?width=2000&height=2000" alt="">
+  </div>
+  <div class="hero-img">
+    <img src="https://framerusercontent.com/images/MGFeNz4pWk3ujiJwcE4Jv5bN5Y.jpg?width=2000&height=2000" alt="">
+  </div>
+</section>
+
+<section class="product">
+  <div class="product-media">
+    <img src="https://framerusercontent.com/images/j7HO55daMw6oCoDu0vfutymIwA.png?width=2000&height=2000" alt="">
+    <img src="https://framerusercontent.com/images/4wlOip0ZyCUNyYqJAzkGMJ7dA.png?width=2000&height=2000" alt="">
+  </div>
+  <div class="product-text">
+    <h2>Aerated Cotton Polo</h2>
+    <p class="price">$200</p>
+    <p class="desc">The Aerated Cotton Polo is 100% cotton. It's got tiny holes everywhere to help with breathability. Tonal embroidered logo on the chest. Single button. Hand-sewn in Los Angeles.</p>
+    <a href="#" class="buy">Add to Bag</a>
+  </div>
+</section>
+
+<section class="gallery">
+  <img src="https://framerusercontent.com/images/m4JXqSkM3LlNoKc1qjZy7Kkc.png?width=2000&height=2000" alt="">
+  <img src="https://framerusercontent.com/images/I60M5YmXhAvSANfC2uB4AEwSqI.png?width=1080&height=1440" alt="">
+  <img src="https://framerusercontent.com/images/oBwGvTd2uWWgLTsF31c30nfU8.jpg?width=1080&height=1440" alt="">
+  <img src="https://framerusercontent.com/images/Vk0sgPGhzAvfvO5ocwHBudYJP7I.png?width=2000&height=2000" alt="">
+  <img src="https://framerusercontent.com/images/7alQjCcVYrMjaW9DoZJl3VCwsMo.png?width=2000&height=2000" alt="">
+</section>
+
+<section class="product reverse">
+  <div class="product-text">
+    <h2>Spiritual Approach Towel</h2>
+    <p class="price">$56</p>
+    <p class="desc">Golf towel made from 100% woven terry cloth cotton. Extra absorbent. "Alignment" Consultations do not guarantee success.</p>
+    <a href="#" class="buy">Add to Bag</a>
+  </div>
+  <div class="product-media">
+    <img src="https://framerusercontent.com/images/6xMjiDTHfaGI3n9CeNA2yi2E.png?width=2000&height=2000" alt="">
+    <img src="https://framerusercontent.com/images/kxyYeaZAM9ancU7zC0AgSVrW0Y.png?width=2000&height=2000" alt="">
+  </div>
+</section>
+
+<section class="product">
+  <div class="product-media">
+    <img src="https://framerusercontent.com/images/C7fJlYWWI16diIns2LR6nQBn28.png?width=878&height=1098" alt="">
+  </div>
+  <div class="product-text">
+    <h2>Golf Brand© Hat</h2>
+    <p class="price">$64</p>
+    <p class="desc">5-panel rope hat made from 100% recycled nylon. Quick-adjust rope closure. Matching rope along the front of the base panel. Golf pencil holder. Pre-curved brim. Comes with an Brandshop pencil.</p>
+    <a href="#" class="buy">Add to Bag</a>
+  </div>
+</section>
+
+<section class="product reverse">
+  <div class="product-text">
+    <h2>S/S Heavyweight Work Shirt</h2>
+    <p class="price">$136</p>
+    <p class="desc">The Short Sleeve Work Shirt is a 100% cotton heavyweight mock neck.</p>
+    <p class="desc">Designed to last and get better with age. Hand-dyed and hand-sewn in Los Angeles. Chest pocket with a hidden tee holder (holds up to 3 tees).</p>
+    <a href="#" class="buy">Add to Bag</a>
+  </div>
+  <div class="product-media">
+    <img src="https://framerusercontent.com/images/NuVeLwnJL5f1FXnx04xV7Z2YQU.png?width=2000&height=2000" alt="">
+  </div>
+</section>
+
+<section class="editorial">
+  <h2>Tree Hat</h2>
+
+  <div class="qa">
+    <h3>Questions we asked before designing a golf shirt.</h3>
+    <p>Does a golf shirt need to be made of plastic?</p>
+    <p>Natural materials have almost completely been replaced by plastics and polyester in golf. Cotton can be soft, durable and breathable yet synthetic materials have become the de facto choice.</p>
+  </div>
+
+  <div class="qa">
+    <h3>Do you really need a traditional collar?</h3>
+    <p>So many things in golf are the way they are under the guise of ‘tradition’. The majority of golf courses still enforce a dress code but there’s more than one way to check that box.</p>
+  </div>
+
+  <div class="qa">
+    <h3>Can a shirt bring you joy?</h3>
+    <p>How can you design a shirt so that you’ll be excited to pull it out of the closet. While you can’t show off the neck label on the course, we wanted something to represent the hyper attention to detail. There’s something nice about a few tees fitting perfectly in your front pocket.</p>
+  </div>
+
+  <div class="qa">
+    <h3>Does everything need to be so obvious?</h3>
+    <p>How could anyone know what it’s for, if it doesn’t scream golf? Branding in golf today feels so over the top. Does it all need to be so on the nose? How about some subtlety?</p>
+  </div>
+
+  <div class="qa">
+    <h3>Shouldn’t a life-long sport have life-long products?</h3>
+    <p>It feels like so much of the industry is fixated on the latest trend &amp; churning out fast fashion for profit with cheap &amp; disposable products. What would the opposite approach look like?</p>
+  </div>
+</section>
+
+<section class="secondary">
+  <div class="item">
+    <h2>Unusual Lies Towel</h2>
+    <p class="desc">Golf towel made from 100% woven terry cloth cotton. Extra absorbent. Won’t improve your lies.</p>
+  </div>
+  <div class="item">
+    <h2>Brandshop Hat</h2>
+  </div>
+  <div class="item">
+    <h2>L/S Heavyweight Work Shirt</h2>
+    <p class="price">$172</p>
+    <p class="desc">100% cotton heavyweight long-sleeve mock neck. Cotton rib for mock neck collar and wrist cuffs. Chest pocket with a hidden tee holder (holds up to 3 tees). Slightly curved hem to make it easier to tuck in. Tonal logo embroidery on the back.</p>
+  </div>
+</section>
+
+<section class="newsletter">
+  <p class="eyebrow">10% Off First Order</p>
+  <h2>For the long game.</h2>
+  <p class="sub">Sign up for 10% off your first order</p>
+  <form onsubmit="return false;">
+    <input type="email" placeholder="Email address" aria-label="Email address">
+    <button type="submit">Sign Up</button>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">©BrandSHOP 2025</div>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Are.na</a>
+      <a href="#">Contact</a>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

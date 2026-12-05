@@ -1,0 +1,332 @@
+{
+  "pair_id": "anuchome-com",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand (CHI)",
+    "Nosotros Nosotros",
+    "Servicios Servicios",
+    "Contacto Contacto",
+    "Home Home"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Menu Close"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Transformamos espacios, conectamos emociones"
+    },
+    {
+      "type": "link",
+      "text": "Agendar valoración gratuita"
+    },
+    {
+      "type": "h3",
+      "text": "Doctores de Espacios"
+    },
+    {
+      "type": "h2",
+      "text": "En ANUC utilizamos los espacios como herramienta de gestión emocional para mejorar la forma en que vives, sientes y trabajas."
+    },
+    {
+      "type": "h3",
+      "text": "Interiorismo + Feng Shui"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Proyectos llave en mano que integran interiorismo y Feng Shui para transformar tu espacio."
+    },
+    {
+      "type": "h3",
+      "text": "Servicio “Hazlo tú mismo” (Feng Shui aplicado)"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "Convierte tu espacio con nuestras guías personalizadas."
+    },
+    {
+      "type": "h3",
+      "text": "Consultoría estratégica Feng Shui"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Descubrimos tus necesidades y utilizamos el Feng Shui para transformar tu espacio y potenciar aquello que es importante para ti."
+    },
+    {
+      "type": "link",
+      "text": "Nuestros Servicios"
+    },
+    {
+      "type": "h3",
+      "text": "Proyectos"
+    },
+    {
+      "type": "h2",
+      "text": "Nuestros espacios hablan de armonía y transformación."
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "2024"
+    },
+    {
+      "type": "h3",
+      "text": "Estilismo para editorial en vivienda"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "2016"
+    },
+    {
+      "type": "h3",
+      "text": "Dormitorio en suite, refugio íntimo con esencia natural"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "2018"
+    },
+    {
+      "type": "h3",
+      "text": "Un salón para habitar la calma"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "h3",
+      "text": "Cocina con Isla central: Funcionalidad que inspira"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "h3",
+      "text": "Brand"
+    },
+    {
+      "type": "h4",
+      "text": "Armonía"
+    },
+    {
+      "type": "h4",
+      "text": "Equilibrio"
+    },
+    {
+      "type": "h4",
+      "text": "Bienestar"
+    },
+    {
+      "type": "p",
+      "text": "Diseñamos ambientes que inspiran calma y equilibrio."
+    },
+    {
+      "type": "h2",
+      "text": "Bienestar emocional"
+    },
+    {
+      "type": "p",
+      "text": "Proyectos únicos, pensados para reflejar tu esencia."
+    },
+    {
+      "type": "h2",
+      "text": "Diseño que conecta contigo"
+    },
+    {
+      "type": "p",
+      "text": "Mejoramos tu día a día con diseño funcional y armonioso."
+    },
+    {
+      "type": "h2",
+      "text": "Espacios que funcionan y fluyen"
+    },
+    {
+      "type": "p",
+      "text": "Aplicamos Feng Shui para potenciar el bienestar en cada rincón."
+    },
+    {
+      "type": "h2",
+      "text": "Energía positiva, siempre"
+    },
+    {
+      "type": "link",
+      "text": "Más sobre Anuc"
+    },
+    {
+      "type": "h2",
+      "text": "Artículos"
+    },
+    {
+      "type": "h3",
+      "text": "Inspírate, aprende y transforma tus espacios."
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "16.07.2025"
+    },
+    {
+      "type": "h3",
+      "text": "Oficinas con propósito: cómo crear un entorno que potencie la creatividad, la colaboración y el bienestar del equipo"
+    },
+    {
+      "type": "p",
+      "text": "11.07.2025"
+    },
+    {
+      "type": "h3",
+      "text": "Interiorismo consciente y emocional: más allá de la estética"
+    },
+    {
+      "type": "p",
+      "text": "08.07.2025"
+    },
+    {
+      "type": "h3",
+      "text": "¿Qué es el Feng Shui y cómo puede transformar tu vida?"
+    },
+    {
+      "type": "p",
+      "text": "13.04.2025"
+    },
+    {
+      "type": "h3",
+      "text": "Tu casa ideal no solo se mide en metros"
+    },
+    {
+      "type": "link",
+      "text": "Home"
+    },
+    {
+      "type": "link",
+      "text": "Nosotros"
+    },
+    {
+      "type": "link",
+      "text": "Servicios"
+    },
+    {
+      "type": "link",
+      "text": "Contacto"
+    },
+    {
+      "type": "link",
+      "text": "Preguntas Frecuentes"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "link",
+      "text": "Aviso Legal"
+    },
+    {
+      "type": "link",
+      "text": "Política de privacidad"
+    },
+    {
+      "type": "link",
+      "text": "Política de cookies"
+    },
+    {
+      "type": "p",
+      "text": "© 2026 Brand (CHI)"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/cc3e29644da1a1a694d53d5c146a8af40acb68d9-2001x644.jpg?w=2001&h=644&max-h=3840&max-w=3840&q=85&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/f9dd4b00c779ca6fdde33161187389355aa61386-569x575.jpg?rect=0,4,569,569&w=569&h=569&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/643fcf65b88ad90bf1d12242a3274667ffb346a7-569x575.jpg?rect=0,4,569,569&w=569&h=569&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/e5c8fe2323cb201c4e24362da8cd9e7475b68242-569x575.jpg?rect=0,4,569,569&w=569&h=569&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/b7d914e19bd0474d914b73fe27f0da548124323b-2371x1801.jpg?rect=331,0,1711,1801&w=2048&h=2156&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/e7408588a5cff3e8d365100bc44fdedfa77f51e2-3687x5530.jpg?rect=0,825,3687,3881&w=2048&h=2156&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/ccd418bf37f1677d74a25393723f9ee87440724f-3699x5548.jpg?rect=0,827,3699,3894&w=2048&h=2156&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/cdd7980ddedeb70f9946fa79b0dd36a3eabdc8b9-5474x3680.jpg?rect=989,0,3496,3680&w=2048&h=2156&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/f66870bac7676c9d4bd8f361ba91520ab2d47d7e-2001x2001.png?rect=401,0,1201,2001&w=2001&h=3335&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/7974a72876383dbc854755d31ec0653d6353dff9-4185x2790.jpg?rect=0,1,4185,2789&w=2048&h=1365&max-h=3840&max-w=3840&q=85&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/9d0904fa69d33e2132c2a9b01218b2e81ceecb0f-10924x16384.jpg?rect=1,0,10923,16384&w=2048&h=3072&max-h=3840&max-w=3840&q=85&auto=format",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.sanity.io/images/5x5devd6/production/63ae489882bfa558c9ff8677257bca254bcd7508-6048x4024.jpg?rect=1,0,6046,4024&w=2048&h=1363&max-h=3840&max-w=3840&q=85&auto=format",
+      "alt": ""
+    }
+  ]
+}

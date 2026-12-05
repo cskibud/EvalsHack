@@ -1,0 +1,36 @@
+{
+  "pair_id": "vogel-haus",
+  "url": "https://www.vogel.haus/",
+  "page_type": "agency",
+  "brand": "vogel",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5279,
+    "captured_height": 5279,
+    "blank_fraction": 0.17
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:19:25",
+    "usage": {
+      "prompt_tokens": 1596,
+      "total_tokens": 8441,
+      "completion_tokens": 6845,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 6207,
+    "captured_height": 6207,
+    "blank_fraction": 0.27
+  },
+  "length_ratio": 1.18,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Vogelhaus",
+  "brand_stripped": false
+}

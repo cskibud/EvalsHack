@@ -1,0 +1,14 @@
+{
+  "pair_id": "becaneparis-com",
+  "url": "https://www.becaneparis.com/",
+  "page_type": "fashion",
+  "brand": "becaneparis",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 1657,
+    "captured_height": 1657,
+    "blank_fraction": 0.43
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

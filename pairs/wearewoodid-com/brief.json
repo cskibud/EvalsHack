@@ -1,0 +1,761 @@
+{
+  "pair_id": "wearewoodid-com",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "🎄 45 € au lieu de 59 €, livraison offerte en point relais",
+    "Woodid",
+    "(0) Panier",
+    "Créer un trophée",
+    "Choisir une course",
+    "Trophées",
+    "Magnets",
+    "Une question ?",
+    "Créer un trophée personnalisé",
+    "Voir nos courses officielles"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Voir le contenu principal"
+    },
+    {
+      "type": "link",
+      "text": "Voir le footer"
+    },
+    {
+      "type": "button",
+      "text": "Rechercher"
+    },
+    {
+      "type": "button",
+      "text": "Fermer"
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "Imaginé, designé & fabriqué dans le sud de la France"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "1% des ventes reversées à la recherche contre le cancer"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "Bois issu de forêts gérées durablement"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Gravure laser haute précision"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "p",
+      "text": "59 €"
+    },
+    {
+      "type": "p",
+      "text": "45 €"
+    },
+    {
+      "type": "h1",
+      "text": "Offrez-lui sa course, gravée dans le bois"
+    },
+    {
+      "type": "p",
+      "text": "Son tracé, son chrono et votre message, fait main en France. Commandez avant le 19 décembre."
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "20 €"
+    },
+    {
+      "type": "h2",
+      "text": "Sa course, version magnet"
+    },
+    {
+      "type": "p",
+      "text": "Son tracé et ses stats gravés dans le hêtre, un aimant au dos. Le petit cadeau à glisser sous le sapin."
+    },
+    {
+      "type": "p",
+      "text": "Imaginé, designé et fabriqué dans le sud de la France"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "🎄 Livré avant Noël : plus que 13 j 4 h pour commander"
+    },
+    {
+      "type": "link",
+      "text": "La carte cadeau, elle, arrive à temps."
+    },
+    {
+      "type": "li",
+      "text": "📦 Livraison offerte en point relais"
+    },
+    {
+      "type": "li",
+      "text": "🎀 Emballage cadeau offert"
+    },
+    {
+      "type": "p",
+      "text": "Le guide cadeaux"
+    },
+    {
+      "type": "h2",
+      "text": "Trouvez le trophée qui lui ressemble"
+    },
+    {
+      "type": "h3",
+      "text": "Pour qui avale les kilomètres"
+    },
+    {
+      "type": "p",
+      "text": "Marathon, semi, 10 km : Paris, Lyon, New York… son tracé officiel est déjà prêt."
+    },
+    {
+      "type": "p",
+      "text": "Trophée 45 € · Magnet 20 €"
+    },
+    {
+      "type": "link",
+      "text": "Voir les courses"
+    },
+    {
+      "type": "h3",
+      "text": "Pour qui vit pour le dénivelé"
+    },
+    {
+      "type": "p",
+      "text": "Trail, ultra : chaque mètre de D+ gravé dans le bois, pour de bon."
+    },
+    {
+      "type": "link",
+      "text": "Voir les trails"
+    },
+    {
+      "type": "h3",
+      "text": "Pour qui a déjà tout"
+    },
+    {
+      "type": "p",
+      "text": "Sa sortie Strava, son GPX, n'importe quelle course : un trophée 100 % unique."
+    },
+    {
+      "type": "link",
+      "text": "Trophée 45 €"
+    },
+    {
+      "type": "link",
+      "text": "Magnet 20 €"
+    },
+    {
+      "type": "h3",
+      "text": "Pour qui collectionne les cols"
+    },
+    {
+      "type": "p",
+      "text": "Tourmalet, Ventoux, Alpe d'Huez… l'ascension de sa vie, posée sur son bureau."
+    },
+    {
+      "type": "link",
+      "text": "Voir les cols"
+    },
+    {
+      "type": "h3",
+      "text": "Pour qui part à l'aventure sur les sentiers"
+    },
+    {
+      "type": "p",
+      "text": "GR20, tour du Mont-Blanc ou sa propre traversée, étape par étape."
+    },
+    {
+      "type": "link",
+      "text": "Voir la rando"
+    },
+    {
+      "type": "h3",
+      "text": "Pour qui garde ses courses secrètes"
+    },
+    {
+      "type": "p",
+      "text": "Pas d'idée de la course ? La carte cadeau, et la personne crée son trophée."
+    },
+    {
+      "type": "p",
+      "text": "dès 23 €"
+    },
+    {
+      "type": "link",
+      "text": "Offrir la carte"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "🎄 Spécial Noël"
+    },
+    {
+      "type": "h2",
+      "text": "Secret Santa ? On a LE cadeau à 20 € 🎅"
+    },
+    {
+      "type": "p",
+      "text": "Vous avez tiré au sort un coureur, une traileuse ou un cycliste ? Offrez-lui son parcours gravé dans le bois, avec ses stats. Pile dans le budget, et ça tient dans une enveloppe."
+    },
+    {
+      "type": "link",
+      "text": "Je crée son magnet"
+    },
+    {
+      "type": "p",
+      "text": "Nos trophées de sport 100% personnalisables"
+    },
+    {
+      "type": "h2",
+      "text": "Courses, cols et randos avec tracé déjà intégré, personnalisable en 2 minutes"
+    },
+    {
+      "type": "p",
+      "text": "Tracé, chrono, informations et message : c’est vous qui créez votre trophée."
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "li",
+      "text": "Sur-mesure"
+    },
+    {
+      "type": "link",
+      "text": "Trophée personnalisable avec votre parcours"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "li",
+      "text": "Course à pied"
+    },
+    {
+      "type": "link",
+      "text": "Marathon finisher Valencia"
+    },
+    {
+      "type": "p",
+      "text": "Valencia · Marathon"
+    },
+    {
+      "type": "li",
+      "text": "Parcours officiel 2026"
+    },
+    {
+      "type": "link",
+      "text": "Marathon & 24 km finisher Saint-Mathieu-de-Tréviers"
+    },
+    {
+      "type": "p",
+      "text": "Saint-Mathieu-de-Tréviers · Marathon / 24km"
+    },
+    {
+      "type": "link",
+      "text": "10km finisher Paris Champ-de-Mars"
+    },
+    {
+      "type": "p",
+      "text": "Paris · 10km / 10km"
+    },
+    {
+      "type": "li",
+      "text": "Trail"
+    },
+    {
+      "type": "link",
+      "text": "Trail finisher Gruissan"
+    },
+    {
+      "type": "p",
+      "text": "Gruissan · 50km / 25km / 18km"
+    },
+    {
+      "type": "link",
+      "text": "Marathon & 10km finisher La Rochelle"
+    },
+    {
+      "type": "p",
+      "text": "La Rochelle · Marathon / 10km"
+    },
+    {
+      "type": "li",
+      "text": "Vélo sur route"
+    },
+    {
+      "type": "link",
+      "text": "Ascension Mont Ventoux"
+    },
+    {
+      "type": "p",
+      "text": "Provence · 26km / 21km"
+    },
+    {
+      "type": "li",
+      "text": "Randonnée"
+    },
+    {
+      "type": "link",
+      "text": "Tour du Mont-Blanc"
+    },
+    {
+      "type": "p",
+      "text": "Les Alpes · 163km"
+    },
+    {
+      "type": "link",
+      "text": "Ultra & Trail finisher Saint-Étienne Lyon"
+    },
+    {
+      "type": "p",
+      "text": "Lyon · 160km / 80km / 46km / 36km / + 2 distances"
+    },
+    {
+      "type": "link",
+      "text": "Ultra-Trail finisher montagne de Lure"
+    },
+    {
+      "type": "p",
+      "text": "Provence · 100km / 71km / 50km / 35km / + 1 distance"
+    },
+    {
+      "type": "link",
+      "text": "Marathon & semi-marathon finisher Bordeaux"
+    },
+    {
+      "type": "p",
+      "text": "Bordeaux · Marathon / Semi-Marathon"
+    },
+    {
+      "type": "link",
+      "text": "Marathon finisher Nice Cannes"
+    },
+    {
+      "type": "p",
+      "text": "Nice · Marathon"
+    },
+    {
+      "type": "link",
+      "text": "Voir les produits"
+    },
+    {
+      "type": "p",
+      "text": "Comment créer un trophée unique ?"
+    },
+    {
+      "type": "h2",
+      "text": "Prêt en moins de 2 minutes"
+    },
+    {
+      "type": "p",
+      "text": "Grâce à notre interface, immortalisez une course ou une aventure sportive en quelques clics."
+    },
+    {
+      "type": "p",
+      "text": "01"
+    },
+    {
+      "type": "h3",
+      "text": "Choisissez la course que vous souhaitez ou importez-la"
+    },
+    {
+      "type": "p",
+      "text": "02"
+    },
+    {
+      "type": "h3",
+      "text": "Personnalisez les données et les informations"
+    },
+    {
+      "type": "p",
+      "text": "03"
+    },
+    {
+      "type": "h3",
+      "text": "Ajoutez un message ou un visuel exclusif"
+    },
+    {
+      "type": "p",
+      "text": "04"
+    },
+    {
+      "type": "h3",
+      "text": "Choisissez la couleur de la base de votre trophée"
+    },
+    {
+      "type": "link",
+      "text": "Commencer à créer un trophée"
+    },
+    {
+      "type": "p",
+      "text": "Son sport, son défi, son souvenir"
+    },
+    {
+      "type": "h2",
+      "text": "Prêt à créer votre trophée ?"
+    },
+    {
+      "type": "p",
+      "text": "45 € · Livraison offerte en point relais · Expédié sous 72 h ouvrées · France, Suisse, Belgique, Espagne, UK"
+    },
+    {
+      "type": "link",
+      "text": "Voir les courses officielles"
+    },
+    {
+      "type": "link",
+      "text": "Créer sur-mesure"
+    },
+    {
+      "type": "link",
+      "text": "Créer un magnet"
+    },
+    {
+      "type": "p",
+      "text": "Le cadeau parfait pour un sportif"
+    },
+    {
+      "type": "h2",
+      "text": "Pourquoi commander un trophée personnalisé ?"
+    },
+    {
+      "type": "p",
+      "text": "Pour immortaliser vos courses, semi-marathons, marathons, trails, randonnées ou sorties à vélo."
+    },
+    {
+      "type": "p",
+      "text": "Immortaliser un défi sportif"
+    },
+    {
+      "type": "p",
+      "text": "Créer un objet déco unique"
+    },
+    {
+      "type": "p",
+      "text": "Offrir un cadeau original"
+    },
+    {
+      "type": "p",
+      "text": "Avis clients"
+    },
+    {
+      "type": "h2",
+      "text": "Noté 4,3/5 par nos clients sur Trustpilot"
+    },
+    {
+      "type": "link",
+      "text": "Lire les avis sur Trustpilot"
+    },
+    {
+      "type": "h2",
+      "text": "Excellent"
+    },
+    {
+      "type": "p",
+      "text": "4,3 sur 5"
+    },
+    {
+      "type": "p",
+      "text": "Basé sur 18 avis"
+    },
+    {
+      "type": "h2",
+      "text": "Le cadeau idéal des sportifs"
+    },
+    {
+      "type": "p",
+      "text": "C’est le cadeau idéal pour récompenser les athlètes ! Mon conjoint a adoré !"
+    },
+    {
+      "type": "p",
+      "text": "Simple & Solaire — Nov. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Superbe expérience et souvenir de course"
+    },
+    {
+      "type": "p",
+      "text": "Superbe expérience et souvenir de course avec Woodid à l'occasion du 20km de Paris avec Culture Run & Andros Sport"
+    },
+    {
+      "type": "p",
+      "text": "Germain W. — Oct. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Super"
+    },
+    {
+      "type": "p",
+      "text": "J’ai réalisé un trophée personnalisé pour un triathlon, je suis très contente du résultat, merci beaucoup !"
+    },
+    {
+      "type": "p",
+      "text": "Isaure V. — Juil. 2026"
+    },
+    {
+      "type": "p",
+      "text": "Nous avons découvert Woodid lors du marathon de Paris. C'est une excellente idée pour garder un souvenir d'une course. Bois de qualité, très esthétique, et personnalisable, mon copain a adoré !!"
+    },
+    {
+      "type": "p",
+      "text": "Estelle A. — Avr. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Très bien"
+    },
+    {
+      "type": "p",
+      "text": "Très bien, c'était un cadeau pour le premier marathon de mon frère et il est enchanté d'avoir son petit trophée sur le bureau. Les détails sont soignés et l'ensemble rend très bien, bravo pour cette nouveauté"
+    },
+    {
+      "type": "p",
+      "text": "Ade — Avr. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Parfait"
+    },
+    {
+      "type": "p",
+      "text": "Très bel objet pour célébrer les petits ou grands défis sportifs, original et de très bonne qualité"
+    },
+    {
+      "type": "p",
+      "text": "Luna A. — Avr. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Un souvenir incroyable"
+    },
+    {
+      "type": "p",
+      "text": "Un souvenir incroyable une expérience incroyable, un trophée d'une qualité exceptionnelle"
+    },
+    {
+      "type": "p",
+      "text": "Julien L. — Avr. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Un souvenir unique"
+    },
+    {
+      "type": "p",
+      "text": "Un souvenir unique pour une idée cadeau mémorable. Merci à toute l'équipe woodid."
+    },
+    {
+      "type": "p",
+      "text": "Mathieu I. — Avr. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Super cadeau"
+    },
+    {
+      "type": "p",
+      "text": "Equipe technique vraiment sympa, produit de qualité et qui fait plaisir !"
+    },
+    {
+      "type": "p",
+      "text": "Jean-Yves B. — Avr. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Un trophée très chouette"
+    },
+    {
+      "type": "p",
+      "text": "Avant tout, c’est très original et de qualité. L’entreprise qui les fabrique est française (localisée dans l’Hérault). J’aime beaucoup ce trophée que l’on peut personnaliser. C’est très chouette à offrir."
+    },
+    {
+      "type": "p",
+      "text": "Nathalie F. — Fév. 2026"
+    },
+    {
+      "type": "h2",
+      "text": "Expérience impeccable de A à Z"
+    },
+    {
+      "type": "p",
+      "text": "Expérience impeccable de A à Z! Je recommande vivement!"
+    },
+    {
+      "type": "p",
+      "text": "Grégoire D. — Fév. 2026"
+    },
+    {
+      "type": "button",
+      "text": "Précédent"
+    },
+    {
+      "type": "button",
+      "text": "Suivant"
+    },
+    {
+      "type": "button",
+      "text": "Slide 0"
+    },
+    {
+      "type": "button",
+      "text": "Slide 1"
+    },
+    {
+      "type": "button",
+      "text": "Slide 2"
+    },
+    {
+      "type": "button",
+      "text": "Slide 3"
+    },
+    {
+      "type": "button",
+      "text": "Slide 4"
+    },
+    {
+      "type": "button",
+      "text": "Slide 5"
+    },
+    {
+      "type": "button",
+      "text": "Slide 6"
+    },
+    {
+      "type": "button",
+      "text": "Slide 7"
+    },
+    {
+      "type": "button",
+      "text": "Slide 8"
+    },
+    {
+      "type": "button",
+      "text": "Slide 9"
+    },
+    {
+      "type": "button",
+      "text": "Slide 10"
+    },
+    {
+      "type": "button",
+      "text": "Slide 11"
+    },
+    {
+      "type": "button",
+      "text": "Slide 12"
+    },
+    {
+      "type": "p",
+      "text": "Questions fréquentes"
+    },
+    {
+      "type": "h2",
+      "text": "On ne peut pas courir pour vous, mais on peut répondre à vos questions."
+    },
+    {
+      "type": "p",
+      "text": "Pour tous·tes celles·eux qui veulent immortaliser un moment fort : une perf' sportive, une aventure humaine, un défi personnel. Course à pied, trail, vélo, rando… peu importe la distance, ce qui compte, c’est le mouvement."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://wearewoodid.com/modules/woodidvite/uploads/images/france872767330f4d98e4a59b47ecbbb7efbd.png",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/modules/woodidvite/uploads/images/icons88fd958fcec28e7d7593ad720965546e.png",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/modules/woodidvite/uploads/images/pefc8bb0cececcbac2bee4aa09f862a4b665.png",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/modules/woodidvite/uploads/images/gravure120d5b09805ea8bf9debcdb3f7c0e424.png",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/themes/woodidtroa/assets/images/hero-trophee-mobile.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/themes/woodidtroa/assets/images/hero-magnet-mobile.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/modules/woodidvite/uploads/images/pefc989172801d1ea07dacbbe1169e7b8b86.png",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/img/p/9/6/3/963-large_default.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/618-home_default/trophee-personnalise.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/1688-home_default/trophee-personnalise.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/1754-home_default/trophee-marathon-finisher-valencia.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://wearewoodid.com/131-home_default/trophee-marathon-finisher-valencia.jpg",
+      "alt": ""
+    }
+  ]
+}

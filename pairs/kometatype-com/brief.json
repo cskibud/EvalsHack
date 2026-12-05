@@ -1,0 +1,353 @@
+{
+  "pair_id": "kometatype-com",
+  "page_type": "type-foundry",
+  "brand_name": "Brand",
+  "navigation": [
+    "Browse Fonts →",
+    "Download Trials",
+    "Browse Fonts",
+    "Shop Goods",
+    "Sign In",
+    "Bespoke Work",
+    "Design Studio",
+    "Help Center",
+    "Instagram",
+    "Facebook"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "KOMETA"
+    },
+    {
+      "type": "h1",
+      "text": "We make fonts that AI couldn’t invent."
+    },
+    {
+      "type": "p",
+      "text": "Singular. Expressive. Human."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h2",
+      "text": "KOMETA Attila 1.3 Update"
+    },
+    {
+      "type": "p",
+      "text": "A complete set of italics, nine refined weights, and enhanced variable font support. Introducing the new Attila."
+    },
+    {
+      "type": "link",
+      "text": "View Update →"
+    },
+    {
+      "type": "h2",
+      "text": "KOMETA Retail Collection."
+    },
+    {
+      "type": "p",
+      "text": "Fonts for your next project."
+    },
+    {
+      "type": "li",
+      "text": "Craftsman Antiquitatis"
+    },
+    {
+      "type": "li",
+      "text": "Revitalized Superstition"
+    },
+    {
+      "type": "li",
+      "text": "Legitimacy Glorification"
+    },
+    {
+      "type": "li",
+      "text": "Cathédrale Phenomenon"
+    },
+    {
+      "type": "li",
+      "text": "The Revival Michelangelo"
+    },
+    {
+      "type": "li",
+      "text": "Spherulites Hieroglyphics"
+    },
+    {
+      "type": "li",
+      "text": "Polytheistic Resemblance"
+    },
+    {
+      "type": "li",
+      "text": "Cosmology Predecessors"
+    },
+    {
+      "type": "li",
+      "text": "Aristocracy Neopaganism"
+    },
+    {
+      "type": "h2",
+      "text": "Attila"
+    },
+    {
+      "type": "button",
+      "text": "Buy from €80 →"
+    },
+    {
+      "type": "li",
+      "text": "Frictionless Driveshafts"
+    },
+    {
+      "type": "li",
+      "text": "Polysulfone Rolls-Royce"
+    },
+    {
+      "type": "li",
+      "text": "Accelerator Wavelength"
+    },
+    {
+      "type": "li",
+      "text": "Pressurizing Gasification"
+    },
+    {
+      "type": "li",
+      "text": "Neodymium Spontaneity"
+    },
+    {
+      "type": "li",
+      "text": "Switchgrass Deployment"
+    },
+    {
+      "type": "li",
+      "text": "Metallurgists Hydrolysable"
+    },
+    {
+      "type": "li",
+      "text": "Earthmoving Carburettors"
+    },
+    {
+      "type": "li",
+      "text": "Electrostatic Biomethanol"
+    },
+    {
+      "type": "h2",
+      "text": "Uniforma"
+    },
+    {
+      "type": "link",
+      "text": "Discover Typefaces"
+    },
+    {
+      "type": "h3",
+      "text": "Test fonts live."
+    },
+    {
+      "type": "p",
+      "text": "Type right in the browser, or request free trials to use in design software."
+    },
+    {
+      "type": "link",
+      "text": "Download Trials →"
+    },
+    {
+      "type": "link",
+      "text": "View Typeface →"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "p",
+      "text": "Work-in-progress typefaces, real-world usage and studio insights—follow the process behind an independent type foundry in motion."
+    },
+    {
+      "type": "button",
+      "text": "See More on Instagram"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "h2",
+      "text": "Custom KOMETA typography."
+    },
+    {
+      "type": "p",
+      "text": "For uncommon projects."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "View Bespoke Work"
+    },
+    {
+      "type": "h3",
+      "text": "Your questions."
+    },
+    {
+      "type": "p",
+      "text": "Visit our support center for answers to common questions about buying and using Brandfaces."
+    },
+    {
+      "type": "link",
+      "text": "Browse FAQs →"
+    },
+    {
+      "type": "h3",
+      "text": "Your orders."
+    },
+    {
+      "type": "p",
+      "text": "Sign in to view your existing orders and download your licensed KOMETA fonts anytime."
+    },
+    {
+      "type": "link",
+      "text": "Manage Purchases →"
+    },
+    {
+      "type": "h3",
+      "text": "New fonts. Fresh ideas. No spam."
+    },
+    {
+      "type": "p",
+      "text": "Direct to your inbox."
+    },
+    {
+      "type": "p",
+      "text": "Start exploring KOMETA trials today and stay updated on our latest font releases and tools."
+    },
+    {
+      "type": "button",
+      "text": "Send Link"
+    },
+    {
+      "type": "h2",
+      "text": "Poster, specimens, apparel."
+    },
+    {
+      "type": "p",
+      "text": "KOMETA Editions."
+    },
+    {
+      "type": "h3",
+      "text": "KOMETA Tote"
+    },
+    {
+      "type": "h3",
+      "text": "KOMETA Scarf"
+    },
+    {
+      "type": "h3",
+      "text": "KOMETA T-shirt"
+    },
+    {
+      "type": "h3",
+      "text": "Stabil Grotesk Specimen"
+    },
+    {
+      "type": "h3",
+      "text": "Victor Specimen"
+    },
+    {
+      "type": "h3",
+      "text": "Victor Narrow Specimen"
+    },
+    {
+      "type": "link",
+      "text": "Explore Goods"
+    },
+    {
+      "type": "p",
+      "text": "Fonts that AI couldn’t invent."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=5120/images/product/webp/attila-8.webp",
+      "alt": "Attila 1.3 Update"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=5120/images/product/webp/attila-7.webp",
+      "alt": "Attila 1.3 Update"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=1024/images/social/sans-serif-1.webp",
+      "alt": "Instagram Post Preview"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/stabil-5.webp",
+      "alt": "Instagram Post Preview"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/alfresco-1.webp",
+      "alt": "Instagram Post Preview"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/victor-narrow-1.webp",
+      "alt": "Instagram Post Preview"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/uniforma-2.webp",
+      "alt": "Instagram Post Preview"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-1.webp",
+      "alt": "Follower Avatar"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-2.webp",
+      "alt": "Follower Avatar"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-3.webp",
+      "alt": "Follower Avatar"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=2560/images/bespoke/tt-graphic-2.svg",
+      "alt": "Bespoke Project Preview"
+    },
+    {
+      "src": "https://kometatype.com/cdn-cgi/image/w=2560/images/bespoke/tt-photo-2.webp",
+      "alt": "Bespoke Project Preview"
+    }
+  ]
+}

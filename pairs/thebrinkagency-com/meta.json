@@ -5,9 +5,9 @@
   "brand": "thebrinkagency",
   "capture_date": "2026-12-05",
   "original": {
-    "page_height": 10161,
+    "page_height": 9222,
     "captured_height": 8000,
-    "blank_fraction": 0.32
+    "blank_fraction": 0.38
   },
   "ai": {
     "generator": "deepseek-v4.1-flash",
@@ -24,11 +24,13 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 8354,
+    "page_height": 8381,
     "captured_height": 8000,
     "blank_fraction": 0.05
   },
   "length_ratio": 1.0,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "The Brink Agency",
+  "brand_stripped": false
 }

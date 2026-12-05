@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@Brand — Type Foundry</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #f4f2ee;
+    color: #111;
+    -webkit-font-smoothing: antialiased;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:hover { opacity: .55; }
+  button {
+    font-family: inherit;
+    font-size: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+  }
+  button:hover { opacity: .55; }
+  img { display: block; width: 100%; height: auto; }
+
+  /* ---------- HEADER ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f4f2ee;
+    border-bottom: 1px solid #d8d4cc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    height: 58px;
+  }
+  .nav-left, .nav-center, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+  .brandmark {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -.02em;
+  }
+  .nav-center { gap: 18px; }
+  .nav-center a { font-size: 14px; }
+  .nav-right { gap: 18px; }
+  .nav-right a, .nav-right button { font-size: 14px; }
+  .menu-btn {
+    border: 1px solid #111;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+  }
+  .close-btn {
+    border: 1px solid #111;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    padding: 70px 32px 50px;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  .hero h1 {
+    font-size: clamp(38px, 5.4vw, 74px);
+    line-height: 1.02;
+    letter-spacing: -.035em;
+    font-weight: 500;
+    max-width: 1180px;
+  }
+
+  /* ---------- POSTER GRID ---------- */
+  .poster-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+    padding: 0 32px;
+    max-width: 1440px;
+    margin: 0 auto 70px;
+  }
+  .poster-grid figure {
+    overflow: hidden;
+    background: #e6e2da;
+    aspect-ratio: 3 / 4;
+  }
+  .poster-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+  }
+  .poster-grid figure:hover img { transform: scale(1.04); }
+
+  /* ---------- FEATURE BANNER ---------- */
+  .feature {
+    max-width: 1440px;
+    margin: 0 auto 80px;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 50px;
+    align-items: center;
+  }
+  .feature img {
+    width: 100%;
+    height: auto;
+    background: #e6e2da;
+  }
+  .feature-copy p {
+    font-size: clamp(22px, 2.4vw, 34px);
+    line-height: 1.15;
+    letter-spacing: -.02em;
+    margin-bottom: 28px;
+  }
+  .feature-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .pill {
+    display: inline-block;
+    border: 1px solid #111;
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+  .pill.solid {
+    background: #111;
+    color: #f4f2ee;
+    border-color: #111;
+  }
+
+  /* ---------- SECTION TITLE ---------- */
+  .section-title {
+    max-width: 1440px;
+    margin: 0 auto 34px;
+    padding: 0 32px;
+  }
+  .section-title p {
+    font-size: 14px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #6a665e;
+    border-top: 1px solid #d8d4cc;
+    padding-top: 16px;
+  }
+
+  /* ---------- COLLECTION / CARDS ---------- */
+  .collection {
+    max-width: 1440px;
+    margin: 0 auto 90px;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 26px;
+  }
+  .card { display: block; }
+  .card .thumb {
+    overflow: hidden;
+    background: #e6e2da;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 14px;
+  }
+  .card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+  }
+  .card:hover .thumb img { transform: scale(1.045); }
+  .card h3 {
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: -.01em;
+  }
+  .card h3 span { color: #6a665e; }
+
+  /* ---------- ABOUT ---------- */
+  .about {
+    max-width: 1440px;
+    margin: 0 auto 70px;
+    padding: 0 32px;
+    border-top: 1px solid #d8d4cc;
+    padding-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .about p {
+    font-size: clamp(20px, 2.2vw, 30px);
+    letter-spacing: -.02em;
+    line-height: 1.2;
+    max-width: 760px;
+  }
+  .subscribe {
+    border: 1px solid #111;
+    border-radius: 999px;
+    padding: 12px 30px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    border-top: 1px solid #d8d4cc;
+    padding: 50px 32px 40px;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 40px;
+  }
+  footer h4 {
+    font-size: 12px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #6a665e;
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+  footer ul { list-style: none; }
+  footer li { margin-bottom: 9px; font-size: 14px; }
+  .footer-brand { font-size: 26px; font-weight: 700; letter-spacing: -.03em; margin-bottom: 14px; }
+  .footer-note { font-size: 13px; color: #6a665e; }
+
+  .foot-bottom {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 32px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #6a665e;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  /* ---------- FILTER BAR ---------- */
+  .filter-bar {
+    max-width: 1440px;
+    margin: 0 auto 26px;
+    padding: 0 32px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .filter-bar button {
+    border: 1px solid #c9c4ba;
+    border-radius: 999px;
+    padding: 7px 18px;
+    font-size: 13px;
+  }
+  .filter-bar button.active {
+    background: #111;
+    color: #f4f2ee;
+    border-color: #111;
+  }
+  .filter-bar .invert { margin-left: auto; }
+
+  @media (max-width: 1000px) {
+    .poster-grid { grid-template-columns: repeat(3, 1fr); }
+    .collection { grid-template-columns: repeat(2, 1fr); }
+    .feature { grid-template-columns: 1fr; }
+    footer { grid-template-columns: repeat(2, 1fr); }
+    .nav-center { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-left">
+    <a href="#" class="brandmark">@ Brand</a>
+    <a href="#" class="brandmark">@ Brand</a>
+    <a href="#" class="brandmark">@ Brand</a>
+  </div>
+  <nav class="nav-center">
+    <a href="#">Browse Browse Fonts ▾</a>
+    <a href="#">Browse Browse Fonts ▾</a>
+    <a href="#">Browse Browse Fonts ▾</a>
+    <a href="#">Ordinary Sans Ordinary Sans Ordinary Sans</a>
+    <a href="#">Afrika Sans Afrika Sans Afrika Sans</a>
+    <a href="#">Werk Sans Werk Sans Werk Sans</a>
+    <a href="#">Dooijes Sans Dooijes Sans Dooijes Sans</a>
+    <a href="#">Practice Sans Practice Sans Practice Sans</a>
+    <a href="#">Tilt Script Tilt Script Tilt Script</a>
+    <a href="#">Grotex Sans Grotex Sans Grotex Sans</a>
+    <a href="#">Everyday Sans Everyday Sans Everyday Sans</a>
+  </nav>
+  <div class="nav-right">
+    <a href="#">Cart</a>
+    <button class="menu-btn">Menu</button>
+    <button class="close-btn">Close</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>@Brand is a Los Angeles type foundry. Type for titles, music, architecture, and the page.</h1>
+  </section>
+
+  <section class="poster-grid">
+    <figure><img src="https://trulytype.com/1-poster.webp" alt=""></figure>
+    <figure><img src="https://trulytype.com/1-drag.png" alt=""></figure>
+    <figure><img src="https://trulytype.com/0-poster.webp" alt=""></figure>
+    <figure><img src="https://trulytype.com/0-drag.png" alt=""></figure>
+    <figure><img src="https://trulytype.com/2-poster.webp" alt=""></figure>
+    <figure><img src="https://trulytype.com/2-drag.png" alt=""></figure>
+  </section>
+
+  <section class="feature">
+    <img src="https://trulytype.com/media/fonts/afrika-sans/afrika_0-3.jpg" alt="Afrika Sans Typeface">
+    <div class="feature-copy">
+      <p>Introducing Afrika Sans and 12 other fonts made for stories, titles and everything in between.</p>
+      <div class="feature-links">
+        <a href="#" class="pill solid">Learn More</a>
+        <a href="#" class="pill">License Now</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-title">
+    <p>Discover our collection</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="invert">Invert off</button>
+    <button class="active">All</button>
+    <button>Sans</button>
+    <button>Serif</button>
+    <button>Script</button>
+    <button>Mono</button>
+    <button>OK</button>
+  </div>
+
+  <section class="collection">
+    <a href="#" class="card">
+      <div class="thumb"><img src="https://trulytype.com/media/fonts/dooijes-sans/tettorode_0-scaled.jpg" alt="Dooijes Sans Typeface"></div>
+      <h3>Dooijes Sans <span>available in 4 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb"><img src="https://trulytype.com/media/fonts/ulrich-sans/ulrich_2.jpg" alt="Ulrich Sans Typeface"></div>
+      <h3>Ulrich Sans <span>available in 1 weight</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb"><img src="https://trulytype.com/media/fonts/ordinary-sans/ordinary_0-1.jpg" alt="Ordinary Sans Typeface"></div>
+      <h3>Ordinary Sans <span>available in 6 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb"><img src="https://trulytype.com/media/fonts/everyday-sans/001_everyday_0101-1.jpg" alt="Everyday Sans Typeface"></div>
+      <h3>Everyday Sans <span>available in 4 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb"><img src="https://trulytype.com/media/fonts/dakota-serif/dakota_1.jpg" alt="Dakota Serif Typeface"></div>
+      <h3>Dakota Serif <span>available in 1 weight</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Werk Sans <span>available in 4 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Practice Sans <span>available in 9 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Yoko Mono <span>available in 1 weight</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Tilt Script <span>available in 4 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Blanche Sans <span>available in 5 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Grotex Sans <span>available in 3 weights</span></h3>
+    </a>
+    <a href="#" class="card">
+      <div class="thumb" style="background:#e6e2da;"></div>
+      <h3>Winona Sans <span>available in 5 weights</span></h3>
+    </a>
+  </section>
+
+  <section class="about">
+    <p>@Brand is a type foundry founded by Philip Cronerud.</p>
+    <button class="subscribe">Subscribe</button>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <div class="footer-brand">@Brand</div>
+    <p class="footer-note">Copyright © 2013 – 2026</p>
+  </div>
+  <div>
+    <h4>Studio</h4>
+    <ul>
+      <li><a href="#">@Brand</a></li>
+      <li><a href="#">Commission</a></li>
+      <li><a href="#">Our Office</a></li>
+      <li><a href="#">In Use</a></li>
+      <li><a href="#">Try</a></li>
+      <li><a href="#">License</a></li>
+    </ul>
+    <h4 style="margin-top:26px;">Support</h4>
+    <ul>
+      <li><a href="#">FAQs</a></li>
+      <li><a href="#">Font Licenses</a></li>
+      <li><a href="#">Payments &amp; Refunds</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Legal</h4>
+    <ul>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms of Service</a></li>
+      <li><a href="#">EULA</a></li>
+    </ul>
+    <h4 style="margin-top:26px;">Fonts</h4>
+    <ul>
+      <li><a href="#">Log in</a></li>
+    </ul>
+    <h4 style="margin-top:26px;">Contact</h4>
+    <ul>
+      <li>Los Angeles, CA 90046</li>
+      <li>United States</li>
+      <li><a href="mailto:mail@Brand.com">mail@Brand.com</a></li>
+      <li><a href="#">Instagram</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Browse</h4>
+    <ul>
+      <li><a href="#">All typefaces</a></li>
+      <li><a href="#">Ordinary Sans</a></li>
+      <li><a href="#">Afrika Sans</a></li>
+      <li><a href="#">Werk Sans</a></li>
+      <li><a href="#">Dooijes Sans</a></li>
+      <li><a href="#">Practice Sans</a></li>
+      <li><a href="#">Tilt Script</a></li>
+      <li><a href="#">Grotex Sans</a></li>
+      <li><a href="#">Everyday Sans</a></li>
+      <li><a href="#">Winona Sans</a></li>
+      <li><a href="#">Blanche Sans</a></li>
+      <li><a href="#">Ulrich Sans</a></li>
+      <li><a href="#">Yoko Mono</a></li>
+      <li><a href="#">Dakota Serif</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="foot-bottom">
+  <span>Copyright © 2013 – 2026</span>
+  <span>@Brand — Los Angeles, CA 90046, United States</span>
+</div>
+
+</body>
+</html>

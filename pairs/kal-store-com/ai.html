@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand®</title>
+<style>
+  :root{
+    --ink:#1a1a1a;
+    --paper:#f6f4ef;
+    --line:#dcd8cf;
+    --accent:#c8452c;
+    --muted:#6f6a61;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;width:100%;height:100%;object-fit:cover;}
+  .wrap{max-width:1440px;margin:0 auto;padding:0 48px;}
+
+  /* Skip link */
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;
+    padding:12px 20px;z-index:200;
+  }
+  .skip:focus{left:16px;top:16px;}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(246,244,239,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:76px;
+  }
+  .brand{
+    font-size:26px;font-weight:800;letter-spacing:-.02em;
+  }
+  .brand sup{font-size:12px;vertical-align:super;}
+  nav.main{display:flex;gap:28px;}
+  nav.main a{
+    font-size:13px;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);transition:color .2s;
+  }
+  nav.main a:hover{color:var(--ink);}
+  .nav-right{display:flex;align-items:center;gap:20px;}
+  .cart-pill{
+    display:flex;align-items:center;gap:8px;
+    border:1px solid var(--ink);border-radius:999px;
+    padding:8px 16px;font-size:13px;font-weight:600;
+  }
+  .cart-pill span.count{
+    background:var(--ink);color:#fff;border-radius:50%;
+    width:20px;height:20px;display:grid;place-items:center;font-size:11px;
+  }
+  .menu-btn{
+    background:none;border:none;font:inherit;cursor:pointer;
+    font-size:13px;letter-spacing:.06em;text-transform:uppercase;
+    display:flex;align-items:center;gap:8px;
+  }
+  .menu-btn::before{
+    content:"";display:block;width:18px;height:2px;background:var(--ink);
+    box-shadow:0 6px 0 var(--ink),0 -6px 0 var(--ink);
+  }
+
+  /* Cart panel */
+  .cart-panel{
+    border-bottom:1px solid var(--line);
+    background:#fff;
+    padding:40px 0;
+  }
+  .cart-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;}
+  .cart-panel h2{font-size:22px;font-weight:700;margin-bottom:14px;letter-spacing:-.01em;}
+  .cart-empty p{color:var(--muted);margin-bottom:20px;}
+  .btn{
+    display:inline-block;border:1px solid var(--ink);
+    padding:13px 26px;font-size:13px;letter-spacing:.06em;
+    text-transform:uppercase;font-weight:600;cursor:pointer;
+    background:var(--ink);color:#fff;transition:.2s;
+  }
+  .btn:hover{background:transparent;color:var(--ink);}
+  .btn.ghost{background:transparent;color:var(--ink);}
+  .btn.ghost:hover{background:var(--ink);color:#fff;}
+  .cart-total{border-left:1px solid var(--line);padding-left:48px;}
+  .loading{font-size:13px;color:var(--muted);margin-bottom:18px;}
+  .total-line{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px;}
+  .total-line h2{font-size:20px;margin:0;}
+  .total-amount{font-size:28px;font-weight:800;letter-spacing:-.02em;}
+  .legal-links{display:flex;gap:18px;font-size:12px;margin-bottom:16px;}
+  .legal-links a{text-decoration:underline;color:var(--muted);}
+  .consent{font-size:12px;color:var(--muted);margin-bottom:16px;}
+
+  /* Search */
+  .search-block{padding:56px 0 24px;}
+  .search-block h2{font-size:34px;font-weight:800;letter-spacing:-.02em;margin-bottom:24px;}
+  .search-bar{
+    display:flex;align-items:center;gap:12px;
+    border-bottom:2px solid var(--ink);padding-bottom:12px;max-width:640px;
+  }
+  .search-bar input{
+    border:none;background:none;font:inherit;font-size:18px;flex:1;outline:none;
+  }
+  .suggestions{margin-top:36px;}
+  .suggestions h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
+  .suggestions p{font-size:17px;padding:10px 0;border-bottom:1px solid var(--line);max-width:640px;}
+
+  /* Bestsellers */
+  .bestsellers{padding:64px 0 80px;}
+  .section-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px;}
+  .section-head h2{font-size:34px;font-weight:800;letter-spacing:-.02em;}
+  .product-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .product{display:flex;flex-direction:column;}
+  .product-media{position:relative;aspect-ratio:4/5;overflow:hidden;background:#e9e5dd;}
+  .product-media img{transition:transform .6s ease;}
+  .product:hover .product-media img{transform:scale(1.04);}
+  .product-media .secondary{position:absolute;inset:0;opacity:0;transition:opacity .4s;}
+  .product:hover .product-media .secondary{opacity:1;}
+  .product .tag{
+    position:absolute;top:14px;left:14px;background:#fff;
+    font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    padding:5px 10px;font-weight:600;
+  }
+  .product-info{padding:16px 0;}
+  .product-info .cat{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);}
+  .product-info h3{font-size:17px;font-weight:600;margin-top:4px;}
+  .product-info .price{font-size:14px;color:var(--muted);margin-top:6px;}
+
+  /* Hero */
+  .hero{
+    position:relative;height:560px;overflow:hidden;margin:0 0 80px;
+    background:var(--ink);
+  }
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;}
+  .hero-content{
+    position:relative;z-index:2;height:100%;display:flex;
+    flex-direction:column;justify-content:flex-end;padding:56px 48px;
+    color:#fff;max-width:1440px;margin:0 auto;
+  }
+  .hero h3{font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.05;max-width:640px;}
+  .hero a{
+    margin-top:24px;display:inline-block;align-self:flex-start;
+    border-bottom:2px solid #fff;padding-bottom:6px;
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+  }
+
+  /* Idea band */
+  .idea{padding:0 0 80px;text-align:center;}
+  .idea h2{font-size:40px;font-weight:800;letter-spacing:-.02em;margin-bottom:28px;}
+  .idea-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--ink);border-radius:999px;padding:12px 26px;
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;
+    transition:.2s;
+  }
+  .chip:hover{background:var(--ink);color:#fff;}
+
+  /* Promo cards */
+  .promos{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-bottom:80px;}
+  .promo{
+    background:#fff;border:1px solid var(--line);padding:44px;
+    display:flex;flex-direction:column;justify-content:space-between;min-height:260px;
+  }
+  .promo .pct{font-size:52px;font-weight:800;letter-spacing:-.03em;color:var(--accent);}
+  .promo p{font-size:16px;color:var(--muted);margin-top:12px;max-width:360px;}
+
+  /* Section speaks */
+  .speaks{padding:80px 0;border-top:1px solid var(--line);}
+  .speaks h2{font-size:40px;font-weight:800;letter-spacing:-.02em;margin-bottom:40px;}
+  .speaks-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .speaks-grid img{aspect-ratio:4/3;object-fit:cover;}
+  .speaks-grid h4{font-size:26px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px;}
+  .speaks-grid p{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:420px;}
+  .link-arrow{
+    font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;
+    border-bottom:1px solid var(--ink);padding-bottom:4px;display:inline-block;
+  }
+
+  /* Bestsellers discover */
+  .discover{padding:80px 0;border-top:1px solid var(--line);}
+  .discover h2{font-size:40px;font-weight:800;letter-spacing:-.02em;margin-bottom:40px;}
+  .discover-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+  .disc-card{background:#fff;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;}
+  .disc-card .media{aspect-ratio:16/10;overflow:hidden;}
+  .disc-card .body{padding:28px;}
+  .disc-card h4{font-size:20px;font-weight:700;margin-bottom:10px;}
+  .disc-card p{color:var(--muted);font-size:15px;margin-bottom:18px;}
+
+  /* Stories */
+  .stories{padding:80px 0;border-top:1px solid var(--line);text-align:center;}
+  .stories h2{font-size:40px;font-weight:800;letter-spacing:-.02em;margin-bottom:28px;}
+  .stories .link-arrow{font-size:14px;}
+
+  /* Newsletter */
+  .newsletter{
+    background:var(--ink);color:#fff;padding:80px 0;
+  }
+  .newsletter-inner{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .newsletter h2{font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:16px;}
+  .newsletter p{color:#b8b2a6;font-size:16px;}
+  .sub-form{display:flex;gap:0;border-bottom:1px solid #fff;padding-bottom:10px;}
+  .sub-form input{
+    flex:1;background:none;border:none;color:#fff;font:inherit;font-size:16px;outline:none;
+  }
+  .sub-form input::placeholder{color:#8a857b;}
+  .sub-form button{
+    background:#fff;color:var(--ink);border:none;padding:12px 24px;
+    font:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;cursor:pointer;
+  }
+  .newsletter .fine{font-size:12px;color:#8a857b;margin-top:16px;}
+  .newsletter .fine a{text-decoration:underline;}
+  .newsletter .fine p{margin-top:8px;}
+  .newsletter .big-label{
+    font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#8a857b;margin-bottom:18px;
+  }
+
+  /* Footer */
+  footer{padding:72px 0 40px;border-top:1px solid var(--line);}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;}
+  .foot-brand .brand{font-size:30px;margin-bottom:16px;}
+  .foot-brand p{font-size:14px;color:var(--muted);max-width:280px;}
+  footer h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;}
+  footer ul{list-style:none;}
+  footer ul li{margin-bottom:10px;font-size:14px;}
+  footer ul li a:hover{text-decoration:underline;}
+  .pay{display:flex;gap:10px;flex-wrap:wrap;}
+  .pay a{
+    border:1px solid var(--line);padding:8px 14px;font-size:12px;font-weight:700;
+    letter-spacing:.06em;border-radius:4px;background:#fff;
+  }
+  .foot-bottom{
+    margin-top:56px;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
+    font-size:12px;color:var(--muted);
+  }
+  .foot-bottom ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap;}
+  .foot-bottom ul li{display:flex;align-items:center;gap:6px;}
+  .foot-bottom ul li::before{content:"•";color:var(--accent);}
+
+  /* Country/language bar */
+  .locale-bar{
+    display:flex;gap:48px;padding:24px 0;border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);margin-top:0;
+  }
+  .locale-bar h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+  .locale-bar button{
+    background:none;border:none;font:inherit;font-size:14px;font-weight:600;
+    display:flex;align-items:center;gap:8px;cursor:pointer;padding:0;
+  }
+  .locale-bar button::after{content:"▾";font-size:10px;color:var(--muted);}
+
+  @media (max-width:900px){
+    .wrap{padding:0 24px;}
+    nav.main{display:none;}
+    .cart-grid,.promos,.speaks-grid,.discover-grid,.newsletter-inner,.foot-grid{grid-template-columns:1fr;}
+    .cart-total{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:24px;}
+    .product-list{grid-template-columns:1fr 1fr;}
+    .hero h3{font-size:38px;}
+    .hero-content{padding:32px 24px;}
+    .foot-grid{gap:32px;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand">Brand<sup>®</sup></a>
+    <nav class="main">
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Stories</a>
+      <a href="#">Wall Refill</a>
+      <a href="#">Wall</a>
+      <a href="#">View all</a>
+      <a href="#">Two wolves within me.</a>
+      <a href="#">Things ripen within me.</a>
+    </nav>
+    <div class="nav-right">
+      <a href="#" class="cart-pill">Your cart <span class="count">0</span></a>
+      <button class="menu-btn" type="button">Toggle menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Cart panel -->
+  <section class="cart-panel">
+    <div class="wrap cart-grid">
+      <div class="cart-empty">
+        <h2>Your cart 0</h2>
+        <h2>Your cart is empty</h2>
+        <p>Maybe it is a good moment to plan something great?</p>
+        <button class="btn" type="button">Continue shopping</button>
+      </div>
+      <div class="cart-total">
+        <p class="loading">Loading...</p>
+        <div class="total-line">
+          <h2>Total:</h2>
+          <span class="total-amount">0,00 zł</span>
+        </div>
+        <div class="legal-links">
+          <a href="#">shipping</a>
+          <a href="#">terms</a>
+          <a href="#">privacy policy</a>
+        </div>
+        <p class="consent">To continue, please consent.</p>
+        <button class="btn" type="button">Check out</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search -->
+  <section class="search-block">
+    <div class="wrap">
+      <h2>Search</h2>
+      <div class="search-bar">
+        <input type="text" placeholder="What are you looking for?" aria-label="Search">
+      </div>
+      <div class="suggestions">
+        <h2>Suggestions</h2>
+        <p>Calendars</p>
+        <p>Notebooks</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bestsellers -->
+  <section class="bestsellers">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Bestsellers</h2>
+      </div>
+      <ul class="product-list">
+        <li class="product">
+          <div class="product-media">
+            <span class="tag">Bundle</span>
+            <img src="https://kalstore.com/cdn/shop/files/Kalstore__WALL_WALL_Refill_UK_Front_Mobile_2027.jpg?v=1788443462&width=800" alt="Wall Refill+Wall">
+            <img class="secondary" src="https://kalstore.com/cdn/shop/files/Kalstore__Wall_Lifestyle_Listing_2.jpg?v=1761576001&width=800" alt="">
+          </div>
+          <div class="product-info">
+            <span class="cat">Bundle</span>
+            <h3>Bundle</h3>
+            <p class="price">Wall calendar refill + wall calendar</p>
+          </div>
+        </li>
+        <li class="product">
+          <div class="product-media">
+            <span class="tag">White</span>
+            <img src="https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?v=1788543758&width=800" alt="Plan">
+            <img class="secondary" src="https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Lifestyle_1.jpg?v=1761659320&width=800" alt="">
+          </div>
+          <div class="product-info">
+            <span class="cat">White</span>
+            <h3>White</h3>
+            <p class="price">Personal calendar</p>
+          </div>
+        </li>
+        <li class="product">
+          <div class="product-media">
+            <span class="tag">Dated</span>
+            <img src="https://kalstore.com/cdn/shop/files/Kalstore__WALL_Front_Mobile_2027.jpg?v=1788438422&width=800" alt="Wall">
+            <img class="secondary" src="https://kalstore.com/cdn/shop/files/Kalstore__Wall_Lifestyle_Listing_1.jpg?v=1761574078&width=800" alt="">
+          </div>
+          <div class="product-info">
+            <span class="cat">Dated</span>
+            <h3>Dated</h3>
+            <p class="price">Wall calendar</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Gallery strip -->
+  <section class="wrap" style="padding-bottom:80px;">
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+      <div style="aspect-ratio:3/4;overflow:hidden;background:#e9e5dd;"><img src="https://kalstore.com/cdn/shop/files/Kalstore__Menu_Main.jpg?crop=center&height=800&v=1760964129&width=600" alt=""></div>
+      <div style="aspect-ratio:3/4;overflow:hidden;background:#e9e5dd;"><img src="https://kalstore.com/cdn/shop/files/Kalstore__WALL_Front_Mobile_2027.jpg?crop=center&height=800&v=1788438422&width=600" alt=""></div>
+      <div style="aspect-ratio:3/4;overflow:hidden;background:#e9e5dd;"><img src="https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?crop=center&height=800&v=1788543758&width=600" alt=""></div>
+      <div style="aspect-ratio:3/4;overflow:hidden;background:#e9e5dd;"><img src="https://kalstore.com/cdn/shop/files/Kalstore__Desk_Front_Mobile.jpg?crop=center&height=800&v=1760711011&width=600" alt=""></div>
+      <div style="aspect-ratio:3/4;overflow:hidden;background:#e9e5dd;"><img src="https://kalstore.com/cdn/shop/collections/Kalstore__Product_Categories_Notebooks_2.jpg?crop=center&height=800&v=1761648261&width=600" alt="Notebooks"></div>
+      <div style="aspect-ratio:3/4;overflow:hidden;background:#e9e5dd;"><img src="https://kalstore.com/cdn/shop/files/Kalstore__Refills_Accessories_Front.jpg?crop=center&height=800&v=1760963693&width=600" alt=""></div>
+    </div>
+  </section>
+
+  <!-- Locale bar -->
+  <div class="wrap">
+    <div class="locale-bar">
+      <div>
+        <h2>Country/region</h2>
+        <button type="button">Poland PLN</button>
+      </div>
+      <div>
+        <h2>Language</h2>
+        <button type="button">English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="https://kalstore.com/cdn/shop/files/Kalstore__Menu_Main.jpg?crop=center&height=800&v=1760964129&width=600" alt="">
+    <div class="hero-content">
+      <h3>The wait is over. Shop now.</h3>
+      <a href="#">SEE PRODUCTS</a>
+    </div>
+  </section>
+
+  <!-- Idea band -->
+  <section class="idea">
+    <div class="wrap">
+      <h2>Got an idea? We’ve got paper for it.</h2>
+      <div class="idea-links">
+        <a href="#" class="chip">notebooks</a>
+        <a href="#" class="chip">refillable</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo cards -->
+  <section class="wrap">
+    <div class="promos">
+      <div class="promo">
+        <div class="pct">15%</div>
+        <div>
+          <p>15% cheaper when bundled Buy two or more products to get automatic 15%.</p>
+        </div>
+      </div>
+      <div class="promo">
+        <div class="pct">20%</div>
+        <div>
+          <p>20% in a duet Buy a bundle of two products to get automatic 20%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section speaks -->
+  <section class="speaks">
+    <div class="wrap">
+      <h2>This section speaks for itself.</h2>
+      <div class="speaks-grid">
+        <div style="overflow:hidden;background:#e9e5dd;">
+          <img src="https://kalstore.com/cdn/shop/files/Kalstore__Refills_Accessories_Front.jpg?crop=center&height=800&v=1760963693&width=600" alt="">
+        </div>
+        <div>
+          <h4>Replace the refills</h4>
+          <p>The refill system lets you return to your favorite format every year. That's it.</p>
+          <a href="#" class="link-arrow">See products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discover bestsellers -->
+  <section class="discover">
+    <div class="wrap">
+      <h2>Discover our bestsellers.</h2>
+      <div class="discover-grid">
+        <div class="disc-card">
+          <div class="media">
+            <img src="https://kalstore.com/cdn/shop/files/Kalstore__WALL_WALL_Refill_UK_Front_Mobile_2027.jpg?v=1788443462&width=800" alt="Wall Refill+Wall">
+          </div>
+          <div class="body">
+            <a href="#" class="link-arrow" style="margin-bottom:12px;display:inline-block;">Wall Refill</a>
+            <h4>Wall calendar refill</h4>
+            <p>Keep one, gift one. Double the plans for less.</p>
+          </div>
+        </div>
+        <div class="disc-card">
+          <div class="media">
+            <img src="https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?v=1788543758&width=800" alt="Plan">
+          </div>
+          <div class="body">
+            <h4>Keep one, gift one. Double the plans for less.</h4>
+            <p>Order a ready-made bundle of two products and get 20% off. That's it.</p>
+            <a href="#" class="link-arrow">get bundle</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="stories">
+    <div class="wrap">
+      <h2>Nothing to add. They’ll take it from here.</h2>
+      <a href="#" class="link-arrow">Discover more stories</a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="wrap newsletter-inner">
+      <div>
+        <p class="big-label">newsletter</p>
+        <h2>Get 10% off the first order</h2>
+        <p>Sign up for our monthly newsletter. That’s it!</p>
+      </div>
+      <div>
+        <form class="sub-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="fine">
+          <a href="#">terms and conditions</a>
+          <p>The discount code cannot be combined with other promotions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">Brand<sup>®</sup></div>
+        <p>Paper for the plans you make and the stories you keep.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Refills &amp; accessories</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Refunds</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Social media</h4>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Payment methods</h4>
+        <div class="pay">
+          <a href="#">TB</a>
+          <a href="#">PW</a>
+          <a href="#">fragment</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2027 Brand®. All rights reserved.</span>
+      <ul>
+        <li>Choosing a selection results in a full page refresh.</li>
+        <li>Opens in a new window.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

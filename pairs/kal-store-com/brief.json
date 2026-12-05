@@ -1,0 +1,397 @@
+{
+  "pair_id": "kal-store-com",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand®",
+    "Shop",
+    "About",
+    "Stories",
+    "Wall Refill+Wall",
+    "Plan",
+    "Wall",
+    "View all",
+    "Two wolves within me.",
+    "Things ripen within me."
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "h2",
+      "text": "Your cart 0"
+    },
+    {
+      "type": "h2",
+      "text": "Your cart is empty"
+    },
+    {
+      "type": "p",
+      "text": "Maybe it is a good moment to plan something great?"
+    },
+    {
+      "type": "button",
+      "text": "Continue shopping"
+    },
+    {
+      "type": "p",
+      "text": "Loading..."
+    },
+    {
+      "type": "h2",
+      "text": "Total:"
+    },
+    {
+      "type": "p",
+      "text": "0,00 zł"
+    },
+    {
+      "type": "link",
+      "text": "shipping"
+    },
+    {
+      "type": "link",
+      "text": "terms"
+    },
+    {
+      "type": "link",
+      "text": "privacy policy"
+    },
+    {
+      "type": "p",
+      "text": "To continue, please consent."
+    },
+    {
+      "type": "button",
+      "text": "Check out"
+    },
+    {
+      "type": "button",
+      "text": "Toggle menu"
+    },
+    {
+      "type": "h2",
+      "text": "Search"
+    },
+    {
+      "type": "h2",
+      "text": "Suggestions"
+    },
+    {
+      "type": "p",
+      "text": "Calendars"
+    },
+    {
+      "type": "p",
+      "text": "Notebooks"
+    },
+    {
+      "type": "h2",
+      "text": "Bestsellers"
+    },
+    {
+      "type": "li",
+      "text": "Bundle"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Wall calendar refill + wall calendar"
+    },
+    {
+      "type": "li",
+      "text": "White"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Personal calendar"
+    },
+    {
+      "type": "li",
+      "text": "Dated"
+    },
+    {
+      "type": "li",
+      "text": "Icon"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "p",
+      "text": "Wall calendar"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h2",
+      "text": "Country/region"
+    },
+    {
+      "type": "button",
+      "text": "Poland PLN"
+    },
+    {
+      "type": "h2",
+      "text": "Language"
+    },
+    {
+      "type": "button",
+      "text": "English"
+    },
+    {
+      "type": "h3",
+      "text": "The wait is over. Shop now."
+    },
+    {
+      "type": "link",
+      "text": "SEE PRODUCTS"
+    },
+    {
+      "type": "h2",
+      "text": "Got an idea? We’ve got paper for it."
+    },
+    {
+      "type": "link",
+      "text": "notebooks"
+    },
+    {
+      "type": "link",
+      "text": "refillable"
+    },
+    {
+      "type": "p",
+      "text": "15% cheaper when bundled Buy two or more products to get automatic 15%."
+    },
+    {
+      "type": "p",
+      "text": "20% in a duet Buy a bundle of two products to get automatic 20%."
+    },
+    {
+      "type": "h2",
+      "text": "This section speaks for itself."
+    },
+    {
+      "type": "h4",
+      "text": "Replace the refills"
+    },
+    {
+      "type": "p",
+      "text": "The refill system lets you return to your favorite format every year. That's it."
+    },
+    {
+      "type": "link",
+      "text": "See products"
+    },
+    {
+      "type": "h2",
+      "text": "Discover our bestsellers."
+    },
+    {
+      "type": "link",
+      "text": "Wall Refill"
+    },
+    {
+      "type": "p",
+      "text": "Wall calendar refill"
+    },
+    {
+      "type": "h4",
+      "text": "Keep one, gift one. Double the plans for less."
+    },
+    {
+      "type": "p",
+      "text": "Order a ready-made bundle of two products and get 20% off. That's it."
+    },
+    {
+      "type": "link",
+      "text": "get bundle"
+    },
+    {
+      "type": "h2",
+      "text": "Nothing to add. They’ll take it from here."
+    },
+    {
+      "type": "link",
+      "text": "Discover more stories"
+    },
+    {
+      "type": "h2",
+      "text": "Get 10% off the first order"
+    },
+    {
+      "type": "p",
+      "text": "Sign up for our monthly newsletter. That’s it!"
+    },
+    {
+      "type": "button",
+      "text": "Subscribe"
+    },
+    {
+      "type": "link",
+      "text": "terms and conditions"
+    },
+    {
+      "type": "p",
+      "text": "The discount code cannot be combined with other promotions."
+    },
+    {
+      "type": "h2",
+      "text": "newsletter"
+    },
+    {
+      "type": "link",
+      "text": "Refills & accessories"
+    },
+    {
+      "type": "link",
+      "text": "Contact"
+    },
+    {
+      "type": "link",
+      "text": "Shipping"
+    },
+    {
+      "type": "link",
+      "text": "Refunds"
+    },
+    {
+      "type": "h4",
+      "text": "Social media"
+    },
+    {
+      "type": "link",
+      "text": "Facebook"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "Pinterest"
+    },
+    {
+      "type": "h4",
+      "text": "Payment methods"
+    },
+    {
+      "type": "link",
+      "text": "TB"
+    },
+    {
+      "type": "link",
+      "text": "PW"
+    },
+    {
+      "type": "link",
+      "text": "fragment"
+    },
+    {
+      "type": "li",
+      "text": "Choosing a selection results in a full page refresh."
+    },
+    {
+      "type": "li",
+      "text": "Opens in a new window."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__WALL_WALL_Refill_UK_Front_Mobile_2027.jpg?v=1788443462&width=800",
+      "alt": "Wall Refill+Wall"
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Wall_Lifestyle_Listing_2.jpg?v=1761576001&width=800",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?v=1788543758&width=800",
+      "alt": "Plan"
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Lifestyle_1.jpg?v=1761659320&width=800",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__WALL_Front_Mobile_2027.jpg?v=1788438422&width=800",
+      "alt": "Wall"
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Wall_Lifestyle_Listing_1.jpg?v=1761574078&width=800",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Menu_Main.jpg?crop=center&height=800&v=1760964129&width=600",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__WALL_Front_Mobile_2027.jpg?crop=center&height=800&v=1788438422&width=600",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Plan_Dated_Front_Mobile_2027.jpg?crop=center&height=800&v=1788543758&width=600",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Desk_Front_Mobile.jpg?crop=center&height=800&v=1760711011&width=600",
+      "alt": ""
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/collections/Kalstore__Product_Categories_Notebooks_2.jpg?crop=center&height=800&v=1761648261&width=600",
+      "alt": "Notebooks"
+    },
+    {
+      "src": "https://kalstore.com/cdn/shop/files/Kalstore__Refills_Accessories_Front.jpg?crop=center&height=800&v=1760963693&width=600",
+      "alt": ""
+    }
+  ]
+}

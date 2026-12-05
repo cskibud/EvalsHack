@@ -1,0 +1,70 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ai
+Navigation links: Brand, Problems, Patterns, Knowledge, How I help, PL, Log in
+
+Content, in order (images are referenced as IMAGE n):
+button: Menu
+h1: Design human‑AI collaboration & workflows that drive real AI adoption
+p: Most AI rollouts stall after the training. Brand gives your team proven patterns, diagnostic tools and audits to make AI part of everyday work.
+link: See the patterns
+button: Without the pattern
+button: With the pattern
+button: ❚❚ Pause
+link: See the pattern
+h2: Behavioral knowledge, shown in the interface
+link: All patterns
+p: ⓘ I will read 6 tickets. Nothing will be sent or changed.
+p: Summary of 6 overnight tickets:
+li: 2 urgent: payment outage ( #4830 ), VIP complaint ( #4826 )
+li: 3 routine: address change ( #4824 ), invoice ( #4825 ), delivery status ( #4827 )
+li: 1 to clarify: missing order number ( #4829 )
+p: The parcel arrived damaged. Photos and the waybill are attached. What now?
+li: ✓ Photos: damaged box and product
+li: ✓ Waybill: delivered on Nov 22
+li: ? Not checked: stock availability
+p: This is the customer's third complaint this year. The last two were about deliveries from the Poznań warehouse.
+p: Talking points:
+li: Third complaint this year, each time shipped from Poznań
+li: Done: 2 product replacements, the last on Oct 12
+li: To offer: deliveries from another warehouse
+li: To agree: whether the order from Nov 28 is also at risk
+p: You lead the call. Paste what you agreed, and I'll update the case.
+p: §7. For each day of delay, the Supplier will pay a contractual penalty of 0.5% of the order value.
+link: With the pattern C3 Email from: Lipowa Ltd. “Hello, please send 120 K40 boxes, delivery to the Poznań warehouse as usual.” AI filled 4 of 5 fields · 1 to complete Customer Lipowa Ltd. from email Product Box K40 from email Quantity 120 pcs from email Deliver to Poznań warehouse, 4 Składowa St. from customer history Delivery date 12/05/2026 ✓ filled in by you Create order Discard See it in motion Task-shaped output Beyond chat For clients
+link: With the pattern C3 Reply to complaint #4821 draft · you are editing Dear Customer, we hereby kindly inform you that, further to your previous correspondence, we confirm the acceptance of the complaint we confirm that we have received your complaint . We will reply within 14 days. ✦ Simplify Shorten Change tone ▾ Apply Edit Discard ✓ Selected passage changed Undo See it in motion AI built into the object Beyond chat For clients
+li: Searching 248 contracts
+li: Selecting contracts with a late-delivery penalty
+li: Comparing penalty amounts
+p: Found 12 contracts with a late-delivery penalty.
+p: Done. In 12 contracts, penalties range from 0.1% to 1% of the value per day. Highest: Brzozowa, §11.
+li: ✓ Searched 248 contracts from 2022–2026
+li: ? No 2024 amendment found for contract 3/2024. Check the archive.
+li: 1 Close 26 resolved tickets
+li: 2 Notify 12 customers about closing Bigger impact: messages will reach customers Send Drafts only
+li: 3 Add a note to 38 cases
+link: With the pattern C5 Invoice INV/2026/0912 Lipowa Ltd. · PDF scan, 1 page Vendor Lipowa Ltd. High confidence Gross amount PLN 12,480.00 High confidence Due date 12/14/2026 ✓ checked by you Date read from a low-quality scan. Check it in the document. Show in scan Scan excerpt · top right corner Due date: 12/14/2026 Approve for payment See it in motion Confidence signal Calibrated trust For clients
+link: With the pattern C5 Claim 2026/4471 · water damage in an apartment Claim: PLN 18,400 · customer since 2015 You see this because the amount is over PLN 10,000 and AI is not sure about the date of the incident. 1. What date of the incident is in the customer's statement? Open statement 03/12/2026 2. What would have to be true for the denial to be wrong? The date in the policy is different The incident is covered AI recommendation: deny payout. Note: the date in the statement (Mar 12) differs from the date in the report (Mar 21). The decision goes to a random quality review, whatever you choose. Approve payout Approve denial See it in motion Targeted friction Calibrated trust For clients
+link: With the pattern C6 Before you start 1 minute to read · you'll see this only once ✓ Does well summarizes long contracts finds similar clauses ! Can be wrong dates from scans amounts in tables ◎ Your role you check the marked places you decide what goes to the customer I'll mark places where I may be wrong as “to check”. Notice period ends: 11/14/2026 To check: date read from a scan Open source See it in motion Expectation setting Errors and recovery For clients
+link: With the pattern C6 Service contract 22/2026 Schedule prepared by AI · to check Signing 11/01/2026 Payment due 12/14/2026 ✓ corrected by you Review 03/14/2027 ✓ recalculated with your consent This change affects 1 date: Review 02/14/2027 → 03/14/2027. Recalculate Keep as is ✓ Payment date changed and review recalculated. Undo See it in motion Easy correction with visible effect Errors and recovery For clients
+li: Sorting tickets AI AI + You You
+li: Reply drafts for customers AI AI + You You
+li: Refund decision 🔒 Always you: the decision affects the customer's money AI AI + You You
+li: ✓ Policy: water damage covered, limit PLN 20,000
+li: ✓ 3 photos of the damage
+li: ✓ Customer statement of 03/12/2026
+link: With the pattern C8 Claim 2026/5120 · car repair Documents: policy, 4 photos, workshop estimate Step 1 of 2 · Your assessment first Is the claim justified? Justified Partly Not justified I don't know No repair invoice; photos of the damage are there. The AI assessment will appear after yours, so it doesn't sway you. Save assessment Step 2 of 2 · AI assessment, prepared independently of yours Justified · based on: damage photos, policy Difference: AI doesn't account for the missing invoice. Check the documents. Approve partial payout Approve full payout Send back for documents See it in motion You first Critical thinking For clients
+p: Before I answer: what is worth looking at in clause 7?
+p: Look at the deadlines and what happens if they're missed.
+li: ✓ Good: the notice period in 7.2 is only 14 days.
+li: ? Missing: the contractual penalty in 7.3, 1% of the value per day.
+
+Images:
+none

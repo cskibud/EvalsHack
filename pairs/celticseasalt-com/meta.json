@@ -1,0 +1,14 @@
+{
+  "pair_id": "celticseasalt-com",
+  "url": "https://celticseasalt.com/",
+  "page_type": "ecommerce",
+  "brand": "celticseasalt",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 10235,
+    "captured_height": 8000,
+    "blank_fraction": 0.41
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

@@ -1,0 +1,14 @@
+{
+  "pair_id": "litbix-com",
+  "url": "https://www.litbix.com/",
+  "page_type": "tools",
+  "brand": "litbix",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 1464,
+    "captured_height": 1464,
+    "blank_fraction": 0.11
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

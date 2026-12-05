@@ -1,0 +1,127 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: product
+Navigation links: Leasing, Responsibility, Downloads, Contact, Dansk, Mutebox One, Mutebox Pro, Mutebox Dual Glass, Mutebox Work, Mutebox Meet
+
+Content, in order (images are referenced as IMAGE n):
+link: Samtykke
+link: Detaljer
+link: [#IABV2SETTINGS#]
+link: Om
+link: her
+p: Velbekomme.
+button: Vis mere
+link: Vis detaljer
+button: Nødvendig 21
+link: Dreamdata 5
+link: Få mere at vide om denne udbyder
+link: Google 1
+p: Nogle af de data, der indsamles af denne udbyder, er til personalisering og måling af reklameeffektivitet. Udbyderen kan bruge IP-adresserne til måling og personalisering af annoncer.
+link: HubSpot 1
+link: LinkedIn 1
+link: hsadspixel.net hs-banner.com linkedin.com 8
+link: ss.mutebox.dk sst.Brand.com consent.cookiebot.com 4
+link: www.mutebox.dk 1
+button: Præferencer 0
+p: Vi bruger ikke cookies af denne type.
+button: Statistik 24
+link: Dreamdata 2
+link: Hotjar 3
+link: HubSpot 5
+link: Microsoft 4
+link: Brand.com mutebox.dk 4
+link: mutebox.dk 2
+link: sst.Brand.com ss.mutebox.dk 4
+button: Marketing 42
+link: Meta Platforms, Inc. 4
+link: Dreamdata 9
+link: Google 3
+link: LinkedIn 2
+link: Microsoft 13
+link: lftracker.leadfeeder.com 5
+link: ss.mutebox.dk 2
+link: tr-rc.lfeeder.com 1
+button: Uklassificeret 26
+link: image.mux.com 22
+link: www.Brand.com www.mutebox.dk 4
+link: Samtykke på tværs af domæner 2
+link: Brand.com
+link: mutebox.dk
+link: Cookiebot
+button: [#IABV2_LABEL_PURPOSES#]
+button: [#IABV2_LABEL_FEATURES#]
+button: [#IABV2_LABEL_PARTNERS#]
+button: Afvis
+button: Nødvendige
+button: Tilpas
+button: Accepter
+button: Products
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+button: Menu
+h1: Mutebox
+[IMAGE 10]
+p: Acoustic Design Solutions
+p: that Connect People with Peace.
+p: Create focus and flexibility
+p: without remodeling.
+p: A Four-Person Think Box
+[IMAGE 11]
+p: Eight-Person Meeting Pod
+p: New
+p: The Original Mutebox
+p: A-class Noise Reduction
+p: Separate With Style
+p: Let The Light Shine Through
+p: Have a Seat
+p: Play video
+button: Play
+p: Download
+p: Product Catalogue
+button: Request Quote
+p: We Will Respond Within 24 Hours
+p: Don't fill this out if you're human:
+p: Mutebox ApS uses the information provided to contact you about ourproducts and services. You can unsubscribe at any time via email. For more details, see our privacy policy.
+button: Send Message
+p: Founded in Denmark with the purpose of bringing clarity, focus, and balance to the workplace.
+p: About Mutebox
+p: Need help? Our experts are here to support you and provide the best advice on products, solutions, and acoustics optimization for your workspace.
+link: Visit Our Showrooms
+link: Blog
+link: Terms and Conditions
+link: Cookie and Privacy Policy
+link: Image bank
+link: Instagram
+link: LinkedIn
+link: +45 71 96 94 00
+p: Copyright 2026
+p: Sign Up to Our Newsletter
+
+Images:
+IMAGE 0: https://image.mux.com/K1WTQhBzFzlXQYjg58TjbboN3VLrtfTrQcDlCm59NSY/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 1: https://image.mux.com/eKW14NMN1vf7r021C3dCnmtD2h02L01PNi6F5ROSrJ65cQ/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 2: https://image.mux.com/awpjaLCO4L01818zoFyrq4amp1w2b77atmk6LK99TQRs/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 3: https://cdn.sanity.io/images/lvfez1g7/production/952f315d4d1deb2c43577554e88c16077b3e74b1-3840x2160.jpg?crop=&hotspot=&w=3200&h=1800&auto=format  (alt: Mutebox)
+IMAGE 4: https://image.mux.com/qpWpz00ScMi02N1801dLPsrtI00BQWeGgbuobOKtotcILfw/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 5: https://image.mux.com/M1oOtrJHMBWNcxrplqVSf02PNyTmfcl8yDsfsUeVEEaY/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 6: https://image.mux.com/P4HwdIllvXfMGzd1mipKcca7E1tnLh28tBTTh00AMHoY/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 7: https://image.mux.com/gwFDfKyn9nmQbZo2Wz2acSMLHMkE302am8UChWZWUdB00/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 8: https://image.mux.com/OIdH6BkDSxFWABPXziEtXa02kA02oxf3BqDIy9GOH7lS00/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 9: https://image.mux.com/3rF02uBGVTue6ZJgjugUhSYmHL02h9JKmaXbUSgXqsqFM/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 10: https://image.mux.com/4dY1u2Iez3I1rHVaD02zlUhx8j01674lQyExKkiahSvIQ/thumbnail.webp?time=0  (alt: Mutebox Video)
+IMAGE 11: https://image.mux.com/HD02d2GTM01R24ZBeFlzvCelP1Fc1DcfOz02L902vEZvgFg/thumbnail.webp?time=0  (alt: Mutebox Video)

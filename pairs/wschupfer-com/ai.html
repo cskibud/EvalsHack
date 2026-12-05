@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Agency</title>
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#f6f4ef;
+    --muted:#8b877e;
+    --line:#ddd8cd;
+    --accent:#1a1a1a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.4;
+  }
+  a{color:inherit;text-decoration:none;}
+
+  /* ---------- Header / Nav ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(246,244,239,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{
+    max-width:1440px;
+    margin:0 auto;
+    padding:18px 48px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:32px;
+  }
+  .wordmark{
+    font-size:22px;
+    font-weight:800;
+    letter-spacing:-0.04em;
+    text-transform:lowercase;
+  }
+  .wordmark span{color:var(--muted);}
+  nav.primary{
+    display:flex;
+    flex-wrap:wrap;
+    gap:26px;
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+  nav.primary a{
+    position:relative;
+    padding-bottom:2px;
+    transition:color .2s ease;
+  }
+  nav.primary a::after{
+    content:"";
+    position:absolute;
+    left:0;bottom:0;
+    width:0;height:1px;
+    background:var(--ink);
+    transition:width .25s ease;
+  }
+  nav.primary a:hover::after{width:100%;}
+  nav.primary a:hover{color:#000;}
+
+  .top-actions{
+    display:flex;
+    gap:10px;
+    align-items:center;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    font-family:inherit;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    font-weight:700;
+    padding:11px 20px;
+    border:1px solid var(--ink);
+    background:transparent;
+    color:var(--ink);
+    border-radius:999px;
+    cursor:pointer;
+    transition:background .2s ease,color .2s ease,transform .2s ease;
+  }
+  .btn:hover{background:var(--ink);color:var(--paper);}
+  .btn:active{transform:translateY(1px);}
+  .btn.solid{background:var(--ink);color:var(--paper);}
+  .btn.solid:hover{background:#333;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    max-width:1440px;
+    margin:0 auto;
+    padding:96px 48px 72px;
+    display:grid;
+    grid-template-columns:1fr 380px;
+    gap:48px;
+    align-items:end;
+    border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    font-size:11px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:22px;
+    font-weight:700;
+  }
+  h1{
+    font-size:clamp(56px,7.4vw,112px);
+    line-height:.92;
+    letter-spacing:-0.045em;
+    font-weight:800;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--muted);
+    font-weight:300;
+  }
+  .hero-side{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding-bottom:10px;
+  }
+  .hero-side p{
+    font-size:15px;
+    color:#3c3a35;
+    line-height:1.6;
+    max-width:34ch;
+  }
+  .hero-side .meta{
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+  }
+
+  /* ---------- Disciplines strip ---------- */
+  .strip{
+    max-width:1440px;
+    margin:0 auto;
+    padding:34px 48px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px 28px;
+    border-bottom:1px solid var(--line);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--muted);
+  }
+  .strip span{white-space:nowrap;}
+  .strip span::before{
+    content:"/";
+    margin-right:28px;
+    color:var(--line);
+  }
+  .strip span:first-child::before{display:none;}
+
+  /* ---------- Section shell ---------- */
+  section.block{
+    max-width:1440px;
+    margin:0 auto;
+    padding:88px 48px;
+    border-bottom:1px solid var(--line);
+  }
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:24px;
+    margin-bottom:56px;
+  }
+  .section-head h2{
+    font-size:clamp(30px,3.4vw,46px);
+    letter-spacing:-0.035em;
+    font-weight:800;
+  }
+  .section-head .num{
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+  }
+
+  /* ---------- Roster ---------- */
+  .roster{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .roster .cell{
+    background:var(--paper);
+    padding:34px 30px 30px;
+    min-height:190px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    transition:background .25s ease;
+  }
+  .roster .cell:hover{background:#efece4;}
+  .roster .cell .tag{
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+    display:flex;
+    justify-content:space-between;
+  }
+  .roster .cell h3{
+    font-size:24px;
+    letter-spacing:-0.02em;
+    font-weight:700;
+    margin-top:auto;
+  }
+  .roster .cell p{
+    font-size:13px;
+    color:#6b675e;
+    margin-top:8px;
+    line-height:1.5;
+  }
+  .roster .cell .arrow{
+    font-size:18px;
+    margin-top:18px;
+    color:var(--muted);
+    transition:transform .25s ease,color .25s ease;
+  }
+  .roster .cell:hover .arrow{transform:translateX(6px);color:var(--ink);}
+
+  /* ---------- Split / contact ---------- */
+  .split{
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    gap:72px;
+    align-items:start;
+  }
+  .split p.lead{
+    font-size:20px;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+    color:#2c2a26;
+  }
+  .split p.lead strong{font-weight:700;}
+  .details{
+    display:grid;
+    gap:22px;
+    font-size:14px;
+  }
+  .details .row{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    padding-bottom:16px;
+    border-bottom:1px solid var(--line);
+  }
+  .details .row .k{
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+    padding-top:3px;
+  }
+  .details .row .v{text-align:right;color:#2c2a26;}
+  .details .row .v a{border-bottom:1px solid var(--line);}
+  .details .row .v a:hover{border-color:var(--ink);}
+
+  /* ---------- Loading / submit area ---------- */
+  .utility{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    flex-wrap:wrap;
+  }
+  .loader{
+    display:inline-flex;
+    align-items:center;
+    gap:14px;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+  }
+  .loader img{
+    width:26px;
+    height:26px;
+    display:block;
+    opacity:.85;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--ink);
+    color:var(--paper);
+    padding:72px 0 40px;
+  }
+  .foot-inner{
+    max-width:1440px;
+    margin:0 auto;
+    padding:0 48px;
+  }
+  .foot-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:48px;
+    padding-bottom:56px;
+    border-bottom:1px solid rgba(246,244,239,.16);
+  }
+  .foot-top h2{
+    font-size:clamp(34px,4vw,58px);
+    letter-spacing:-0.04em;
+    font-weight:800;
+    line-height:.95;
+  }
+  .foot-top h2 span{color:#6f6b62;}
+  .foot-links{
+    display:flex;
+    gap:44px;
+    flex-wrap:wrap;
+  }
+  .foot-col{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    font-size:12px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+  .foot-col a{color:#c9c4b8;transition:color .2s ease;}
+  .foot-col a:hover{color:#fff;}
+  .foot-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:24px;
+    padding-top:32px;
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8b877e;
+    flex-wrap:wrap;
+  }
+  .foot-bottom .legal{
+    display:flex;
+    gap:28px;
+    flex-wrap:wrap;
+  }
+  .foot-bottom .legal a{color:#8b877e;transition:color .2s ease;}
+  .foot-bottom .legal a:hover{color:#fff;}
+  .foot-bottom .nav-btns{display:flex;gap:10px;}
+  .foot-bottom .nav-btns .btn{
+    border-color:rgba(246,244,239,.35);
+    color:var(--paper);
+    padding:9px 16px;
+  }
+  .foot-bottom .nav-btns .btn:hover{
+    background:var(--paper);
+    color:var(--ink);
+    border-color:var(--paper);
+  }
+
+  @media (max-width:1100px){
+    .hero{grid-template-columns:1fr;gap:32px;}
+    .roster{grid-template-columns:repeat(2,1fr);}
+    .split{grid-template-columns:1fr;gap:48px;}
+    .foot-top{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="wordmark">Brand<span>.</span></div>
+    <nav class="primary">
+      <a href="#news">News</a>
+      <a href="#about">About</a>
+      <a href="#production">Production</a>
+      <a href="#contact">Contact</a>
+      <a href="#instagram">Instagram</a>
+      <a href="#photographers">Photographers</a>
+      <a href="#directors">Directors</a>
+      <a href="#directors-dp">Directors / DP's</a>
+      <a href="#stylists">Stylists</a>
+      <a href="#casting">Casting Director</a>
+    </nav>
+    <div class="top-actions">
+      <button class="btn" type="button">Artists</button>
+      <button class="btn solid" type="button">New York</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Creative Representation — Est. 2014</div>
+      <h1>Brand <em>agency</em><br>for image&nbsp;makers.</h1>
+    </div>
+    <div class="hero-side">
+      <span class="meta">New York · Worldwide</span>
+      <p>We represent photographers, directors, stylists and casting directors — building long-term careers and unforgettable pictures.</p>
+      <button class="btn" type="button">Back</button>
+    </div>
+  </section>
+
+  <div class="strip">
+    <span>Photographers</span>
+    <span>Directors</span>
+    <span>Directors / DP's</span>
+    <span>Stylists</span>
+    <span>Casting Director</span>
+    <span>Production</span>
+  </div>
+
+  <section class="block" id="photographers">
+    <div class="section-head">
+      <h2>Roster</h2>
+      <span class="num">01 — Artists</span>
+    </div>
+    <div class="roster">
+      <div class="cell">
+        <div class="tag"><span>Photographers</span><span>01</span></div>
+        <h3>Photographers</h3>
+        <p>Editorial, campaign and portrait photographers shaping contemporary image culture.</p>
+        <div class="arrow">→</div>
+      </div>
+      <div class="cell">
+        <div class="tag"><span>Directors</span><span>02</span></div>
+        <h3>Directors</h3>
+        <p>Narrative and commercial directors with a distinct cinematic point of view.</p>
+        <div class="arrow">→</div>
+      </div>
+      <div class="cell">
+        <div class="tag"><span>Directors / DP's</span><span>03</span></div>
+        <h3>Directors / DP's</h3>
+        <p>Directors of photography working across film, fashion and music.</p>
+        <div class="arrow">→</div>
+      </div>
+      <div class="cell">
+        <div class="tag"><span>Stylists</span><span>04</span></div>
+        <h3>Stylists</h3>
+        <p>Fashion editors and stylists building looks that define the season.</p>
+        <div class="arrow">→</div>
+      </div>
+      <div class="cell">
+        <div class="tag"><span>Casting Director</span><span>05</span></div>
+        <h3>Casting Director</h3>
+        <p>Casting for campaigns, runway and film — faces that carry a story.</p>
+        <div class="arrow">→</div>
+      </div>
+      <div class="cell">
+        <div class="tag"><span>Production</span><span>06</span></div>
+        <h3>Production</h3>
+        <p>Full-service production support from first brief to final frame.</p>
+        <div class="arrow">→</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="section-head">
+      <h2>About</h2>
+      <span class="num">02 — The Agency</span>
+    </div>
+    <div class="split">
+      <p class="lead">
+        <strong>Brand</strong> is a New York based agency representing a focused roster of photographers, directors, stylists and casting directors. We work with artists who care about craft, and with clients who care about what an image can do. Our role is simple: protect the work, push the ideas, and make the process feel effortless.
+      </p>
+      <div class="details">
+        <div class="row"><span class="k">Based</span><span class="v">New York, NY</span></div>
+        <div class="row"><span class="k">Founded</span><span class="v">2014</span></div>
+        <div class="row"><span class="k">Representation</span><span class="v">Worldwide</span></div>
+        <div class="row"><span class="k">Enquiries</span><span class="v"><a href="#contact">hello@brand.studio</a></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="production">
+    <div class="section-head">
+      <h2>Production</h2>
+      <span class="num">03 — Full Service</span>
+    </div>
+    <div class="split">
+      <p class="lead">
+        From pre-production to post, our in-house production team handles budgets, casting, locations and crews — so the artist can stay focused on the frame. We produce campaigns, editorials, films and everything in between.
+      </p>
+      <div class="details">
+        <div class="row"><span class="k">Services</span><span class="v">Campaign · Editorial · Film</span></div>
+        <div class="row"><span class="k">Locations</span><span class="v">Global</span></div>
+        <div class="row"><span class="k">Crew</span><span class="v">In-house &amp; freelance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="section-head">
+      <h2>Contact</h2>
+      <span class="num">04 — Say Hello</span>
+    </div>
+    <div class="split">
+      <p class="lead">
+        For bookings, commissions and representation enquiries, reach the team directly. We reply to every serious brief.
+      </p>
+      <div class="details">
+        <div class="row"><span class="k">New York</span><span class="v">Brand Agency<br>New York, NY</span></div>
+        <div class="row"><span class="k">Email</span><span class="v"><a href="#contact">hello@brand.studio</a></span></div>
+        <div class="row"><span class="k">Instagram</span><span class="v"><a href="#instagram">@brand.agency</a></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="instagram">
+    <div class="section-head">
+      <h2>News</h2>
+      <span class="num">05 — Latest</span>
+    </div>
+    <div class="split">
+      <p class="lead">
+        New work, new signings and studio notes — published here and on Instagram. Follow along for the latest from the roster.
+      </p>
+      <div class="utility">
+        <button class="btn" type="button">Submit</button>
+        <span class="loader">
+          <img src="https://wschupfer.com/wp-content/plugins/wpforms/assets/images/submit-spin.svg" alt="Loading">
+          Loading
+        </span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <h2>Let's make<br><span>something.</span></h2>
+      <div class="foot-links">
+        <div class="foot-col">
+          <a href="#news">News</a>
+          <a href="#about">About</a>
+          <a href="#production">Production</a>
+          <a href="#contact">Contact</a>
+          <a href="#instagram">Instagram</a>
+        </div>
+        <div class="foot-col">
+          <a href="#photographers">Photographers</a>
+          <a href="#directors">Directors</a>
+          <a href="#directors-dp">Directors / DP's</a>
+          <a href="#stylists">Stylists</a>
+          <a href="#casting">Casting Director</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Brand Agency — New York</span>
+      <div class="legal">
+        <a href="#careers">Careers</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#credits">Site Credits</a>
+      </div>
+      <div class="nav-btns">
+        <button class="btn" type="button">Previous</button>
+        <button class="btn" type="button">Next</button>
+        <button class="btn" type="button">Back to top</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

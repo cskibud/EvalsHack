@@ -7,7 +7,7 @@
   "original": {
     "page_height": 18242,
     "captured_height": 8000,
-    "blank_fraction": 0.3
+    "blank_fraction": 0.24
   },
   "ai": {
     "generator": "deepseek-v4.1-flash",
@@ -24,11 +24,13 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 6646,
-    "captured_height": 6646,
-    "blank_fraction": 0.19
+    "page_height": 6711,
+    "captured_height": 6711,
+    "blank_fraction": 0.18
   },
-  "length_ratio": 0.83,
+  "length_ratio": 0.84,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "Mariona Agency",
+  "brand_stripped": false
 }

@@ -1,0 +1,36 @@
+{
+  "pair_id": "findyourbeacon-app",
+  "url": "https://findyourbeacon.app/",
+  "page_type": "tools",
+  "brand": "findyourbeacon",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5674,
+    "captured_height": 5674,
+    "blank_fraction": 0.26
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:17:38",
+    "usage": {
+      "prompt_tokens": 1022,
+      "total_tokens": 5904,
+      "completion_tokens": 4882,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4822,
+    "captured_height": 4822,
+    "blank_fraction": 0.33
+  },
+  "length_ratio": 0.85,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Beacon",
+  "brand_stripped": false
+}

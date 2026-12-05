@@ -1,0 +1,401 @@
+{
+  "pair_id": "ref-digital",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [
+    "[ ] About About",
+    "[ ] Services Services",
+    "[ ] Careers Careers",
+    "[ ] Website 8",
+    "[ ] Mobile App 4",
+    "[ ] Experiential 4",
+    "[ ] E-commerce 4",
+    "See what Brand is all about",
+    "See our work",
+    "See our capabilities"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to main content"
+    },
+    {
+      "type": "p",
+      "text": "Cookies"
+    },
+    {
+      "type": "p",
+      "text": "We use cookies on this site"
+    },
+    {
+      "type": "link",
+      "text": "terms of use"
+    },
+    {
+      "type": "button",
+      "text": "Allow all cookies Allow all cookies"
+    },
+    {
+      "type": "button",
+      "text": "Allow necessary cookies Allow necessary cookies"
+    },
+    {
+      "type": "button",
+      "text": "Manage cookies Manage cookies"
+    },
+    {
+      "type": "button",
+      "text": "[ ] Back Back"
+    },
+    {
+      "type": "p",
+      "text": "Manage cookies"
+    },
+    {
+      "type": "button",
+      "text": "Confirm my choice"
+    },
+    {
+      "type": "button",
+      "text": "[ ] Work Work"
+    },
+    {
+      "type": "button",
+      "text": "Contact Contact"
+    },
+    {
+      "type": "button",
+      "text": "Stop animations ."
+    },
+    {
+      "type": "button",
+      "text": "Menu Close [ ]"
+    },
+    {
+      "type": "button",
+      "text": "[ ] Work"
+    },
+    {
+      "type": "link",
+      "text": "[ ] About"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Services"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Careers"
+    },
+    {
+      "type": "button",
+      "text": "[ ] Contact"
+    },
+    {
+      "type": "link",
+      "text": "fr"
+    },
+    {
+      "type": "link",
+      "text": "Français"
+    },
+    {
+      "type": "button",
+      "text": "[ ] Main menu Main menu"
+    },
+    {
+      "type": "p",
+      "text": "Featured projects"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "p",
+      "text": "[ ] Dime"
+    },
+    {
+      "type": "p",
+      "text": "Modernizing an iconic streetwear brand"
+    },
+    {
+      "type": "p",
+      "text": "PDM-1025"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "[ ] Sopfeu"
+    },
+    {
+      "type": "p",
+      "text": "Harnessing real-time data to create the ultimate prevention tool"
+    },
+    {
+      "type": "p",
+      "text": "PSF-0325"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "p",
+      "text": "[ ] Halo Dental"
+    },
+    {
+      "type": "p",
+      "text": "Building trust to propel a new player in dentistry"
+    },
+    {
+      "type": "p",
+      "text": "PHD-0524"
+    },
+    {
+      "type": "link",
+      "text": "See all work [19]"
+    },
+    {
+      "type": "button",
+      "text": "Close [ ]"
+    },
+    {
+      "type": "h2",
+      "text": "Get in touch. And let’s get to work."
+    },
+    {
+      "type": "p",
+      "text": "If you have a project in mind, we’d love to hear about it. We typically respond within 5 business days."
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "p",
+      "text": "Julie Pilon"
+    },
+    {
+      "type": "p",
+      "text": "Partner, President"
+    },
+    {
+      "type": "button",
+      "text": "dvlp@Brand.digital"
+    },
+    {
+      "type": "link",
+      "text": "[ ] See Linkedin profile"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Instagram"
+    },
+    {
+      "type": "link",
+      "text": "[ ] LinkedIn"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Bluesky"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Awwwards"
+    },
+    {
+      "type": "button",
+      "text": "info@Brand.digital"
+    },
+    {
+      "type": "h1",
+      "text": "Move fast, build to last."
+    },
+    {
+      "type": "p",
+      "text": "Some say move fast, break things. Brand is a digital agency that believes we’ve broken enough things already."
+    },
+    {
+      "type": "p",
+      "text": "Halo Dental"
+    },
+    {
+      "type": "p",
+      "text": "PHD PHD 0524 0524"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "button",
+      "text": "[ ]"
+    },
+    {
+      "type": "h2",
+      "text": "About"
+    },
+    {
+      "type": "p",
+      "text": "We help businesses navigate the digital-first economy with quick wins and long games. Because it’s by doing good that we do well."
+    },
+    {
+      "type": "h2",
+      "text": "work"
+    },
+    {
+      "type": "p",
+      "text": "Instead of adapting to change, we shape it."
+    },
+    {
+      "type": "h3",
+      "text": "E-commerce"
+    },
+    {
+      "type": "p",
+      "text": "Drive and sustain growth with platforms that mean business."
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "h3",
+      "text": "Mobile Apps"
+    },
+    {
+      "type": "p",
+      "text": "Build purpose-driven apps that stick."
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "h3",
+      "text": "Websites"
+    },
+    {
+      "type": "p",
+      "text": "Deliver immediate impact. Keep scaling from there."
+    },
+    {
+      "type": "h3",
+      "text": "Experiential"
+    },
+    {
+      "type": "p",
+      "text": "Create memorable journeys, online and off."
+    },
+    {
+      "type": "h3",
+      "text": "[ ] E-commerce E-commerce"
+    },
+    {
+      "type": "h3",
+      "text": "[ ] Mobile Apps Mobile Apps"
+    },
+    {
+      "type": "h3",
+      "text": "[ ] Websites Websites"
+    },
+    {
+      "type": "h3",
+      "text": "[ ] Experiential Experiential"
+    },
+    {
+      "type": "h2",
+      "text": "SERVICES"
+    },
+    {
+      "type": "p",
+      "text": "At the intersection of strategy and business, tech and design, we’ll create your best work yet."
+    },
+    {
+      "type": "link",
+      "text": "[ ] Privacy policy"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Terms and conditions"
+    },
+    {
+      "type": "link",
+      "text": "[ ] Cookies settings"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=240,h=240,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/0e15b784ec/ref_dime_thumbnail-tuile.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=240,h=240,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2002/19496adb4d/ref_sopfeu_redirectionpleineecran-module.png",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=240,h=240,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/88bf31eac6/halo_thumb.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=200,h=200,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1200x1380/884d05ef5a/juliepilon_ref.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/g=0.47x0.46,w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1680x1680/f7c2f22b9b/halo_preview_grid.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1920x1080/20d97ea675/cellart_09_elevated-process.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1920x1080/f62a0a6393/ref_mission2035_04_thumb.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/1400x1400/088fa7669c/halo_list02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/3840x2160/1176805b4c/ref_cellart_02-museum-inspired-brand.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=100,h=56,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2880x1620/7df61ee83c/ref_mission2035_01-3d-global.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=400,h=400,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/48f73d339e/ref_mint_thumbnail-tuile.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://ref.digital/cdn-cgi/image/w=400,h=400,f=webp,q=95,fit=crop/https://a.storyblok.com/f/285561750510308/2000x2000/4c12bcd989/hiloapp_thumb.jpg",
+      "alt": ""
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pair_id": "newdays-work",
+  "url": "https://newdays.work/",
+  "page_type": "agency",
+  "brand": "newdays",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.13
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

@@ -1,0 +1,533 @@
+{
+  "pair_id": "gardinex-com",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "Alla Produkter",
+    "Gardinprover",
+    "Konsultation",
+    "Sök",
+    "Logga in",
+    "Linnegardiner",
+    "Ljusfiltrerande gardiner",
+    "Hissgardiner",
+    "Den här externa länken öppnas i en ny flik: Instagram",
+    "Den här externa länken öppnas i en ny flik: Pinterest"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Samtycke"
+    },
+    {
+      "type": "link",
+      "text": "Information"
+    },
+    {
+      "type": "link",
+      "text": "[#IABV2SETTINGS#]"
+    },
+    {
+      "type": "link",
+      "text": "Om"
+    },
+    {
+      "type": "p",
+      "text": "Genom att klicka på \"Acceptera alla\" samtycker du till lagring av cookies på din enhet för att förbättra navigeringen på webbplatsen, analysera webbplatsens användning och bistå i våra marknadsföringsinsatser."
+    },
+    {
+      "type": "button",
+      "text": "Visa mer"
+    },
+    {
+      "type": "link",
+      "text": "Visa detaljer"
+    },
+    {
+      "type": "button",
+      "text": "Nödvändig 7"
+    },
+    {
+      "type": "link",
+      "text": "Calendly 1"
+    },
+    {
+      "type": "link",
+      "text": "Läs mer om den här leverantören"
+    },
+    {
+      "type": "link",
+      "text": "Cloudflare 1"
+    },
+    {
+      "type": "link",
+      "text": "Cookiebot 1"
+    },
+    {
+      "type": "link",
+      "text": "Google 1"
+    },
+    {
+      "type": "p",
+      "text": "En del av de uppgifter som samlas in av denna leverantör är för personanpassning och mätning av reklameffektivitet. Leverantören kan använda IP-adresserna för mätning och personanpassning av annonser."
+    },
+    {
+      "type": "link",
+      "text": "Vimeo 1"
+    },
+    {
+      "type": "link",
+      "text": "calendly.com vimeo.com 2"
+    },
+    {
+      "type": "button",
+      "text": "Inställningar 1"
+    },
+    {
+      "type": "link",
+      "text": "Klaviyo 1"
+    },
+    {
+      "type": "button",
+      "text": "Statistik 3"
+    },
+    {
+      "type": "link",
+      "text": "Google 2"
+    },
+    {
+      "type": "button",
+      "text": "Marknadsföring 16"
+    },
+    {
+      "type": "link",
+      "text": "Meta Platforms, Inc. 4"
+    },
+    {
+      "type": "link",
+      "text": "Google 3"
+    },
+    {
+      "type": "link",
+      "text": "Klaviyo 5"
+    },
+    {
+      "type": "link",
+      "text": "Vimeo 2"
+    },
+    {
+      "type": "link",
+      "text": "www.Brand.com 2"
+    },
+    {
+      "type": "button",
+      "text": "Oklassificerade 1"
+    },
+    {
+      "type": "link",
+      "text": "www.Brand.com 1"
+    },
+    {
+      "type": "link",
+      "text": "Domänöverskridande godkännande [#BULK_CONSENT_DOMAINS_COUNT#]"
+    },
+    {
+      "type": "link",
+      "text": "Cookiebot"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PURPOSES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_FEATURES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PARTNERS#]"
+    },
+    {
+      "type": "button",
+      "text": "Avvisa alla"
+    },
+    {
+      "type": "button",
+      "text": "Tillåt urval"
+    },
+    {
+      "type": "button",
+      "text": "Anpassa"
+    },
+    {
+      "type": "button",
+      "text": "Acceptera alla"
+    },
+    {
+      "type": "link",
+      "text": "Hoppa till huvudinnehåll"
+    },
+    {
+      "type": "button",
+      "text": "Stäng"
+    },
+    {
+      "type": "button",
+      "text": "Gardiner"
+    },
+    {
+      "type": "button",
+      "text": "Guide"
+    },
+    {
+      "type": "button",
+      "text": "Meny"
+    },
+    {
+      "type": "button",
+      "text": "Kontakt"
+    },
+    {
+      "type": "button",
+      "text": "SV/SE"
+    },
+    {
+      "type": "button",
+      "text": "Varukorg 00"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h2",
+      "text": "Från designrådgivning & mätning till montering"
+    },
+    {
+      "type": "h1",
+      "text": "Måttbeställda gardiner"
+    },
+    {
+      "type": "button",
+      "text": "Utforska kollektion"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h3",
+      "text": "Gratis gardinkonsultation"
+    },
+    {
+      "type": "p",
+      "text": "Designhjälp, måttagning och montering – i en tjänst"
+    },
+    {
+      "type": "h3",
+      "text": "Skräddarsytt i Sverige"
+    },
+    {
+      "type": "p",
+      "text": "Alla gardiner skräddarsys i vår ateljé sedan 2008"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h3",
+      "text": "Beställ enkelt online"
+    },
+    {
+      "type": "p",
+      "text": "Snabb och fri leverans inom 7–10 arbetsdagar"
+    },
+    {
+      "type": "h2",
+      "text": "Måttbeställda gardiner för alla rum"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h2",
+      "text": "Gratis hembesök"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "h2",
+      "text": "Mörkläggningsgardiner"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "h2",
+      "text": "Gratis gardinprover"
+    },
+    {
+      "type": "h2",
+      "text": "Bästsäljande gardiner"
+    },
+    {
+      "type": "link",
+      "text": "Shoppa nu"
+    },
+    {
+      "type": "button",
+      "text": "Nästa"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "NOTRE Tunn Bomullsgardin Från 1 295 SEK 5 Färger"
+    },
+    {
+      "type": "link",
+      "text": "CHALEUR Vävd Linnegardin Från 1 695 SEK 9 Färger"
+    },
+    {
+      "type": "link",
+      "text": "LA MER Tunn Linnegardin Från 1 395 SEK 5 Färger"
+    },
+    {
+      "type": "link",
+      "text": "BISOU Tunn Hotellgardin Från 1 195 SEK 5 Färger"
+    },
+    {
+      "type": "link",
+      "text": "DOUCE Blackout Mörkläggande Bomullsgardin Från 2 995 SEK 7 Färger"
+    },
+    {
+      "type": "h2",
+      "text": "Populära gardiner per kategori"
+    },
+    {
+      "type": "h2",
+      "text": "Tunna gardiner"
+    },
+    {
+      "type": "h2",
+      "text": "Semi-tunna gardiner"
+    },
+    {
+      "type": "h2",
+      "text": "Tjocka gardiner"
+    },
+    {
+      "type": "h3",
+      "text": "Shop the look"
+    },
+    {
+      "type": "link",
+      "text": "Utforska lookbook"
+    },
+    {
+      "type": "p",
+      "text": "Måttbeställda gardiner som förändrar hur ditt hem upplevs – från ljus och rymd till en mer genomtänkt helhet. Skräddarsydda i Sverige med noggrant utvalda tyger för rätt passform, bättre ljusinsläpp och ett resultat som håller över tid. Beställ enkelt online."
+    },
+    {
+      "type": "link",
+      "text": "Boka nu"
+    },
+    {
+      "type": "p",
+      "text": "Boka en personlig designkonsultation för gardiner och få en skräddarsydd lösning direkt i ditt hem. Våra designers är specialiserade på måttbeställda gardiner och guidar dig genom hela processen – från exakt måttagning till val av textilier och upphängning."
+    },
+    {
+      "type": "p",
+      "text": "Brand är ett svenskt varumärke som sedan 2008 har designat och inrett hem och professionella miljöer med måttbeställda gardiner. Beställ skräddarsydda gardiner online på några minuter – välj tyg, färg och mått, så syr vi exakt efter dina önskemål. Enkelt, snabbt och med perfekt passform varje gång."
+    },
+    {
+      "type": "h2",
+      "text": "Upptäck inspiration och guider"
+    },
+    {
+      "type": "h2",
+      "text": "Gardinbutik i Malmö"
+    },
+    {
+      "type": "p",
+      "text": "Besök sker endast efter tidsbokning, vilket säkerställer att du får en privat och helt personligt anpassad upplevelse."
+    },
+    {
+      "type": "h2",
+      "text": "Inspiration från andra hem"
+    },
+    {
+      "type": "p",
+      "text": "Utforska hur andra har inrett med våra gardiner för att skapa personliga och harmoniska miljöer."
+    },
+    {
+      "type": "h2",
+      "text": "Uppnå en perfekt passform"
+    },
+    {
+      "type": "p",
+      "text": "Vår gardinguide hjälper dig genom hela processen att välja, mäta och installera gardiner."
+    },
+    {
+      "type": "h1",
+      "text": "Brand – Måttbeställda gardiner online sedan 2008"
+    },
+    {
+      "type": "p",
+      "text": "Varje hem är unikt, och därför förtjänar även gardinerna att vara det. Med måttbeställda gardiner får du en lösning som är anpassad efter dina fönster, din stil och dina behov – för ett resultat som känns både genomtänkt och exklusivt."
+    },
+    {
+      "type": "link",
+      "text": "mörkläggningsgardiner"
+    },
+    {
+      "type": "link",
+      "text": "linnegardiner"
+    },
+    {
+      "type": "link",
+      "text": "tunna gardiner"
+    },
+    {
+      "type": "link",
+      "text": "hotellgardiner"
+    },
+    {
+      "type": "link",
+      "text": "bomullsgardiner"
+    },
+    {
+      "type": "link",
+      "text": "ullgardiner"
+    },
+    {
+      "type": "link",
+      "text": "wavegardiner"
+    },
+    {
+      "type": "link",
+      "text": "vardagsrumsgardiner"
+    },
+    {
+      "type": "link",
+      "text": "sovrumsgardiner"
+    },
+    {
+      "type": "link",
+      "text": "köksgardiner"
+    },
+    {
+      "type": "link",
+      "text": "kontorsgardiner"
+    },
+    {
+      "type": "link",
+      "text": "gardinbutik i Malmö"
+    },
+    {
+      "type": "link",
+      "text": "boka en kostnadsfri gardinrådgivning"
+    },
+    {
+      "type": "h2",
+      "text": "Varför välja Brand gardiner?"
+    },
+    {
+      "type": "link",
+      "text": "måttbeställda gardiner"
+    },
+    {
+      "type": "button",
+      "text": "Läs mer"
+    },
+    {
+      "type": "h3",
+      "text": "Vårt nyhetsbrev"
+    },
+    {
+      "type": "button",
+      "text": "Prenumerera på vårt nyhetsbrev"
+    },
+    {
+      "type": "button",
+      "text": "Cookie Settings"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/2500x1406/7d2ee32412/banner-3.png/m/2400x0/filters:quality(75)",
+      "alt": "Måttbeställda Gardiner"
+    },
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/2100x2800/8f6f7fefd3/gardiner-matning-installation.jpg/m/2400x0/filters:quality(75)",
+      "alt": "Måttbeställda Gardiner"
+    },
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/1080x1920/3cc00bfb43/beiga-gardiner-mattbestallda.png/m/2400x0/filters:quality(75)",
+      "alt": "Mörkläggningsgardiner"
+    },
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/2150x2688/28bdd0eec1/mattsydda-gardiner.jpg/m/2400x0/filters:quality(75)",
+      "alt": "Måttsydda Gardiner"
+    },
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/2165x2887/85dff08c72/mattbestallda-gardiner.jpg/m/2400x0/filters:quality(75)",
+      "alt": "Måttbeställda Gardiner"
+    },
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/1950x2925/c44d7c65fd/skraddarsydda-gardiner.jpg/m/2400x0/filters:quality(75)",
+      "alt": "Skräddarsydda Gardiner"
+    },
+    {
+      "src": "https://a.storyblok.com/f/289027173619632/2000x3000/4e1940d2e4/gardinex_roman238523.jpg/m/2400x0/filters:quality(75)",
+      "alt": "Gratis Gardinprover"
+    },
+    {
+      "src": "https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263369.jpg%3Fv%3D1777973780&w=2400&q=75",
+      "alt": "Product image"
+    },
+    {
+      "src": "https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263607.jpg%3Fv%3D1779912230&w=2400&q=75",
+      "alt": "Product image"
+    },
+    {
+      "src": "https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263368.jpg%3Fv%3D1779912236&w=2400&q=75",
+      "alt": "Product image"
+    },
+    {
+      "src": "https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263575.jpg%3Fv%3D1777974201&w=2400&q=75",
+      "alt": "Product image"
+    },
+    {
+      "src": "https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FNotre_1.png%3Fv%3D1777009125&w=2400&q=75",
+      "alt": "Tunn gardin ljusinsläpp"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: tools
+Navigation links: How it works, Dashboard, Features, Log in, Get your date
+
+Content, in order (images are referenced as IMAGE n):
+h1: Find your financial independence date.
+p: A transparent FI date based on the assumptions you choose. Adjust your inputs, compare scenarios, and see how each choice shapes your path.
+p: Create a private dashboard in ~2 minutes. No advisor access required. Private by design—your inputs aren’t shared with an advisor or broker.
+h2: Three inputs. One clear plan.
+h3: Set your starting point.
+p: Enter the assets you can invest, your annual spending, and the amount you save. Every input stays visible.
+h3: Choose your assumptions.
+p: Adjust returns and withdrawal rate, then compare the paths they create without hiding the math.
+h3: See your next move.
+p: Get your FI date, the number behind it, and a plan you can revisit as your life and portfolio change.
+h2: Enter your details. Receive your date.
+p: Adjust assumptions and compare scenarios. The model recalculates instantly, with every input and result visible.
+p: Illustrative only—not financial advice. This model assumes constant nominal returns and reflects the inputs you choose.
+p: Built for the whole plan
+h2: Go beyond your FI date.
+p: Track the trend, test the choices in front of you, and see how your retirement income could work over time.
+p: Scenario planner
+h3: Test the choices in front of you.
+p: Compare a baseline with the decisions you are considering—from saving more to retiring sooner—without losing sight of your original plan.
+p: Net worth history
+h3: See your progress take shape.
+p: Log account snapshots and follow the assets, liabilities, and long-term trend behind your number.
+p: Withdrawal runway
+h3: Model retirement beyond day one.
+p: See projected withdrawals, portfolio value, and retirement cash flow over time—not just the date you first reach financial independence.
+p: Government benefits
+h3: Include the full retirement picture.
+p: Bring Beacon's country estimate for government retirement benefits into your FI calculation and retirement cash-flow view.
+p: Retire by…
+h3: Turn a target date into a saving plan.
+p: Choose the age or date that matters to you, then see the monthly saving it could take to get there.
+p: Illustrative planning tools only. Government-benefit estimates are not financial advice or a guarantee of future benefits.
+h2: The numbers that matter to people who've earned them
+p: Beacon users are serious about their money. They've built real wealth and they want to know what it means. These are the results they see when they use Beacon.
+p: - Alicia Brown
+p: 2X Canadian Olympian
+[IMAGE 0]
+p: Years earlier than expected
+p: Average surprise when users see their actual number. Based on surveyed Beacon users.
+p: Transparent calculations
+p: Every assumption visible, every number traceable.
+[IMAGE 1]
+p: FAQ
+h2: Clear answers before you model your date.
+link: private net worth tracker with no bank sync
+p: No. Beacon is a deterministic modeling and record-keeping tool. It is not financial, investment, tax, legal, or retirement planning advice.
+p: Beacon is for people who want to manually track investable assets, test financial independence assumptions, and understand how savings, spending, returns, and withdrawal rate affect a projected FI date.
+p: Beacon calculates an FI target by dividing annual spending by the withdrawal rate, then projects current investable assets plus ongoing savings at the expected return until that target is reached.
+p: Investable assets are assets that can realistically support future spending, such as cash, taxable investments, retirement accounts, and other liquid or income-producing investments.
+h2: Replace uncertainty with a date.
+link: About
+link: Blog
+link: Privacy Policy
+link: Terms of Service
+link: Contact Us
+link: Beacon on LinkedIn
+
+Images:
+IMAGE 0: https://findyourbeacon.app/images/Beacon-Stat-1.png  (alt: Screenshot of the Beacon dashboard showing transparent calculations)
+IMAGE 1: https://findyourbeacon.app/images/Beacon-Stat-2.png  (alt: Screenshot of the Beacon dashboard showing transparent calculations)

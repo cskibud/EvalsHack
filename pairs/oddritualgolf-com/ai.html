@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — A modern expression of heritage</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: #f4f1ec;
+    color: #1a1a1a;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  a { color: inherit; text-decoration: none; }
+  h2, h3, h4 { font-weight: 500; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 48px; }
+
+  /* ---------- Nav ---------- */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 48px;
+    color: #f4f1ec;
+    mix-blend-mode: normal;
+    background: linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,0));
+    font-size: 13px; letter-spacing: .08em; text-transform: uppercase;
+  }
+  .nav a { opacity: .95; }
+  .nav .brand-mark { font-weight: 700; letter-spacing: .2em; font-size: 15px; }
+  .nav-right { display: flex; gap: 28px; align-items: center; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; height: 100vh; min-height: 720px;
+    display: flex; align-items: flex-end; overflow: hidden;
+    background: #111;
+  }
+  .hero-img { position: absolute; inset: 0; }
+  .hero-img::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,.05) 55%, rgba(0,0,0,.35));
+  }
+  .hero-inner {
+    position: relative; z-index: 2; width: 100%;
+    padding: 0 48px 64px;
+    display: flex; justify-content: space-between; align-items: flex-end;
+    color: #f4f1ec;
+  }
+  .hero-title {
+    font-size: clamp(48px, 6vw, 96px);
+    font-weight: 400; line-height: .98; letter-spacing: -.02em;
+    max-width: 900px;
+  }
+  .hero-meta {
+    text-align: right; font-size: 12px; letter-spacing: .14em;
+    text-transform: uppercase; opacity: .85;
+  }
+  .hero-meta .scroll { display: block; margin-bottom: 8px; }
+
+  /* ---------- Intro ---------- */
+  .intro {
+    padding: 140px 48px 100px;
+    max-width: 1100px;
+  }
+  .intro p {
+    font-size: clamp(22px, 2.4vw, 34px);
+    line-height: 1.35; font-weight: 400; letter-spacing: -.01em;
+    color: #222;
+  }
+  .intro .tag {
+    display: block; font-size: 12px; letter-spacing: .18em;
+    text-transform: uppercase; margin-bottom: 28px; color: #888;
+  }
+
+  /* ---------- Featured Products ---------- */
+  .featured { padding: 40px 48px 120px; }
+  .section-label {
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+    color: #888; margin-bottom: 40px;
+  }
+  .grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+  }
+  .card { position: relative; }
+  .card .thumb {
+    aspect-ratio: 3/4; overflow: hidden; background: #ddd;
+  }
+  .card .thumb img { transition: transform .8s ease; }
+  .card:hover .thumb img { transform: scale(1.04); }
+  .card .sku {
+    font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+    margin-top: 12px; color: #666;
+  }
+  .view-all {
+    display: inline-block; margin-top: 56px;
+    font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+    border-bottom: 1px solid #1a1a1a; padding-bottom: 4px;
+  }
+
+  /* ---------- Story / split ---------- */
+  .split {
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: stretch; background: #1a1a1a; color: #f4f1ec;
+  }
+  .split .media { min-height: 620px; }
+  .split .copy {
+    padding: 100px 80px; display: flex; flex-direction: column; justify-content: center;
+  }
+  .split .copy h2 {
+    font-size: clamp(32px, 3.4vw, 52px); line-height: 1.05;
+    letter-spacing: -.02em; margin-bottom: 28px;
+  }
+  .split .copy p { font-size: 16px; line-height: 1.7; color: #cfcac2; max-width: 460px; }
+  .split .copy .kicker {
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+    color: #8a857d; margin-bottom: 20px;
+  }
+
+  /* ---------- Numbers ---------- */
+  .numbers {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #d8d3ca; border-bottom: 1px solid #d8d3ca;
+  }
+  .numbers .num {
+    padding: 60px 48px; border-right: 1px solid #d8d3ca;
+  }
+  .numbers .num:last-child { border-right: none; }
+  .numbers .num h2 {
+    font-size: clamp(56px, 6vw, 96px); font-weight: 400; letter-spacing: -.03em;
+    color: #1a1a1a;
+  }
+  .numbers .num span {
+    display: block; margin-top: 10px; font-size: 12px; letter-spacing: .16em;
+    text-transform: uppercase; color: #888;
+  }
+
+  /* ---------- Scroll / Next ---------- */
+  .scroll-next {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 60px 48px; font-size: 13px; letter-spacing: .18em;
+    text-transform: uppercase; color: #666;
+  }
+  .scroll-next h2 { font-size: 13px; letter-spacing: .18em; font-weight: 500; }
+
+  /* ---------- Collection banner ---------- */
+  .banner {
+    position: relative; height: 78vh; min-height: 560px; overflow: hidden;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #f4f1ec;
+  }
+  .banner::after {
+    content: ""; position: absolute; inset: 0;
+    background: rgba(0,0,0,.4);
+  }
+  .banner .banner-inner { position: relative; z-index: 2; padding: 0 48px; }
+  .banner h2 {
+    font-size: clamp(40px, 5.5vw, 84px); font-weight: 400;
+    line-height: 1; letter-spacing: -.02em;
+  }
+
+  /* ---------- Instagram ---------- */
+  .insta { padding: 120px 48px; text-align: center; }
+  .insta p {
+    font-size: clamp(26px, 3vw, 44px); letter-spacing: -.01em;
+    line-height: 1.2; max-width: 820px; margin: 0 auto 40px;
+  }
+  .insta .link-community {
+    font-size: 13px; letter-spacing: .16em; text-transform: uppercase;
+    border-bottom: 1px solid #1a1a1a; padding-bottom: 4px;
+  }
+  .insta-strip {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    margin-top: 80px;
+  }
+  .insta-strip div { aspect-ratio: 1/1; overflow: hidden; }
+
+  /* ---------- Giving back ---------- */
+  .giving {
+    display: grid; grid-template-columns: 1fr 1fr; background: #e8e3da;
+  }
+  .giving .media { min-height: 640px; }
+  .giving .copy { padding: 100px 80px; }
+  .giving .copy .kicker {
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+    color: #888; margin-bottom: 20px;
+  }
+  .giving .copy h2 {
+    font-size: clamp(32px, 3.4vw, 52px); line-height: 1.05;
+    letter-spacing: -.02em; margin-bottom: 28px;
+  }
+  .giving .copy p { font-size: 16px; line-height: 1.7; color: #3a3a3a; max-width: 480px; }
+  .giving .copy .num-badge {
+    margin-top: 40px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
+    color: #888;
+  }
+
+  /* ---------- Partners ---------- */
+  .partners { padding: 120px 48px; }
+  .partners .section-label { margin-bottom: 60px; }
+  .partner {
+    display: grid; grid-template-columns: 280px 1fr; gap: 60px;
+    padding: 48px 0; border-top: 1px solid #d8d3ca; align-items: start;
+  }
+  .partner:last-child { border-bottom: 1px solid #d8d3ca; }
+  .partner h4 {
+    font-size: 22px; letter-spacing: -.01em; text-transform: capitalize;
+  }
+  .partner p { font-size: 16px; line-height: 1.7; color: #444; max-width: 640px; }
+  .partner .visit {
+    display: inline-block; margin-top: 16px; font-size: 12px;
+    letter-spacing: .14em; text-transform: uppercase;
+    border-bottom: 1px solid #1a1a1a; padding-bottom: 3px;
+  }
+
+  /* ---------- Community CTA ---------- */
+  .community {
+    position: relative; height: 70vh; min-height: 520px; overflow: hidden;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #f4f1ec;
+  }
+  .community::after {
+    content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.45);
+  }
+  .community .inner { position: relative; z-index: 2; padding: 0 48px; }
+  .community h2 {
+    font-size: clamp(36px, 4.5vw, 72px); font-weight: 400;
+    line-height: 1.02; letter-spacing: -.02em; max-width: 900px; margin: 0 auto 36px;
+  }
+  .community form {
+    display: flex; gap: 0; max-width: 460px; margin: 0 auto;
+    border-bottom: 1px solid rgba(244,241,236,.6);
+  }
+  .community input {
+    flex: 1; background: transparent; border: none; outline: none;
+    color: #f4f1ec; font-size: 14px; padding: 14px 0; letter-spacing: .04em;
+  }
+  .community input::placeholder { color: rgba(244,241,236,.6); }
+  .community button {
+    background: transparent; border: none; color: #f4f1ec; cursor: pointer;
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+    padding: 14px 0 14px 20px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer { background: #111; color: #cfcac2; padding: 100px 48px 40px; }
+  .foot-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 48px;
+    padding-bottom: 80px; border-bottom: 1px solid #2a2a2a;
+  }
+  .foot-top h4 {
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+    color: #8a857d; margin-bottom: 24px;
+  }
+  .foot-top ul { list-style: none; }
+  .foot-top li { margin-bottom: 12px; font-size: 15px; }
+  .foot-brand { font-size: 15px; line-height: 1.6; max-width: 320px; color: #cfcac2; }
+  .foot-brand strong {
+    display: block; font-size: 18px; letter-spacing: .16em; color: #f4f1ec;
+    margin-bottom: 16px; text-transform: uppercase;
+  }
+  .foot-contact a { display: block; margin-bottom: 10px; font-size: 15px; }
+  .foot-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 32px; font-size: 12px; letter-spacing: .08em; color: #6f6a62;
+    text-transform: uppercase;
+  }
+  .foot-bottom .big {
+    font-size: 13px; color: #cfcac2; letter-spacing: .1em;
+  }
+
+  /* Cart drawer visual */
+  .cart-note { display: none; }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .split, .giving { grid-template-columns: 1fr; }
+    .numbers { grid-template-columns: 1fr; }
+    .numbers .num { border-right: none; border-bottom: 1px solid #d8d3ca; }
+    .partner { grid-template-columns: 1fr; gap: 20px; }
+    .foot-top { grid-template-columns: 1fr 1fr; }
+    .insta-strip { grid-template-columns: 1fr; }
+    .wrap, .intro, .featured, .partners, .insta, .nav, .hero-inner, footer { padding-left: 24px; padding-right: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="#" class="brand-mark">Brand</a>
+  <div class="nav-right">
+    <a href="#">My Cart 0</a>
+    <a href="#">close</a>
+    <a href="#">Checkout</a>
+    <a href="#">Shop now</a>
+    <a href="#">Instagram</a>
+    <a href="#">Shop Now</a>
+    <a href="#">Cart 0</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img"><img src="https://oddritualgolf.com/cdn/shop/files/Preloader.jpg?v=1769410204" alt="Brand hero"></div>
+  <div class="hero-inner">
+    <h1 class="hero-title">Brand club<br>a modern expression<br>of heritage</h1>
+    <div class="hero-meta">
+      <span class="scroll">Scroll</span>
+      ORGC_26
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <span class="tag">( Featured Products )</span>
+  <p>Born from a shared love of the game, rooted in a vision of authenticity and creativity expressed through what we wear. For us, it’s about the good times, on and off the course, self-expression, and an appreciation for the cultural overlaps we get to experience along the way.</p>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured">
+  <div class="section-label">( Featured Products )</div>
+  <div class="grid">
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC00234b.jpg?v=1748603398" alt="Product"></div><div class="sku">(OR_CAD_N)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/Giving_Back.jpg?v=1748434455" alt="Product"></div><div class="sku">(OR_CRW_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC04379b.jpg?v=1748603125" alt="Product"></div><div class="sku">(OR-HGP_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07180-2.jpg?v=1748601863" alt="Product"></div><div class="sku">OR_TRO_K</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/04_6170b493-2b49-4f9e-899c-189d6d3b8f21.jpg?v=1748445815" alt="Product"></div><div class="sku">OR_TRO_B</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/05_b509627c-1a8a-42b8-8dc6-2357e902bd9e.jpg?v=1748445815" alt="Product"></div><div class="sku">(OR_RFL_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07658.jpg?v=1748602870" alt="Product"></div><div class="sku">(OR_MIN_D)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/t/4/assets/menu.jpg?v=157067194158662894981769091439" alt="Product"></div><div class="sku">(OR_MIN_W)</div></div>
+  </div>
+
+  <div class="grid" style="margin-top:20px;">
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-home.jpg?v=1748433136" alt="Product"></div><div class="sku">(OR_CRT_W)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-about.jpg?v=1748433135" alt="Product"></div><div class="sku">(OR_PFWSS27_T_N)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-contact.jpg?v=1748433136" alt="Product"></div><div class="sku">(OR-SC_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/Preloader.jpg?v=1769410204" alt="Product"></div><div class="sku">(OR-SC_OG)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC00234b.jpg?v=1748603398" alt="Product"></div><div class="sku">(OR-SC_M)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/Giving_Back.jpg?v=1748434455" alt="Product"></div><div class="sku">(OR-HRC_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC04379b.jpg?v=1748603125" alt="Product"></div><div class="sku">(OR-HRC_K)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07180-2.jpg?v=1748601863" alt="Product"></div><div class="sku">(OR-OBC_N)</div></div>
+  </div>
+
+  <div class="grid" style="margin-top:20px;">
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/04_6170b493-2b49-4f9e-899c-189d6d3b8f21.jpg?v=1748445815" alt="Product"></div><div class="sku">(OR_DAD_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/05_b509627c-1a8a-42b8-8dc6-2357e902bd9e.jpg?v=1748445815" alt="Product"></div><div class="sku">(OR-PGGXODD_COR_M)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07658.jpg?v=1748602870" alt="Product"></div><div class="sku">(OR-OTC_M)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/t/4/assets/menu.jpg?v=157067194158662894981769091439" alt="Product"></div><div class="sku">(OR_ORMT_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-home.jpg?v=1748433136" alt="Product"></div><div class="sku">(OR_OBT_W)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-about.jpg?v=1748433135" alt="Product"></div><div class="sku">(OR_LRT_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-contact.jpg?v=1748433136" alt="Product"></div><div class="sku">(OR_LRT_W)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/Preloader.jpg?v=1769410204" alt="Product"></div><div class="sku">(OR-CGP_B)</div></div>
+  </div>
+
+  <div class="grid" style="margin-top:20px;">
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC00234b.jpg?v=1748603398" alt="Product"></div><div class="sku">(OR-MGP_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/Giving_Back.jpg?v=1748434455" alt="Product"></div><div class="sku">(OR_CRT_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC04379b.jpg?v=1748603125" alt="Product"></div><div class="sku">(OR-HUC_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07180-2.jpg?v=1748601863" alt="Product"></div><div class="sku">(OR-HRC_BL/M)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/04_6170b493-2b49-4f9e-899c-189d6d3b8f21.jpg?v=1748445815" alt="Product"></div><div class="sku">(OR-HRC_BR)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/05_b509627c-1a8a-42b8-8dc6-2357e902bd9e.jpg?v=1748445815" alt="Product"></div><div class="sku">(OR-NCC_B)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07658.jpg?v=1748602870" alt="Product"></div><div class="sku">(OR-NCC_G)</div></div>
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/t/4/assets/menu.jpg?v=157067194158662894981769091439" alt="Product"></div><div class="sku">(OR-S_W)</div></div>
+  </div>
+
+  <div class="grid" style="margin-top:20px;">
+    <div class="card"><div class="thumb"><img src="https://oddritualgolf.com/cdn/shop/files/menu-home.jpg?v=1748433136" alt="Product"></div><div class="sku">(OR-2S_W)</div></div>
+  </div>
+
+  <a href="#" class="view-all">View all products</a>
+</section>
+
+<!-- STORY SPLIT -->
+<section class="split">
+  <div class="media"><img src="https://oddritualgolf.com/cdn/shop/files/DSC00234b.jpg?v=1748603398" alt="Our Story"></div>
+  <div class="copy">
+    <span class="kicker">Our Story</span>
+    <h2>Our country is rich in culture, diversity, and heritage — producing locally is how we carry home with us, wherever we go. Made for us. By us.</h2>
+    <p>Cape Town, South Africa — ORGC_26</p>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<div class="numbers">
+  <div class="num"><h2>01</h2><span>Our Products</span></div>
+  <div class="num"><h2>02</h2><span>Our Story</span></div>
+  <div class="num"><h2>03</h2><span>Our Community</span></div>
+</div>
+
+<!-- SCROLL / NEXT -->
+<div class="scroll-next">
+  <h2>Scroll</h2>
+  <h2>Next</h2>
+</div>
+
+<!-- COLLECTION BANNER -->
+<section class="banner">
+  <div class="hero-img"><img src="https://oddritualgolf.com/cdn/shop/files/DSC04379b.jpg?v=1748603125" alt="First Collection"></div>
+  <div class="banner-inner">
+    <h2>Explore our First Collection</h2>
+    <h2>A modern expression of heritage</h2>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta">
+  <p>Follow us on Instagram To join the journey</p>
+  <a href="#" class="link-community">Community</a>
+  <div class="insta-strip">
+    <div><img src="https://oddritualgolf.com/cdn/shop/files/DSC07180-2.jpg?v=1748601863" alt="Instagram"></div>
+    <div><img src="https://oddritualgolf.com/cdn/shop/files/04_6170b493-2b49-4f9e-899c-189d6d3b8f21.jpg?v=1748445815" alt="Instagram"></div>
+    <div><img src="https://oddritualgolf.com/cdn/shop/files/05_b509627c-1a8a-42b8-8dc6-2357e902bd9e.jpg?v=1748445815" alt="Instagram"></div>
+  </div>
+</section>
+
+<!-- GIVING BACK -->
+<section class="giving">
+  <div class="media"><img src="https://oddritualgolf.com/cdn/shop/files/Giving_Back.jpg?v=1748434455" alt="Giving back"></div>
+  <div class="copy">
+    <span class="kicker">Giving back</span>
+    <h2>Our greater community</h2>
+    <p>We never set out to be just a golf brand. Odd Ritual is as much about culture as it is about the game — and part of that is showing up for the communities we belong to. From day one, we’ve believed in using the platform we’re building to give back. That means supporting local initiatives, collaborating with purpose-led partners, and investing in the kind of change that outlives a single round of golf. Whether it's through apparel that speaks beyond the fairways or projects rooted in real impact, we’re here to move the needle in sport and in society.</p>
+    <div class="num-badge">0 1</div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="partners">
+  <div class="section-label">Our greater community</div>
+
+  <div class="partner">
+    <h4>Fairways to africa</h4>
+    <div>
+      <p>Bespoke golf travel. Like our clients, we are golfers. We are young-at-heart and seek unique experiences whilst playing the sport we love around the world. We believe in quality above all else, and that is what we aim to deliver.</p>
+      <a href="#" class="visit">Visit Website</a>
+    </div>
+  </div>
+
+  <div class="partner">
+    <h4>StartWell Foundation</h4>
+    <div>
+      <p>At StartWell, we’re a passionate team making a measurable difference in the fight against a specific kind of malnutrition which is the leading cause of child stunting. We don’t just talk about the problem – we take action by designing, producing, and delivering nutrient-rich, ready-to-eat meals directly to vulnerable communities.</p>
+      <a href="#" class="visit">Visit Website</a>
+    </div>
+  </div>
+
+  <div class="partner">
+    <h4>242</h4>
+    <div>
+      <p>The world moves fast, but we believe there’s something powerful about slowing down. A moment to take in. To connect. To be present. It’s a reminder of what happens when people gather around something simple, yet made with care: coffee &amp; connections.</p>
+      <a href="#" class="visit">Visit Website</a>
+    </div>
+  </div>
+
+  <div class="partner">
+    <h4>running late club</h4>
+    <div>
+      <p>The Running Late Club is a community where Everyday Athletes can find a place to belong. We cater to all paces and levels of fitness, and strive to provide the accountability and inspiration needed to reach your goals.</p>
+      <a href="#" class="visit">Visit Website</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY CTA -->
+<section class="community">
+  <div class="hero-img"><img src="https://oddritualgolf.com/cdn/shop/files/DSC07658.jpg?v=1748602870" alt="Community"></div>
+  <div class="inner">
+    <h2>Brand club a modern expression of heritage</h2>
+    <p style="font-size:15px;letter-spacing:.04em;margin-bottom:32px;opacity:.9;">Become part of the Odd ritual community.</p>
+    <form onsubmit="return false;">
+      <input type="email" placeholder="Enter your email" aria-label="Email">
+      <button type="submit">SUBMIT</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-top">
+    <div class="foot-brand">
+      <strong>Brand</strong>
+      Brand club a modern expression of heritage ORGC©25
+    </div>
+    <div>
+      <h4>Site Index</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Our Shop</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Social</h4>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Community</a></li>
+        <li><a href="#">Menu</a></li>
+      </ul>
+    </div>
+    <div class="foot-contact">
+      <h4>Get in touch</h4>
+      <a href="mailto:hello@Brand.com">hello@Brand.com</a>
+      <a href="tel:+27762073387">+27 76 207 33 87</a>
+      <h4 style="margin-top:32px;">legal</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Refunds</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Terms of service</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>All rights reserved _ ORGC©2025</span>
+    <span>Website by malvah</span>
+  </div>
+</footer>
+
+</body>
+</html>

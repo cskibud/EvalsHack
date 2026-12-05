@@ -1,0 +1,442 @@
+{
+  "pair_id": "rig-ai",
+  "page_type": "ai",
+  "brand_name": "Brand",
+  "navigation": [
+    "Docs",
+    "GitHub",
+    "Install Brand"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Build Security Into The Agent Loop"
+    },
+    {
+      "type": "p",
+      "text": "Find vulnerabilities as agents work, guide them through fixes, and verify the results, before findings turn into tickets."
+    },
+    {
+      "type": "link",
+      "text": "Install"
+    },
+    {
+      "type": "link",
+      "text": "OpenAI says its AI technology acted on its own in an ‘unprecedented’ hack of another company"
+    },
+    {
+      "type": "link",
+      "text": "Anthropic says its AI models hacked 3 organizations during testing"
+    },
+    {
+      "type": "link",
+      "text": "Vercel Incident Linked to AI Tool"
+    },
+    {
+      "type": "link",
+      "text": "North Korean Hackers Weaponize AI, Driving 66% of 2026 Crypto Thefts at $643 Million"
+    },
+    {
+      "type": "link",
+      "text": "Braintrust security incident raises concerns over AI supply chain risks"
+    },
+    {
+      "type": "link",
+      "text": "Russian hackers turn to AI as old tactics fail, Ukrainian CERT says"
+    },
+    {
+      "type": "link",
+      "text": "Gemini Hacked Three Companies in First Known Breakout by Google’s AI"
+    },
+    {
+      "type": "h2",
+      "text": "AI is an Asset and a Risk"
+    },
+    {
+      "type": "h3",
+      "text": "More to Review"
+    },
+    {
+      "type": "p",
+      "text": "The new bottle neck is your team's ability to review all the code agents create."
+    },
+    {
+      "type": "h3",
+      "text": "Hackers Are More Dangerous"
+    },
+    {
+      "type": "p",
+      "text": "With AI, bad actors can exploit vulnerabilities faster and more easily than ever before."
+    },
+    {
+      "type": "h3",
+      "text": "Your Backlog is Growing"
+    },
+    {
+      "type": "p",
+      "text": "Dev teams are forced to slow down to deal with vulnerability backlogs growing from dozens of static scanning tools."
+    },
+    {
+      "type": "h3",
+      "text": "False Positives Obscure the Reality"
+    },
+    {
+      "type": "p",
+      "text": "Tools of the past can't keep up with the speed of modern teams. False positives sap valuable dev time or cause alert blindness."
+    },
+    {
+      "type": "h2",
+      "text": "Automated Security Inside the Loop"
+    },
+    {
+      "type": "p",
+      "text": "Brand checks code when the coding agent finishes a change. Findings go straight back to the agent, while the code and context are still fresh."
+    },
+    {
+      "type": "figcaption",
+      "text": "workspace / search-api"
+    },
+    {
+      "type": "p",
+      "text": "Add a search endpoint for users."
+    },
+    {
+      "type": "p",
+      "text": "Done. I added the search endpoint."
+    },
+    {
+      "type": "p",
+      "text": "Checking the code change…"
+    },
+    {
+      "type": "p",
+      "text": "Finishing the search endpoint"
+    },
+    {
+      "type": "p",
+      "text": "The endpoint is ready. The security check is running."
+    },
+    {
+      "type": "p",
+      "text": "routes/search.ts:16"
+    },
+    {
+      "type": "p",
+      "text": "User input is inserted directly into the database query."
+    },
+    {
+      "type": "p",
+      "text": "Checking the code for security issues"
+    },
+    {
+      "type": "p",
+      "text": "Use a parameterized query. Replace the interpolated input with $1 and pass [name] separately."
+    },
+    {
+      "type": "p",
+      "text": "I’ve bound the input as a query parameter. The fix is ready for Brand to recheck."
+    },
+    {
+      "type": "p",
+      "text": "Reviewing the finding and updating the query"
+    },
+    {
+      "type": "p",
+      "text": "The updated code passes this check. The oBrandinal issue is no longer detected."
+    },
+    {
+      "type": "p",
+      "text": "The fix passed Brand’s recheck. The search endpoint now uses a parameterized query."
+    },
+    {
+      "type": "p",
+      "text": "Running the same check against the updated code"
+    },
+    {
+      "type": "h3",
+      "text": "The agent finishes a change. Brand starts a check."
+    },
+    {
+      "type": "p",
+      "text": "Brand connects to the agent’s completion hook. The check starts automatically, without a developer remembering to run a scan."
+    },
+    {
+      "type": "h3",
+      "text": "Brand checks the code for security issues."
+    },
+    {
+      "type": "p",
+      "text": "Brand highlights risky code and explains the issue, giving the agent the context it needs to make a fix."
+    },
+    {
+      "type": "h3",
+      "text": "The agent gets evidence and fix instructions."
+    },
+    {
+      "type": "p",
+      "text": "Each finding identifies the code location, explains the vulnerability, and gives the agent guidance for fixing it. The same agent working on the feature can act on that feedback."
+    },
+    {
+      "type": "h3",
+      "text": "Brand checks the updated code."
+    },
+    {
+      "type": "p",
+      "text": "After the agent makes a fix, Brand checks the reported issue again. The result shows whether the check passed, the issue remains, or the check could not complete."
+    },
+    {
+      "type": "button",
+      "text": "01 Hook"
+    },
+    {
+      "type": "button",
+      "text": "02 Check"
+    },
+    {
+      "type": "button",
+      "text": "03 Fix"
+    },
+    {
+      "type": "button",
+      "text": "04 Recheck"
+    },
+    {
+      "type": "button",
+      "text": "Pause Ⅱ"
+    },
+    {
+      "type": "h2",
+      "text": "Clear Findings. Actionable Fixes."
+    },
+    {
+      "type": "p",
+      "text": "Give your coding agent the details it needs to address a security issue without waiting for a developer to investigate and explain it."
+    },
+    {
+      "type": "p",
+      "text": "User input can change the meaning of the database query."
+    },
+    {
+      "type": "p",
+      "text": "Pass the name as a query parameter so it is treated as data."
+    },
+    {
+      "type": "figcaption",
+      "text": "Illustrative example"
+    },
+    {
+      "type": "h3",
+      "text": "Know where to look."
+    },
+    {
+      "type": "p",
+      "text": "Findings point to the relevant code so the agent can focus on the issue."
+    },
+    {
+      "type": "h3",
+      "text": "Understand what matters."
+    },
+    {
+      "type": "p",
+      "text": "Each finding explains the security risk and gives guidance for addressing it."
+    },
+    {
+      "type": "h3",
+      "text": "Check the change."
+    },
+    {
+      "type": "p",
+      "text": "Brand checks again after a fix, showing whether the issue remains or the check passes."
+    },
+    {
+      "type": "h2",
+      "text": "Security Checks That Keep Work Moving"
+    },
+    {
+      "type": "p",
+      "text": "Brand brings security feedback into the agent’s work, so issues can be addressed before the change reaches review."
+    },
+    {
+      "type": "h3",
+      "text": "Check the Code"
+    },
+    {
+      "type": "p",
+      "text": "Brand checks the agent’s changes for security issues."
+    },
+    {
+      "type": "h3",
+      "text": "Guide the Fix"
+    },
+    {
+      "type": "p",
+      "text": "Findings go back to the agent with the code location, an explanation, and fix guidance."
+    },
+    {
+      "type": "h3",
+      "text": "Check Again"
+    },
+    {
+      "type": "p",
+      "text": "Brand checks the updated code and reports what passed, what remains, or what couldn’t be checked."
+    },
+    {
+      "type": "h2",
+      "text": "Fewer Vulnerabilities Reach Review"
+    },
+    {
+      "type": "p",
+      "text": "Find and fix vulnerabilities while agents work in minutes, not weeks or months."
+    },
+    {
+      "type": "h3",
+      "text": "Catch More"
+    },
+    {
+      "type": "p",
+      "text": "Catch more vulnerabilities before they make it to review or production."
+    },
+    {
+      "type": "h3",
+      "text": "Chase Less"
+    },
+    {
+      "type": "p",
+      "text": "Stop distracting developers with false positives so they can stay on task."
+    },
+    {
+      "type": "h3",
+      "text": "Ship More"
+    },
+    {
+      "type": "p",
+      "text": "Your developers spend more time shipping and less time managing vulnerability findings."
+    },
+    {
+      "type": "h2",
+      "text": "Set up Brand where the code gets written."
+    },
+    {
+      "type": "h3",
+      "text": "Install the CLI."
+    },
+    {
+      "type": "p",
+      "text": "Brand runs on the developer’s computer, alongside the application being tested."
+    },
+    {
+      "type": "h3",
+      "text": "Connect the coding agent."
+    },
+    {
+      "type": "p",
+      "text": "Connect Brand to the agent’s completion hook so a finished task tBrandgers a security check."
+    },
+    {
+      "type": "h3",
+      "text": "Run the first check."
+    },
+    {
+      "type": "p",
+      "text": "Check the application and review the result, Brand checks subsequent work through the agent workflow."
+    },
+    {
+      "type": "p",
+      "text": "›_ Need feedback outside an agent session? Developers can also run a check directly from the CLI."
+    },
+    {
+      "type": "h3",
+      "text": "Works with your stack."
+    },
+    {
+      "type": "h4",
+      "text": "Agents"
+    },
+    {
+      "type": "h4",
+      "text": "Editors & terminal"
+    },
+    {
+      "type": "h4",
+      "text": "Languages"
+    },
+    {
+      "type": "h4",
+      "text": "CI / CD"
+    },
+    {
+      "type": "h2",
+      "text": "Frequently asked questions."
+    },
+    {
+      "type": "p",
+      "text": "Brand connects to a supported coding agent through its completion hook. During the demo, we’ll review the team’s agent and application to confirm fit."
+    },
+    {
+      "type": "p",
+      "text": "Your existing coding agent makes the fix. Brand supplies the finding, code location, and fix guidance, then checks the updated code."
+    },
+    {
+      "type": "p",
+      "text": "No. The automatic check starts when the agent signals that it has finished its work. Developers can also run a check manually through the CL"
+    },
+    {
+      "type": "p",
+      "text": "Brand reports that the vulnerability remains. If testing cannot complete, that is reported separately from a passed check."
+    },
+    {
+      "type": "p",
+      "text": "No. It means Brand completed the checks within that scan’s scope without confirming a vulnerability. Untested paths are not proven safe, and incomplete checks are reported separately."
+    },
+    {
+      "type": "p",
+      "text": "No, Brand is committed to being the most secure and private security testing tool available.. Our telemetry is limited. Tests run on device and code and conversations never leave the machine."
+    },
+    {
+      "type": "h2",
+      "text": "Ship Confidently"
+    },
+    {
+      "type": "link",
+      "text": "Install Free"
+    },
+    {
+      "type": "p",
+      "text": "Realtime Security Verification for Coding Agents"
+    },
+    {
+      "type": "h3",
+      "text": "Connect"
+    },
+    {
+      "type": "link",
+      "text": "Twitter"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "h3",
+      "text": "Legal"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://rig.ai/assets/rig-wordmark.svg",
+      "alt": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: art
+Navigation links: About project
+
+Content, in order (images are referenced as IMAGE n):
+p: Brand
+[IMAGE 0]
+p: Back to top
+[IMAGE 1]
+h1: Archive of selected Georgian street art works. 2021-2023.
+p: The modern subculture of tagging gained prominence in the mid-1960s, first emerging in Philadelphia and then moving to New York before eventually spreading worldwide.
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+link: Keith Haring
+link: Jean-Michel Basquiat
+link: Darryl McCray
+[IMAGE 6]
+p: Until recently, little known to the global street art world, Georgia has built a scene with a full range of contemporary techniques. Abstract lettering and stencil work, murals, optical illusions, digitized video projection, and various figurative techniques are part of the ways Georgian artists diversify the urban environment. Mostly through a mix of murals, graffiti, and stencil art, city streets are actively showcasing their constantly evolving visual identity.
+p: Mural painting is popular in Georgia, and many works are large-scale murals that cover entire buildings. Artists approach each facade thoughtfully, considering the surface, the structure, and the context of the surrounding neighborhood.
+p: The stencil art technique involves creating cut templates made out of different materials: paper, cardboard, or other media, and then using spray paint or roll-on paint. Sometimes, multiple layers of stencils are used to add color or an illusion of depth.
+p: Graffiti is writing, drawing, or other markings made on surfaces using spray paint or markers, though it can also be scratched or etched. It appears unexpectedly in public spaces and on the daily routes of city residents — ranging from simple inscriptions to large paintings. It serves different purposes: tagging, territorial marking, political and social commentary, or can be used to convey what simply can't be said politely and feels urgent or personal.
+p: Murals contribute to the evolving visual identity of the city, adding new symbolic and aesthetic layers to its urban fabric. Many reflect broader societal changes and ongoing challenges within contemporary society. The city increasingly becomes a space where artists articulate their distinct visions. Some subtly reinterpret the boundary between public and private, framing the city as a shared cultural space, while others are simply trying to find the wall. In Tbilisi, that surface is often the side of a Soviet-era residential block — utilitarian and repetitive.
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+p: Everything began to take shape in the early 2000s, when affordable aerosol paints became widely available. What was initially perceived as vandalism and defacement of private property, over two decades, has shifted into something that the city increasingly recognizes as its own. Freedom of creativity is enshrined in the Georgian Constitution, but the walls that artists paint are either privately owned or belong to the city. This tension never fully disappears.
+p: The widespread distribution of street art has prompted many countries to enact specific legislation regulating various aspects of this artistic phenomenon within public spaces. Public perception remains diverse: unauthorized tagging may face criticism, while commissioned murals are often widely embraced. Although some works remain unsanctioned, much of the contemporary mural scene operates through negotiated agreements with Tbilisi City Hall, which simultaneously supports festival initiatives and fines unauthorized work.
+[IMAGE 10]
+p: Though graffiti appeared earlier in isolated instances, meaningful growth came with organized projects expanding strongly after the 2010s.
+p: Street art is already most noticeable in the capital, where some areas are defined more by their murals than by their architectural ensembles.
+[IMAGE 11]
+p: The tradition of bringing large-scale murals to working-class residential districts has roots in Latin America, where paint on concrete changed how people felt about the places they lived in. Tbilisi's outer districts like Varketili or Gldani have a similar logic: at sufficient scale, a mural becomes a landmark, a gathering point, a way of navigating the monotonous panel architecture.
+p: The movement's rising popularity has attracted the interest of the private sector and local governments, which have sought to recruit artists for corporate and municipal projects. Tbilisi alone now counts well over a hundred murals, painted by both Georgian and international artists. What took root first in the capital is now steadily appearing, wall by wall, in cities across the entire country.
+p: Street art can be found in cities such as Batumi, Kutaisi, Ozurgeti, Poti, and Rustavi. Its spread to other cities has also been reinforced by organized initiatives. One example is the “Batumi Grafikart Festival”, launched in 2013 and supported by the Adjara Ministry of Culture and Batumi City Hall, which played an important role and became a catalyst in the early development of the local scene.
+p: Despite the diversity of authorship within the local street art scene, there may be little contextual information that could provide the basis for interpretation. Some street artists conceal their identity, thus making it more difficult to trace continuity in themes and style. Questions of meaning are further complicated by the relationship between subject matter and informal boundaries of tolerance: sensitive or political content faces stronger control, while less confrontational works pass relatively unnoticed.
+p: As Gagosh, one of the pioneers of Georgian street art, put it, “If you draw flowers, no one will come and fine you.” In this sense, subject matter itself shapes the conditions under which street art is produced and received.
+p: These challenges don't diminish the role street art plays in the urban environment. Anonymity, meanwhile, can create space for self-expression that might otherwise remain constrained by social or institutional pressure.
+
+Images:
+IMAGE 0: https://framerusercontent.com/images/5Zg8TDoEcXHzu4NVtslRBHP95tc.svg?width=40&height=40  (alt: none)
+IMAGE 1: https://framerusercontent.com/images/kF2PZm4vWthxmELCAzY56Aac3mU.webp?width=3024&height=2268  (alt: A mural painted on a small building shows the backs of a woman and a man gazing out at a green field. Their views are separated so each see their own picture.)
+IMAGE 2: https://framerusercontent.com/images/dxaxsLlg4GH9suOblNw59mQOg.webp?width=3024&height=2268  (alt: A black-and-white mural in an underpass shows a headless human figure crawling forward on all fours, casting a dark shadow.)
+IMAGE 3: https://framerusercontent.com/images/2YHw6mKweL6Dp4GZI0HaYCHh5A.webp?width=3024&height=2268  (alt: A mural depicting a robed figure wearing a round helmet or diving bell. He is holding a hose that is connected to the heart and emitting red bubbles.)
+IMAGE 4: https://framerusercontent.com/images/Agg5YAWvtlHaljGXCU2iTXJjFUc.webp?width=3024&height=2268  (alt: A mural depicting a pink cow resting in a green alpine meadow before snow-capped mountains and a sunset sky. Next to it sits a giant yogurt container labeled "100% Natural Product" in Georgian script, with a spoon, a "FREE" price tag, and mushrooms scattered around.)
+IMAGE 5: https://framerusercontent.com/images/fSC0wbdD6w0dpEtH4W1IO687I54.webp?width=3024&height=2268  (alt: Mural of a stylized reclining figure with closed eyes, cradling a raccoon wearing a green hoodie, set against a background of colorful geometric blocks.)
+IMAGE 6: https://framerusercontent.com/images/6g4SssynDdoWi6hNeZcwNanY.webp?width=3024&height=2268  (alt: A mural showing a grinning disembodied red mouth with smoking pipe, flanked by long orange arms and hands surrounded by swirling teal shapes, floating blue orbs and a purple creature with single eye.)
+IMAGE 7: https://framerusercontent.com/images/RjYXUls1lY9mVklfT8N24zyCdQ8.webp?width=3024&height=2268  (alt: A colorful mural on a low concrete building depicts a large woman in a red and purple outfit with flowing, multicolored hair that stretches across the wall, cradling a small child figure. In the background, there are hand-drawn houses with watchful eyes.)
+IMAGE 8: https://framerusercontent.com/images/mVxiUKFonOYknsl0O4PoOzTNw.webp?width=2268&height=3024  (alt: A multi-story building with a mural depicting a snarling red fox holding a blue tribal mask, surrounded by blue foliage and wide-eyed fish, set against a golden yellow background.)
+IMAGE 9: https://framerusercontent.com/images/LoB6OGp8F7IUpJ6UA1U8GoLUFE.webp?width=2268&height=3024  (alt: A photorealistic mural on the side of a building, showing a close-up of two hands peeling potatoes with a knife over a bowl, rendered in warm, earthy tones.)
+IMAGE 10: https://framerusercontent.com/images/oXuW7cGVtHCJYcJ61qQkKpdHdio.webp?width=2268&height=3024  (alt: A mural covering the side of an apartment building features bold concentric curved bands that shift from warm gold and red in the center to deep blue on the outer edges, creating an optical illusion of depth.)
+IMAGE 11: https://framerusercontent.com/images/qYLXGwtxFBasoPiE6RUaRs9e0ng.webp?width=3024&height=2268  (alt: A monochrome grey mural depicts an elderly person leaning on a ledge with his hands, while three small orange chicks perch on and around him.)

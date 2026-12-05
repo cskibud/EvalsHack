@@ -26,9 +26,11 @@
     },
     "page_height": 2362,
     "captured_height": 2362,
-    "blank_fraction": 0.29
+    "blank_fraction": 0.28
   },
   "length_ratio": 0.91,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "Offsuit Games",
+  "brand_stripped": false
 }

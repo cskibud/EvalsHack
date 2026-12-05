@@ -1,0 +1,34 @@
+{
+  "pair_id": "dailydispatch-app",
+  "url": "https://www.dailydispatch.app/",
+  "page_type": "editorial",
+  "brand": "dailydispatch",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5401,
+    "captured_height": 5401,
+    "blank_fraction": 0.01
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:19:40",
+    "usage": {
+      "prompt_tokens": 388,
+      "total_tokens": 2192,
+      "completion_tokens": 1804,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 1837,
+    "captured_height": 1837,
+    "blank_fraction": 0.26
+  },
+  "length_ratio": 0.34,
+  "kept": false,
+  "qa_notes": "length ratio 0.34"
+}

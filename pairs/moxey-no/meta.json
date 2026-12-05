@@ -1,0 +1,14 @@
+{
+  "pair_id": "moxey-no",
+  "url": "https://moxey.no/",
+  "page_type": "agency",
+  "brand": "moxey",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.0
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

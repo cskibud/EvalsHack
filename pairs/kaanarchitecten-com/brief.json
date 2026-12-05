@@ -1,0 +1,190 @@
+{
+  "pair_id": "kaanarchitecten-com",
+  "page_type": "architecture",
+  "brand_name": "Brand",
+  "navigation": [
+    "About",
+    "Work",
+    "Repository"
+  ],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "Brand"
+    },
+    {
+      "type": "h1",
+      "text": "Home"
+    },
+    {
+      "type": "h2",
+      "text": "Projects"
+    },
+    {
+      "type": "h3",
+      "text": "Strijp S - Matchbox"
+    },
+    {
+      "type": "p",
+      "text": "Eindhoven, NL"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h3",
+      "text": "Netherlands American Cemetery Visitor Center"
+    },
+    {
+      "type": "p",
+      "text": "Margraten, NL"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "h3",
+      "text": "Royal Museum of Fine Arts - KMSKA"
+    },
+    {
+      "type": "p",
+      "text": "Antwerp, BE"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "h2",
+      "text": "News"
+    },
+    {
+      "type": "p",
+      "text": "20/06 2026"
+    },
+    {
+      "type": "p",
+      "text": "Open office day at Brand"
+    },
+    {
+      "type": "link",
+      "text": "Rotterdam Architecture Month"
+    },
+    {
+      "type": "link",
+      "text": "Paleis Het Loo"
+    },
+    {
+      "type": "link",
+      "text": "Museum FAMA."
+    },
+    {
+      "type": "p",
+      "text": "While differing in scale, context and intervention strategy, both projects originate from the same foundation: a deep respect for the existing building and a careful understanding of its cultural, historical and spatial value. Transformation is not only about what is added, but also about recognising what should remain."
+    },
+    {
+      "type": "p",
+      "text": "At Paleis Het Loo, this meant establishing a precise dialogue between the monument and contemporary museum requirements. At Museum FAMA, it meant embracing the character of the former textile factory, allowing its traces, imperfections and memories to remain part of the visitor experience. In both cases, the project evolved through a continuous dialogue—not only with the building itself, but also with clients, curators, users and heritage stakeholders. Understanding needs, ambitions and constraints became essential to shaping interventions that are both respectful and relevant."
+    },
+    {
+      "type": "link",
+      "text": "Building Narratives"
+    },
+    {
+      "type": "p",
+      "text": "08/06 2026"
+    },
+    {
+      "type": "p",
+      "text": "The Netherlands American Cemetery Visitor Center receives two Architizer A+Awards"
+    },
+    {
+      "type": "p",
+      "text": "The Netherlands American Cemetery Visitor Center has received two Jury Awards at the 2026 Architizer A+Awards, winning in the Religious Buildings & Memorials and Architecture + Craft categories."
+    },
+    {
+      "type": "p",
+      "text": "Situated in Margraten, the Visitor Center provides a dedicated place for learning and reflection within the tranquillity of the surrounding landscape. Recessed into the sloping terrain, the building is sheltered beneath a layered concrete canopy, while expansive glazing frames views of the cemetery and its carefully composed topography. Through its material expression, the Visitor Center establishes a quiet relationship between memory, landscape and place."
+    },
+    {
+      "type": "link",
+      "text": "The Netherlands American Cemetery Visitor Center."
+    },
+    {
+      "type": "link",
+      "text": "here."
+    },
+    {
+      "type": "p",
+      "text": "19/05 2026"
+    },
+    {
+      "type": "p",
+      "text": "Aurora is finding its proportions again"
+    },
+    {
+      "type": "p",
+      "text": "At the corner of Stadhouderskade and Overtoom in Amsterdam, the Aurora (link to the project webpage) building, designed by Piet Zanstra in the 1960s, is being restored to its original state. Brand’s renovation unfolds through four careful interventions, each restoring what the building had quietly lost over time."
+    },
+    {
+      "type": "p",
+      "text": "The main façade comes first. Slender new frames, wider glazing, and concealed detailing allow the openings to return to Zanstra’s original proportions, while the natural stone once again becomes the dominant presence. More daylight enters the building, and fixed and operable windows are unified into a single expression. At street level, the façade steps back to its original recessed line. The columns are released, allowing the building to rise again as it was originally intended."
+    },
+    {
+      "type": "p",
+      "text": "Above, an additional floor settles discreetly behind the main façade. Present yet deferential, its steel frames follow the rhythm already established in the architecture. At the south corner, a new glazed volume extends toward the green courtyard at the heart of the block. A circular staircase rises through the space beneath a skylight that brings daylight deep into the building."
+    },
+    {
+      "type": "p",
+      "text": "Inside, the dialogue between old and new remains clear. Raw concrete columns and exposed services are retained, while the new interventions respond more subtly with wooden ceilings, light gray steel, and a calm atmosphere around the central void. The office floors, each nearly 1,000 m², are flexible and filled with daylight, complemented by an active plinth at street level."
+    },
+    {
+      "type": "p",
+      "text": "Sustainability underpins the entire transformation. Aurora targets BREEAM Excellent certification and an A++++ energy label, while meeting the CRREM 2040 and Paris Proof ambitions. The building integrates geothermal energy, electric storage systems, 214 solar panels, and green roofs."
+    },
+    {
+      "type": "p",
+      "text": "12/05 2026"
+    },
+    {
+      "type": "p",
+      "text": "Brand and Complex Projects Delft University of Technology present Building Narratives"
+    },
+    {
+      "type": "p",
+      "text": "Brand, in collaboration with Complex Projects TU Delft, presents Building Narratives , published by nai010 publishers. Building Narratives opens a window onto the processes, decisions, and conversations through which buildings come into being. Projects unfold across years, through shifting coalitions of clients, institutions, engineers, and regulators. Designing buildings under these conditions demands maintaining coherence across a process that is always in motion. The book examines how design communication operates within this condition. Narrative is the connective tissue of a project: the structure that keeps collective work legible across disciplines, procurement phases, and changing stakeholders. Architecture is approached as a form of collective intelligence. Drawing on three Amsterdam projects by Brand, it explores how narrative functions as an operational instrument: a structure that keeps collective work legible across disciplines, procurement phases, and changing stakeholders. Through SPOT’s design as negotiation in a market-driven context, the New Amsterdam Courthouse’s design as integration of competing institutional demands, and Schiphol Terminal’s design as activation within continuous transformation, the book develops a framework grounded in Dutch practice and rooted in the realities of contemporary architectural production."
+    },
+    {
+      "type": "p",
+      "text": "Building Narratives team: Manuela Triggianese, Alice Colombo, Stijn Drolenga, Yağız Söylev, and Kees Kaan"
+    },
+    {
+      "type": "p",
+      "text": "07/05 2026"
+    },
+    {
+      "type": "p",
+      "text": "First stone celebration at Twist Tower in Antwerp"
+    },
+    {
+      "type": "p",
+      "text": "On 7 May, the first stone celebration marked an important milestone in the development of Twist Tower at Het Eilandje in Antwerp. Together with clients, partners, and collaborators, the next step was celebrated towards the realization of a project that contributes to the ongoing transformation of the former harbor district."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://kaanarchitecten.com/media/01-kaan-architecten-matchbox-jeroen-verrecht-cropped.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://kaanarchitecten.com/media/10-kaan-architecten-netherlands-american-cemetery-visitor-center-simon-menges.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://kaanarchitecten.com/media/01-kaan-architecten-kmska-sebastian-van-damme_2026-06-17-120429_nllj.jpeg",
+      "alt": ""
+    }
+  ]
+}

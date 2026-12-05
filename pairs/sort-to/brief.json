@@ -1,0 +1,202 @@
+{
+  "pair_id": "sort-to",
+  "page_type": "startup",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand",
+    "Features",
+    "Pricing",
+    "Log in",
+    "Contact",
+    "Legal notice",
+    "Privacy"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Apps"
+    },
+    {
+      "type": "button",
+      "text": "Toggle theme"
+    },
+    {
+      "type": "p",
+      "text": "Available on Web & MacOS – iOS & Android soon"
+    },
+    {
+      "type": "h1",
+      "text": "Your distraction-free reader"
+    },
+    {
+      "type": "p",
+      "text": "Add your favorite sources. Save articles to read later. Bringing RSS into the modern age."
+    },
+    {
+      "type": "link",
+      "text": "Start 7 day free trial"
+    },
+    {
+      "type": "h3",
+      "text": "You choose your sources"
+    },
+    {
+      "type": "p",
+      "text": "Add your favourite news sources, blogs, Substacks – anything that supports RSS."
+    },
+    {
+      "type": "h3",
+      "text": "Works on every device"
+    },
+    {
+      "type": "p",
+      "text": "Use across all devices with the MacOS and web app. iOS and Android coming soon."
+    },
+    {
+      "type": "h3",
+      "text": "Chronological feed"
+    },
+    {
+      "type": "p",
+      "text": "All your news aggregated in one feed. Check the latest articles whenever you like."
+    },
+    {
+      "type": "h3",
+      "text": "No ads, no cookies, no sketchy tracking"
+    },
+    {
+      "type": "p",
+      "text": "We charge money instead of showing ads and selling your data."
+    },
+    {
+      "type": "h3",
+      "text": "Search and filter"
+    },
+    {
+      "type": "p",
+      "text": "Filter by feed, mark articles to read later, find anything with our search."
+    },
+    {
+      "type": "h3",
+      "text": "Keyboard shortcuts"
+    },
+    {
+      "type": "p",
+      "text": "Navigate and read faster with simple keyboard shortcuts."
+    },
+    {
+      "type": "h3",
+      "text": "placeholder"
+    },
+    {
+      "type": "p",
+      "text": "The new findings suggest a quieter shift in how readers actually consume long-form journalism — one that has been building for years across newsrooms, even as headline metrics kept telling a different story about engagement and time on page."
+    },
+    {
+      "type": "h3",
+      "text": "No excerpts"
+    },
+    {
+      "type": "p",
+      "text": "Many feeds only show an excerpt. Brand can load the full article, so you can read everything in one place."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h3",
+      "text": "Import your feeds"
+    },
+    {
+      "type": "p",
+      "text": "Already using another reader? Import your OPML file and continue without starting over."
+    },
+    {
+      "type": "h2",
+      "text": "Simple pricing"
+    },
+    {
+      "type": "button",
+      "text": "Monthly"
+    },
+    {
+      "type": "button",
+      "text": "Yearly 2 months free"
+    },
+    {
+      "type": "p",
+      "text": "Per month , including VAT"
+    },
+    {
+      "type": "h2",
+      "text": "Get Brand on your devices"
+    },
+    {
+      "type": "p",
+      "text": "Read on the web, on your Mac, save articles from any browser. iPhone coming soon."
+    },
+    {
+      "type": "h3",
+      "text": "Mac app"
+    },
+    {
+      "type": "p",
+      "text": "A focused desktop reader, right in your dock."
+    },
+    {
+      "type": "h3",
+      "text": "Browser extension"
+    },
+    {
+      "type": "p",
+      "text": "Save articles and subscribe to feeds with one click."
+    },
+    {
+      "type": "h3",
+      "text": "iPhone app"
+    },
+    {
+      "type": "p",
+      "text": "Brand in your pocket. Sync across every device."
+    },
+    {
+      "type": "h2",
+      "text": "Roadmap"
+    },
+    {
+      "type": "p",
+      "text": "What we’re working on next. Vote and share what you want to see."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://sort.to/__l5e/assets-v1/0e4d59a6-2dbc-420d-a4a6-c0505f13921f/LcocfHfZAUbaVZ9yS0MCN8eHA.png",
+      "alt": ""
+    },
+    {
+      "src": "https://sort.to/__l5e/assets-v1/0ef78887-ec4a-4823-be50-50503b5d55f3/2oTuvzfJiZ7K2hmlI46ljlXDFNI.png",
+      "alt": ""
+    },
+    {
+      "src": "https://sort.to/__l5e/assets-v1/d2812141-0128-4c16-88e9-b25c364c3c98/rxf6zfVRs5VkYDExEaMvJRLOJiw.png",
+      "alt": ""
+    },
+    {
+      "src": "https://sort.to/__l5e/assets-v1/d93ce73c-cb07-4946-b702-c0e34b124ad8/iDcE1Yumpb7Qzc615po6kxrY98.png",
+      "alt": ""
+    }
+  ]
+}

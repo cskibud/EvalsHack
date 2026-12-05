@@ -1,0 +1,36 @@
+{
+  "pair_id": "trulytype-com",
+  "url": "https://trulytype.com/",
+  "page_type": "type-foundry",
+  "brand": "trulytype",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 5020,
+    "captured_height": 5020,
+    "blank_fraction": 0.05
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:13:56",
+    "usage": {
+      "prompt_tokens": 1122,
+      "total_tokens": 5578,
+      "completion_tokens": 4456,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 3942,
+    "captured_height": 3942,
+    "blank_fraction": 0.14
+  },
+  "length_ratio": 0.79,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "trulytype",
+  "brand_stripped": false
+}

@@ -1,0 +1,133 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ai
+Navigation links: Brand Studio, Pricing, Changelog, GitHub, Download
+
+Content, in order (images are referenced as IMAGE n):
+button: Open menu
+h1: Turn your agent into a video editor.
+p: Every edit is written to a real codebase that coding agents can read, write, and render.
+link: Download for macOS
+link: Download for Windows
+[IMAGE 0]
+p: Folks onboarded from
+li: ElevenLabs
+li: Warner Bros. Discovery
+li: Ramp
+li: Microsoft
+li: Canva
+li: fal
+li: Lovable
+li: Shopify
+h2: Professional video editor built for agents.
+p: Analyze, design, edit, generate, and transcribe. Your agent can do all of it, and so can you.
+link: View on GitHub
+[IMAGE 1]
+h2: Open source, and open to any way you work.
+p: Work in your browser, on your desktop, or straight from the terminal. Or don't do any of it yourself. Just ask your agent.
+[IMAGE 2]
+h2: Explore on a canvas. Sequence on a timeline.
+p: Start with an infinite canvas, then edit on the timeline. Everything stays connected, so you can organize and iterate without losing visual context.
+link: Get Started
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+h2: From raw assets to export, without switching tools.
+p: From import to export, everything lives in one workspace, build scenes, edit on the timeline, and stay focused on the work.
+link: View pricing
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+h2: Edit video the way you design.
+p: Editing was overdue for a rethink. We rebuilt it around the way modern design tools work. Familiar, intuitive, and capable.
+h3: Precise property control
+p: Adjust timing, position, scale, and layout from a single inspector.
+[IMAGE 10]
+[IMAGE 11]
+h3: Effects and audio built in
+p: Stack visual effects, mix audio, and apply filters without leaving the editor.
+h3: Craft the feel
+p: Bezier curves, spring easing, and motion presets. Every move, intentional.
+h2: Built for creative speed.
+p: Your ideas shouldn't wait. From first frame to final export, nothing gets in the way.
+p: All in one
+p: Tool for everything
+p: Design, edit, animate, export
+p: <120ms
+p: Canvas response
+p: Pan, zoom, and scrub
+p: 4K
+p: Playback and export
+p: No proxies, no waiting
+p: 100K+
+p: Creators and counting
+p: Across the globe
+h2: Brand Studio for your desktop
+p: The full editor on your desktop. Point your coding agent at your footage and it can watch, cut, and build right inside it.
+h2: Frequently asked questions
+button: What is Brand Studio?
+p: Brand Studio is a professional AI video editor built for agents and humans. Edit videos yourself, ask your agent to do it for you, or work together on the same project.
+p: Everything lives on an infinite canvas with a design tool interface, while HTML, WebGL, 3D, and shaders let scenes go beyond traditional video editing.
+button: What can my agent do in Brand Studio?
+p: Your agent can analyze footage, make edits, create and animate scenes and compositions, build motion graphics, generate video, images, audio and SFX, transcribe, localize, add captions, and export. Ask for a change, give it a complete production brief, or keep iterating together from start to finish.
+button: Can I edit what my agent creates?
+p: Yes. Everything your agent creates stays fully editable. You can change anything it does, and your agent can continue from anything you change.
+button: Which coding agents work with Brand Studio?
+p: Brand Studio works with Claude Code, Codex, Cursor, VS Code with Copilot, Antigravity, Gemini CLI, and Devin (Windsurf). You can also connect other agents that support MCP.
+p: To get started, install the macOS or Windows app and connect your agent in Settings , under MCP & CLI . Then ask your agent to create or edit a video.
+link: Get started
+button: How does Brand Studio work for teams?
+p: The infinite canvas can hold hundreds of scenes, formats, languages, versions, and videos in one project. For teams, that means managing entire video productions and campaigns in one place, while agents produce and update variations without repeating the same work. Because compositions are TSX, teams can also keep reusable components and compositions in GitHub as a shared source of truth for consistent, on-brand video production.
+button: Do I need to install anything?
+link: install the desktop app for macOS or Windows
+button: Does Brand Studio work on Mac and Windows?
+p: Yes. The desktop app is available for macOS and Windows.
+p: Requirements:
+li: macOS 12+ with an M1 chip or later
+li: Windows x64
+p: The web version works on Windows, macOS, and Linux across desktop browsers. Chrome is recommended for the best experience.
+p: Editing with AI agents is currently available only in the desktop app.
+link: Download the desktop app
+button: Is Brand Studio free?
+link: See pricing
+button: Is Brand Studio open source?
+h2: Try it now.
+button: Homebrew (macOS)
+button: NPX (Skill)
+p: Reimagining video editing for the web, built for speed and creativity in San Francisco, CA.
+p: Product
+link: Home
+p: Developers
+link: Open source
+link: Skills
+p: Resources
+link: Privacy Policy
+link: Terms and Conditions
+link: Legacy Editor
+p: Company
+link: Contact
+link: Y Combinator
+link: Crunchbase
+p: © 2026 Brand Studio Inc. All rights reserved.
+
+Images:
+IMAGE 0: https://www.diffusion.studio/_astro/hero-space-poster.D0vvOUUY_20WBUl.webp  (alt: A macOS dock holding Brand Studio alongside the coding agents it works with, floating in space above the curve of a planet at sunrise.)
+IMAGE 1: https://www.diffusion.studio/_astro/editor-overview-poster.B7WedBNa_Z2gc48Y.webp  (alt: The Brand Studio editor playing back "A Little Farther", a spaceflight documentary created and edited in Brand Studio: the scene preview at the center, an asset browser on the left with footage folders grouped by camera and source, a multitrack timeline of captions, video, and audio below, and a properties inspector on the right showing the selected clip's design properties.)
+IMAGE 2: https://www.diffusion.studio/_astro/use-cases-poster.CGKwPbHi_Z1VM8SL.webp  (alt: A camera move across Brand Studio, passing the asset browser and the multitrack timeline before settling on an agent session working through an edit.)
+IMAGE 3: https://www.diffusion.studio/_astro/editor-assets-bg-dark.1HxzurFu_Z12U7br.webp  (alt: none)
+IMAGE 4: https://www.diffusion.studio/_astro/editor-assets-light.CbRLkX34_grCB.webp  (alt: Brand Studio canvas view with an asset panel and two scenes arranged spatially on the infinite canvas.)
+IMAGE 5: https://www.diffusion.studio/_astro/editor-assets-dark.BGq5NATw_Z2gHOQT.webp  (alt: Brand Studio canvas view with an asset panel and two scenes arranged spatially on the infinite canvas.)
+IMAGE 6: https://www.diffusion.studio/_astro/generate-with-ai-light-bg.DMlH9YlO_FrWsB.webp  (alt: none)
+IMAGE 7: https://www.diffusion.studio/_astro/generate-with-ai-dark-bg.B0pqffs6_1snwif.webp  (alt: none)
+IMAGE 8: https://www.diffusion.studio/_astro/generate-with-ai-light.sk_GdN66_Z2nNck3.webp  (alt: Brand Studio AI generation panel with reference images, a scene composition prompt, and model settings.)
+IMAGE 9: https://www.diffusion.studio/_astro/generate-with-ai-dark.FfJ7mhb4_1DA5S0.webp  (alt: Brand Studio AI generation panel with reference images, a scene composition prompt, and model settings.)
+IMAGE 10: https://www.diffusion.studio/_astro/feature-card-01-light.SKDZ85K5_Z1hMHPI.webp  (alt: Editor panel showing time, transform, layout, and appearance controls)
+IMAGE 11: https://www.diffusion.studio/_astro/feature-card-01-dark.G_QgB_bY_2cbuX1.webp  (alt: Editor panel showing time, transform, layout, and appearance controls)

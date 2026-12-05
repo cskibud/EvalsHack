@@ -1,0 +1,14 @@
+{
+  "pair_id": "cubiflow-com",
+  "url": "https://www.cubiflow.com/",
+  "page_type": "agency",
+  "brand": "cubiflow",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 900,
+    "captured_height": 900,
+    "blank_fraction": 0.09
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

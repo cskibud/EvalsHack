@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<title>Brand — We make fonts that AI couldn’t invent.</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:#f4f2ee;
+    color:#111;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.4;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  ul{list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;}
+
+  .wrap{width:1440px;margin:0 auto;padding:0 56px;}
+
+  /* ---------- NAV ---------- */
+  header.topbar{
+    position:sticky;top:0;z-index:100;
+    background:rgba(244,242,238,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid #e2ded6;
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:72px;
+  }
+  .nav .brand{
+    font-size:20px;font-weight:800;letter-spacing:-.02em;
+  }
+  .nav-links{display:flex;gap:34px;align-items:center;}
+  .nav-links a{
+    font-size:13px;font-weight:500;letter-spacing:.01em;
+    color:#222;position:relative;padding-bottom:2px;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:1px;
+    background:#111;transition:width .25s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-links a.arrow{font-weight:600;}
+  .nav-links a.signin{
+    border:1px solid #111;border-radius:999px;padding:8px 18px;
+    transition:background .2s,color .2s;
+  }
+  .nav-links a.signin:hover{background:#111;color:#f4f2ee;}
+  .nav-links a.signin::after{display:none;}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:110px 0 70px;}
+  .kicker{
+    display:inline-block;font-size:13px;font-weight:700;letter-spacing:.22em;
+    text-transform:uppercase;color:#8a8378;margin-bottom:28px;
+  }
+  .hero h1{
+    font-size:104px;line-height:.94;letter-spacing:-.045em;font-weight:800;
+    max-width:1180px;
+  }
+  .hero p{
+    margin-top:30px;font-size:24px;color:#5c574e;letter-spacing:-.01em;
+  }
+
+  /* ---------- FEATURE IMAGES ---------- */
+  .feature-imgs{
+    display:grid;grid-template-columns:1fr 1fr;gap:24px;
+    padding:10px 0 0;
+  }
+  .feature-imgs figure{
+    overflow:hidden;border-radius:6px;background:#e6e2da;
+  }
+  .feature-imgs img{width:100%;height:560px;object-fit:cover;transition:transform .8s ease;}
+  .feature-imgs figure:hover img{transform:scale(1.03);}
+
+  /* ---------- UPDATE ---------- */
+  .update{padding:110px 0 100px;border-bottom:1px solid #e2ded6;}
+  .update h2{
+    font-size:56px;letter-spacing:-.035em;font-weight:800;line-height:1;
+  }
+  .update p{
+    margin-top:22px;font-size:20px;color:#5c574e;max-width:720px;
+  }
+  .arrow-link{
+    display:inline-flex;align-items:center;gap:8px;margin-top:32px;
+    font-size:16px;font-weight:600;border-bottom:1px solid #111;padding-bottom:3px;
+    transition:gap .25s ease;
+  }
+  .arrow-link:hover{gap:16px;}
+
+  /* ---------- RETAIL COLLECTION ---------- */
+  .collection{padding:110px 0;}
+  .collection h2{font-size:48px;letter-spacing:-.035em;font-weight:800;}
+  .collection > p{margin-top:14px;font-size:18px;color:#5c574e;}
+  .font-list{
+    margin-top:56px;border-top:1px solid #d9d4cb;
+  }
+  .font-list li{
+    border-bottom:1px solid #d9d4cb;
+    padding:26px 8px;
+    font-size:30px;letter-spacing:-.02em;font-weight:600;
+    display:flex;align-items:baseline;justify-content:space-between;
+    transition:padding-left .3s ease,background .3s ease;
+    cursor:pointer;
+  }
+  .font-list li span.idx{
+    font-size:13px;font-weight:500;color:#a49c8f;letter-spacing:.1em;
+    margin-right:24px;min-width:40px;
+  }
+  .font-list li .name{flex:1;}
+  .font-list li .go{opacity:0;font-size:20px;transition:opacity .3s;}
+  .font-list li:hover{padding-left:26px;background:#eeeae3;}
+  .font-list li:hover .go{opacity:1;}
+
+  /* ---------- ATILLA ---------- */
+  .atilla{padding:100px 0;border-top:1px solid #e2ded6;}
+  .atilla h2{font-size:96px;letter-spacing:-.045em;font-weight:800;line-height:.95;}
+  .btn{
+    display:inline-block;margin-top:34px;
+    background:#111;color:#f4f2ee;
+    font-size:15px;font-weight:600;letter-spacing:.01em;
+    padding:16px 30px;border-radius:999px;
+    transition:transform .2s ease,background .2s;
+  }
+  .btn:hover{transform:translateY(-2px);background:#2b2b2b;}
+  .atilla ul{
+    margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);
+    gap:0 40px;
+  }
+  .atilla ul li{
+    border-top:1px solid #d9d4cb;
+    padding:18px 0;font-size:19px;letter-spacing:-.01em;color:#33302b;
+  }
+
+  /* ---------- UNIFORMA ---------- */
+  .uniforma{padding:100px 0;border-top:1px solid #e2ded6;}
+  .uniforma h2{font-size:96px;letter-spacing:-.045em;font-weight:800;line-height:.95;}
+  .uniforma .arrow-link{margin-top:26px;}
+
+  /* ---------- TRIALS ---------- */
+  .trials{
+    padding:110px 0;border-top:1px solid #e2ded6;
+    display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;
+  }
+  .trials h3{font-size:52px;letter-spacing:-.035em;font-weight:800;line-height:1;}
+  .trials p{margin-top:22px;font-size:19px;color:#5c574e;max-width:460px;}
+  .trials .links{margin-top:34px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;}
+  .trials .links a{font-size:16px;font-weight:600;border-bottom:1px solid #111;padding-bottom:3px;}
+
+  /* ---------- INSTAGRAM ---------- */
+  .insta{padding:100px 0;border-top:1px solid #e2ded6;}
+  .insta .head{display:flex;justify-content:space-between;align-items:flex-end;gap:60px;}
+  .insta p{
+    font-size:20px;color:#5c574e;max-width:620px;line-height:1.5;
+  }
+  .insta .avatars{display:flex;align-items:center;gap:-10px;margin-top:26px;}
+  .insta .avatars img{
+    width:44px;height:44px;border-radius:50%;object-fit:cover;
+    border:2px solid #f4f2ee;margin-left:-12px;
+  }
+  .insta .avatars img:first-child{margin-left:0;}
+  .insta-grid{
+    margin-top:56px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;
+  }
+  .insta-grid figure{overflow:hidden;border-radius:6px;background:#e6e2da;aspect-ratio:1/1;}
+  .insta-grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;}
+  .insta-grid figure:hover img{transform:scale(1.06);}
+
+  /* ---------- BESPOKE ---------- */
+  .bespoke{padding:110px 0;border-top:1px solid #e2ded6;}
+  .bespoke h2{font-size:64px;letter-spacing:-.04em;font-weight:800;line-height:1;}
+  .bespoke p{margin-top:18px;font-size:22px;color:#5c574e;}
+  .bespoke-imgs{
+    margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:24px;
+  }
+  .bespoke-imgs figure{overflow:hidden;border-radius:6px;background:#e6e2da;}
+  .bespoke-imgs img{width:100%;height:420px;object-fit:cover;}
+  .bespoke .arrow-link{margin-top:36px;}
+
+  /* ---------- SUPPORT CARDS ---------- */
+  .support{
+    padding:110px 0;border-top:1px solid #e2ded6;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  }
+  .card{
+    background:#eae6de;border-radius:10px;padding:44px 36px;
+    display:flex;flex-direction:column;
+  }
+  .card h3{font-size:26px;letter-spacing:-.02em;font-weight:800;}
+  .card p{margin-top:16px;font-size:16px;color:#5c574e;line-height:1.55;flex:1;}
+  .card .arrow-link{margin-top:28px;font-size:15px;align-self:flex-start;}
+  .card.newsletter{background:#111;color:#f4f2ee;}
+  .card.newsletter p{color:#b8b2a8;}
+  .card.newsletter .arrow-link{border-color:#f4f2ee;color:#f4f2ee;}
+  .card.newsletter .btn{
+    margin-top:26px;background:#f4f2ee;color:#111;align-self:flex-start;
+  }
+  .card.newsletter .btn:hover{background:#fff;}
+
+  /* ---------- GOODS ---------- */
+  .goods{padding:110px 0;border-top:1px solid #e2ded6;}
+  .goods .head{display:flex;justify-content:space-between;align-items:flex-end;}
+  .goods h2{font-size:64px;letter-spacing:-.04em;font-weight:800;line-height:1;}
+  .goods .head p{font-size:20px;color:#5c574e;}
+  .goods-grid{
+    margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;
+  }
+  .goods-item{
+    border-top:1px solid #d9d4cb;padding-top:20px;
+    display:flex;justify-content:space-between;align-items:baseline;
+    transition:padding-left .3s ease;
+  }
+  .goods-item:hover{padding-left:12px;}
+  .goods-item h3{font-size:20px;font-weight:600;letter-spacing:-.01em;}
+  .goods-item span{font-size:13px;color:#a49c8f;}
+  .goods .arrow-link{margin-top:44px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid #e2ded6;padding:70px 0 50px;
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;
+  }
+  .footer-grid .col h4{
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:#a49c8f;font-weight:700;margin-bottom:20px;
+  }
+  .footer-grid .col a{
+    display:block;font-size:15px;margin-bottom:12px;color:#33302b;
+    transition:color .2s;
+  }
+  .footer-grid .col a:hover{color:#000;}
+  .footer-brand{
+    font-size:22px;font-weight:800;letter-spacing:-.02em;
+  }
+  .footer-brand p{
+    margin-top:16px;font-size:15px;color:#5c574e;max-width:280px;line-height:1.5;
+  }
+  .footer-bottom{
+    margin-top:64px;padding-top:24px;border-top:1px solid #e2ded6;
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:13px;color:#8a8378;
+  }
+  .footer-bottom .big{
+    font-size:15px;font-weight:600;color:#111;letter-spacing:-.01em;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a href="#" class="brand">Brand</a>
+    <nav class="nav-links">
+      <a href="#" class="arrow">Browse Fonts →</a>
+      <a href="#">Download Trials</a>
+      <a href="#">Browse Fonts</a>
+      <a href="#">Shop Goods</a>
+      <a href="#" class="signin">Sign In</a>
+      <a href="#">Bespoke Work</a>
+      <a href="#">Design Studio</a>
+      <a href="#">Help Center</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="wrap hero">
+    <span class="kicker">KOMETA</span>
+    <h1>We make fonts that AI couldn’t invent.</h1>
+    <p>Singular. Expressive. Human.</p>
+  </section>
+
+  <!-- FEATURE IMAGES -->
+  <section class="wrap feature-imgs">
+    <figure><img src="https://kometatype.com/cdn-cgi/image/w=5120/images/product/webp/attila-8.webp" alt="Attila 1.3 Update"></figure>
+    <figure><img src="https://kometatype.com/cdn-cgi/image/w=5120/images/product/webp/attila-7.webp" alt="Attila 1.3 Update"></figure>
+  </section>
+
+  <!-- UPDATE -->
+  <section class="wrap update">
+    <h2>KOMETA Attila 1.3 Update</h2>
+    <p>A complete set of italics, nine refined weights, and enhanced variable font support. Introducing the new Attila.</p>
+    <a href="#" class="arrow-link">View Update →</a>
+  </section>
+
+  <!-- RETAIL COLLECTION -->
+  <section class="wrap collection">
+    <h2>KOMETA Retail Collection.</h2>
+    <p>Fonts for your next project.</p>
+    <ul class="font-list">
+      <li><span class="idx">01</span><span class="name">Craftsman Antiquitatis</span><span class="go">→</span></li>
+      <li><span class="idx">02</span><span class="name">Revitalized Superstition</span><span class="go">→</span></li>
+      <li><span class="idx">03</span><span class="name">Legitimacy Glorification</span><span class="go">→</span></li>
+      <li><span class="idx">04</span><span class="name">Cathédrale Phenomenon</span><span class="go">→</span></li>
+      <li><span class="idx">05</span><span class="name">The Revival Michelangelo</span><span class="go">→</span></li>
+      <li><span class="idx">06</span><span class="name">Spherulites Hieroglyphics</span><span class="go">→</span></li>
+      <li><span class="idx">07</span><span class="name">Polytheistic Resemblance</span><span class="go">→</span></li>
+      <li><span class="idx">08</span><span class="name">Cosmology Predecessors</span><span class="go">→</span></li>
+      <li><span class="idx">09</span><span class="name">Aristocracy Neopaganism</span><span class="go">→</span></li>
+    </ul>
+  </section>
+
+  <!-- ATILLA -->
+  <section class="wrap atilla">
+    <h2>Attila</h2>
+    <button class="btn">Buy from €80 →</button>
+    <ul>
+      <li>Frictionless Driveshafts</li>
+      <li>Polysulfone Rolls-Royce</li>
+      <li>Accelerator Wavelength</li>
+      <li>Pressurizing Gasification</li>
+      <li>Neodymium Spontaneity</li>
+      <li>Switchgrass Deployment</li>
+      <li>Metallurgists Hydrolysable</li>
+      <li>Earthmoving Carburettors</li>
+      <li>Electrostatic Biomethanol</li>
+    </ul>
+  </section>
+
+  <!-- UNIFORMA -->
+  <section class="wrap uniforma">
+    <h2>Uniforma</h2>
+    <a href="#" class="arrow-link">Discover Typefaces</a>
+  </section>
+
+  <!-- TRIALS -->
+  <section class="wrap trials">
+    <div>
+      <h3>Test fonts live.</h3>
+      <p>Type right in the browser, or request free trials to use in design software.</p>
+    </div>
+    <div class="links">
+      <a href="#">Download Trials →</a>
+      <a href="#">View Typeface →</a>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="wrap insta">
+    <div class="head">
+      <div>
+        <p>Work-in-progress typefaces, real-world usage and studio insights—follow the process behind an independent type foundry in motion.</p>
+        <div class="avatars">
+          <img src="https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-1.webp" alt="Follower Avatar">
+          <img src="https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-2.webp" alt="Follower Avatar">
+          <img src="https://kometatype.com/cdn-cgi/image/w=128/images/avatar/avatar-3.webp" alt="Follower Avatar">
+        </div>
+      </div>
+      <button class="btn">See More on Instagram</button>
+    </div>
+    <div class="insta-grid">
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=1024/images/social/sans-serif-1.webp" alt="Instagram Post Preview"></figure>
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/stabil-5.webp" alt="Instagram Post Preview"></figure>
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/alfresco-1.webp" alt="Instagram Post Preview"></figure>
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/victor-narrow-1.webp" alt="Instagram Post Preview"></figure>
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=1024/images/product/webp/uniforma-2.webp" alt="Instagram Post Preview"></figure>
+    </div>
+  </section>
+
+  <!-- BESPOKE -->
+  <section class="wrap bespoke">
+    <h2>Custom KOMETA typography.</h2>
+    <p>For uncommon projects.</p>
+    <div class="bespoke-imgs">
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=2560/images/bespoke/tt-graphic-2.svg" alt="Bespoke Project Preview"></figure>
+      <figure><img src="https://kometatype.com/cdn-cgi/image/w=2560/images/bespoke/tt-photo-2.webp" alt="Bespoke Project Preview"></figure>
+    </div>
+    <a href="#" class="arrow-link">View Bespoke Work</a>
+  </section>
+
+  <!-- SUPPORT -->
+  <section class="wrap support">
+    <div class="card">
+      <h3>Your questions.</h3>
+      <p>Visit our support center for answers to common questions about buying and using Brandfaces.</p>
+      <a href="#" class="arrow-link">Browse FAQs →</a>
+    </div>
+    <div class="card">
+      <h3>Your orders.</h3>
+      <p>Sign in to view your existing orders and download your licensed KOMETA fonts anytime.</p>
+      <a href="#" class="arrow-link">Manage Purchases →</a>
+    </div>
+    <div class="card newsletter">
+      <h3>New fonts. Fresh ideas. No spam.</h3>
+      <p>Direct to your inbox.</p>
+      <p>Start exploring KOMETA trials today and stay updated on our latest font releases and tools.</p>
+      <button class="btn">Send Link</button>
+    </div>
+  </section>
+
+  <!-- GOODS -->
+  <section class="wrap goods">
+    <div class="head">
+      <h2>Poster, specimens, apparel.</h2>
+      <p>KOMETA Editions.</p>
+    </div>
+    <div class="goods-grid">
+      <div class="goods-item"><h3>KOMETA Tote</h3><span>→</span></div>
+      <div class="goods-item"><h3>KOMETA Scarf</h3><span>→</span></div>
+      <div class="goods-item"><h3>KOMETA T-shirt</h3><span>→</span></div>
+      <div class="goods-item"><h3>Stabil Grotesk Specimen</h3><span>→</span></div>
+      <div class="goods-item"><h3>Victor Specimen</h3><span>→</span></div>
+      <div class="goods-item"><h3>Victor Narrow Specimen</h3><span>→</span></div>
+    </div>
+    <a href="#" class="arrow-link">Explore Goods</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="col">
+        <div class="footer-brand">Brand</div>
+        <p>Fonts that AI couldn’t invent.</p>
+      </div>
+      <div class="col">
+        <h4>Explore</h4>
+        <a href="#">Browse Fonts</a>
+        <a href="#">Download Trials</a>
+        <a href="#">Shop Goods</a>
+        <a href="#">Bespoke Work</a>
+      </div>
+      <div class="col">
+        <h4>Studio</h4>
+        <a href="#">Design Studio</a>
+        <a href="#">Help Center</a>
+        <a href="#">Sign In</a>
+      </div>
+      <div class="col">
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Brand Type Foundry</span>
+      <span class="big">Fonts that AI couldn’t invent.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

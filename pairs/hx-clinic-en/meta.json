@@ -1,0 +1,14 @@
+{
+  "pair_id": "hx-clinic-en",
+  "url": "https://hx.clinic/en/",
+  "page_type": "healthcare",
+  "brand": "hx",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 19240,
+    "captured_height": 8000,
+    "blank_fraction": 0.68
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

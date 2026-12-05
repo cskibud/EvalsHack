@@ -24,7 +24,7 @@ def main() -> None:
         with open(OVERRIDES, newline="", encoding="utf-8-sig") as f:
             overrides = {r["pair_id"]: r for r in csv.DictReader(f)}
     kept = 0
-    for d in sorted(p for p in PAIRS.iterdir() if p.is_dir()):
+    for d in sorted(p for p in PAIRS.iterdir() if (p / "meta.json").exists()):
         meta = read_json(d / "meta.json")
         reasons = []
         if not (d / "original.png").exists() or not (d / "ai.png").exists():

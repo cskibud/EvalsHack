@@ -1,0 +1,36 @@
+{
+  "pair_id": "gusta-studio",
+  "url": "https://gusta.studio/",
+  "page_type": "agency",
+  "brand": "gusta",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 10339,
+    "captured_height": 8000,
+    "blank_fraction": 0.17
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:14:06",
+    "usage": {
+      "prompt_tokens": 1407,
+      "total_tokens": 7514,
+      "completion_tokens": 6107,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 8103,
+    "captured_height": 8000,
+    "blank_fraction": 0.29
+  },
+  "length_ratio": 1.0,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Gusta",
+  "brand_stripped": false
+}

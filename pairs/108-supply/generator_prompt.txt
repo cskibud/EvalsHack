@@ -1,0 +1,159 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: v815, Web, Motion, Mockups, Visuals, Tools, Freebies, Pricing, Sign in Account All Access, Sign in
+
+Content, in order (images are referenced as IMAGE n):
+link: Skip to content
+[IMAGE 0]
+[IMAGE 1]
+[IMAGE 2]
+[IMAGE 3]
+[IMAGE 4]
+[IMAGE 5]
+button: Get the offer
+button: Menu
+[IMAGE 6]
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+p: Website templates
+p: Motion templates
+p: Visual stories
+h2: Welcome to Brand
+p: Your templates, visuals and tools in one place. Bought before? Use that email.
+button: Continue with Google
+p: or
+button: Send me a code
+h2: Check your inbox
+p: A 6-digit code is on its way to .
+button: Use another email
+button: Send again
+button: Pick your creature This one
+h2: And your name?
+button: Continue That’s me
+h2: Hey there , I'm Ariel
+p: I make everything on Brand. Want an email when something new is out?
+button: Yes, I'm in Count me in
+button: Not now
+button: Library
+button: Account
+p: Nothing here yet.
+p: What you buy with this email shows up here.
+link: hi@Brand.supply
+button: Change creature
+button: Email
+link: Orders and invoices
+button: Sign out
+link: Delete account
+h2: Pick your creature
+h2: Your files
+h1: Brand Supply: website templates for Astro, Webflow, Framer and Figma, and motion templates for Jitter
+link: DVD Screensaver motion template is out Dec 4, 2026
+link: Bento Two motion template is out Nov 26, 2026
+link: Sweep Carousel motion template is out Nov 19, 2026
+link: All notes
+link: Dec 4 DVD Screensaver motion template is out
+h2: Brand Supply makes templates and tools for designers. Good starting points for your next website a client pitch a product launch your portfolio a new brand a launch reel a slow Sunday your next website, a client pitch, a product launch, your portfolio, a new brand, a launch reel, a slow Sunday , carefully made and ready to make your own.
+p: Used by designers at
+h2: Most picked. And a few favourites.
+link: DVD Screensaver New Jitter
+link: View
+link: Buy
+link: Bailey Hart Astro Webflow Framer Figma
+link: Helios Solar Astro Webflow Framer Figma
+link: People Work™ Astro Webflow Framer Figma
+link: Oak stand iPhone 17 Pro
+link: Oak stand
+link: Open
+link: Carousel Collection One New Collection Jitter
+link: Carousel Collection One
+link: Unfolded Orbit Jitter
+link: Pyramid Stack Jitter
+link: View all
+h2: Mockup Gem Your design in a real photo
+link: Open Mockup Gem
+link: Browse mockups
+h2: It's all about the details. So you don't have to sweat them.
+h3: Built as a system
+p: Colours, type and spacing are named variables, so you change the brand once and the whole file follows. In Jitter, the key settings sit in one place.
+h3: Made for the next person
+p: Every layer has a name and the same order in every file, because someone opens it at 11 pm before a deadline.
+h3: Calm over clever
+p: Motion that explains, not motion that shows off. No bounce, no glitter, nothing that looks dated in a month.
+h3: Who makes it
+p: Brand Supply is made by Ariel Jędrzejczak, a designer with 15 years of client work behind him. If something's off, you'll hear back from him, not a support queue.
+h2: Kind words. 3,700+ templates in good hands.
+li: 12 Featured on Webflow
+link: 25 Featured on Land-book
+link: CEO, Pact workwithpact.com
+blockquote: Ariel is a world-class designer, completely peerless in his abilities. I've led design teams for more than 10 years, and there's no one I trust more to see the future than him. His work with Brand Supply distills more than a decade of experience, beautifully packaged and perfectly documented.
+link: Designer davide.design
+blockquote: I purchased Bailey Hart and I was super impressed. The fact that it just installed with steps and I can edit it with Claude blew my mind. 30 years as a designer, I've downloaded tons of products. I have to say your process stood out for me. Really great stuff!
+link: Designer karmenjayne.com
+blockquote: Quality template with a comprehensive component set. The documentation is excellent. Plenty of pages and module types, all strung together with a neat, minimalist style. I would definitely purchase from Brand again.
+link: Digital Designer, Framer Expert omikolajczak.com
+blockquote: Your templates are always so thoughtfully put together. Brand.supply has become a little inspiration library for me. I often come back just to see what you're creating next!
+link: President & CEO, TENTHS, Inc. tenths.com
+blockquote: When it comes to studio-grade craft, Brand Supply is in a league of its own.
+link: Brand & Vision Partner, BrandFit brandfit.studio
+blockquote: Ariel has an unmatched eye for detail. He brings designs to life with a level of quality that feels premium and enhances the overall experience, merging design, tech and motion to make templates feel like custom built experiences.
+link: Founder, while and for whileandfor.com
+blockquote: I've worked with Ariel on several projects, and he brings thoughtful design, a great eye for detail and a collaborative approach to each one. He takes feedback on board and turns ideas into high converting & polished designs.
+link: Founder, Awaken Studio awakenstudio.nyc
+blockquote: I've worked with Ariel on a few website projects, and I'm always impressed by what he can create from a single conversation. He has an exceptional eye, goes the extra mile on every detail, and is so easy to work with.
+figcaption: Erin Lipsman Head of CX & Retention, Fodzyme
+blockquote: Ariel is one of the best designers I’ve ever worked with. He’s also extremely well-rounded: aside from his keen eye for design, he’s a pro at creating AI imagery, illustrations, animations, and video editing. I’ve partnered with him on web design, branding, social, email, and packaging, and I truly can’t think of a better creative partner!
+h2: One payment. Own it all.
+button: Limited offer
+li: Every Astro template, with the setup
+li: Every website and motion template
+li: Every Visual pack
+li: Mockup Gem Pro included
+li: Everything released later
+link: Get All Access $399 Get All Access $399
+p: Get 10% off your first template
+button: Subscribe
+link: Privacy
+link: @Brand.supply
+button: Your device Windows · 1440x900 Show me the grid Hide the grid
+link: Diatype
+link: Geist Mono
+h2: Hi, I’m Ariel.
+p: I built Brand myself, evening after evening. It would mean a lot to know how it feels to you. I read every word.
+button: Your feedback would make my day Rate Brand
+button: Black Friday · Everything 50% off Until Dec 1
+h2: 50% off until Dec 1, 1:08am
+link: Browse all products
+button: Welcome from Landbook · 10% off
+h2: Hi, Landbook friend.
+p: Landbook holds 25 of my websites, so it is a special place for me. Thanks for coming over. Everything here is 10% off for you.
+button: Welcome from {name}
+h2: Hi, {name} friend.
+p: I’m Ariel. I make everything here myself, so it means a lot that you found your way over. Leave your email and I’ll write now and then: new templates, freebies and what I’m working on. No spam.
+h2: Be the first to know.
+p: Leave your email and you’ll hear the day the next template is out. No spam.
+h2: Pay once. Keep it all.
+
+Images:
+IMAGE 0: https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=240&auto=format&q=75  (alt: none)
+IMAGE 1: https://cdn.sanity.io/images/ptx8bthm/production/049e1bd30f2e282b746512ef9ca70cc6d50c19c1-2000x1500.webp?w=240&auto=format&q=75  (alt: none)
+IMAGE 2: https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=240&auto=format&q=75  (alt: none)
+IMAGE 3: https://cdn.sanity.io/images/ptx8bthm/production/f147dda3db9a45333bf99606f8e7fb34087c3c81-2000x1500.webp?w=240&auto=format&q=75  (alt: none)
+IMAGE 4: https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=240&auto=format&q=75  (alt: none)
+IMAGE 5: https://cdn.sanity.io/images/ptx8bthm/production/53268b1fbe24b0e9863b4d31cbbf9f2a4640f076-2000x1500.webp?w=240&auto=format&q=75  (alt: none)
+IMAGE 6: https://cdn.sanity.io/images/ptx8bthm/production/3358e5015595b0747428e88d0539c7a513b4f509-1440x1080.webp?w=1200&auto=format&q=80  (alt: none)
+IMAGE 7: https://cdn.sanity.io/images/ptx8bthm/production/ce1e64b1d280d1cef81d043fcef228edb24d377d-2880x2160.webp?w=1200&auto=format&q=80  (alt: none)
+IMAGE 8: https://cdn.sanity.io/images/ptx8bthm/production/d2b0ec6c7650998f465bf8cc993afedcc0329e43-2880x2160.webp?w=1200&auto=format&q=80  (alt: none)
+IMAGE 9: https://cdn.sanity.io/images/ptx8bthm/production/8f755dc1eb0a19e42af09c16c33e57093034fd48-4320x3240.webp?w=1200&auto=format&q=80  (alt: none)
+IMAGE 10: https://cdn.sanity.io/images/ptx8bthm/production/4378b33e48c7be120ce1569741f170d8ffdac037-1600x1200.webp?w=700&auto=format&q=80  (alt: none)
+IMAGE 11: https://cdn.sanity.io/images/ptx8bthm/production/a51d351bf6393eefb7624bd54072089883ca0469-1600x1200.webp?w=700&auto=format&q=80  (alt: none)

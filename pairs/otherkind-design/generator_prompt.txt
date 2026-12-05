@@ -1,0 +1,46 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: agency
+Navigation links: none
+
+Content, in order (images are referenced as IMAGE n):
+p: Brand is a craft-led design studio that specializes in 0→1 brand and product design. You pull us in when you need to build tempo and momentum.
+p: Led by vbahk and dpark, our team embeds within your founding team to create inspiration, find clarity in ambiguity, and walk alongside you as you build your vision.
+link: hello@Brand.design
+h2: Past Engagements
+h2: Select Projects
+[IMAGE 0]
+h3: Team
+p: We exist to create a sanctuary for creativity. We want to inspire ourselves and everyone who collaborates with us. Aside from that, we also exist to have fun. Everyone internally and externally should enjoy the process of design.
+link: jobs@Brand.design
+[IMAGE 1]
+p: Vanessa — Cofounder
+[IMAGE 2]
+p: Dpark — Cofounder
+[IMAGE 3]
+p: Kelly — Product Design
+[IMAGE 4]
+p: Ivan — Product Design
+[IMAGE 5]
+p: Bean — Design Dog
+[IMAGE 6]
+p: Join the team
+link: Contact
+link: Twitter
+link: Photobook
+
+Images:
+IMAGE 0: https://www.otherkind.design/projects/cloudflare/cloudflare1.png  (alt: Cloudflare)
+IMAGE 1: https://www.otherkind.design/projects/otherkind/vanessa.webp  (alt: Vanessa)
+IMAGE 2: https://www.otherkind.design/projects/otherkind/dpark.webp  (alt: Dpark)
+IMAGE 3: https://www.otherkind.design/projects/otherkind/kelly.webp  (alt: Kelly)
+IMAGE 4: https://www.otherkind.design/projects/otherkind/ivan.jpg  (alt: Ivan)
+IMAGE 5: https://www.otherkind.design/projects/otherkind/bean.webp  (alt: Bean)
+IMAGE 6: https://www.otherkind.design/projects/otherkind/join.webp  (alt: Join Brand)

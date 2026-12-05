@@ -1,0 +1,506 @@
+{
+  "pair_id": "hypereffekt-com-pl",
+  "page_type": "agency",
+  "brand_name": "Brand",
+  "navigation": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Rozwiązania"
+    },
+    {
+      "type": "p",
+      "text": "Realizacje"
+    },
+    {
+      "type": "p",
+      "text": "Insighty"
+    },
+    {
+      "type": "p",
+      "text": "O nas"
+    },
+    {
+      "type": "p",
+      "text": "Shopify Plus"
+    },
+    {
+      "type": "p",
+      "text": "Kontakt"
+    },
+    {
+      "type": "p",
+      "text": "Umów rozmowę"
+    },
+    {
+      "type": "p",
+      "text": "Design"
+    },
+    {
+      "type": "p",
+      "text": "Architektura e-commerce"
+    },
+    {
+      "type": "p",
+      "text": "Kreacja i UX Design"
+    },
+    {
+      "type": "p",
+      "text": "Build"
+    },
+    {
+      "type": "p",
+      "text": "Wdrożenie i rozwój Shopify"
+    },
+    {
+      "type": "p",
+      "text": "Konfiguracja Shopify POS"
+    },
+    {
+      "type": "p",
+      "text": "Migracja do Shopify"
+    },
+    {
+      "type": "p",
+      "text": "Grow"
+    },
+    {
+      "type": "p",
+      "text": "Optymalizacja konwersji"
+    },
+    {
+      "type": "p",
+      "text": "Płatne kampanie reklamowe"
+    },
+    {
+      "type": "p",
+      "text": "E-mail i SMS marketing"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Wiodąca agencja Shopify Plus w Polsce"
+    },
+    {
+      "type": "p",
+      "text": "Nasza firma"
+    },
+    {
+      "type": "h2",
+      "text": "Wnosimy świeżość do świata e-commerce"
+    },
+    {
+      "type": "p",
+      "text": "Brand to niezależna agencja e-commerce. Pomagamy markom DTC i omnichannel tworzyć wyjątkowe doświadczenia zakupowe online. Specjalizujemy się w budowie i rozwoju sklepów na platformie Shopify."
+    },
+    {
+      "type": "p",
+      "text": "Stawiamy na bliską współpracę i indywidualne podejście. Wierzymy, że kreatywność i jakość zawsze zaczynają się od ludzi."
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "p",
+      "text": "Umów się na rozmowę"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "h3",
+      "text": "Gabriella"
+    },
+    {
+      "type": "p",
+      "text": "Polska marka dziewiarska, która od 30 lat łączy rzemiosło z modą."
+    },
+    {
+      "type": "p",
+      "text": "Branża"
+    },
+    {
+      "type": "p",
+      "text": "Fashion & Apparel"
+    },
+    {
+      "type": "p",
+      "text": "Platform Migration"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "h3",
+      "text": "Purely Athletics"
+    },
+    {
+      "type": "p",
+      "text": "Suplementy dla sportowców tworzone z obsesyjną dbałością o jakość."
+    },
+    {
+      "type": "p",
+      "text": "Health & Beauty"
+    },
+    {
+      "type": "p",
+      "text": "New Build"
+    },
+    {
+      "type": "h2",
+      "text": "Pracujemy z Tobą na każdym etapie"
+    },
+    {
+      "type": "p",
+      "text": "Łączymy strategię, design, technologię i marketing, aby móc w pełni wspierać marki konsumenckie."
+    },
+    {
+      "type": "p",
+      "text": "01"
+    },
+    {
+      "type": "p",
+      "text": "Planujemy, projektujemy i dobieramy odpowiednie technologie, aby e-commerce stał się skutecznym i rentownym kanałem sprzedaży."
+    },
+    {
+      "type": "p",
+      "text": "02"
+    },
+    {
+      "type": "p",
+      "text": "Tworzymy nowe sklepy na Shopify, przenosimy je z innych platform i przebudowujemy istniejące wdrożenia, przygotowując je do rozwoju."
+    },
+    {
+      "type": "p",
+      "text": "03"
+    },
+    {
+      "type": "p",
+      "text": "Optymalizujemy sklepy Shopify i prowadzimy działania digital marketingowe, aby poprawiać wyniki całego biznesu."
+    },
+    {
+      "type": "p",
+      "text": "Fashion & Apparel – Food & Beverage – Health & Beauty – Home & Furniture – Jewelry & Accessories – Entertainment –"
+    },
+    {
+      "type": "p",
+      "text": "Przewaga"
+    },
+    {
+      "type": "h2",
+      "text": "Sklep internetowy to dopiero początek"
+    },
+    {
+      "type": "p",
+      "text": "W modelu DTC marka bezpośrednio odpowiada za doświadczenie klienta. To oznacza, że własny sklep przestaje być tylko kanałem sprzedaży, a staje się miejscem budowania relacji z klientami. To filozofia, która stoi za każdym sklepem, który tworzymy na Shopify."
+    },
+    {
+      "type": "p",
+      "text": "Utrzymanie relacji wymaga spójnych działań w obrębie całej ścieżki zakupowej. Dlatego oprócz działań związanych z Shopify, wspieramy marki również w marketingu."
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "p",
+      "text": "Zobacz nasze realizacje"
+    },
+    {
+      "type": "p",
+      "text": "(15)"
+    },
+    {
+      "type": "p",
+      "text": "1/"
+    },
+    {
+      "type": "p",
+      "text": "21"
+    },
+    {
+      "type": "p",
+      "text": "5,0"
+    },
+    {
+      "type": "link",
+      "text": "Shopify Partner Directory"
+    },
+    {
+      "type": "h3",
+      "text": "\"Brand did an amazing job with our new Shopify site for Purely Athletics. They took our vision and turned it into a high-quality, fast, and clean store\""
+    },
+    {
+      "type": "p",
+      "text": "2/"
+    },
+    {
+      "type": "h3",
+      "text": "“They designed our Shopify redesign and handled the migration from our previous platform. Thanks to their strong skills and clear communication, I’ve never had any issues.”"
+    },
+    {
+      "type": "p",
+      "text": "3/"
+    },
+    {
+      "type": "h3",
+      "text": "“Brand built a great custom feature/product selector for our store. They were quick and thorough, and sent very clear instructions for implementation.”"
+    },
+    {
+      "type": "h4",
+      "text": "Juve Naturals"
+    },
+    {
+      "type": "p",
+      "text": "4/"
+    },
+    {
+      "type": "h3",
+      "text": "“Strona wyszła świetnie — od strony technicznej wszystko dopięte na ostatni guzik, zarówno frontend, jak i backend. Na duży plus, że można było na nich liczyć: pisaliśmy, oni odpisywali szybko, a poprawki nanosili od ręki.”"
+    },
+    {
+      "type": "h4",
+      "text": "Bio Medical Pharma"
+    },
+    {
+      "type": "p",
+      "text": "5/"
+    },
+    {
+      "type": "h3",
+      "text": "“So so happy with the contact from the start. We needed a subscription for our store. They helped us with the vision, with the tweaks and to make sure everything was working well in lightning speed.”"
+    },
+    {
+      "type": "h4",
+      "text": "Theey"
+    },
+    {
+      "type": "p",
+      "text": "6/"
+    },
+    {
+      "type": "h3",
+      "text": "“We are very happy with the quality and speed of the work completed by Brand. They built us a custom theme to our designer's specs in about 1 month and it looks great.”"
+    },
+    {
+      "type": "h4",
+      "text": "Alpha Bidet"
+    },
+    {
+      "type": "p",
+      "text": "7/"
+    },
+    {
+      "type": "h3",
+      "text": "“What we especially value is that they truly understand our business and actively propose solutions that are aligned with it. Their strategic input and hands-on execution were instrumental in our successful transition to Shopify.”"
+    },
+    {
+      "type": "h4",
+      "text": "myLINE"
+    },
+    {
+      "type": "p",
+      "text": "8/"
+    },
+    {
+      "type": "h3",
+      "text": "“Brand supported us through a full Shopify store migration: they advised on solution choices, verified data and integrations, kept the schedule, and safeguarded quality.”"
+    },
+    {
+      "type": "h4",
+      "text": "Primabiotic"
+    },
+    {
+      "type": "p",
+      "text": "9/"
+    },
+    {
+      "type": "h3",
+      "text": "“They set up our store on Shopify and saved our theme after a poor job done by the previous company. They did an outstanding job, which has allowed us to grow.”"
+    },
+    {
+      "type": "h4",
+      "text": "Ed Red"
+    },
+    {
+      "type": "p",
+      "text": "10/"
+    },
+    {
+      "type": "h3",
+      "text": "“Brand went beyond simply building our website — they laid the digital foundation for our business. Their deep understanding of both the technical details and our brand vision brought to life a smooth, intuitive shopping experience.”"
+    },
+    {
+      "type": "h4",
+      "text": "Mother of Gut"
+    },
+    {
+      "type": "p",
+      "text": "11/"
+    },
+    {
+      "type": "h3",
+      "text": "“Working with this web developer was a great experience. They are professional, responsive, and really know Shopify inside and out. All tasks were completed on time and the results exceeded my expectations.”"
+    },
+    {
+      "type": "h4",
+      "text": "Beller"
+    },
+    {
+      "type": "p",
+      "text": "12/"
+    },
+    {
+      "type": "h3",
+      "text": "“The team delivers fast, communicates clearly, and always provides great quality. Highly recommended if you're looking for a reliable Shopify partner who goes beyond coding.”"
+    },
+    {
+      "type": "h4",
+      "text": "Hugup"
+    },
+    {
+      "type": "p",
+      "text": "13/"
+    },
+    {
+      "type": "h3",
+      "text": "“Dominik has a deep understanding of business needs, offers optimal technical solutions, and independently resolves any challenges that arise. Communication with him is exemplary.”"
+    },
+    {
+      "type": "h4",
+      "text": "Fonobo"
+    },
+    {
+      "type": "p",
+      "text": "14/"
+    },
+    {
+      "type": "h3",
+      "text": "“Their team implemented the option to easily switch from a one-time purchase to a subscription directly in the cart and checkout. The process was smooth, communication was clear, and the solution works flawlessly.”"
+    },
+    {
+      "type": "h4",
+      "text": "Nutridome"
+    },
+    {
+      "type": "p",
+      "text": "15/"
+    },
+    {
+      "type": "h3",
+      "text": "“Their communication is seamless, they deliver fast without compromising on detail, and their professionalism stands out. It's rare to find an agency that you can trust so completely.”"
+    },
+    {
+      "type": "h4",
+      "text": "Underhance"
+    },
+    {
+      "type": "p",
+      "text": "16/"
+    },
+    {
+      "type": "h3",
+      "text": "“They are the perfect example of an ideal partner in the creation and management of online stores. Their professionalism and availability are of the highest standard.”"
+    },
+    {
+      "type": "h4",
+      "text": "Lavu"
+    },
+    {
+      "type": "p",
+      "text": "17/"
+    },
+    {
+      "type": "h3",
+      "text": "“We chose Brand for their years of experience in building Shopify stores and providing e-commerce consulting for successful brands. For us, it was a perfect match.”"
+    },
+    {
+      "type": "h4",
+      "text": "MOST Elements"
+    },
+    {
+      "type": "p",
+      "text": "18/"
+    },
+    {
+      "type": "h3",
+      "text": "“After several years of working together, I can confidently say we're very happy with the cooperation. The team is extremely helpful and takes a comprehensive approach to every project.”"
+    },
+    {
+      "type": "h4",
+      "text": "Ekogram"
+    },
+    {
+      "type": "p",
+      "text": "19/"
+    },
+    {
+      "type": "h3",
+      "text": "“Great, direct communication and business understanding — technology should serve business goals, not the other way around, and unfortunately that had not always been clear with other providers.”"
+    },
+    {
+      "type": "h4",
+      "text": "Your KAYA"
+    },
+    {
+      "type": "p",
+      "text": "20/"
+    },
+    {
+      "type": "h3",
+      "text": "“From the very beginning, the team demonstrated a deep understanding of our brand vision and e-commerce goals. They were proactive in their approach, offering valuable insights on UX/UI design and overall customer experience.”"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/JrxJhZCpPE4fBC1Xq9106aorRA.jpg?width=1280&height=720",
+      "alt": "Zbliżenie na nadgarstek modelki z nałożonymi na siebie złotymi bransoletkami"
+    },
+    {
+      "src": "https://framerusercontent.com/images/s4UYxjrtJwSa9zfFSwj4zf2w.png?width=128&height=128",
+      "alt": "Portret konsultanta Brand"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Nq1eoaroPKn44lDcJKG79BH7Q.jpg?width=1500&height=1080",
+      "alt": "Dłoń ze złotą bransoletką oparta o czerwone rajstopy Gabriella obok torebki w pepitkę"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Ym59ektBUfMbsGvww7giGo87c0I.jpg?width=1502&height=1077",
+      "alt": "Sklep internetowy Gabriella z listą bestsellerowych rajstop"
+    },
+    {
+      "src": "https://framerusercontent.com/images/dmnEwaOij2z7nXep2ttyxFrRJiI.jpg?width=1500&height=1080",
+      "alt": "Rozmyty ruchem portret sportowca ze zdjęcia kampanijnego Purely Athletics"
+    },
+    {
+      "src": "https://framerusercontent.com/images/RCMoqApDwYllZxrrnpXlQtPOi7U.jpg?lossless=1&width=1500&height=1072",
+      "alt": "Karta produktu Sleep & Recovery Tonic w sklepie Purely Athletics z opcją subskrypcji"
+    },
+    {
+      "src": "https://framerusercontent.com/images/G6aEeMY06tlbSFOZATBNUL6SQo.jpg?width=2000&height=2000",
+      "alt": "Dwie kobiety biegnące przez łąkę pełną mniszków, trzymając się za ręce"
+    },
+    {
+      "src": "https://framerusercontent.com/images/rLczuBoSG6SBmeCYESPgulzCS8Q.png?width=512&height=512",
+      "alt": "Sygnet Mother of Gut"
+    }
+  ]
+}

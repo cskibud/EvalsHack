@@ -1,0 +1,14 @@
+{
+  "pair_id": "sandbar-com",
+  "url": "https://www.sandbar.com/",
+  "page_type": "startup",
+  "brand": "sandbar",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 7730,
+    "captured_height": 7730,
+    "blank_fraction": 0.41
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; original mostly blank; length ratio None"
+}

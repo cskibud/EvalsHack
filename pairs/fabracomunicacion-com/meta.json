@@ -1,0 +1,36 @@
+{
+  "pair_id": "fabracomunicacion-com",
+  "url": "https://fabracomunicacion.com/",
+  "page_type": "agency",
+  "brand": "fabracomunicacion",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 6745,
+    "captured_height": 6745,
+    "blank_fraction": 0.29
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:17:32",
+    "usage": {
+      "prompt_tokens": 1448,
+      "total_tokens": 6217,
+      "completion_tokens": 4769,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 4753,
+    "captured_height": 4753,
+    "blank_fraction": 0.29
+  },
+  "length_ratio": 0.7,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Fabra",
+  "brand_stripped": false
+}

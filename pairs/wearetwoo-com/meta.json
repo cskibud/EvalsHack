@@ -1,0 +1,14 @@
+{
+  "pair_id": "wearetwoo-com",
+  "url": "https://wearetwoo.com/",
+  "page_type": "agency",
+  "brand": "wearetwoo",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 905,
+    "captured_height": 905,
+    "blank_fraction": 0.2
+  },
+  "kept": false,
+  "qa_notes": "missing screenshot; length ratio None"
+}

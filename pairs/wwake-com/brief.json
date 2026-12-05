@@ -1,0 +1,1369 @@
+{
+  "pair_id": "wwake-com",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "Custom",
+    "Visit Us",
+    "Shop All",
+    "Jewelry",
+    "Gifts",
+    "Ceremonial",
+    "Personalize",
+    "About",
+    "Custom By Brand",
+    "Heirloom Resetting"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Open customer support chat"
+    },
+    {
+      "type": "button",
+      "text": "Cart [0]"
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "button",
+      "text": "Shop"
+    },
+    {
+      "type": "button",
+      "text": "← Jewelry"
+    },
+    {
+      "type": "button",
+      "text": "← Gifts"
+    },
+    {
+      "type": "button",
+      "text": "← Ceremonial"
+    },
+    {
+      "type": "button",
+      "text": "← Personalize"
+    },
+    {
+      "type": "button",
+      "text": "← Custom"
+    },
+    {
+      "type": "button",
+      "text": "← About"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "li",
+      "text": "By Stone"
+    },
+    {
+      "type": "li",
+      "text": "By Shape"
+    },
+    {
+      "type": "li",
+      "text": "By Style"
+    },
+    {
+      "type": "p",
+      "text": "Need help finding the right piece? Our Fine Jewelry Specialists are here to guide you with sizing, styling, and custom work to help you find what feels right."
+    },
+    {
+      "type": "button",
+      "text": "Search"
+    },
+    {
+      "type": "button",
+      "text": "$ US"
+    },
+    {
+      "type": "li",
+      "text": "Algeria د.ج"
+    },
+    {
+      "type": "li",
+      "text": "Angola $"
+    },
+    {
+      "type": "li",
+      "text": "Ascension Island £"
+    },
+    {
+      "type": "li",
+      "text": "Benin Fr"
+    },
+    {
+      "type": "li",
+      "text": "Botswana P"
+    },
+    {
+      "type": "li",
+      "text": "Burkina Faso Fr"
+    },
+    {
+      "type": "li",
+      "text": "Burundi Fr"
+    },
+    {
+      "type": "li",
+      "text": "Cameroon CFA"
+    },
+    {
+      "type": "li",
+      "text": "Cape Verde $"
+    },
+    {
+      "type": "li",
+      "text": "Central African Republic CFA"
+    },
+    {
+      "type": "li",
+      "text": "Chad CFA"
+    },
+    {
+      "type": "li",
+      "text": "Comoros Fr"
+    },
+    {
+      "type": "li",
+      "text": "Congo - Brazzaville CFA"
+    },
+    {
+      "type": "li",
+      "text": "Congo - Kinshasa Fr"
+    },
+    {
+      "type": "li",
+      "text": "Côte d’Ivoire Fr"
+    },
+    {
+      "type": "li",
+      "text": "Djibouti Fdj"
+    },
+    {
+      "type": "li",
+      "text": "Egypt ج.م"
+    },
+    {
+      "type": "li",
+      "text": "Equatorial Guinea CFA"
+    },
+    {
+      "type": "li",
+      "text": "Eritrea $"
+    },
+    {
+      "type": "li",
+      "text": "Eswatini $"
+    },
+    {
+      "type": "li",
+      "text": "Ethiopia Br"
+    },
+    {
+      "type": "li",
+      "text": "French Southern Territories €"
+    },
+    {
+      "type": "li",
+      "text": "Gabon CFA"
+    },
+    {
+      "type": "li",
+      "text": "Gambia D"
+    },
+    {
+      "type": "li",
+      "text": "Ghana $"
+    },
+    {
+      "type": "li",
+      "text": "Guinea Fr"
+    },
+    {
+      "type": "li",
+      "text": "Guinea-Bissau Fr"
+    },
+    {
+      "type": "li",
+      "text": "Kenya KSh"
+    },
+    {
+      "type": "li",
+      "text": "Lesotho $"
+    },
+    {
+      "type": "li",
+      "text": "Liberia $"
+    },
+    {
+      "type": "li",
+      "text": "Libya $"
+    },
+    {
+      "type": "li",
+      "text": "Madagascar $"
+    },
+    {
+      "type": "li",
+      "text": "Malawi MK"
+    },
+    {
+      "type": "li",
+      "text": "Mali Fr"
+    },
+    {
+      "type": "li",
+      "text": "Mauritania $"
+    },
+    {
+      "type": "li",
+      "text": "Mauritius ₨"
+    },
+    {
+      "type": "li",
+      "text": "Morocco د.م."
+    },
+    {
+      "type": "li",
+      "text": "Mozambique $"
+    },
+    {
+      "type": "li",
+      "text": "Namibia $"
+    },
+    {
+      "type": "li",
+      "text": "Niger Fr"
+    },
+    {
+      "type": "li",
+      "text": "Nigeria ₦"
+    },
+    {
+      "type": "li",
+      "text": "Rwanda FRw"
+    },
+    {
+      "type": "li",
+      "text": "São Tomé & Príncipe Db"
+    },
+    {
+      "type": "li",
+      "text": "Senegal Fr"
+    },
+    {
+      "type": "li",
+      "text": "Seychelles $"
+    },
+    {
+      "type": "li",
+      "text": "Sierra Leone Le"
+    },
+    {
+      "type": "li",
+      "text": "Somalia $"
+    },
+    {
+      "type": "li",
+      "text": "South Africa $"
+    },
+    {
+      "type": "li",
+      "text": "South Sudan $"
+    },
+    {
+      "type": "li",
+      "text": "St. Helena £"
+    },
+    {
+      "type": "li",
+      "text": "Sudan $"
+    },
+    {
+      "type": "li",
+      "text": "Tanzania Sh"
+    },
+    {
+      "type": "li",
+      "text": "Togo Fr"
+    },
+    {
+      "type": "li",
+      "text": "Tristan da Cunha £"
+    },
+    {
+      "type": "li",
+      "text": "Tunisia $"
+    },
+    {
+      "type": "li",
+      "text": "Uganda USh"
+    },
+    {
+      "type": "li",
+      "text": "Western Sahara د.م."
+    },
+    {
+      "type": "li",
+      "text": "Zambia $"
+    },
+    {
+      "type": "li",
+      "text": "Zimbabwe $"
+    },
+    {
+      "type": "li",
+      "text": "Afghanistan ؋"
+    },
+    {
+      "type": "li",
+      "text": "Azerbaijan ₼"
+    },
+    {
+      "type": "li",
+      "text": "Bahrain $"
+    },
+    {
+      "type": "li",
+      "text": "Bangladesh ৳"
+    },
+    {
+      "type": "li",
+      "text": "Bhutan $"
+    },
+    {
+      "type": "li",
+      "text": "British Indian Ocean Territory $"
+    },
+    {
+      "type": "li",
+      "text": "Brunei $"
+    },
+    {
+      "type": "li",
+      "text": "Cambodia ៛"
+    },
+    {
+      "type": "li",
+      "text": "China ¥"
+    },
+    {
+      "type": "li",
+      "text": "Christmas Island $"
+    },
+    {
+      "type": "li",
+      "text": "Cocos (Keeling) Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Hong Kong SAR $"
+    },
+    {
+      "type": "li",
+      "text": "India ₹"
+    },
+    {
+      "type": "li",
+      "text": "Indonesia Rp"
+    },
+    {
+      "type": "li",
+      "text": "Iraq $"
+    },
+    {
+      "type": "li",
+      "text": "Israel ₪"
+    },
+    {
+      "type": "li",
+      "text": "Japan ¥"
+    },
+    {
+      "type": "li",
+      "text": "Jordan $"
+    },
+    {
+      "type": "li",
+      "text": "Kazakhstan ₸"
+    },
+    {
+      "type": "li",
+      "text": "Kuwait $"
+    },
+    {
+      "type": "li",
+      "text": "Kyrgyzstan som"
+    },
+    {
+      "type": "li",
+      "text": "Laos ₭"
+    },
+    {
+      "type": "li",
+      "text": "Lebanon ل.ل"
+    },
+    {
+      "type": "li",
+      "text": "Macao SAR P"
+    },
+    {
+      "type": "li",
+      "text": "Malaysia RM"
+    },
+    {
+      "type": "li",
+      "text": "Maldives MVR"
+    },
+    {
+      "type": "li",
+      "text": "Mongolia ₮"
+    },
+    {
+      "type": "li",
+      "text": "Myanmar (Burma) K"
+    },
+    {
+      "type": "li",
+      "text": "Nepal Rs."
+    },
+    {
+      "type": "li",
+      "text": "Oman $"
+    },
+    {
+      "type": "li",
+      "text": "Pakistan ₨"
+    },
+    {
+      "type": "li",
+      "text": "Palestinian Territories ₪"
+    },
+    {
+      "type": "li",
+      "text": "Philippines ₱"
+    },
+    {
+      "type": "li",
+      "text": "Qatar ر.ق"
+    },
+    {
+      "type": "li",
+      "text": "Russia $"
+    },
+    {
+      "type": "li",
+      "text": "Saudi Arabia ر.س"
+    },
+    {
+      "type": "li",
+      "text": "Singapore $"
+    },
+    {
+      "type": "li",
+      "text": "South Korea ₩"
+    },
+    {
+      "type": "li",
+      "text": "Sri Lanka ₨"
+    },
+    {
+      "type": "li",
+      "text": "Taiwan $"
+    },
+    {
+      "type": "li",
+      "text": "Tajikistan ЅМ"
+    },
+    {
+      "type": "li",
+      "text": "Thailand ฿"
+    },
+    {
+      "type": "li",
+      "text": "Turkmenistan $"
+    },
+    {
+      "type": "li",
+      "text": "United Arab Emirates د.إ"
+    },
+    {
+      "type": "li",
+      "text": "Uzbekistan so'm"
+    },
+    {
+      "type": "li",
+      "text": "Vietnam ₫"
+    },
+    {
+      "type": "li",
+      "text": "Yemen ﷼"
+    },
+    {
+      "type": "li",
+      "text": "Åland Islands €"
+    },
+    {
+      "type": "li",
+      "text": "Albania L"
+    },
+    {
+      "type": "li",
+      "text": "Andorra €"
+    },
+    {
+      "type": "li",
+      "text": "Armenia դր."
+    },
+    {
+      "type": "li",
+      "text": "Austria €"
+    },
+    {
+      "type": "li",
+      "text": "Belarus $"
+    },
+    {
+      "type": "li",
+      "text": "Belgium €"
+    },
+    {
+      "type": "li",
+      "text": "Bosnia & Herzegovina КМ"
+    },
+    {
+      "type": "li",
+      "text": "Bouvet Island $"
+    },
+    {
+      "type": "li",
+      "text": "Bulgaria €"
+    },
+    {
+      "type": "li",
+      "text": "Croatia €"
+    },
+    {
+      "type": "li",
+      "text": "Cyprus €"
+    },
+    {
+      "type": "li",
+      "text": "Czechia Kč"
+    },
+    {
+      "type": "li",
+      "text": "Denmark kr."
+    },
+    {
+      "type": "li",
+      "text": "Estonia €"
+    },
+    {
+      "type": "li",
+      "text": "Faroe Islands kr."
+    },
+    {
+      "type": "li",
+      "text": "Finland €"
+    },
+    {
+      "type": "li",
+      "text": "France €"
+    },
+    {
+      "type": "li",
+      "text": "Georgia $"
+    },
+    {
+      "type": "li",
+      "text": "Germany €"
+    },
+    {
+      "type": "li",
+      "text": "Gibraltar £"
+    },
+    {
+      "type": "li",
+      "text": "Greece €"
+    },
+    {
+      "type": "li",
+      "text": "Greenland kr."
+    },
+    {
+      "type": "li",
+      "text": "Guadeloupe €"
+    },
+    {
+      "type": "li",
+      "text": "Guernsey £"
+    },
+    {
+      "type": "li",
+      "text": "Hungary Ft"
+    },
+    {
+      "type": "li",
+      "text": "Iceland kr"
+    },
+    {
+      "type": "li",
+      "text": "Ireland €"
+    },
+    {
+      "type": "li",
+      "text": "Isle of Man £"
+    },
+    {
+      "type": "li",
+      "text": "Italy €"
+    },
+    {
+      "type": "li",
+      "text": "Jersey $"
+    },
+    {
+      "type": "li",
+      "text": "Kosovo €"
+    },
+    {
+      "type": "li",
+      "text": "Latvia €"
+    },
+    {
+      "type": "li",
+      "text": "Liechtenstein CHF"
+    },
+    {
+      "type": "li",
+      "text": "Lithuania €"
+    },
+    {
+      "type": "li",
+      "text": "Luxembourg €"
+    },
+    {
+      "type": "li",
+      "text": "Malta €"
+    },
+    {
+      "type": "li",
+      "text": "Mayotte €"
+    },
+    {
+      "type": "li",
+      "text": "Moldova L"
+    },
+    {
+      "type": "li",
+      "text": "Monaco €"
+    },
+    {
+      "type": "li",
+      "text": "Montenegro €"
+    },
+    {
+      "type": "li",
+      "text": "Netherlands €"
+    },
+    {
+      "type": "li",
+      "text": "North Macedonia ден"
+    },
+    {
+      "type": "li",
+      "text": "Norway $"
+    },
+    {
+      "type": "li",
+      "text": "Poland zł"
+    },
+    {
+      "type": "li",
+      "text": "Portugal €"
+    },
+    {
+      "type": "li",
+      "text": "Réunion €"
+    },
+    {
+      "type": "li",
+      "text": "Romania Lei"
+    },
+    {
+      "type": "li",
+      "text": "San Marino €"
+    },
+    {
+      "type": "li",
+      "text": "Serbia РСД"
+    },
+    {
+      "type": "li",
+      "text": "Slovakia €"
+    },
+    {
+      "type": "li",
+      "text": "Slovenia €"
+    },
+    {
+      "type": "li",
+      "text": "Spain €"
+    },
+    {
+      "type": "li",
+      "text": "Svalbard & Jan Mayen $"
+    },
+    {
+      "type": "li",
+      "text": "Sweden kr"
+    },
+    {
+      "type": "li",
+      "text": "Switzerland CHF"
+    },
+    {
+      "type": "li",
+      "text": "Türkiye $"
+    },
+    {
+      "type": "li",
+      "text": "Ukraine ₴"
+    },
+    {
+      "type": "li",
+      "text": "United Kingdom £"
+    },
+    {
+      "type": "li",
+      "text": "Vatican City €"
+    },
+    {
+      "type": "li",
+      "text": "Canada $"
+    },
+    {
+      "type": "li",
+      "text": "Mexico $"
+    },
+    {
+      "type": "li",
+      "text": "United States $"
+    },
+    {
+      "type": "li",
+      "text": "Anguilla $"
+    },
+    {
+      "type": "li",
+      "text": "Antigua & Barbuda $"
+    },
+    {
+      "type": "li",
+      "text": "Aruba ƒ"
+    },
+    {
+      "type": "li",
+      "text": "Bahamas $"
+    },
+    {
+      "type": "li",
+      "text": "Barbados $"
+    },
+    {
+      "type": "li",
+      "text": "Belize $"
+    },
+    {
+      "type": "li",
+      "text": "Bermuda $"
+    },
+    {
+      "type": "li",
+      "text": "British Virgin Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Cayman Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Costa Rica ₡"
+    },
+    {
+      "type": "li",
+      "text": "Curaçao ƒ"
+    },
+    {
+      "type": "li",
+      "text": "Dominica $"
+    },
+    {
+      "type": "li",
+      "text": "Dominican Republic $"
+    },
+    {
+      "type": "li",
+      "text": "El Salvador $"
+    },
+    {
+      "type": "li",
+      "text": "Grenada $"
+    },
+    {
+      "type": "li",
+      "text": "Guatemala Q"
+    },
+    {
+      "type": "li",
+      "text": "Haiti $"
+    },
+    {
+      "type": "li",
+      "text": "Honduras L"
+    },
+    {
+      "type": "li",
+      "text": "Jamaica $"
+    },
+    {
+      "type": "li",
+      "text": "Martinique €"
+    },
+    {
+      "type": "li",
+      "text": "Montserrat $"
+    },
+    {
+      "type": "li",
+      "text": "Nicaragua C$"
+    },
+    {
+      "type": "li",
+      "text": "Panama $"
+    },
+    {
+      "type": "li",
+      "text": "Sint Maarten ƒ"
+    },
+    {
+      "type": "li",
+      "text": "St. Barthélemy €"
+    },
+    {
+      "type": "li",
+      "text": "St. Kitts & Nevis $"
+    },
+    {
+      "type": "li",
+      "text": "St. Lucia $"
+    },
+    {
+      "type": "li",
+      "text": "St. Martin €"
+    },
+    {
+      "type": "li",
+      "text": "St. Pierre & Miquelon €"
+    },
+    {
+      "type": "li",
+      "text": "St. Vincent & Grenadines $"
+    },
+    {
+      "type": "li",
+      "text": "Trinidad & Tobago $"
+    },
+    {
+      "type": "li",
+      "text": "Turks & Caicos Islands $"
+    },
+    {
+      "type": "li",
+      "text": "U.S. Outlying Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Argentina $"
+    },
+    {
+      "type": "li",
+      "text": "Bolivia Bs."
+    },
+    {
+      "type": "li",
+      "text": "Brazil $"
+    },
+    {
+      "type": "li",
+      "text": "Caribbean Netherlands $"
+    },
+    {
+      "type": "li",
+      "text": "Chile $"
+    },
+    {
+      "type": "li",
+      "text": "Colombia $"
+    },
+    {
+      "type": "li",
+      "text": "Ecuador $"
+    },
+    {
+      "type": "li",
+      "text": "Falkland Islands £"
+    },
+    {
+      "type": "li",
+      "text": "French Guiana €"
+    },
+    {
+      "type": "li",
+      "text": "Guyana $"
+    },
+    {
+      "type": "li",
+      "text": "Netherlands Antilles ƒ"
+    },
+    {
+      "type": "li",
+      "text": "Paraguay ₲"
+    },
+    {
+      "type": "li",
+      "text": "Peru S/"
+    },
+    {
+      "type": "li",
+      "text": "South Georgia & South Sandwich Islands £"
+    },
+    {
+      "type": "li",
+      "text": "Suriname $"
+    },
+    {
+      "type": "li",
+      "text": "Uruguay $U"
+    },
+    {
+      "type": "li",
+      "text": "Venezuela $"
+    },
+    {
+      "type": "li",
+      "text": "Australia $"
+    },
+    {
+      "type": "li",
+      "text": "Cook Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Fiji $"
+    },
+    {
+      "type": "li",
+      "text": "French Polynesia Fr"
+    },
+    {
+      "type": "li",
+      "text": "Heard & McDonald Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Kiribati $"
+    },
+    {
+      "type": "li",
+      "text": "Nauru $"
+    },
+    {
+      "type": "li",
+      "text": "New Caledonia Fr"
+    },
+    {
+      "type": "li",
+      "text": "New Zealand $"
+    },
+    {
+      "type": "li",
+      "text": "Niue $"
+    },
+    {
+      "type": "li",
+      "text": "Norfolk Island $"
+    },
+    {
+      "type": "li",
+      "text": "Papua New Guinea K"
+    },
+    {
+      "type": "li",
+      "text": "Pitcairn Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Samoa T"
+    },
+    {
+      "type": "li",
+      "text": "Solomon Islands $"
+    },
+    {
+      "type": "li",
+      "text": "Timor-Leste $"
+    },
+    {
+      "type": "li",
+      "text": "Tokelau $"
+    },
+    {
+      "type": "li",
+      "text": "Tonga T$"
+    },
+    {
+      "type": "li",
+      "text": "Tuvalu $"
+    },
+    {
+      "type": "li",
+      "text": "Vanuatu Vt"
+    },
+    {
+      "type": "li",
+      "text": "Wallis & Futuna Fr"
+    },
+    {
+      "type": "button",
+      "text": "Reset"
+    },
+    {
+      "type": "button",
+      "text": "Apply"
+    },
+    {
+      "type": "p",
+      "text": "Your Cart is Empty"
+    },
+    {
+      "type": "link",
+      "text": "Continue shopping"
+    },
+    {
+      "type": "link",
+      "text": "View Cart"
+    },
+    {
+      "type": "link",
+      "text": "Checkout"
+    },
+    {
+      "type": "h1",
+      "text": "Gifts for an Evolving Story"
+    },
+    {
+      "type": "button",
+      "text": "[ < ]"
+    },
+    {
+      "type": "button",
+      "text": "[ > ]"
+    },
+    {
+      "type": "h2",
+      "text": "Forms that anchor, elements that connect."
+    },
+    {
+      "type": "link",
+      "text": "Shop [93]"
+    },
+    {
+      "type": "p",
+      "text": "To close the year, a special holiday gesture: six one-of-a-kind Tempo pendants to mark the year’s biggest moments, and new gemstone connectors to bring every milestone together. Singular gems framed in contrasting gold silhouettes offer windows into what comes next, while new links invite you to alter the rhythm of how you wear what you love."
+    },
+    {
+      "type": "link",
+      "text": "Shop One-of-a-Kind Gifts"
+    },
+    {
+      "type": "link",
+      "text": "Browse Gift Guide"
+    },
+    {
+      "type": "h2",
+      "text": "Rare Windows Into the New Year"
+    },
+    {
+      "type": "p",
+      "text": "A one-of-a-kind pendant in the shape of an elongated blossom, set in recycled 14k yellow gold. It holds a generous, emerald-cut watermelon tourmaline that drifts from petal pink into a green so pale it reads nearly clear."
+    },
+    {
+      "type": "p",
+      "text": "A one-of-a-kind pendant showcasing an Australian opal rich with play-of-color, drifting in the light from pastel seafoam and warm peach tones to flashes of iridescent blue."
+    },
+    {
+      "type": "p",
+      "text": "A one-of-a-kind Tempo pendant shaped around a wide, step-cut green tourmaline, set in recycled 14k yellow gold. Tourmaline grows in long, parallel crystals, and this stone was cut to keep those lines intact, so it reads like a window of fine, straight light."
+    },
+    {
+      "type": "p",
+      "text": "A one-of-a-kind Tempo Pendant centered on a rich, Asscher-cut rhodolite garnet from a woman-led mining program in Tanzania, framed in a sculptural gold clover."
+    },
+    {
+      "type": "p",
+      "text": "A one-of-a-kind pendant set with a luminous, Asscher-cut sapphire from Sri Lanka, in Brand’s signature periwinkle blue. Precision-cut to maximize its brilliance, the stone holds an uncommon radiance, drawing light deep into the center and seeming to glow from within."
+    },
+    {
+      "type": "p",
+      "text": "A one-of-a-kind Tempo Pendant showcases a step-cut spessartite garnet the color of honey: semi-translucent, softly glowing, and made for those drawn to the unconventional."
+    },
+    {
+      "type": "link",
+      "text": "1 Under $500 Shop [38]"
+    },
+    {
+      "type": "link",
+      "text": "2 Under $750 Shop [100]"
+    },
+    {
+      "type": "link",
+      "text": "3 Under $1000 Shop [128]"
+    },
+    {
+      "type": "link",
+      "text": "4 Under $1500 Shop [167]"
+    },
+    {
+      "type": "h2",
+      "text": "Personal Connections"
+    },
+    {
+      "type": "p",
+      "text": "Gifts that invite you to alter the rhythm of the jewelry you wear every day."
+    },
+    {
+      "type": "button",
+      "text": "1."
+    },
+    {
+      "type": "link",
+      "text": "Aquamarine Pool Pendant"
+    },
+    {
+      "type": "button",
+      "text": "2."
+    },
+    {
+      "type": "link",
+      "text": "Sapphire Plinth Pendant"
+    },
+    {
+      "type": "button",
+      "text": "3."
+    },
+    {
+      "type": "link",
+      "text": "Princess Cut Tourmaline Swivel Connector"
+    },
+    {
+      "type": "button",
+      "text": "4."
+    },
+    {
+      "type": "link",
+      "text": "Gold Rolo Chain Necklace"
+    },
+    {
+      "type": "h2",
+      "text": "Gifts to Hold Onto"
+    },
+    {
+      "type": "p",
+      "text": "From small, meaningful gestures to extraordinary pieces, discover fine jewelry ready to give, made to wear, and designed to keep."
+    },
+    {
+      "type": "link",
+      "text": "One Of A Kind"
+    },
+    {
+      "type": "link",
+      "text": "Asscher Cut Garnet Tempo Pendant"
+    },
+    {
+      "type": "link",
+      "text": "Step Cut Garnet Tempo Pendant"
+    },
+    {
+      "type": "link",
+      "text": "Step Cut Tourmaline Tempo Pendant"
+    },
+    {
+      "type": "link",
+      "text": "Step Cut Watermelon Tourmaline Tempo Pendant"
+    },
+    {
+      "type": "link",
+      "text": "Oval Opal Fan Tempo Pendant"
+    },
+    {
+      "type": "link",
+      "text": "Asscher Cut Sapphire Tempo Pendant"
+    },
+    {
+      "type": "link",
+      "text": "Moonstone and Sapphire Swivel Connector"
+    },
+    {
+      "type": "link",
+      "text": "Emerald Cut Sapphire Connector"
+    },
+    {
+      "type": "link",
+      "text": "Moonstone Connector"
+    },
+    {
+      "type": "link",
+      "text": "Gold Charm Bail"
+    },
+    {
+      "type": "link",
+      "text": "Last Chance"
+    },
+    {
+      "type": "link",
+      "text": "Gold Tube Chain Necklace"
+    },
+    {
+      "type": "link",
+      "text": "Oval Moonstone Drop Earring"
+    },
+    {
+      "type": "link",
+      "text": "Sapphire and Aquamarine Drop Earring"
+    },
+    {
+      "type": "link",
+      "text": "Opal Teardrop Earring"
+    },
+    {
+      "type": "link",
+      "text": "Pearl Petal Earring"
+    },
+    {
+      "type": "link",
+      "text": "Pearl Hitch Earring"
+    },
+    {
+      "type": "link",
+      "text": "Pearl Trellis Earring"
+    },
+    {
+      "type": "link",
+      "text": "Large Pearl Clover Stitch Earring"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://wwake.com/cdn/shop/files/preview_images/70a2770ce14148db84b2063402108c45.thumbnail.0000000000_small.jpg?v=1776084959",
+      "alt": ""
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-holiday-gift-guide-MTO-luxury-gifts.jpg?crop=center&height=400&v=1791040335&width=320",
+      "alt": "New In"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/pearl-petal-lariat-necklace-2_79623a45-e898-49d8-b3e0-949ae380c74b.jpg?crop=center&height=400&v=1776710168&width=320",
+      "alt": "Bestsellers"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/052226_June_Main_WWAKE4091_1_1.jpg?crop=center&height=400&v=1786980575&width=320",
+      "alt": "Earrings"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-august-oval-moonstone-dyad-signet-ring-portrait-01.jpg?crop=center&height=400&v=1786983724&width=320",
+      "alt": "Rings"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-august-oval-moonstone-portal-locket-portrait-02_a7d29fbc-c56c-4b5c-bc7d-bba49eb64f03.jpg?crop=center&height=400&v=1787067571&width=320",
+      "alt": "Necklaces"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/preview_images/d50036959137415d9ca2f8bbe87028d7.thumbnail.0000000000_small.jpg?v=1787077788",
+      "alt": ""
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-pearl-petal-bracelet-03.jpg?crop=center&height=400&v=1783540535&width=320",
+      "alt": "Bracelets"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-2026-RTS-Gift-Guide-10.jpg?crop=center&height=400&v=1793379564&width=320",
+      "alt": "Holiday Jewelry Gift Guide"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-classic-gifts.jpg?crop=center&height=400&v=1791291853&width=320",
+      "alt": "Classic Brand Gifts"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-2026-RTS-Gift-Guide-00.jpg?crop=center&height=400&v=1793379557&width=320",
+      "alt": "Ready to Ship Gifts"
+    },
+    {
+      "src": "https://wwake.com/cdn/shop/files/wwake-holiday-gift-guide-MTO-birthstones.jpg?crop=center&height=400&v=1791040659&width=320",
+      "alt": "Birthstone Jewelry"
+    }
+  ]
+}

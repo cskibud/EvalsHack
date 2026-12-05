@@ -1,0 +1,36 @@
+{
+  "pair_id": "menkind-co",
+  "url": "https://menkind.co/",
+  "page_type": "healthcare",
+  "brand": "menkind",
+  "capture_date": "2026-12-05",
+  "original": {
+    "page_height": 8246,
+    "captured_height": 8000,
+    "blank_fraction": 0.18
+  },
+  "ai": {
+    "generator": "deepseek-v4.1-flash",
+    "generator_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "temperature": 0.7,
+    "generated": "2026-12-05T13:16:47",
+    "usage": {
+      "prompt_tokens": 2524,
+      "total_tokens": 11563,
+      "completion_tokens": 9039,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": null
+    },
+    "page_height": 6212,
+    "captured_height": 6212,
+    "blank_fraction": 0.24
+  },
+  "length_ratio": 0.78,
+  "kept": true,
+  "qa_notes": "",
+  "display_name": "Menkind",
+  "brand_stripped": false
+}

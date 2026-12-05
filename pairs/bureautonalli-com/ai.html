@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Independent Creative CGI Studio in Paris</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --bg: #0e0e0e;
+    --fg: #f2f0ec;
+    --muted: #8a8781;
+    --line: rgba(242, 240, 236, 0.14);
+    --accent: #c8b9a0;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    width: 1440px;
+    margin: 0 auto;
+    overflow-x: hidden;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ---------- NAV ---------- */
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 34px 64px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav__logo img {
+    display: block;
+    height: 26px;
+    width: auto;
+    filter: invert(1);
+  }
+
+  .nav__links {
+    display: flex;
+    align-items: center;
+    gap: 44px;
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  .nav__links a {
+    color: var(--muted);
+    transition: color 0.25s ease;
+  }
+
+  .nav__links a:hover { color: var(--fg); }
+
+  .nav__lang {
+    display: flex;
+    gap: 14px;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+  }
+
+  .nav__lang a:hover { color: var(--fg); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    padding: 120px 64px 96px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: end;
+  }
+
+  .hero__left { display: flex; flex-direction: column; gap: 40px; }
+
+  .hero__cta {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .hero__cta span {
+    display: inline-block;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+    transition: border-color 0.25s ease, color 0.25s ease;
+  }
+
+  .hero__cta:hover span { color: var(--fg); border-color: var(--fg); }
+
+  .hero__label {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .hero h1 {
+    grid-column: 1 / -1;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    max-width: 1120px;
+    margin-top: 8px;
+  }
+
+  .hero h1 em { font-style: italic; color: var(--accent); }
+
+  /* ---------- EXPERTISE ---------- */
+  .expertise {
+    padding: 40px 64px 110px;
+    border-top: 1px solid var(--line);
+  }
+
+  .section-label {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 44px;
+  }
+
+  .expertise__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+  }
+
+  .expertise__item {
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    font-size: 17px;
+    line-height: 1.4;
+    letter-spacing: -0.005em;
+    color: var(--fg);
+    transition: color 0.25s ease;
+  }
+
+  .expertise__item:hover { color: var(--accent); }
+
+  .expertise__item span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+
+  /* ---------- PROJECTS ---------- */
+  .projects {
+    padding: 0 64px 40px;
+  }
+
+  .project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    padding: 56px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .project--featured {
+    padding-top: 80px;
+    padding-bottom: 96px;
+  }
+
+  .project__info { display: flex; flex-direction: column; gap: 18px; }
+
+  .project__brand {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .project__title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.14;
+    letter-spacing: -0.015em;
+    max-width: 520px;
+  }
+
+  .project--featured .project__title { font-size: 54px; }
+
+  .project__meta {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+
+  .project__view {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--fg);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+    transition: border-color 0.25s ease;
+  }
+
+  .project__view:hover { border-color: var(--fg); }
+
+  .project__view img {
+    width: 14px;
+    height: 14px;
+    display: block;
+    filter: invert(1);
+    opacity: 0.85;
+  }
+
+  .project__visual {
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--line);
+    background:
+      radial-gradient(120% 100% at 20% 10%, rgba(200, 185, 160, 0.16), transparent 60%),
+      radial-gradient(90% 90% at 90% 90%, rgba(120, 130, 150, 0.14), transparent 65%),
+      #161616;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .project__visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.05), transparent 45%);
+  }
+
+  .project__visual--tall { aspect-ratio: 3 / 4; }
+
+  .project__visual--wide { aspect-ratio: 16 / 10; }
+
+  /* ---------- FOOTER ---------- */
+  .footer {
+    border-top: 1px solid var(--line);
+    padding: 56px 64px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .footer__city {
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .footer__legal {
+    display: flex;
+    gap: 36px;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+
+  .footer__legal a { transition: color 0.25s ease; }
+  .footer__legal a:hover { color: var(--fg); }
+</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#" class="nav__logo">
+      <img src="https://framerusercontent.com/images/Eok26RFxs6HcyLAymjZNbM3Ywc.png?width=752&height=78" alt="Brand">
+    </a>
+    <nav class="nav__links">
+      <a href="#">P r o j e c t s</a>
+      <a href="#">I n s i g h t s</a>
+      <a href="#">S t u d i o</a>
+    </nav>
+    <div class="nav__lang">
+      <a href="#">EN</a>
+      <a href="#">FR</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__left">
+      <a href="#" class="hero__cta"><span>Let’s Talk</span></a>
+    </div>
+    <div class="hero__left">
+      <p class="hero__label">Who We Are</p>
+    </div>
+    <h1>Independent creative CGI studio in Paris. Creative direction and visual storytelling rooted in intention. A dialogue between form, light, and meaning…</h1>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section class="expertise">
+    <p class="section-label">Our Expertise</p>
+    <div class="expertise__grid">
+      <div class="expertise__item"><span>01</span>Campaign Strategy &amp; Creative Direction</div>
+      <div class="expertise__item"><span>02</span>Visual Content &amp; Short Film</div>
+      <div class="expertise__item"><span>03</span>Object &amp; Spatial Design</div>
+      <div class="expertise__item"><span>04</span>AI-powered Creation &amp; Innovation</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+
+    <!-- Featured project -->
+    <article class="project project--featured">
+      <div class="project__info">
+        <p class="project__brand">YSL Beauty</p>
+        <h2 class="project__title">Libre Berry Crush Digital Capsule</h2>
+        <div class="project__meta">
+          <span>2026</span>
+          <a href="#" class="project__view">
+            View
+            <img src="https://framerusercontent.com/images/8ffkKdHpwMQoCDsTGmPfmYUicac.svg?width=14&height=14" alt="">
+          </a>
+        </div>
+      </div>
+      <div class="project__visual project__visual--wide"></div>
+    </article>
+
+    <!-- Miu Miu -->
+    <article class="project">
+      <div class="project__visual"></div>
+      <div class="project__info">
+        <p class="project__brand">Miu Miu</p>
+        <h2 class="project__title">Miutine Digital Capsule</h2>
+        <div class="project__meta">
+          <span>2025</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Ralph Lauren -->
+    <article class="project">
+      <div class="project__info">
+        <p class="project__brand">Ralph Lauren</p>
+        <h2 class="project__title">Polo 67 Digital Campaign</h2>
+      </div>
+      <div class="project__visual project__visual--tall"></div>
+    </article>
+
+    <!-- Louis Vuitton -->
+    <article class="project">
+      <div class="project__visual"></div>
+      <div class="project__info">
+        <p class="project__brand">Louis Vuitton</p>
+        <h2 class="project__title">High Jewellery CGI Exploration</h2>
+      </div>
+    </article>
+
+    <!-- Vanilla Couture -->
+    <article class="project">
+      <div class="project__info">
+        <p class="project__brand">Vanilla Couture Product Development</p>
+        <h2 class="project__title">AZZARO</h2>
+        <h2 class="project__title">Elixir Campaign</h2>
+      </div>
+      <div class="project__visual project__visual--wide"></div>
+    </article>
+
+    <!-- Balenciaga -->
+    <article class="project">
+      <div class="project__visual project__visual--tall"></div>
+      <div class="project__info">
+        <p class="project__brand">BALENCIAGA</p>
+        <h2 class="project__title">Production for E-commerce</h2>
+        <div class="project__meta">
+          <span>2024</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- L'Oréal -->
+    <article class="project">
+      <div class="project__info">
+        <p class="project__brand">L'Oréal</p>
+        <h2 class="project__title">Absolut Repair Molecular Oil FOOH</h2>
+      </div>
+      <div class="project__visual project__visual--wide"></div>
+    </article>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer__city">Paris</p>
+    <div class="footer__legal">
+      <a href="#">Legal Mentions</a>
+      <a href="#">Privacy Policy and Personal Data</a>
+    </div>
+  </footer>
+
+</body>
+</html>

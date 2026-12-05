@@ -1,0 +1,469 @@
+{
+  "pair_id": "bymutebox-com",
+  "page_type": "product",
+  "brand_name": "Brand",
+  "navigation": [
+    "Leasing",
+    "Responsibility",
+    "Downloads",
+    "Contact",
+    "Dansk",
+    "Mutebox One",
+    "Mutebox Pro",
+    "Mutebox Dual Glass",
+    "Mutebox Work",
+    "Mutebox Meet"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Samtykke"
+    },
+    {
+      "type": "link",
+      "text": "Detaljer"
+    },
+    {
+      "type": "link",
+      "text": "[#IABV2SETTINGS#]"
+    },
+    {
+      "type": "link",
+      "text": "Om"
+    },
+    {
+      "type": "link",
+      "text": "her"
+    },
+    {
+      "type": "p",
+      "text": "Velbekomme."
+    },
+    {
+      "type": "button",
+      "text": "Vis mere"
+    },
+    {
+      "type": "link",
+      "text": "Vis detaljer"
+    },
+    {
+      "type": "button",
+      "text": "Nødvendig 21"
+    },
+    {
+      "type": "link",
+      "text": "Dreamdata 5"
+    },
+    {
+      "type": "link",
+      "text": "Få mere at vide om denne udbyder"
+    },
+    {
+      "type": "link",
+      "text": "Google 1"
+    },
+    {
+      "type": "p",
+      "text": "Nogle af de data, der indsamles af denne udbyder, er til personalisering og måling af reklameeffektivitet. Udbyderen kan bruge IP-adresserne til måling og personalisering af annoncer."
+    },
+    {
+      "type": "link",
+      "text": "HubSpot 1"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn 1"
+    },
+    {
+      "type": "link",
+      "text": "hsadspixel.net hs-banner.com linkedin.com 8"
+    },
+    {
+      "type": "link",
+      "text": "ss.mutebox.dk sst.Brand.com consent.cookiebot.com 4"
+    },
+    {
+      "type": "link",
+      "text": "www.mutebox.dk 1"
+    },
+    {
+      "type": "button",
+      "text": "Præferencer 0"
+    },
+    {
+      "type": "p",
+      "text": "Vi bruger ikke cookies af denne type."
+    },
+    {
+      "type": "button",
+      "text": "Statistik 24"
+    },
+    {
+      "type": "link",
+      "text": "Dreamdata 2"
+    },
+    {
+      "type": "link",
+      "text": "Hotjar 3"
+    },
+    {
+      "type": "link",
+      "text": "HubSpot 5"
+    },
+    {
+      "type": "link",
+      "text": "Microsoft 4"
+    },
+    {
+      "type": "link",
+      "text": "Brand.com mutebox.dk 4"
+    },
+    {
+      "type": "link",
+      "text": "mutebox.dk 2"
+    },
+    {
+      "type": "link",
+      "text": "sst.Brand.com ss.mutebox.dk 4"
+    },
+    {
+      "type": "button",
+      "text": "Marketing 42"
+    },
+    {
+      "type": "link",
+      "text": "Meta Platforms, Inc. 4"
+    },
+    {
+      "type": "link",
+      "text": "Dreamdata 9"
+    },
+    {
+      "type": "link",
+      "text": "Google 3"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn 2"
+    },
+    {
+      "type": "link",
+      "text": "Microsoft 13"
+    },
+    {
+      "type": "link",
+      "text": "lftracker.leadfeeder.com 5"
+    },
+    {
+      "type": "link",
+      "text": "ss.mutebox.dk 2"
+    },
+    {
+      "type": "link",
+      "text": "tr-rc.lfeeder.com 1"
+    },
+    {
+      "type": "button",
+      "text": "Uklassificeret 26"
+    },
+    {
+      "type": "link",
+      "text": "image.mux.com 22"
+    },
+    {
+      "type": "link",
+      "text": "www.Brand.com www.mutebox.dk 4"
+    },
+    {
+      "type": "link",
+      "text": "Samtykke på tværs af domæner 2"
+    },
+    {
+      "type": "link",
+      "text": "Brand.com"
+    },
+    {
+      "type": "link",
+      "text": "mutebox.dk"
+    },
+    {
+      "type": "link",
+      "text": "Cookiebot"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PURPOSES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_FEATURES#]"
+    },
+    {
+      "type": "button",
+      "text": "[#IABV2_LABEL_PARTNERS#]"
+    },
+    {
+      "type": "button",
+      "text": "Afvis"
+    },
+    {
+      "type": "button",
+      "text": "Nødvendige"
+    },
+    {
+      "type": "button",
+      "text": "Tilpas"
+    },
+    {
+      "type": "button",
+      "text": "Accepter"
+    },
+    {
+      "type": "button",
+      "text": "Products"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "h1",
+      "text": "Mutebox"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "p",
+      "text": "Acoustic Design Solutions"
+    },
+    {
+      "type": "p",
+      "text": "that Connect People with Peace."
+    },
+    {
+      "type": "p",
+      "text": "Create focus and flexibility"
+    },
+    {
+      "type": "p",
+      "text": "without remodeling."
+    },
+    {
+      "type": "p",
+      "text": "A Four-Person Think Box"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "Eight-Person Meeting Pod"
+    },
+    {
+      "type": "p",
+      "text": "New"
+    },
+    {
+      "type": "p",
+      "text": "The Original Mutebox"
+    },
+    {
+      "type": "p",
+      "text": "A-class Noise Reduction"
+    },
+    {
+      "type": "p",
+      "text": "Separate With Style"
+    },
+    {
+      "type": "p",
+      "text": "Let The Light Shine Through"
+    },
+    {
+      "type": "p",
+      "text": "Have a Seat"
+    },
+    {
+      "type": "p",
+      "text": "Play video"
+    },
+    {
+      "type": "button",
+      "text": "Play"
+    },
+    {
+      "type": "p",
+      "text": "Download"
+    },
+    {
+      "type": "p",
+      "text": "Product Catalogue"
+    },
+    {
+      "type": "button",
+      "text": "Request Quote"
+    },
+    {
+      "type": "p",
+      "text": "We Will Respond Within 24 Hours"
+    },
+    {
+      "type": "p",
+      "text": "Don't fill this out if you're human:"
+    },
+    {
+      "type": "p",
+      "text": "Mutebox ApS uses the information provided to contact you about ourproducts and services. You can unsubscribe at any time via email. For more details, see our privacy policy."
+    },
+    {
+      "type": "button",
+      "text": "Send Message"
+    },
+    {
+      "type": "p",
+      "text": "Founded in Denmark with the purpose of bringing clarity, focus, and balance to the workplace."
+    },
+    {
+      "type": "p",
+      "text": "About Mutebox"
+    },
+    {
+      "type": "p",
+      "text": "Need help? Our experts are here to support you and provide the best advice on products, solutions, and acoustics optimization for your workspace."
+    },
+    {
+      "type": "link",
+      "text": "Visit Our Showrooms"
+    },
+    {
+      "type": "link",
+      "text": "Blog"
+    },
+    {
+      "type": "link",
+      "text": "Terms and Conditions"
+    },
+    {
+      "type": "link",
+      "text": "Cookie and Privacy Policy"
+    },
+    {
+      "type": "link",
+      "text": "Image bank"
+    },
+    {
+      "type": "link",
+      "text": "Instagram"
+    },
+    {
+      "type": "link",
+      "text": "LinkedIn"
+    },
+    {
+      "type": "link",
+      "text": "+45 71 96 94 00"
+    },
+    {
+      "type": "p",
+      "text": "Copyright 2026"
+    },
+    {
+      "type": "p",
+      "text": "Sign Up to Our Newsletter"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://image.mux.com/K1WTQhBzFzlXQYjg58TjbboN3VLrtfTrQcDlCm59NSY/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/eKW14NMN1vf7r021C3dCnmtD2h02L01PNi6F5ROSrJ65cQ/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/awpjaLCO4L01818zoFyrq4amp1w2b77atmk6LK99TQRs/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/lvfez1g7/production/952f315d4d1deb2c43577554e88c16077b3e74b1-3840x2160.jpg?crop=&hotspot=&w=3200&h=1800&auto=format",
+      "alt": "Mutebox"
+    },
+    {
+      "src": "https://image.mux.com/qpWpz00ScMi02N1801dLPsrtI00BQWeGgbuobOKtotcILfw/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/M1oOtrJHMBWNcxrplqVSf02PNyTmfcl8yDsfsUeVEEaY/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/P4HwdIllvXfMGzd1mipKcca7E1tnLh28tBTTh00AMHoY/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/gwFDfKyn9nmQbZo2Wz2acSMLHMkE302am8UChWZWUdB00/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/OIdH6BkDSxFWABPXziEtXa02kA02oxf3BqDIy9GOH7lS00/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/3rF02uBGVTue6ZJgjugUhSYmHL02h9JKmaXbUSgXqsqFM/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/4dY1u2Iez3I1rHVaD02zlUhx8j01674lQyExKkiahSvIQ/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    },
+    {
+      "src": "https://image.mux.com/HD02d2GTM01R24ZBeFlzvCelP1Fc1DcfOz02L902vEZvgFg/thumbnail.webp?time=0",
+      "alt": "Mutebox Video"
+    }
+  ]
+}

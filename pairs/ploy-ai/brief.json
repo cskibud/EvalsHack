@@ -1,0 +1,617 @@
+{
+  "pair_id": "ploy-ai",
+  "page_type": "ai",
+  "brand_name": "Brand",
+  "navigation": [
+    "Pricing",
+    "Get Demo",
+    "Log in",
+    "Start Free",
+    "Website Builder",
+    "Agentic CMS",
+    "Hosting",
+    "SEO/AEO",
+    "ABM",
+    "Visitor de-anonymization"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Product"
+    },
+    {
+      "type": "button",
+      "text": "Solutions"
+    },
+    {
+      "type": "button",
+      "text": "Resources"
+    },
+    {
+      "type": "button",
+      "text": "Customers"
+    },
+    {
+      "type": "button",
+      "text": "Product >"
+    },
+    {
+      "type": "button",
+      "text": "Solutions >"
+    },
+    {
+      "type": "button",
+      "text": "Resources >"
+    },
+    {
+      "type": "button",
+      "text": "Customers >"
+    },
+    {
+      "type": "button",
+      "text": "S t a r t F r e e"
+    },
+    {
+      "type": "link",
+      "text": "Announcement Brand raises $27M seed to build the first website platform that grows your business."
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "h1",
+      "text": "Your website should be working harder than you are."
+    },
+    {
+      "type": "p",
+      "text": "Brand is the marketing platform that turns your website into your company's growth engine."
+    },
+    {
+      "type": "button",
+      "text": "Watch trailer"
+    },
+    {
+      "type": "p",
+      "text": "Trusted by high-horsepower teams at"
+    },
+    {
+      "type": "li",
+      "text": "Avoca"
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "li",
+      "text": "Nursa"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "li",
+      "text": "Banyan Software"
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "li",
+      "text": "Attention"
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "link",
+      "text": "Clay"
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "li",
+      "text": "Together AI"
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "li",
+      "text": "Adaptive"
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "link",
+      "text": "Hex"
+    },
+    {
+      "type": "li",
+      "text": "Leadbay"
+    },
+    {
+      "type": "link",
+      "text": "Volca"
+    },
+    {
+      "type": "li",
+      "text": "Once"
+    },
+    {
+      "type": "li",
+      "text": "Indie Health"
+    },
+    {
+      "type": "li",
+      "text": "TNT Growth"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "li",
+      "text": "Tonik"
+    },
+    {
+      "type": "h2",
+      "text": "Your website launched. Then it stopped."
+    },
+    {
+      "type": "p",
+      "text": "Brand takes what you have and puts it on autopilot."
+    },
+    {
+      "type": "h2",
+      "text": "Monitor"
+    },
+    {
+      "type": "p",
+      "text": "Brand watches your site and your competitors' — continuously. Rankings, traffic, content gaps, conversion drops. Nothing slips through."
+    },
+    {
+      "type": "h2",
+      "text": "Act"
+    },
+    {
+      "type": "p",
+      "text": "Brand doesn't just report back. Its agents write content, fix what's broken, and run experiments — automatically, while you focus on the product."
+    },
+    {
+      "type": "h2",
+      "text": "Surface"
+    },
+    {
+      "type": "p",
+      "text": "Every insight becomes a clear next step. Know who's visiting, what's working, and where your biggest opportunities are."
+    },
+    {
+      "type": "link",
+      "text": "Ship site updates from any chat"
+    },
+    {
+      "type": "h2",
+      "text": "You slept 8 hours. Brand didn't."
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "p",
+      "text": "Brand Web builds and optimizes. Brand Grow identifies and reaches. Brand Ads creates and attributes. All three act on what the others find."
+    },
+    {
+      "type": "p",
+      "text": "0 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "type": "p",
+      "text": "pages built"
+    },
+    {
+      "type": "p",
+      "text": "Competitor launched pricing page → auto-built 3 counter-pages + 2 ABM landing pages"
+    },
+    {
+      "type": "p",
+      "text": "Traffic"
+    },
+    {
+      "type": "p",
+      "text": "+ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 %"
+    },
+    {
+      "type": "p",
+      "text": "SEO fixes"
+    },
+    {
+      "type": "p",
+      "text": "0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "type": "p",
+      "text": "Vitals score"
+    },
+    {
+      "type": "p",
+      "text": "Building case study"
+    },
+    {
+      "type": "p",
+      "text": "0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "type": "p",
+      "text": "visitors identified"
+    },
+    {
+      "type": "p",
+      "text": "Web → Pricing page spike from Web → identified 12 enterprise visitors, queued outreach"
+    },
+    {
+      "type": "p",
+      "text": "ICP matches"
+    },
+    {
+      "type": "p",
+      "text": "Outreach"
+    },
+    {
+      "type": "p",
+      "text": "Replies"
+    },
+    {
+      "type": "p",
+      "text": "Syncing intent signals to CRM"
+    },
+    {
+      "type": "p",
+      "text": "$ 0 1 2 3 4 5 6 7 8 9 K"
+    },
+    {
+      "type": "p",
+      "text": "pipeline attributed"
+    },
+    {
+      "type": "p",
+      "text": "Grow flagged high-intent segment → created campaign → traced to 3 closed deals"
+    },
+    {
+      "type": "p",
+      "text": "Creatives made"
+    },
+    {
+      "type": "p",
+      "text": "Deals traced"
+    },
+    {
+      "type": "p",
+      "text": "Ads flagged"
+    },
+    {
+      "type": "p",
+      "text": "Tracking impression → close"
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "h2",
+      "text": "An emBrandee"
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "p",
+      "text": "11:42PM"
+    },
+    {
+      "type": "p",
+      "text": "@ads found a competitor positioning shift"
+    },
+    {
+      "type": "p",
+      "text": "Pricing page changed. New comparison opportunity."
+    },
+    {
+      "type": "p",
+      "text": "01:15AM"
+    },
+    {
+      "type": "p",
+      "text": "@grow drafted a new landing page variant"
+    },
+    {
+      "type": "p",
+      "text": "Variant B targeting \"alternative to [competitor]\" — ready for review."
+    },
+    {
+      "type": "p",
+      "text": "03:08AM"
+    },
+    {
+      "type": "p",
+      "text": "@web fixed 3 technical SEO issues"
+    },
+    {
+      "type": "p",
+      "text": "Broken OG URL on blog, missing XML sitemap entry, 404 bug patched."
+    },
+    {
+      "type": "p",
+      "text": "04:33AM"
+    },
+    {
+      "type": "p",
+      "text": "@web discovered 12 new backlink prospects"
+    },
+    {
+      "type": "p",
+      "text": "High-authority sites in your niche. Outreach drafts ready."
+    },
+    {
+      "type": "p",
+      "text": "05:01AM"
+    },
+    {
+      "type": "p",
+      "text": "@ads spotted a traffic anomaly on /pricing"
+    },
+    {
+      "type": "p",
+      "text": "Bounce rate spiked 40% after yesterday's deBrand. Investigating."
+    },
+    {
+      "type": "p",
+      "text": "05:47AM"
+    },
+    {
+      "type": "p",
+      "text": "@grow mapped 28 low-competition keywords"
+    },
+    {
+      "type": "p",
+      "text": "Content briefs generated for top 5. Estimated 2.4k monthly traffic."
+    },
+    {
+      "type": "p",
+      "text": "06:22AM"
+    },
+    {
+      "type": "p",
+      "text": "@web cut page load time by 1.2s"
+    },
+    {
+      "type": "p",
+      "text": "Lazy-loaded hero images, deferred 3 scripts. Core Web Vitals now green."
+    },
+    {
+      "type": "p",
+      "text": "07:55AM"
+    },
+    {
+      "type": "p",
+      "text": "@web improved AI overview presence"
+    },
+    {
+      "type": "p",
+      "text": "Added structured FAQ schema to 8 pages. ChatGPT now cites your docs."
+    },
+    {
+      "type": "h2",
+      "text": "that never sleeps"
+    },
+    {
+      "type": "h2",
+      "text": "expert strategies, deBranded for you."
+    },
+    {
+      "type": "p",
+      "text": "BrandBooks are pre-built growth strategies executed by specialized agents. Run them on a schedule, trigger them from an event, or let Brand decide."
+    },
+    {
+      "type": "p",
+      "text": "Create a Homepage from Scratch"
+    },
+    {
+      "type": "p",
+      "text": "A lookbook-first, composition-obsessed workflow for shipping a production-ready homepage — section by section, on-brand from the first paint."
+    },
+    {
+      "type": "p",
+      "text": "Build a Content Page"
+    },
+    {
+      "type": "p",
+      "text": "Two-phase workflow for shipping content-driven pages — comparison guides, listicles, how-tos, pillar pages — with the research baked into the page."
+    },
+    {
+      "type": "p",
+      "text": "Build a Content Library"
+    },
+    {
+      "type": "p",
+      "text": "Build a complete messaging and content library for your company. Gather web content and call transcripts, approve what to keep, and build one indexable context library."
+    },
+    {
+      "type": "p",
+      "text": "Optimize Above-the-Fold Content"
+    },
+    {
+      "type": "p",
+      "text": "Audit and rewrite the most expensive section of any site — the hero a visitor sees before scrolling — then ship a fold that names one benefit and drives one action."
+    },
+    {
+      "type": "p",
+      "text": "Conversion Copywriting"
+    },
+    {
+      "type": "p",
+      "text": "Turn product truth, customer language, and one conversion goal into clear page copy for homepages, landing pages, pricing, features, and About pages."
+    },
+    {
+      "type": "p",
+      "text": "Turn a video into landing pages & newsletters"
+    },
+    {
+      "type": "p",
+      "text": "Turn one video, podcast, webinar, talk, transcript, or article into a matched landing page, newsletter mockup, and sendable email exports."
+    },
+    {
+      "type": "p",
+      "text": "Publish Readiness"
+    },
+    {
+      "type": "p",
+      "text": "Take a Brand site live on a custom domain the right way — a technical SEO audit, routing and redirects, robots and sitemap, then a clean greenfield or cutover go-live."
+    },
+    {
+      "type": "p",
+      "text": "SEO & AEO Strategy System"
+    },
+    {
+      "type": "p",
+      "text": "The full APTK framework — keyword research, topic clustering, technical audits, on-page optimization, and AI-search visibility — for dedicated SEO engagements."
+    },
+    {
+      "type": "p",
+      "text": "AEO Comparison Pages"
+    },
+    {
+      "type": "p",
+      "text": "Build vs / alternatives / best-of pages engineered to be cited by AI Overviews, Perplexity, ChatGPT, and Google SGE — using the narrow-concession framing."
+    },
+    {
+      "type": "p",
+      "text": "GSC Keyword Optimization"
+    },
+    {
+      "type": "p",
+      "text": "Use Google Search Console to find relevant queries an existing page appears for but does not address clearly. Get a prioritized list and focused copy edits."
+    },
+    {
+      "type": "p",
+      "text": "Programmatic SEO at Scale"
+    },
+    {
+      "type": "p",
+      "text": "Research, design, build, and monitor useful programmatic SEO page systems without generating thin, duplicative, or orphaned pages."
+    },
+    {
+      "type": "p",
+      "text": "Analyse Web Traffic & Visitor Engagement"
+    },
+    {
+      "type": "p",
+      "text": "Brand reads your traffic, visitor quality, and engagement signals — and tells you what's working, what's weak, and what to fix next."
+    },
+    {
+      "type": "p",
+      "text": "Company Swarm"
+    },
+    {
+      "type": "p",
+      "text": "Turn one high-fit visitor or named account into a coordinated, persona-tailored outreach motion — qualified, drafted, and staggered for review before a single send."
+    },
+    {
+      "type": "p",
+      "text": "Email ICP Website Visitors"
+    },
+    {
+      "type": "p",
+      "text": "Rank identified visitors by ICP fit, resolve one verified contact each, and stage reviewable Gmail drafts ready to export to your CRM."
+    },
+    {
+      "type": "p",
+      "text": "ABM Page for SDRs & AEs"
+    },
+    {
+      "type": "p",
+      "text": "Research, plan, build, and verify a private account-based landing page for one named account, one buyer, and one clear sales next step."
+    },
+    {
+      "type": "p",
+      "text": "Make your website agent-ready with WebMCP"
+    },
+    {
+      "type": "p",
+      "text": "Expose selected website actions to compatible AI assistants through WebMCP while preserving your existing interface, permissions, and application logic."
+    },
+    {
+      "type": "p",
+      "text": "Post-Discovery Business Case Follow-Up"
+    },
+    {
+      "type": "p",
+      "text": "Turn customer call transcripts and notes into a sourced enterprise business case with honest value ranges, ranked open asks, and owned next steps."
+    },
+    {
+      "type": "p",
+      "text": "Migrate a CMS into BrandDB"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://i.ytimg.com/vi/NONVS2IoDQE/mqdefault.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/7db83973-avoca-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/bc046a5b-nursa-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/d1541367-banyan-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/b4901e13-attention-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/32265885-clay-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/6692b617-together-ai-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/c18f1c7a-adaptive-mark.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/379451b5-tnt-growth-icon.svg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/f7d53b84-pink-balloon-poster.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/7193d190-pasted-image-1775832091224.webp",
+      "alt": "SEO Audit Blueprint results panel — overview of parallel agent findings"
+    },
+    {
+      "src": "https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/d3abd16c-yellow-balloon-poster.webp",
+      "alt": ""
+    }
+  ]
+}

@@ -24,11 +24,13 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 7258,
-    "captured_height": 7258,
-    "blank_fraction": 0.16
+    "page_height": 7284,
+    "captured_height": 7284,
+    "blank_fraction": 0.17
   },
   "length_ratio": 0.91,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "Shapes by Hydro",
+  "brand_stripped": false
 }

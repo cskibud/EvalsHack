@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Build Security Into The Agent Loop</title>
+<style>
+  :root{
+    --bg:#0a0b0d;
+    --bg-soft:#101216;
+    --panel:#14171c;
+    --panel-2:#191d23;
+    --border:#242a32;
+    --border-soft:#1c2128;
+    --text:#e9edf2;
+    --muted:#9aa4b2;
+    --muted-2:#6f7a88;
+    --accent:#6ee7b7;
+    --accent-2:#38bdf8;
+    --danger:#f87171;
+    --radius:14px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 40px}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(10,11,13,.82);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border-soft);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:0 40px;
+    height:64px;display:flex;align-items:center;justify-content:space-between;
+  }
+  .brand-logo{display:flex;align-items:center;gap:10px}
+  .brand-logo img{height:22px;width:auto;filter:brightness(0) invert(1)}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{font-size:14.5px;color:var(--muted);transition:color .18s}
+  .nav-links a:hover{color:var(--text)}
+  .nav-links a.cta{
+    color:#07110d;background:var(--accent);
+    padding:8px 16px;border-radius:999px;font-weight:600;
+    transition:transform .18s, box-shadow .18s;
+  }
+  .nav-links a.cta:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(110,231,183,.28)}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:88px 0 64px;
+    overflow:hidden;
+    border-bottom:1px solid var(--border-soft);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:-40% -10% auto -10%;height:640px;
+    background:radial-gradient(ellipse at 30% 20%,rgba(56,189,248,.13),transparent 60%),
+               radial-gradient(ellipse at 75% 0%,rgba(110,231,183,.12),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;max-width:820px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);border:1px solid rgba(110,231,183,.28);
+    background:rgba(110,231,183,.06);
+    padding:6px 12px;border-radius:999px;margin-bottom:26px;font-weight:600;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+  h1{
+    font-size:58px;line-height:1.06;letter-spacing:-.03em;font-weight:700;
+    margin-bottom:24px;
+  }
+  h1 .grad{
+    background:linear-gradient(100deg,var(--accent) 0%,var(--accent-2) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lede{
+    font-size:19px;color:var(--muted);max-width:640px;margin-bottom:34px;
+  }
+  .hero-actions{display:flex;align-items:center;gap:16px;margin-bottom:56px}
+  .btn-primary{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--accent);color:#07110d;font-weight:650;font-size:15.5px;
+    padding:13px 26px;border-radius:999px;
+    transition:transform .18s,box-shadow .18s;
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(110,231,183,.3)}
+  .btn-ghost{
+    display:inline-flex;align-items:center;gap:9px;
+    border:1px solid var(--border);color:var(--text);font-weight:550;font-size:15.5px;
+    padding:12px 24px;border-radius:999px;background:rgba(255,255,255,.02);
+    transition:border-color .18s,background .18s;
+  }
+  .btn-ghost:hover{border-color:#3b434e;background:rgba(255,255,255,.05)}
+
+  /* news ticker */
+  .news{
+    position:relative;
+    border-top:1px solid var(--border-soft);
+    padding-top:26px;
+  }
+  .news-label{
+    font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted-2);font-weight:700;margin-bottom:14px;
+  }
+  .news-list{display:flex;flex-wrap:wrap;gap:10px}
+  .news-list a{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13.5px;color:var(--muted);
+    border:1px solid var(--border-soft);background:rgba(255,255,255,.015);
+    padding:8px 14px;border-radius:999px;
+    transition:color .18s,border-color .18s,background .18s;
+  }
+  .news-list a::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--danger);flex:none;opacity:.85}
+  .news-list a:hover{color:var(--text);border-color:#333b45;background:rgba(255,255,255,.04)}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:96px 0;border-bottom:1px solid var(--border-soft)}
+  .section-head{max-width:720px;margin-bottom:56px}
+  h2{
+    font-size:40px;line-height:1.14;letter-spacing:-.025em;font-weight:700;
+    margin-bottom:18px;
+  }
+  .section-head p{font-size:17.5px;color:var(--muted);max-width:620px}
+  h3{font-size:19px;font-weight:650;letter-spacing:-.01em;margin-bottom:8px}
+  h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);font-weight:700;margin-bottom:16px}
+
+  /* ---------- RISK CARDS ---------- */
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .card{
+    background:linear-gradient(180deg,var(--panel) 0%,var(--bg-soft) 100%);
+    border:1px solid var(--border);border-radius:var(--radius);
+    padding:26px 24px;
+    transition:border-color .2s,transform .2s;
+  }
+  .card:hover{border-color:#39424d;transform:translateY(-3px)}
+  .card .icon{
+    width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+    background:rgba(248,113,113,.09);border:1px solid rgba(248,113,113,.2);
+    color:var(--danger);margin-bottom:18px;font-size:16px;
+  }
+  .card p{font-size:14.5px;color:var(--muted)}
+
+  /* ---------- LOOP / CHAT ---------- */
+  .loop{background:linear-gradient(180deg,var(--bg) 0%,#0c0e12 100%)}
+  .loop-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:start}
+  .loop-steps{display:flex;flex-direction:column;gap:8px}
+  .step{
+    padding:22px 24px;border-radius:var(--radius);
+    border:1px solid transparent;
+    transition:background .2s,border-color .2s;
+  }
+  .step.active{background:var(--panel);border-color:var(--border)}
+  .step .num{
+    font-family:ui-monospace,monospace;font-size:12px;color:var(--muted-2);
+    letter-spacing:.1em;margin-bottom:6px;font-weight:600;
+  }
+  .step.active .num{color:var(--accent)}
+  .step p{font-size:14.5px;color:var(--muted)}
+
+  .chat{
+    background:var(--panel);border:1px solid var(--border);border-radius:18px;
+    overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);
+  }
+  .chat-bar{
+    display:flex;align-items:center;gap:10px;
+    padding:14px 20px;border-bottom:1px solid var(--border-soft);
+    background:var(--panel-2);
+  }
+  .chat-bar .dots{display:flex;gap:6px}
+  .chat-bar .dots span{width:10px;height:10px;border-radius:50%;background:#2e353e}
+  .chat-bar figcaption{
+    font-family:ui-monospace,monospace;font-size:12.5px;color:var(--muted);
+    margin-left:6px;
+  }
+  .chat-body{padding:22px 22px 26px;display:flex;flex-direction:column;gap:14px}
+  .msg{display:flex;gap:12px;font-size:14px;line-height:1.55}
+  .msg .who{
+    flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+    font-size:11px;font-weight:700;font-family:ui-monospace,monospace;
+  }
+  .msg .bubble{color:#c9d2dd}
+  .msg.user .who{background:#1f2530;color:#9aa4b2;border:1px solid #2a313b}
+  .msg.agent .who{background:rgba(56,189,248,.12);color:var(--accent-2);border:1px solid rgba(56,189,248,.25)}
+  .msg.brand .who{background:rgba(110,231,183,.12);color:var(--accent);border:1px solid rgba(110,231,183,.25)}
+  .msg.brand .bubble{color:#d7f7ea}
+  .msg .code{
+    display:block;margin-top:8px;font-family:ui-monospace,monospace;font-size:12.5px;
+    background:#0c0f13;border:1px solid var(--border-soft);border-radius:8px;
+    padding:10px 12px;color:#a9b4c2;
+  }
+  .msg .code .hl{color:var(--danger)}
+  .msg .code .fix{color:var(--accent)}
+  .finding{
+    border:1px solid rgba(248,113,113,.28);background:rgba(248,113,113,.06);
+    border-radius:10px;padding:12px 14px;margin-top:6px;
+  }
+  .finding .loc{font-family:ui-monospace,monospace;font-size:12px;color:var(--danger);margin-bottom:4px}
+  .finding .txt{font-size:13.5px;color:#e6c9c9}
+  .pass{
+    border:1px solid rgba(110,231,183,.28);background:rgba(110,231,183,.06);
+    border-radius:10px;padding:12px 14px;font-size:13.5px;color:#c8f5e3;
+  }
+  .typing{display:inline-flex;gap:4px;align-items:center;color:var(--muted-2);font-size:13px}
+  .typing i{width:5px;height:5px;border-radius:50%;background:var(--muted-2);animation:blink 1.2s infinite}
+  .typing i:nth-child(2){animation-delay:.2s}
+  .typing i:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+
+  .controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .controls button{
+    font-family:inherit;font-size:13.5px;font-weight:600;
+    color:var(--muted);background:rgba(255,255,255,.03);
+    border:1px solid var(--border);border-radius:999px;
+    padding:9px 16px;cursor:pointer;
+    transition:all .18s;
+  }
+  .controls button:hover{color:var(--text);border-color:#3b434e}
+  .controls button.on{color:#07110d;background:var(--accent);border-color:var(--accent)}
+  .controls button.pause{color:var(--muted-2);border-style:dashed}
+
+  /* ---------- FINDINGS ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .finding-demo{
+    background:var(--panel);border:1px solid var(--border);border-radius:16px;
+    overflow:hidden;
+  }
+  .finding-demo .head{
+    padding:14px 20px;border-bottom:1px solid var(--border-soft);
+    background:var(--panel-2);display:flex;align-items:center;justify-content:space-between;
+  }
+  .finding-demo .head .tag{
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--danger);background:rgba(248,113,113,.1);
+    border:1px solid rgba(248,113,113,.25);padding:4px 10px;border-radius:999px;
+  }
+  .finding-demo .head figcaption{font-size:12px;color:var(--muted-2);font-family:ui-monospace,monospace}
+  .finding-demo .body{padding:22px 20px}
+  .finding-demo .body p{font-size:14.5px;color:#cfd7e1;margin-bottom:14px}
+  .finding-demo .body p.muted{color:var(--muted);font-size:13.5px;margin-bottom:0}
+  .finding-demo pre{
+    font-family:ui-monospace,monospace;font-size:12.8px;line-height:1.7;
+    background:#0c0f13;border:1px solid var(--border-soft);border-radius:10px;
+    padding:14px 16px;color:#a9b4c2;overflow-x:auto;margin-bottom:16px;
+  }
+  .finding-demo pre .bad{color:var(--danger)}
+  .finding-demo pre .good{color:var(--accent)}
+  .finding-demo pre .ln{color:#4b5563;margin-right:12px;user-select:none}
+
+  .feature-list{display:flex;flex-direction:column;gap:26px}
+  .feature-list .item{display:flex;gap:16px}
+  .feature-list .chk{
+    flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+    background:rgba(110,231,183,.1);border:1px solid rgba(110,231,183,.25);
+    color:var(--accent);font-size:13px;font-weight:700;margin-top:2px;
+  }
+  .feature-list .item p{font-size:14.5px;color:var(--muted)}
+
+  /* ---------- CHECKS ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .check-card{
+    background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
+    padding:30px 26px;position:relative;overflow:hidden;
+  }
+  .check-card::after{
+    content:"";position:absolute;top:0;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,var(--accent),transparent);
+    opacity:.7;
+  }
+  .check-card .idx{
+    font-family:ui-monospace,monospace;font-size:12px;color:var(--accent);
+    letter-spacing:.12em;margin-bottom:14px;font-weight:600;
+  }
+  .check-card p{font-size:14.5px;color:var(--muted)}
+
+  /* ---------- METRICS ---------- */
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .metric{
+    border:1px solid var(--border);border-radius:var(--radius);
+    padding:34px 28px;background:linear-gradient(180deg,var(--panel) 0%,var(--bg-soft) 100%);
+  }
+  .metric h3{font-size:22px;margin-bottom:10px}
+  .metric h3 span{color:var(--accent)}
+  .metric p{font-size:14.5px;color:var(--muted)}
+
+  /* ---------- SETUP ---------- */
+  .setup-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .setup-steps{display:flex;flex-direction:column;gap:4px}
+  .setup-step{
+    display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--border-soft);
+  }
+  .setup-step:last-child{border-bottom:none}
+  .setup-step .n{
+    flex:none;width:34px;height:34px;border-radius:10px;
+    display:grid;place-items:center;font-family:ui-monospace,monospace;
+    font-size:13px;font-weight:700;color:var(--accent);
+    background:rgba(110,231,183,.08);border:1px solid rgba(110,231,183,.22);
+  }
+  .setup-step p{font-size:14.5px;color:var(--muted)}
+  .cli-note{
+    margin-top:22px;display:flex;gap:12px;align-items:flex-start;
+    background:var(--panel);border:1px solid var(--border);border-radius:12px;
+    padding:16px 18px;font-size:14px;color:var(--muted);
+  }
+  .cli-note .prompt{font-family:ui-monospace,monospace;color:var(--accent);font-weight:700;flex:none}
+  .stack{display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;margin-top:8px}
+  .stack .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .stack .tags span{
+    font-size:13px;color:#c4ccd6;background:rgba(255,255,255,.03);
+    border:1px solid var(--border);border-radius:8px;padding:6px 12px;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:860px}
+  .faq-item{
+    border-bottom:1px solid var(--border-soft);padding:24px 0;
+  }
+  .faq-item:first-child{border-top:1px solid var(--border-soft)}
+  .faq-item p{font-size:15px;color:var(--muted)}
+
+  /* ---------- CTA ---------- */
+  .cta-final{
+    text-align:center;padding:110px 0;position:relative;overflow:hidden;
+    border-bottom:none;
+  }
+  .cta-final::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(ellipse at 50% 40%,rgba(110,231,183,.13),transparent 62%);
+    pointer-events:none;
+  }
+  .cta-final .inner{position:relative}
+  .cta-final h2{font-size:52px;margin-bottom:16px}
+  .cta-final p{color:var(--muted);font-size:17px;margin-bottom:34px}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid var(--border-soft);padding:56px 0 44px;
+    background:var(--bg-soft);
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
+  .foot-brand img{height:20px;filter:brightness(0) invert(1);margin-bottom:16px}
+  .foot-brand p{font-size:13.5px;color:var(--muted-2);max-width:300px}
+  .foot-col h4{margin-bottom:14px}
+  .foot-col a{display:block;font-size:14px;color:var(--muted);margin-bottom:10px;transition:color .18s}
+  .foot-col a:hover{color:var(--text)}
+  .foot-bottom{
+    margin-top:44px;padding-top:22px;border-top:1px solid var(--border-soft);
+    display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted-2);
+  }
+
+  @media(max-width:1000px){
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:1fr}
+    .metrics{grid-template-columns:1fr}
+    .loop-grid,.split,.setup-grid{grid-template-columns:1fr;gap:36px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    h1{font-size:44px}
+    h2{font-size:32px}
+    .cta-final h2{font-size:38px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand-logo" href="#">
+      <img src="https://rig.ai/assets/rig-wordmark.svg" alt="Brand">
+    </a>
+    <nav class="nav-links">
+      <a href="#">Docs</a>
+      <a href="#">GitHub</a>
+      <a href="#" class="cta">Install Brand</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="eyebrow"><span class="dot"></span>Security for coding agents</div>
+    <h1>Build Security Into <span class="grad">The Agent Loop</span></h1>
+    <p class="lede">Find vulnerabilities as agents work, guide them through fixes, and verify the results, before findings turn into tickets.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary">Install →</a>
+    </div>
+
+    <div class="news">
+      <div class="news-label">In the news</div>
+      <div class="news-list">
+        <a href="#">OpenAI says its AI technology acted on its own in an ‘unprecedented’ hack of another company</a>
+        <a href="#">Anthropic says its AI models hacked 3 organizations during testing</a>
+        <a href="#">Vercel Incident Linked to AI Tool</a>
+        <a href="#">North Korean Hackers Weaponize AI, Driving 66% of 2026 Crypto Thefts at $643 Million</a>
+        <a href="#">Braintrust security incident raises concerns over AI supply chain risks</a>
+        <a href="#">Russian hackers turn to AI as old tactics fail, Ukrainian CERT says</a>
+        <a href="#">Gemini Hacked Three Companies in First Known Breakout by Google’s AI</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI IS ASSET AND RISK -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>AI is an Asset and a Risk</h2>
+    </div>
+    <div class="grid-4">
+      <div class="card">
+        <div class="icon">◎</div>
+        <h3>More to Review</h3>
+        <p>The new bottle neck is your team's ability to review all the code agents create.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>Hackers Are More Dangerous</h3>
+        <p>With AI, bad actors can exploit vulnerabilities faster and more easily than ever before.</p>
+      </div>
+      <div class="card">
+        <div class="icon">▤</div>
+        <h3>Your Backlog is Growing</h3>
+        <p>Dev teams are forced to slow down to deal with vulnerability backlogs growing from dozens of static scanning tools.</p>
+      </div>
+      <div class="card">
+        <div class="icon">◌</div>
+        <h3>False Positives Obscure the Reality</h3>
+        <p>Tools of the past can't keep up with the speed of modern teams. False positives sap valuable dev time or cause alert blindness.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOOP -->
+<section class="loop">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Automated Security Inside the Loop</h2>
+      <p>Brand checks code when the coding agent finishes a change. Findings go straight back to the agent, while the code and context are still fresh.</p>
+    </div>
+
+    <div class="loop-grid">
+      <div>
+        <div class="loop-steps">
+          <div class="step active">
+            <div class="num">01 Hook</div>
+            <h3>The agent finishes a change. Brand starts a check.</h3>
+            <p>Brand connects to the agent’s completion hook. The check starts automatically, without a developer remembering to run a scan.</p>
+          </div>
+          <div class="step">
+            <div class="num">02 Check</div>
+            <h3>Brand checks the code for security issues.</h3>
+            <p>Brand highlights risky code and explains the issue, giving the agent the context it needs to make a fix.</p>
+          </div>
+          <div class="step">
+            <div class="num">03 Fix</div>
+            <h3>The agent gets evidence and fix instructions.</h3>
+            <p>Each finding identifies the code location, explains the vulnerability, and gives the agent guidance for fixing it. The same agent working on the feature can act on that feedback.</p>
+          </div>
+          <div class="step">
+            <div class="num">04 Recheck</div>
+            <h3>Brand checks the updated code.</h3>
+            <p>After the agent makes a fix, Brand checks the reported issue again. The result shows whether the check passed, the issue remains, or the check could not complete.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="on">01 Hook</button>
+          <button>02 Check</button>
+          <button>03 Fix</button>
+          <button>04 Recheck</button>
+          <button class="pause">Pause Ⅱ</button>
+        </div>
+      </div>
+
+      <div class="chat">
+        <div class="chat-bar">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <figcaption>workspace / search-api</figcaption>
+        </div>
+        <div class="chat-body">
+          <div class="msg user">
+            <div class="who">U</div>
+            <div class="bubble">Add a search endpoint for users.</div>
+          </div>
+          <div class="msg agent">
+            <div class="who">A</div>
+            <div class="bubble">Done. I added the search endpoint.</div>
+          </div>
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">
+              Checking the code change…
+              <span class="typing"><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <div class="msg agent">
+            <div class="who">A</div>
+            <div class="bubble">Finishing the search endpoint</div>
+          </div>
+          <div class="msg agent">
+            <div class="who">A</div>
+            <div class="bubble">The endpoint is ready. The security check is running.</div>
+          </div>
+
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">
+              <span class="finding">
+                <div class="loc">routes/search.ts:16</div>
+                <div class="txt">User input is inserted directly into the database query.</div>
+              </span>
+            </div>
+          </div>
+
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">Checking the code for security issues</div>
+          </div>
+
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">Use a parameterized query. Replace the interpolated input with $1 and pass [name] separately.</div>
+          </div>
+
+          <div class="msg agent">
+            <div class="who">A</div>
+            <div class="bubble">I’ve bound the input as a query parameter. The fix is ready for Brand to recheck.</div>
+          </div>
+
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">Reviewing the finding and updating the query</div>
+          </div>
+
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">
+              <span class="pass">The updated code passes this check. The oBrandinal issue is no longer detected.</span>
+            </div>
+          </div>
+
+          <div class="msg agent">
+            <div class="who">A</div>
+            <div class="bubble">The fix passed Brand’s recheck. The search endpoint now uses a parameterized query.</div>
+          </div>
+
+          <div class="msg brand">
+            <div class="who">B</div>
+            <div class="bubble">Running the same check against the updated code</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINDINGS -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Clear Findings. Actionable Fixes.</h2>
+      <p>Give your coding agent the details it needs to address a security issue without waiting for a developer to investigate and explain it.</p>
+    </div>
+
+    <div class="split">
+      <div class="finding-demo">
+        <div class="head">
+          <span class="tag">Vulnerability</span>
+          <figcaption>Illustrative example</figcaption>
+        </div>
+        <div class="body">
+          <p>User input can change the meaning of the database query.</p>
+          <pre><span class="ln">14</span>const rows = await db.query(
+<span class="ln">15</span>  <span class="bad">`SELECT * FROM users WHERE name = '${name}'`</span>
+<span class="ln">16</span>);</pre>
+          <p class="muted">Pass the name as a query parameter so it is treated as data.</p>
+          <pre><span class="ln">14</span>const rows = await db.query(
+<span class="ln">15</span>  <span class="good">'SELECT * FROM users WHERE name = $1'</span>,
+<span class="ln">16</span>  [name]
+<span class="ln">17</span>);</pre>
+        </div>
+      </div>
+
+      <div class="feature-list">
+        <div class="item">
+          <div class="chk">✓</div>
+          <div>
+            <h3>Know where to look.</h3>
+            <p>Findings point to the relevant code so the agent can focus on the issue.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="chk">✓</div>
+          <div>
+            <h3>Understand what matters.</h3>
+            <p>Each finding explains the security risk and gives guidance for addressing it.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="chk">✓</div>
+          <div>
+            <h3>Check the change.</h3>
+            <p>Brand checks again after a fix, showing whether the issue remains or the check passes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKS -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Security Checks That Keep Work Moving</h2>
+      <p>Brand brings security feedback into the agent’s work, so issues can be addressed before the change reaches review.</p>
+    </div>
+    <div class="grid-3">
+      <div class="check-card">
+        <div class="idx">01</div>
+        <h3>Check the Code</h3>
+        <p>Brand checks the agent’s changes for security issues.</p>
+      </div>
+      <div class="check-card">
+        <div class="idx">02</div>
+        <h3>Guide the Fix</h3>
+        <p>Findings go back to the agent with the code location, an explanation, and fix guidance.</p>
+      </div>
+      <div class="check-card">
+        <div class="idx">03</div>
+        <h3>Check Again</h3>
+        <p>Brand checks the updated code and reports what passed, what remains, or what couldn’t be checked.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Fewer Vulnerabilities Reach Review</h2>
+      <p>Find and fix vulnerabilities while agents work in minutes, not weeks or months.</p>
+    </div>
+    <div class="metrics">
+      <div class="metric">
+        <h3><span>↑</span> Catch More</h3>
+        <p>Catch more vulnerabilities before they make it to review or production.</p>
+      </div>
+      <div class="metric">
+        <h3><span>↓</span> Chase Less</h3>
+        <p>Stop distracting developers with false positives so they can stay on task.</p>
+      </div>
+      <div class="metric">
+        <h3><span>→</span> Ship More</h3>
+        <p>Your developers spend more time shipping and less time managing vulnerability findings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SETUP -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Set up Brand where the code gets written.</h2>
+    </div>
+    <div class="setup-grid">
+      <div>
+        <div class="setup-steps">
+          <div class="setup-step">
+            <div class="n">1</div>
+            <div>
+              <h3>Install the CLI.</h3>
+              <p>Brand runs on the developer’s computer, alongside the application being tested.</p>
+            </div>
+          </div>
+          <div class="setup-step">
+            <div class="n">2</div>
+            <div>
+              <h3>Connect the coding agent.</h3>
+              <p>Connect Brand to the agent’s completion hook so a finished task tBrandgers a security check.</p>
+            </div>
+          </div>
+          <div class="setup-step">
+            <div class="n">3</div>
+            <div>
+              <h3>Run the first check.</h3>
+              <p>Check the application and review the result, Brand checks subsequent work through the agent workflow.</p>
+            </div>
+          </div>
+        </div>
+        <div class="cli-note">
+          <span class="prompt">›_</span>
+          <span>Need feedback outside an agent session? Developers can also run a check directly from the CLI.</span>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:22px">Works with your stack.</h3>
+        <div class="stack">
+          <div>
+            <h4>Agents</h4>
+            <div class="tags"><span>Claude Code</span><span>Cursor Agent</span><span>Codex</span><span>Devin</span></div>
+          </div>
+          <div>
+            <h4>Editors &amp; terminal</h4>
+            <div class="tags"><span>VS Code</span><span>JetBrains</span><span>Terminal</span></div>
+          </div>
+          <div>
+            <h4>Languages</h4>
+            <div class="tags"><span>TypeScript</span><span>Python</span><span>Go</span><span>Java</span></div>
+          </div>
+          <div>
+            <h4>CI / CD</h4>
+            <div class="tags"><span>GitHub Actions</span><span>GitLab CI</span><span>CircleCI</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Frequently asked questions.</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <p>Brand connects to a supported coding agent through its completion hook. During the demo, we’ll review the team’s agent and application to confirm fit.</p>
+      </div>
+      <div class="faq-item">
+        <p>Your existing coding agent makes the fix. Brand supplies the finding, code location, and fix guidance, then checks the updated code.</p>
+      </div>
+      <div class="faq-item">
+        <p>No. The automatic check starts when the agent signals that it has finished its work. Developers can also run a check manually through the CL</p>
+      </div>
+      <div class="faq-item">
+        <p>Brand reports that the vulnerability remains. If testing cannot complete, that is reported separately from a passed check.</p>
+      </div>
+      <div class="faq-item">
+        <p>No. It means Brand completed the checks within that scan’s scope without confirming a vulnerability. Untested paths are not proven safe, and incomplete checks are reported separately.</p>
+      </div>
+      <div class="faq-item">
+        <p>No, Brand is committed to being the most secure and private security testing tool available.. Our telemetry is limited. Tests run on device and code and conversations never leave the machine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-final">
+  <div class="wrap inner">
+    <h2>Ship Confidently</h2>
+    <p>Realtime Security Verification for Coding Agents</p>
+    <a href="#" class="btn-primary">Install Free →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="https://rig.ai/assets/rig-wordmark.svg" alt="Brand">
+        <p>Realtime Security Verification for Coding Agents</p>
+      </div>
+      <div class="foot-col">
+        <h4>Connect</h4>
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Brand</span>
+      <span>Realtime Security Verification for Coding Agents</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

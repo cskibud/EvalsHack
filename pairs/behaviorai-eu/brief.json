@@ -1,0 +1,233 @@
+{
+  "pair_id": "behaviorai-eu",
+  "page_type": "ai",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand",
+    "Problems",
+    "Patterns",
+    "Knowledge",
+    "How I help",
+    "PL",
+    "Log in"
+  ],
+  "blocks": [
+    {
+      "type": "button",
+      "text": "Menu"
+    },
+    {
+      "type": "h1",
+      "text": "Design human‑AI collaboration & workflows that drive real AI adoption"
+    },
+    {
+      "type": "p",
+      "text": "Most AI rollouts stall after the training. Brand gives your team proven patterns, diagnostic tools and audits to make AI part of everyday work."
+    },
+    {
+      "type": "link",
+      "text": "See the patterns"
+    },
+    {
+      "type": "button",
+      "text": "Without the pattern"
+    },
+    {
+      "type": "button",
+      "text": "With the pattern"
+    },
+    {
+      "type": "button",
+      "text": "❚❚ Pause"
+    },
+    {
+      "type": "link",
+      "text": "See the pattern"
+    },
+    {
+      "type": "h2",
+      "text": "Behavioral knowledge, shown in the interface"
+    },
+    {
+      "type": "link",
+      "text": "All patterns"
+    },
+    {
+      "type": "p",
+      "text": "ⓘ I will read 6 tickets. Nothing will be sent or changed."
+    },
+    {
+      "type": "p",
+      "text": "Summary of 6 overnight tickets:"
+    },
+    {
+      "type": "li",
+      "text": "2 urgent: payment outage ( #4830 ), VIP complaint ( #4826 )"
+    },
+    {
+      "type": "li",
+      "text": "3 routine: address change ( #4824 ), invoice ( #4825 ), delivery status ( #4827 )"
+    },
+    {
+      "type": "li",
+      "text": "1 to clarify: missing order number ( #4829 )"
+    },
+    {
+      "type": "p",
+      "text": "The parcel arrived damaged. Photos and the waybill are attached. What now?"
+    },
+    {
+      "type": "li",
+      "text": "✓ Photos: damaged box and product"
+    },
+    {
+      "type": "li",
+      "text": "✓ Waybill: delivered on Nov 22"
+    },
+    {
+      "type": "li",
+      "text": "? Not checked: stock availability"
+    },
+    {
+      "type": "p",
+      "text": "This is the customer's third complaint this year. The last two were about deliveries from the Poznań warehouse."
+    },
+    {
+      "type": "p",
+      "text": "Talking points:"
+    },
+    {
+      "type": "li",
+      "text": "Third complaint this year, each time shipped from Poznań"
+    },
+    {
+      "type": "li",
+      "text": "Done: 2 product replacements, the last on Oct 12"
+    },
+    {
+      "type": "li",
+      "text": "To offer: deliveries from another warehouse"
+    },
+    {
+      "type": "li",
+      "text": "To agree: whether the order from Nov 28 is also at risk"
+    },
+    {
+      "type": "p",
+      "text": "You lead the call. Paste what you agreed, and I'll update the case."
+    },
+    {
+      "type": "p",
+      "text": "§7. For each day of delay, the Supplier will pay a contractual penalty of 0.5% of the order value."
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C3 Email from: Lipowa Ltd. “Hello, please send 120 K40 boxes, delivery to the Poznań warehouse as usual.” AI filled 4 of 5 fields · 1 to complete Customer Lipowa Ltd. from email Product Box K40 from email Quantity 120 pcs from email Deliver to Poznań warehouse, 4 Składowa St. from customer history Delivery date 12/05/2026 ✓ filled in by you Create order Discard See it in motion Task-shaped output Beyond chat For clients"
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C3 Reply to complaint #4821 draft · you are editing Dear Customer, we hereby kindly inform you that, further to your previous correspondence, we confirm the acceptance of the complaint we confirm that we have received your complaint . We will reply within 14 days. ✦ Simplify Shorten Change tone ▾ Apply Edit Discard ✓ Selected passage changed Undo See it in motion AI built into the object Beyond chat For clients"
+    },
+    {
+      "type": "li",
+      "text": "Searching 248 contracts"
+    },
+    {
+      "type": "li",
+      "text": "Selecting contracts with a late-delivery penalty"
+    },
+    {
+      "type": "li",
+      "text": "Comparing penalty amounts"
+    },
+    {
+      "type": "p",
+      "text": "Found 12 contracts with a late-delivery penalty."
+    },
+    {
+      "type": "p",
+      "text": "Done. In 12 contracts, penalties range from 0.1% to 1% of the value per day. Highest: Brzozowa, §11."
+    },
+    {
+      "type": "li",
+      "text": "✓ Searched 248 contracts from 2022–2026"
+    },
+    {
+      "type": "li",
+      "text": "? No 2024 amendment found for contract 3/2024. Check the archive."
+    },
+    {
+      "type": "li",
+      "text": "1 Close 26 resolved tickets"
+    },
+    {
+      "type": "li",
+      "text": "2 Notify 12 customers about closing Bigger impact: messages will reach customers Send Drafts only"
+    },
+    {
+      "type": "li",
+      "text": "3 Add a note to 38 cases"
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C5 Invoice INV/2026/0912 Lipowa Ltd. · PDF scan, 1 page Vendor Lipowa Ltd. High confidence Gross amount PLN 12,480.00 High confidence Due date 12/14/2026 ✓ checked by you Date read from a low-quality scan. Check it in the document. Show in scan Scan excerpt · top right corner Due date: 12/14/2026 Approve for payment See it in motion Confidence signal Calibrated trust For clients"
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C5 Claim 2026/4471 · water damage in an apartment Claim: PLN 18,400 · customer since 2015 You see this because the amount is over PLN 10,000 and AI is not sure about the date of the incident. 1. What date of the incident is in the customer's statement? Open statement 03/12/2026 2. What would have to be true for the denial to be wrong? The date in the policy is different The incident is covered AI recommendation: deny payout. Note: the date in the statement (Mar 12) differs from the date in the report (Mar 21). The decision goes to a random quality review, whatever you choose. Approve payout Approve denial See it in motion Targeted friction Calibrated trust For clients"
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C6 Before you start 1 minute to read · you'll see this only once ✓ Does well summarizes long contracts finds similar clauses ! Can be wrong dates from scans amounts in tables ◎ Your role you check the marked places you decide what goes to the customer I'll mark places where I may be wrong as “to check”. Notice period ends: 11/14/2026 To check: date read from a scan Open source See it in motion Expectation setting Errors and recovery For clients"
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C6 Service contract 22/2026 Schedule prepared by AI · to check Signing 11/01/2026 Payment due 12/14/2026 ✓ corrected by you Review 03/14/2027 ✓ recalculated with your consent This change affects 1 date: Review 02/14/2027 → 03/14/2027. Recalculate Keep as is ✓ Payment date changed and review recalculated. Undo See it in motion Easy correction with visible effect Errors and recovery For clients"
+    },
+    {
+      "type": "li",
+      "text": "Sorting tickets AI AI + You You"
+    },
+    {
+      "type": "li",
+      "text": "Reply drafts for customers AI AI + You You"
+    },
+    {
+      "type": "li",
+      "text": "Refund decision 🔒 Always you: the decision affects the customer's money AI AI + You You"
+    },
+    {
+      "type": "li",
+      "text": "✓ Policy: water damage covered, limit PLN 20,000"
+    },
+    {
+      "type": "li",
+      "text": "✓ 3 photos of the damage"
+    },
+    {
+      "type": "li",
+      "text": "✓ Customer statement of 03/12/2026"
+    },
+    {
+      "type": "link",
+      "text": "With the pattern C8 Claim 2026/5120 · car repair Documents: policy, 4 photos, workshop estimate Step 1 of 2 · Your assessment first Is the claim justified? Justified Partly Not justified I don't know No repair invoice; photos of the damage are there. The AI assessment will appear after yours, so it doesn't sway you. Save assessment Step 2 of 2 · AI assessment, prepared independently of yours Justified · based on: damage photos, policy Difference: AI doesn't account for the missing invoice. Check the documents. Approve partial payout Approve full payout Send back for documents See it in motion You first Critical thinking For clients"
+    },
+    {
+      "type": "p",
+      "text": "Before I answer: what is worth looking at in clause 7?"
+    },
+    {
+      "type": "p",
+      "text": "Look at the deadlines and what happens if they're missed."
+    },
+    {
+      "type": "li",
+      "text": "✓ Good: the notice period in 7.2 is only 14 days."
+    },
+    {
+      "type": "li",
+      "text": "? Missing: the contractual penalty in 7.3, 1% of the value per day."
+    }
+  ],
+  "images": []
+}

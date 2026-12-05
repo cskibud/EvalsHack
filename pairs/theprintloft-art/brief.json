@@ -1,0 +1,1189 @@
+{
+  "pair_id": "theprintloft-art",
+  "page_type": "ecommerce",
+  "brand_name": "Brand",
+  "navigation": [
+    "Brand",
+    "Table Manners New",
+    "La Siesta",
+    "Limited Editions",
+    "Table Manners",
+    "Ground Notes",
+    "Letters From Elsewhere",
+    "The Edits",
+    "Craft",
+    "Journal"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "Skip to content"
+    },
+    {
+      "type": "h2",
+      "text": "Your Collection"
+    },
+    {
+      "type": "p",
+      "text": "Your cart is empty."
+    },
+    {
+      "type": "link",
+      "text": "Browse all art"
+    },
+    {
+      "type": "link",
+      "text": "Send a gift card"
+    },
+    {
+      "type": "button",
+      "text": "A gift for you"
+    },
+    {
+      "type": "p",
+      "text": "First look at every new collection, and $5 $23 off your first piece from $21 $56 ."
+    },
+    {
+      "type": "button",
+      "text": "Get the code"
+    },
+    {
+      "type": "p",
+      "text": "That didn't go through. Try again."
+    },
+    {
+      "type": "p",
+      "text": "Use WELCOME FIRSTLOOK at checkout for $5 $23 off orders from $21 $56"
+    },
+    {
+      "type": "button",
+      "text": "copy"
+    },
+    {
+      "type": "button",
+      "text": "[ ]"
+    },
+    {
+      "type": "button",
+      "text": "ART"
+    },
+    {
+      "type": "button",
+      "text": "Collectibles Hot"
+    },
+    {
+      "type": "button",
+      "text": "Series"
+    },
+    {
+      "type": "button",
+      "text": "Inspiration"
+    },
+    {
+      "type": "button",
+      "text": "Light"
+    },
+    {
+      "type": "button",
+      "text": "cart [ 0 ]"
+    },
+    {
+      "type": "button",
+      "text": "Artworks"
+    },
+    {
+      "type": "p",
+      "text": "WELCOME TO THE LOFT • WE ship worldwide"
+    },
+    {
+      "type": "h2",
+      "text": "Country/region"
+    },
+    {
+      "type": "button",
+      "text": "India | INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Australia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Austria INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Belgium INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Bulgaria INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Canada INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Croatia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Cyprus INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Czechia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Denmark INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Estonia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Finland INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "France INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Germany INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Greece INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Hungary INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "India INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Ireland INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Italy INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Japan INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Latvia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Lithuania INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Luxembourg INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Malta INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Netherlands INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "New Zealand INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Norway INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Poland INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Portugal INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Romania INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Singapore INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Slovakia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Slovenia INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "South Africa INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Spain INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Sweden INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "Switzerland INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "United Arab Emirates INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "United Kingdom INR ₹"
+    },
+    {
+      "type": "link",
+      "text": "United States INR ₹"
+    },
+    {
+      "type": "h2",
+      "text": "Language"
+    },
+    {
+      "type": "button",
+      "text": "English"
+    },
+    {
+      "type": "link",
+      "text": "Français"
+    },
+    {
+      "type": "h1",
+      "text": "Brand: fine art prints on Hahnemühle paper"
+    },
+    {
+      "type": "image",
+      "index": 0
+    },
+    {
+      "type": "image",
+      "index": 1
+    },
+    {
+      "type": "button",
+      "text": "Sound Mute"
+    },
+    {
+      "type": "p",
+      "text": "Spain, slowed down."
+    },
+    {
+      "type": "link",
+      "text": "Shop La Siesta"
+    },
+    {
+      "type": "image",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "index": 4
+    },
+    {
+      "type": "image",
+      "index": 5
+    },
+    {
+      "type": "image",
+      "index": 6
+    },
+    {
+      "type": "image",
+      "index": 7
+    },
+    {
+      "type": "link",
+      "text": "Homies from $21"
+    },
+    {
+      "type": "image",
+      "index": 8
+    },
+    {
+      "type": "image",
+      "index": 9
+    },
+    {
+      "type": "image",
+      "index": 10
+    },
+    {
+      "type": "image",
+      "index": 11
+    },
+    {
+      "type": "link",
+      "text": "Sea You On The Next Wave from $32"
+    },
+    {
+      "type": "link",
+      "text": "Dressed To The Nines from $21"
+    },
+    {
+      "type": "link",
+      "text": "Bridging The Distance from $21"
+    },
+    {
+      "type": "link",
+      "text": "Here's To Us from $21"
+    },
+    {
+      "type": "link",
+      "text": "Say Mozzarella from $21"
+    },
+    {
+      "type": "link",
+      "text": "Al Fresco from $16"
+    },
+    {
+      "type": "link",
+      "text": "La Cena from $32"
+    },
+    {
+      "type": "link",
+      "text": "Al Dente from $21"
+    },
+    {
+      "type": "link",
+      "text": "One More Hour from $32"
+    },
+    {
+      "type": "link",
+      "text": "Shop the collection"
+    },
+    {
+      "type": "link",
+      "text": "La Família from $43"
+    },
+    {
+      "type": "link",
+      "text": "Solana from $43"
+    },
+    {
+      "type": "link",
+      "text": "Mirador from $43"
+    },
+    {
+      "type": "link",
+      "text": "Faro from $43"
+    },
+    {
+      "type": "link",
+      "text": "Campanas from $43"
+    },
+    {
+      "type": "link",
+      "text": "Siesta from $43"
+    },
+    {
+      "type": "link",
+      "text": "Camino from $43"
+    },
+    {
+      "type": "link",
+      "text": "Ensanche from $43"
+    },
+    {
+      "type": "link",
+      "text": "Portal from $43"
+    },
+    {
+      "type": "link",
+      "text": "Al Fondo from $43"
+    },
+    {
+      "type": "link",
+      "text": "Laberinto from $43"
+    },
+    {
+      "type": "link",
+      "text": "Resaca from $43"
+    },
+    {
+      "type": "link",
+      "text": "Paseo from $43"
+    },
+    {
+      "type": "link",
+      "text": "Calima from $43"
+    },
+    {
+      "type": "link",
+      "text": "Buenas from $43"
+    },
+    {
+      "type": "link",
+      "text": "Finca from $43"
+    },
+    {
+      "type": "link",
+      "text": "Despedida from $43"
+    },
+    {
+      "type": "link",
+      "text": "Shop collectibles"
+    },
+    {
+      "type": "p",
+      "text": "Shop the feed"
+    },
+    {
+      "type": "link",
+      "text": "Follow"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Laberinto"
+    },
+    {
+      "type": "button",
+      "text": "Shop the look 3"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Une P'tite Pause?"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Une P'tite Pause?"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Buenas"
+    },
+    {
+      "type": "link",
+      "text": "Play video: After Afterworks"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : After Afterworks"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Bridging The Distance"
+    },
+    {
+      "type": "button",
+      "text": "Shop the look 2"
+    },
+    {
+      "type": "link",
+      "text": "Play video: When the Clock Hits 10"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : When the Clock Hits 10"
+    },
+    {
+      "type": "link",
+      "text": "Play video: One More Hour"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : One More Hour"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Dressed To The Nines"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Dressed To The Nines"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Happy Tortoise"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Happy Tortoise"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Al Fondo"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Symbiotic Relationship I"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Symbiotic Relationship I"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Sur le Pont"
+    },
+    {
+      "type": "link",
+      "text": "Play video: Where Rivers Rest"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Where Rivers Rest"
+    },
+    {
+      "type": "link",
+      "text": "Laberinto From $43 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Campanas From $43 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Al Fondo From $43 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Une P'tite Pause? From $16 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Buenas From $43 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Mirador From $43 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Ensanche From $43 Shop"
+    },
+    {
+      "type": "link",
+      "text": "After Afterworks From $16 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Bridging The Distance From $21 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Dressed To The Nines From $21 Shop"
+    },
+    {
+      "type": "link",
+      "text": "When the Clock Hits 10 From $16 Shop"
+    },
+    {
+      "type": "link",
+      "text": "One More Hour From $32 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Happy Tortoise From $97 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Symbiotic Relationship I From $21 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Sur le Pont From $16 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Paname From $97 Shop"
+    },
+    {
+      "type": "link",
+      "text": "Where Rivers Rest From $32 Shop"
+    },
+    {
+      "type": "h2",
+      "text": "Shop by category"
+    },
+    {
+      "type": "link",
+      "text": "See all"
+    },
+    {
+      "type": "h2",
+      "text": "Shop by wall"
+    },
+    {
+      "type": "p",
+      "text": "One tap adds the whole wall."
+    },
+    {
+      "type": "link",
+      "text": "View piece →"
+    },
+    {
+      "type": "p",
+      "text": "4× Burgundy mat + Walnut frame"
+    },
+    {
+      "type": "p",
+      "text": "$172 $258 for the wall"
+    },
+    {
+      "type": "button",
+      "text": "Add this wall"
+    },
+    {
+      "type": "p",
+      "text": "4× Marine mat + Black frame"
+    },
+    {
+      "type": "p",
+      "text": "5× Burgundy mat + Black frame"
+    },
+    {
+      "type": "p",
+      "text": "$215 $215 for the wall"
+    },
+    {
+      "type": "p",
+      "text": "4× Silver mat + Black frame"
+    },
+    {
+      "type": "p",
+      "text": "$172 $172 for the wall"
+    },
+    {
+      "type": "p",
+      "text": "6× Marine mat + White frame"
+    },
+    {
+      "type": "p",
+      "text": "$258 $387 for the wall"
+    },
+    {
+      "type": "p",
+      "text": "2× Burgundy mat + Walnut frame"
+    },
+    {
+      "type": "p",
+      "text": "$86 $129 for the wall"
+    },
+    {
+      "type": "p",
+      "text": "$172 $258"
+    },
+    {
+      "type": "p",
+      "text": "$215 $215"
+    },
+    {
+      "type": "p",
+      "text": "$172 $172"
+    },
+    {
+      "type": "p",
+      "text": "$258 $387"
+    },
+    {
+      "type": "p",
+      "text": "$86 $129"
+    },
+    {
+      "type": "link",
+      "text": "All 17 walls"
+    },
+    {
+      "type": "link",
+      "text": "Shop single pieces"
+    },
+    {
+      "type": "p",
+      "text": "from $16"
+    },
+    {
+      "type": "link",
+      "text": "Shop all →"
+    },
+    {
+      "type": "p",
+      "text": "The archive"
+    },
+    {
+      "type": "h2",
+      "text": "All prints"
+    },
+    {
+      "type": "button",
+      "text": "Filter 0"
+    },
+    {
+      "type": "button",
+      "text": "All"
+    },
+    {
+      "type": "button",
+      "text": "Photographs"
+    },
+    {
+      "type": "button",
+      "text": "Collectibles"
+    },
+    {
+      "type": "button",
+      "text": "Featured"
+    },
+    {
+      "type": "button",
+      "text": "Price low to high"
+    },
+    {
+      "type": "button",
+      "text": "Price high to low"
+    },
+    {
+      "type": "button",
+      "text": "A–Z"
+    },
+    {
+      "type": "button",
+      "text": "Show 8 works"
+    },
+    {
+      "type": "button",
+      "text": "Artwork"
+    },
+    {
+      "type": "button",
+      "text": "In Room"
+    },
+    {
+      "type": "link",
+      "text": "Faro From $43"
+    },
+    {
+      "type": "link",
+      "text": "La Família From $43"
+    },
+    {
+      "type": "link",
+      "text": "Homies From $21"
+    },
+    {
+      "type": "link",
+      "text": "Bridging The Distance From $21"
+    },
+    {
+      "type": "link",
+      "text": "Al Dente From $21"
+    },
+    {
+      "type": "link",
+      "text": "Mirador From $43"
+    },
+    {
+      "type": "link",
+      "text": "Dusk Over Ridge From $97"
+    },
+    {
+      "type": "link",
+      "text": "Where Rivers Rest From $32"
+    },
+    {
+      "type": "link",
+      "text": "See all prints"
+    },
+    {
+      "type": "p",
+      "text": "Our collectors’ homes"
+    },
+    {
+      "type": "button",
+      "text": "See the artworks in this room"
+    },
+    {
+      "type": "link",
+      "text": "Dusk Over Ridge"
+    },
+    {
+      "type": "link",
+      "text": "Where Rivers Rest"
+    },
+    {
+      "type": "link",
+      "text": "Happy Tortoise"
+    },
+    {
+      "type": "link",
+      "text": "Mirador"
+    },
+    {
+      "type": "link",
+      "text": "Solana"
+    },
+    {
+      "type": "link",
+      "text": "Spring II"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Spring II"
+    },
+    {
+      "type": "link",
+      "text": "Campanas"
+    },
+    {
+      "type": "link",
+      "text": "Portal"
+    },
+    {
+      "type": "link",
+      "text": "When the Clock Hits 10"
+    },
+    {
+      "type": "link",
+      "text": "After Afterworks"
+    },
+    {
+      "type": "link",
+      "text": "À Vélo"
+    },
+    {
+      "type": "link",
+      "text": "La Família"
+    },
+    {
+      "type": "link",
+      "text": "Laberinto"
+    },
+    {
+      "type": "link",
+      "text": "324 Metres"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : 324 Metres"
+    },
+    {
+      "type": "link",
+      "text": "Faro"
+    },
+    {
+      "type": "button",
+      "text": "Shop the look 4"
+    },
+    {
+      "type": "link",
+      "text": "Symbiotic Relationship I"
+    },
+    {
+      "type": "link",
+      "text": "Symbiotic Relationship II"
+    },
+    {
+      "type": "link",
+      "text": "Siesta"
+    },
+    {
+      "type": "link",
+      "text": "Une P'tite Pause?"
+    },
+    {
+      "type": "link",
+      "text": "Resaca"
+    },
+    {
+      "type": "link",
+      "text": "Finca"
+    },
+    {
+      "type": "link",
+      "text": "After the Ashes"
+    },
+    {
+      "type": "link",
+      "text": "Sur le Pont"
+    },
+    {
+      "type": "link",
+      "text": "Shop the look : Sur le Pont"
+    },
+    {
+      "type": "link",
+      "text": "Irrational Fiction Called Life"
+    },
+    {
+      "type": "link",
+      "text": "Paname"
+    },
+    {
+      "type": "p",
+      "text": "In this room"
+    },
+    {
+      "type": "link",
+      "text": "Dusk Over Ridge From $97 View"
+    },
+    {
+      "type": "link",
+      "text": "Where Rivers Rest From $32 View"
+    },
+    {
+      "type": "link",
+      "text": "Happy Tortoise From $97 View"
+    },
+    {
+      "type": "link",
+      "text": "Mirador From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Solana From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Campanas From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Portal From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "When the Clock Hits 10 From $16 View"
+    },
+    {
+      "type": "link",
+      "text": "After Afterworks From $16 View"
+    },
+    {
+      "type": "link",
+      "text": "À Vélo From $16 View"
+    },
+    {
+      "type": "link",
+      "text": "La Família From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Laberinto From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Faro From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Symbiotic Relationship I From $21 View"
+    },
+    {
+      "type": "link",
+      "text": "Symbiotic Relationship II From $21 View"
+    },
+    {
+      "type": "link",
+      "text": "Siesta From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Resaca From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "Finca From $43 View"
+    },
+    {
+      "type": "link",
+      "text": "After the Ashes From $97 View"
+    },
+    {
+      "type": "link",
+      "text": "Une P'tite Pause? From $16 View"
+    },
+    {
+      "type": "link",
+      "text": "Irrational Fiction Called Life From $32 View"
+    },
+    {
+      "type": "link",
+      "text": "Paname From $97 View"
+    },
+    {
+      "type": "link",
+      "text": "Sur le Pont From $16 View"
+    },
+    {
+      "type": "h2",
+      "text": "Loft Reviews"
+    },
+    {
+      "type": "p",
+      "text": "★★★★★"
+    },
+    {
+      "type": "p",
+      "text": "4.95 / 5 · 150 reviews"
+    },
+    {
+      "type": "blockquote",
+      "text": "“My partner kept asking which dealer I'd bought it from. The depth and texture feel like an original painting better than any gallery prints we have owned.”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★★ Anika Z. · Dusk Over Ridge →"
+    },
+    {
+      "type": "blockquote",
+      "text": "“I have bought framed prints before, and this feels different. The artwork sits completely flat and clean, without the waviness or air gaps I have seen in cheaper framing. Highly Recommend.”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★★ Lea B. · 324 Metres →"
+    },
+    {
+      "type": "blockquote",
+      "text": "“Can't recommend enough. Eveyone asks me about this picture when they come home. Glad i discovered this. Loved the unboxing experience too. Cheersss”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★★ Rececca · After Afterworks →"
+    },
+    {
+      "type": "blockquote",
+      "text": "“So Happy, I got the first edition. It was a gift from my husband, we had recently traveled to Paris. Such a beautiful memory. Will forever cherish it and the First edition!! Thank you Brand”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★★ Neha V. · 324 Metres →"
+    },
+    {
+      "type": "blockquote",
+      "text": "“Loved the quality of print. Looks very expensive.”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★★ Ankita · Une P'tite Pause? →"
+    },
+    {
+      "type": "blockquote",
+      "text": "“Absolutely Loved it! It's in my home bar. Will buy more definitely.”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★★ Abhinav · À Vélo →"
+    },
+    {
+      "type": "blockquote",
+      "text": "“It is subtle at first and then you notice more each time you walk past. Very happy I went with it.”"
+    },
+    {
+      "type": "figcaption",
+      "text": "★★★★ ★ Aarushi D. · Dusk Over Ridge →"
+    },
+    {
+      "type": "li",
+      "text": "Ships worldwide"
+    },
+    {
+      "type": "li",
+      "text": "Free shipping over ₹3,999"
+    },
+    {
+      "type": "li",
+      "text": "Made to order"
+    },
+    {
+      "type": "li",
+      "text": "Cash on delivery"
+    },
+    {
+      "type": "li",
+      "text": "7-day damage exchange"
+    },
+    {
+      "type": "li",
+      "text": "Hahnemühle paper"
+    },
+    {
+      "type": "li",
+      "text": "12-colour giclée"
+    },
+    {
+      "type": "li",
+      "text": "Real artists. No AI"
+    },
+    {
+      "type": "button",
+      "text": "❚❚"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/camino-2-room.jpg?v=1793352886&width=1100",
+      "alt": "Camino in a room: on a brushed steel side table"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/la-siesta-tw-ls21.jpg?v=1793352657&width=1100",
+      "alt": "Siesta in hand: carried in a concrete studio, sand trousers"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/camino-2-room.jpg?v=1793352886&width=600",
+      "alt": "Camino in a room: on a brushed steel side table"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/la-siesta-tw-ls21.jpg?v=1793352657&width=600",
+      "alt": "Siesta in hand: carried in a concrete studio, sand trousers"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/la-siesta-tw-ls14.jpg?v=1793353015&width=600",
+      "alt": "Resaca in hand: held against a navy shirt"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/la-siesta-tu-ls17.jpg?v=1793353015&width=600",
+      "alt": "Portal in hand: held up against burnt orange paper"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/tpl-home-ls-side-calima-pavement.jpg?v=1793433680&width=600",
+      "alt": "Calima carried under the arm along a pavement"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/files/tpl-home-ls-side-mirador-tissue.jpg?v=1793433680&width=600",
+      "alt": "Mirador being unwrapped from tissue"
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-print-homies.webp?v=1229636708761670201792588516",
+      "alt": ""
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-guest-dogs-1.webp?v=79301752425975693591792579079",
+      "alt": ""
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-guest-dogs-2.webp?v=76207116555859843611792579079",
+      "alt": ""
+    },
+    {
+      "src": "https://theprintloft.art/cdn/shop/t/1/assets/tpl-tm-guest-dogs-3.webp?v=126132489508366954851792579079",
+      "alt": ""
+    }
+  ]
+}

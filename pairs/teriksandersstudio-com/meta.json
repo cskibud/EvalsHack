@@ -5,8 +5,8 @@
   "brand": "teriksanders",
   "capture_date": "2026-12-05",
   "original": {
-    "page_height": 7377,
-    "captured_height": 7377,
+    "page_height": 7311,
+    "captured_height": 7311,
     "blank_fraction": 0.19
   },
   "ai": {
@@ -28,7 +28,9 @@
     "captured_height": 7180,
     "blank_fraction": 0.22
   },
-  "length_ratio": 0.97,
+  "length_ratio": 0.98,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "Teri Sanders",
+  "brand_stripped": false
 }

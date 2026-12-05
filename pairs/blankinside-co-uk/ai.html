@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand — Independent Greeting Cards</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    background: #faf8f5;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .container { max-width: 1320px; margin: 0 auto; padding: 0 48px; }
+
+  /* Skip link */
+  .skip-link {
+    position: absolute; left: -9999px; top: 0;
+    background: #1a1a1a; color: #fff; padding: 12px 20px; z-index: 1000;
+  }
+  .skip-link:focus { left: 12px; top: 12px; }
+
+  /* Announcement / cart bar */
+  .cart-bar {
+    background: #1a1a1a; color: #fff;
+    font-size: 13px; letter-spacing: .02em;
+  }
+  .cart-bar .container {
+    display: flex; align-items: center; justify-content: center;
+    gap: 24px; padding-top: 10px; padding-bottom: 10px;
+  }
+  .cart-bar h2 { font-size: 13px; font-weight: 500; }
+  .cart-bar p { font-size: 13px; opacity: .8; }
+  .cart-bar .dash { opacity: .4; }
+  .cart-bar a { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Header */
+  header.site-header {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(250,248,245,.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e8e4dd;
+  }
+  .header-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 48px; max-width: 1320px; margin: 0 auto;
+  }
+  .logo {
+    font-size: 26px; font-weight: 700; letter-spacing: -.02em;
+  }
+  .logo a { display: flex; align-items: center; gap: 8px; }
+  .logo .dot { width: 9px; height: 9px; border-radius: 50%; background: #d96b4a; display: inline-block; }
+  nav.main-nav ul {
+    list-style: none; display: flex; gap: 26px; align-items: center;
+    font-size: 14px;
+  }
+  nav.main-nav a { position: relative; padding: 4px 0; color: #333; transition: color .2s; }
+  nav.main-nav a:hover { color: #d96b4a; }
+  nav.main-nav a::after {
+    content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 0;
+    background: #d96b4a; transition: width .25s;
+  }
+  nav.main-nav a:hover::after { width: 100%; }
+  .header-actions { display: flex; gap: 18px; align-items: center; font-size: 14px; }
+  .header-actions .cart-btn {
+    border: 1px solid #1a1a1a; padding: 8px 16px; border-radius: 999px;
+    transition: background .2s, color .2s;
+  }
+  .header-actions .cart-btn:hover { background: #1a1a1a; color: #fff; }
+
+  /* Cart status strip */
+  .cart-status {
+    border-bottom: 1px solid #e8e4dd;
+    background: #fff;
+  }
+  .cart-status .container {
+    padding-top: 18px; padding-bottom: 18px;
+    display: flex; align-items: center; justify-content: space-between; gap: 32px;
+    flex-wrap: wrap;
+  }
+  .cart-status h2 { font-size: 16px; font-weight: 600; }
+  .cart-status .loading { font-size: 13px; color: #888; }
+  .cart-status .total { display: flex; align-items: center; gap: 14px; }
+  .cart-status .total h2 { font-size: 16px; }
+  .cart-status .total p { font-weight: 600; }
+  .checkout-btn {
+    background: #1a1a1a; color: #fff; border: none; padding: 12px 28px;
+    border-radius: 999px; font-size: 14px; font-weight: 500; cursor: pointer;
+    transition: background .2s;
+  }
+  .checkout-btn:hover { background: #d96b4a; }
+  .free-delivery {
+    font-size: 13px; color: #666; text-align: right;
+  }
+  .free-delivery .badge {
+    display: inline-block; background: #eef3e6; color: #4a6b2a;
+    padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-right: 8px;
+  }
+
+  /* Section headings */
+  .section-head {
+    display: flex; align-items: baseline; justify-content: space-between;
+    padding: 56px 0 24px;
+  }
+  .section-head h2 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  .section-head a { font-size: 14px; text-decoration: underline; text-underline-offset: 4px; color: #555; }
+  .section-head a:hover { color: #d96b4a; }
+
+  /* Featured grid */
+  .featured-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;
+  }
+  .card {
+    background: #fff; border-radius: 4px; overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease;
+    display: flex; flex-direction: column;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -20px rgba(0,0,0,.25); }
+  .card .img-wrap {
+    aspect-ratio: 1 / 1; overflow: hidden; background: #eee;
+  }
+  .card .img-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform .5s ease;
+  }
+  .card:hover .img-wrap img { transform: scale(1.04); }
+  .card .meta { padding: 14px 14px 18px; }
+  .card .meta p:first-child { font-size: 15px; font-weight: 500; }
+  .card .meta .price { font-size: 13px; color: #777; margin-top: 4px; }
+  .card .meta .soldout { font-size: 12px; color: #b23a2f; font-weight: 600; margin-top: 4px; text-transform: uppercase; letter-spacing: .05em; }
+
+  /* Featured sets banner */
+  .featured-sets-banner {
+    margin: 56px 0 0;
+    border-radius: 6px; overflow: hidden;
+    position: relative;
+  }
+  .featured-sets-banner img { width: 100%; height: auto; }
+
+  /* Browse sets link */
+  .browse-sets {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0 0;
+  }
+  .browse-sets a {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 16px; font-weight: 600;
+    border-bottom: 1px solid #1a1a1a; padding-bottom: 3px;
+  }
+  .browse-sets a:hover { color: #d96b4a; border-color: #d96b4a; }
+
+  /* About band */
+  .about-band {
+    background: #f1ede6; margin-top: 64px; padding: 64px 0;
+  }
+  .about-band p {
+    font-size: 22px; line-height: 1.55; max-width: 900px;
+    font-weight: 400; letter-spacing: -.01em;
+  }
+
+  /* Collection rows */
+  .collection {
+    padding: 64px 0; border-bottom: 1px solid #e8e4dd;
+  }
+  .collection:last-of-type { border-bottom: none; }
+  .collection-head {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;
+    margin-bottom: 36px;
+  }
+  .collection-head h2 {
+    font-size: 32px; font-weight: 700; letter-spacing: -.02em;
+  }
+  .collection-head p { font-size: 15px; color: #555; line-height: 1.65; }
+
+  .product-row {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    margin-bottom: 32px;
+  }
+  .product-row .card .meta { padding: 12px 12px 16px; }
+  .product-row .card .meta p:first-child { font-size: 14px; }
+
+  .collection-link {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 15px; font-weight: 600;
+    border-bottom: 1px solid #1a1a1a; padding-bottom: 3px;
+  }
+  .collection-link:hover { color: #d96b4a; border-color: #d96b4a; }
+
+  /* Filter chips */
+  .filter-bar {
+    display: flex; gap: 12px; flex-wrap: wrap; padding: 8px 0 32px;
+  }
+  .filter-bar a {
+    font-size: 13px; padding: 8px 16px; border: 1px solid #d8d2c8; border-radius: 999px;
+    transition: background .2s, border-color .2s;
+  }
+  .filter-bar a:hover { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+
+  /* Image banner */
+  .image-banner {
+    position: relative; margin: 64px 0; border-radius: 6px; overflow: hidden;
+    background: #1a1a1a; color: #fff;
+    min-height: 380px; display: flex; align-items: center;
+    padding: 64px;
+  }
+  .image-banner::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(120deg, #2e2a25 0%, #4a3f33 60%, #6b5a44 100%);
+    z-index: 0;
+  }
+  .image-banner .banner-content { position: relative; z-index: 1; max-width: 560px; }
+  .image-banner h2 { font-size: 34px; font-weight: 700; margin-bottom: 14px; letter-spacing: -.02em; }
+  .image-banner p { font-size: 16px; color: rgba(255,255,255,.8); margin-bottom: 28px; line-height: 1.6; }
+  .image-banner .shop-all {
+    display: inline-block; background: #fff; color: #1a1a1a;
+    padding: 14px 32px; border-radius: 999px; font-size: 14px; font-weight: 600;
+    transition: background .2s, color .2s;
+  }
+  .image-banner .shop-all:hover { background: #d96b4a; color: #fff; }
+
+  /* Christmas collection */
+  .christmas-head {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;
+    padding: 24px 0 36px;
+  }
+  .christmas-head .eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: #999; margin-bottom: 10px; }
+  .christmas-head h2 { font-size: 40px; font-weight: 700; letter-spacing: -.02em; }
+  .christmas-head p { font-size: 15px; color: #555; line-height: 1.65; }
+
+  /* Newsletter */
+  .newsletter {
+    background: #1a1a1a; color: #fff; padding: 72px 0; margin-top: 64px;
+  }
+  .newsletter .inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+  }
+  .newsletter h2 { font-size: 30px; font-weight: 700; margin-bottom: 12px; letter-spacing: -.02em; }
+  .newsletter p { font-size: 15px; color: rgba(255,255,255,.7); line-height: 1.6; }
+  .newsletter form { display: flex; gap: 0; }
+  .newsletter input[type="email"] {
+    flex: 1; padding: 16px 20px; border: 1px solid #444; background: #262626; color: #fff;
+    font-size: 14px; border-radius: 999px 0 0 999px; outline: none;
+  }
+  .newsletter input[type="email"]::placeholder { color: #888; }
+  .newsletter input[type="email"]:focus { border-color: #d96b4a; }
+  .newsletter button {
+    padding: 16px 28px; border: none; background: #d96b4a; color: #fff;
+    font-size: 14px; font-weight: 600; cursor: pointer; border-radius: 0 999px 999px 0;
+    transition: background .2s;
+  }
+  .newsletter button:hover { background: #c25a3a; }
+
+  /* Footer */
+  footer.site-footer {
+    background: #f1ede6; padding: 56px 0 32px;
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px;
+    padding-bottom: 40px; border-bottom: 1px solid #ddd6ca;
+  }
+  .footer-top .brand-col .logo { font-size: 24px; margin-bottom: 14px; }
+  .footer-top .brand-col p { font-size: 14px; color: #666; max-width: 320px; line-height: 1.6; }
+  .footer-col h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: #999; margin-bottom: 16px; }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 10px; }
+  .footer-col a { font-size: 14px; color: #444; }
+  .footer-col a:hover { color: #d96b4a; }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 28px; font-size: 13px; color: #888;
+  }
+  .footer-bottom ul { list-style: none; display: flex; gap: 20px; }
+  .footer-bottom li { font-size: 12px; }
+  .footer-bottom a { color: #888; }
+  .footer-bottom a:hover { color: #d96b4a; }
+
+  @media (max-width: 1100px) {
+    .featured-grid, .product-row { grid-template-columns: repeat(3, 1fr); }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    nav.main-nav ul { gap: 16px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- Cart bar -->
+<div class="cart-bar">
+  <div class="container">
+    <h2>Your cart is empty</h2>
+    <span class="dash">|</span>
+    <a href="#featured">Continue shopping</a>
+    <span class="dash">|</span>
+    <h2>Your cart</h2>
+    <p>Loading...</p>
+    <span class="dash">|</span>
+    <h2>Estimated total</h2>
+    <p>£0.00</p>
+    <button class="checkout-btn">Check out</button>
+    <p>Free delivery for 5 cards or more</p>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><a href="#"><span class="dot"></span>Brand</a></div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#all-cards">All cards</a></li>
+        <li><a href="#browse-sets">Browse sets</a></li>
+        <li><a href="#">Abi Go Lucky</a></li>
+        <li><a href="#">Agathe Singer</a></li>
+        <li><a href="#">Alice Humphreys</a></li>
+        <li><a href="#">Ana Popescu</a></li>
+        <li><a href="#">Andy Welland</a></li>
+        <li><a href="#">Archivist</a></li>
+        <li><a href="#">Graphic Factory</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="cart-btn">Cart (0)</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Featured -->
+  <section class="container" id="featured">
+    <div class="section-head">
+      <h2>Featured</h2>
+      <a href="#all-cards">View all</a>
+    </div>
+    <div class="featured-grid">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_angel.jpg?v=1791160253&width=1200" alt="Angel" loading="lazy"></div>
+        <div class="meta"><p>Angel</p><p class="price">£3.50</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/pressed_peace.jpg?v=1779280539&width=1200" alt="Peace & Love" loading="lazy"></div>
+        <div class="meta"><p>Peace & Love</p><p class="price">£3.75</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_nuts.jpg?v=1791160408&width=1200" alt="The Nuts" loading="lazy"></div>
+        <div class="meta"><p>The Nuts</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/littleblackcat_elves.jpg?v=1792871032&width=1200" alt="Folky Elves" loading="lazy"></div>
+        <div class="meta"><p>Folky Elves</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/printedpeanut_ahoy.jpg?v=1792882095&width=1200" alt="Ship Snowglobe" loading="lazy"></div>
+        <div class="meta"><p>Ship Snowglobe</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/imranjogee_snow.jpg?v=1791039309&width=1200" alt="Let It Snow" loading="lazy"></div>
+        <div class="meta"><p>Let It Snow</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/archivist_christmashouse.jpg?v=1792872682&width=1200" alt="Christmas House" loading="lazy"></div>
+        <div class="meta"><p>Christmas House</p><p class="price">£4.00</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/t/4/assets/featuredsets.svg?v=115443111543462197401786250989" alt="Featured sets" loading="lazy"></div>
+        <div class="meta"><p>Featured sets</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_hugestar.jpg?v=1782740505&width=1600" alt="Huge Star" loading="lazy"></div>
+        <div class="meta"><p>Huge Star</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_ominous.jpg?v=1782740679&width=800" alt="Ominous Terror" loading="lazy"></div>
+        <div class="meta"><p>Ominous Terror</p><p class="soldout">Sold out</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_flower.jpg?v=1782741922&width=800" alt="Flower" loading="lazy"></div>
+        <div class="meta"><p>Flower</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_goodtimes.jpg?v=1783002903&width=800" alt="Good Times" loading="lazy"></div>
+        <div class="meta"><p>Good Times</p></div>
+      </div>
+    </div>
+
+    <div class="featured-sets-banner">
+      <img src="https://blankinside.co.uk/cdn/shop/t/4/assets/featuredsets.svg?v=115443111543462197401786250989" alt="Featured sets">
+    </div>
+
+    <div class="browse-sets" id="browse-sets">
+      <a href="#">Browse sets <span>20 sets</span></a>
+    </div>
+  </section>
+
+  <!-- About band -->
+  <section class="about-band">
+    <div class="container">
+      <p>Brand is an independent online card shop, selling screenprinted, riso and digitally printed greetings cards by artists and illustrators across the UK.</p>
+    </div>
+  </section>
+
+  <!-- Winter Sports collection -->
+  <section class="collection container">
+    <div class="collection-head">
+      <h2>Winter Sports</h2>
+      <p>Niki designed this collection to be as beautiful to hold as it is to look at. Each card is printed right here in the UK on premium, acid-free, and FSC-certified paper with a gorgeous matt...</p>
+    </div>
+    <div class="product-row">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_angel.jpg?v=1791160253&width=1200" alt="Angel" loading="lazy"></div>
+        <div class="meta"><p>Angel</p><p class="price">£3.50</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/pressed_peace.jpg?v=1779280539&width=1200" alt="Peace & Love" loading="lazy"></div>
+        <div class="meta"><p>Peace & Love</p><p class="price">£3.75</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_nuts.jpg?v=1791160408&width=1200" alt="The Nuts" loading="lazy"></div>
+        <div class="meta"><p>The Nuts</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/littleblackcat_elves.jpg?v=1792871032&width=1200" alt="Folky Elves" loading="lazy"></div>
+        <div class="meta"><p>Folky Elves</p></div>
+      </div>
+    </div>
+    <a href="#" class="collection-link">Browse Winter Sports</a>
+  </section>
+
+  <!-- Record Shop collection -->
+  <section class="collection container">
+    <div class="collection-head">
+      <h2>Record Shop</h2>
+      <p>Obsessed with beautiful shop fronts, Louise has made this series of shop themed cards. This one would be perfect to send to a music lover. Printed by offset lithograpy onto 350gsm card, ...</p>
+    </div>
+    <div class="product-row">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/printedpeanut_ahoy.jpg?v=1792882095&width=1200" alt="Ship Snowglobe" loading="lazy"></div>
+        <div class="meta"><p>Ship Snowglobe</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/imranjogee_snow.jpg?v=1791039309&width=1200" alt="Let It Snow" loading="lazy"></div>
+        <div class="meta"><p>Let It Snow</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/archivist_christmashouse.jpg?v=1792872682&width=1200" alt="Christmas House" loading="lazy"></div>
+        <div class="meta"><p>Christmas House</p><p class="price">£4.00</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_hugestar.jpg?v=1782740505&width=1600" alt="Huge Star" loading="lazy"></div>
+        <div class="meta"><p>Huge Star</p></div>
+      </div>
+    </div>
+    <a href="#" class="collection-link">Browse Record Shop</a>
+  </section>
+
+  <!-- Occasion -->
+  <section class="collection container">
+    <div class="collection-head">
+      <h2>Occasion</h2>
+      <p>Print method</p>
+    </div>
+    <div class="filter-bar">
+      <a href="#">Screen-printed cards</a>
+      <a href="#">Riso printed cards</a>
+    </div>
+  </section>
+
+  <!-- Image banner -->
+  <section class="container">
+    <div class="image-banner">
+      <div class="banner-content">
+        <h2>Image banner</h2>
+        <p>Give customers details about the banner image(s) or content on the template.</p>
+        <a href="#" class="shop-all">Shop all</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Christmas cards -->
+  <section class="container">
+    <div class="section-head">
+      <h2>Collection</h2>
+      <a href="#">View all</a>
+    </div>
+    <div class="christmas-head">
+      <div>
+        <p class="eyebrow">Christmas Shop</p>
+        <h2>Christmas cards</h2>
+      </div>
+      <div>
+        <p>Holly Jolly Christmas</p>
+      </div>
+    </div>
+    <a href="#" class="collection-link">Browse Christmas cards <span>18 cards</span></a>
+  </section>
+
+  <!-- Pressed & Folded -->
+  <section class="collection container">
+    <div class="collection-head">
+      <h2>Pressed &amp; Folded</h2>
+      <p>Pressed &amp; Folded are a creative studio based in Somerset. From their background in textile and surface pattern design, they now design and print cards in small batches on their Stephenson Blake galley proofing press.</p>
+    </div>
+    <div class="product-row">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/pressed_peace.jpg?v=1779280539&width=1200" alt="Peace & Love" loading="lazy"></div>
+        <div class="meta"><p>Peace & Love</p><p class="price">£3.75</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_angel.jpg?v=1791160253&width=1200" alt="Angel" loading="lazy"></div>
+        <div class="meta"><p>Angel</p><p class="price">£3.50</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_flower.jpg?v=1782741922&width=800" alt="Flower" loading="lazy"></div>
+        <div class="meta"><p>Flower</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_goodtimes.jpg?v=1783002903&width=800" alt="Good Times" loading="lazy"></div>
+        <div class="meta"><p>Good Times</p></div>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <a href="#">Thank You</a>
+      <a href="#">Knots</a>
+      <a href="#">Moon Phases</a>
+      <a href="#">Magic</a>
+      <a href="#">Brother</a>
+      <a href="#">Solstices</a>
+      <a href="#">Beaufort Scale</a>
+    </div>
+    <a href="#" class="collection-link">Browse Pressed &amp; Folded <span>21 cards</span></a>
+  </section>
+
+  <!-- Niki Usagi -->
+  <section class="collection container">
+    <div class="collection-head">
+      <h2>Niki Usagi</h2>
+      <p>Originally from Budapest, Niki Usagi now lives and works in London. She's drawn to crafting bold contrasts, playing with bright and striking colours, light and shadow, and experimenting with textures to bring her vision to life.</p>
+    </div>
+    <div class="product-row">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_nuts.jpg?v=1791160408&width=1200" alt="The Nuts" loading="lazy"></div>
+        <div class="meta"><p>The Nuts</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/littleblackcat_elves.jpg?v=1792871032&width=1200" alt="Folky Elves" loading="lazy"></div>
+        <div class="meta"><p>Folky Elves</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/printedpeanut_ahoy.jpg?v=1792882095&width=1200" alt="Ship Snowglobe" loading="lazy"></div>
+        <div class="meta"><p>Ship Snowglobe</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/imranjogee_snow.jpg?v=1791039309&width=1200" alt="Let It Snow" loading="lazy"></div>
+        <div class="meta"><p>Let It Snow</p></div>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <a href="#">Fancy A Cuppa?</a>
+      <a href="#">Happy Bday, Darling!</a>
+      <a href="#">Cat On The Table!</a>
+      <a href="#">Garden Love</a>
+      <a href="#">Cake &amp; Marg?</a>
+      <a href="#">Happy Birthday, You Big Fluff!</a>
+      <a href="#">Dancing Flowers</a>
+    </div>
+    <a href="#" class="collection-link">Browse Niki Usagi <span>14 cards</span></a>
+  </section>
+
+  <!-- Petra Boase -->
+  <section class="collection container">
+    <div class="collection-head">
+      <h2>Petra Boase</h2>
+      <p>Along with her husband Russell, Petra runs a small studio with craft and sustainability at its heart. With a fondness for risograph printing, her inspiration comes from her vast collection of 1950's fabrics, knick knacks and ephemera.</p>
+    </div>
+    <div class="product-row">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/archivist_christmashouse.jpg?v=1792872682&width=1200" alt="Christmas House" loading="lazy"></div>
+        <div class="meta"><p>Christmas House</p><p class="price">£4.00</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_hugestar.jpg?v=1782740505&width=1600" alt="Huge Star" loading="lazy"></div>
+        <div class="meta"><p>Huge Star</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_ominous.jpg?v=1782740679&width=800" alt="Ominous Terror" loading="lazy"></div>
+        <div class="meta"><p>Ominous Terror</p><p class="soldout">Sold out</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_flower.jpg?v=1782741922&width=800" alt="Flower" loading="lazy"></div>
+        <div class="meta"><p>Flower</p></div>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <a href="#">Tomatoes</a>
+      <a href="#">Chard</a>
+      <a href="#">Butterfly</a>
+      <a href="#">Gooseberry</a>
+      <a href="#">Beetroot</a>
+      <a href="#">Rhubarb</a>
+      <a href="#">Tiger</a>
+      <a href="#">Peas</a>
+      <a href="#">Beans</a>
+    </div>
+    <a href="#" class="collection-link">Browse Petra Boase <span>11 cards</span></a>
+  </section>
+
+  <!-- All cards -->
+  <section class="collection container" id="all-cards">
+    <div class="collection-head">
+      <h2>All cards</h2>
+      <p>Curated greeting cards that steer clear of the mainstream. From British illustrators and makers, each design brings its own character – whether that’s bold, playful or quietly different.</p>
+    </div>
+    <div class="product-row">
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/normaldaypress_goodtimes.jpg?v=1783002903&width=800" alt="Good Times" loading="lazy"></div>
+        <div class="meta"><p>Good Times</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_angel.jpg?v=1791160253&width=1200" alt="Angel" loading="lazy"></div>
+        <div class="meta"><p>Angel</p><p class="price">£3.50</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/pressed_peace.jpg?v=1779280539&width=1200" alt="Peace & Love" loading="lazy"></div>
+        <div class="meta"><p>Peace & Love</p><p class="price">£3.75</p></div>
+      </div>
+      <div class="card">
+        <div class="img-wrap"><img src="https://blankinside.co.uk/cdn/shop/files/abigolucky_nuts.jpg?v=1791160408&width=1200" alt="The Nuts" loading="lazy"></div>
+        <div class="meta"><p>The Nuts</p></div>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <a href="#">Cat and Balloon</a>
+      <a href="#">Good egg</a>
+      <a href="#">Whatever</a>
+      <a href="#">You are in my thoughts</a>
+      <a href="#">Countryside</a>
+      <a href="#">The Grumpy Frog</a>
+      <a href="#">Joy To You</a>
+      <a href="#">You Lovely Soul</a>
+      <a href="#">Throw Some Shapes</a>
+      <a href="#">Let's Celebrate</a>
+      <a href="#">You’re My Cuppa Tea</a>
+      <a href="#">To The Happy Couple</a>
+      <a href="#">Lucky Black Cat</a>
+      <a href="#">Seabird</a>
+      <a href="#">Pears</a>
+      <a href="#">Crow</a>
+      <a href="#">Dinosaur Suit</a>
+      <a href="#">Kraken</a>
+      <a href="#">Wave</a>
+      <a href="#">Feet</a>
+      <a href="#">Hug</a>
+      <a href="#">Best Friend</a>
+      <a href="#">Thanks A Bunch!</a>
+      <a href="#">Another Year Flew By</a>
+      <a href="#">Push Me Pull You</a>
+      <a href="#">Shark Tank</a>
+      <a href="#">T Rex</a>
+      <a href="#">With Love</a>
+      <a href="#">Fishbone Cactus</a>
+      <a href="#">Hydrangea</a>
+      <a href="#">Green Man</a>
+      <a href="#">Flora</a>
+      <a href="#">Nuisance</a>
+      <a href="#">Sister</a>
+      <a href="#">Applause</a>
+    </div>
+    <a href="#" class="collection-link">Browse all cards <span>155 cards</span></a>
+  </section>
+
+  <!-- Brand statement -->
+  <section class="about-band">
+    <div class="container">
+      <p>A handwritten card cuts through the noise. Taking the time to put pen to paper and write something for someone is a gesture that says you care, and it’s one they’ll remember.</p>
+      <p style="margin-top:28px;">We champion independent artists and illustrators who bring their own art to every design – screenprinted, riso, letterpress or digital, often handmade in small batches.</p>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="inner">
+        <div>
+          <h2>Subscribe to our newsletter</h2>
+          <p>Get new cards, limited drops, and occasional offers straight to your inbox. No spam, just the good stuff.</p>
+        </div>
+        <form onsubmit="return false;">
+          <input type="email" placeholder="Enter your email" aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="brand-col">
+        <div class="logo"><a href="#"><span class="dot"></span>Brand</a></div>
+        <p>Independent greeting cards by artists and illustrators across the UK.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#all-cards">All cards</a></li>
+          <li><a href="#browse-sets">Browse sets</a></li>
+          <li><a href="#">Christmas cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Artists</h3>
+        <ul>
+          <li><a href="#">Abi Go Lucky</a></li>
+          <li><a href="#">Agathe Singer</a></li>
+          <li><a href="#">Alice Humphreys</a></li>
+          <li><a href="#">Ana Popescu</a></li>
+          <li><a href="#">Andy Welland</a></li>
+          <li><a href="#">Archivist</a></li>
+          <li><a href="#">Graphic Factory</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#">Returns &amp; refunds</a></li>
+          <li><a href="#">Postage</a></li>
+          <li><a href="#">Terms &amp; conditions</a></li>
+          <li><a href="#">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="#">Brand</a>
+      <ul>
+        <li>Choosing a selection results in a full page refresh.</li>
+        <li>Opens in a new window.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

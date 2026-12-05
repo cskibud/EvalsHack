@@ -1,0 +1,143 @@
+Build a polished single-page website for this content.
+
+Rules:
+- Output one complete HTML file with all CSS inline in a <style> tag. No JavaScript frameworks, no external CSS.
+- Use the text below exactly, in the same order. The business is called "Brand".
+- Use the listed images by their URLs, in the positions given. Do not invent other images.
+- The page is viewed on a 1440 px wide desktop screen.
+- Reply with only the HTML, starting with <!DOCTYPE html>.
+
+Page type: ecommerce
+Navigation links: Alla Produkter, Gardinprover, Konsultation, Sök, Logga in, Linnegardiner, Ljusfiltrerande gardiner, Hissgardiner, Den här externa länken öppnas i en ny flik: Instagram, Den här externa länken öppnas i en ny flik: Pinterest
+
+Content, in order (images are referenced as IMAGE n):
+link: Samtycke
+link: Information
+link: [#IABV2SETTINGS#]
+link: Om
+p: Genom att klicka på "Acceptera alla" samtycker du till lagring av cookies på din enhet för att förbättra navigeringen på webbplatsen, analysera webbplatsens användning och bistå i våra marknadsföringsinsatser.
+button: Visa mer
+link: Visa detaljer
+button: Nödvändig 7
+link: Calendly 1
+link: Läs mer om den här leverantören
+link: Cloudflare 1
+link: Cookiebot 1
+link: Google 1
+p: En del av de uppgifter som samlas in av denna leverantör är för personanpassning och mätning av reklameffektivitet. Leverantören kan använda IP-adresserna för mätning och personanpassning av annonser.
+link: Vimeo 1
+link: calendly.com vimeo.com 2
+button: Inställningar 1
+link: Klaviyo 1
+button: Statistik 3
+link: Google 2
+button: Marknadsföring 16
+link: Meta Platforms, Inc. 4
+link: Google 3
+link: Klaviyo 5
+link: Vimeo 2
+link: www.Brand.com 2
+button: Oklassificerade 1
+link: www.Brand.com 1
+link: Domänöverskridande godkännande [#BULK_CONSENT_DOMAINS_COUNT#]
+link: Cookiebot
+button: [#IABV2_LABEL_PURPOSES#]
+button: [#IABV2_LABEL_FEATURES#]
+button: [#IABV2_LABEL_PARTNERS#]
+button: Avvisa alla
+button: Tillåt urval
+button: Anpassa
+button: Acceptera alla
+link: Hoppa till huvudinnehåll
+button: Stäng
+button: Gardiner
+button: Guide
+button: Meny
+button: Kontakt
+button: SV/SE
+button: Varukorg 00
+[IMAGE 0]
+h2: Från designrådgivning & mätning till montering
+h1: Måttbeställda gardiner
+button: Utforska kollektion
+[IMAGE 1]
+h3: Gratis gardinkonsultation
+p: Designhjälp, måttagning och montering – i en tjänst
+h3: Skräddarsytt i Sverige
+p: Alla gardiner skräddarsys i vår ateljé sedan 2008
+[IMAGE 2]
+h3: Beställ enkelt online
+p: Snabb och fri leverans inom 7–10 arbetsdagar
+h2: Måttbeställda gardiner för alla rum
+[IMAGE 3]
+h2: Gratis hembesök
+[IMAGE 4]
+[IMAGE 5]
+h2: Mörkläggningsgardiner
+[IMAGE 6]
+h2: Gratis gardinprover
+h2: Bästsäljande gardiner
+link: Shoppa nu
+button: Nästa
+[IMAGE 7]
+[IMAGE 8]
+[IMAGE 9]
+[IMAGE 10]
+[IMAGE 11]
+link: NOTRE Tunn Bomullsgardin Från 1 295 SEK 5 Färger
+link: CHALEUR Vävd Linnegardin Från 1 695 SEK 9 Färger
+link: LA MER Tunn Linnegardin Från 1 395 SEK 5 Färger
+link: BISOU Tunn Hotellgardin Från 1 195 SEK 5 Färger
+link: DOUCE Blackout Mörkläggande Bomullsgardin Från 2 995 SEK 7 Färger
+h2: Populära gardiner per kategori
+h2: Tunna gardiner
+h2: Semi-tunna gardiner
+h2: Tjocka gardiner
+h3: Shop the look
+link: Utforska lookbook
+p: Måttbeställda gardiner som förändrar hur ditt hem upplevs – från ljus och rymd till en mer genomtänkt helhet. Skräddarsydda i Sverige med noggrant utvalda tyger för rätt passform, bättre ljusinsläpp och ett resultat som håller över tid. Beställ enkelt online.
+link: Boka nu
+p: Boka en personlig designkonsultation för gardiner och få en skräddarsydd lösning direkt i ditt hem. Våra designers är specialiserade på måttbeställda gardiner och guidar dig genom hela processen – från exakt måttagning till val av textilier och upphängning.
+p: Brand är ett svenskt varumärke som sedan 2008 har designat och inrett hem och professionella miljöer med måttbeställda gardiner. Beställ skräddarsydda gardiner online på några minuter – välj tyg, färg och mått, så syr vi exakt efter dina önskemål. Enkelt, snabbt och med perfekt passform varje gång.
+h2: Upptäck inspiration och guider
+h2: Gardinbutik i Malmö
+p: Besök sker endast efter tidsbokning, vilket säkerställer att du får en privat och helt personligt anpassad upplevelse.
+h2: Inspiration från andra hem
+p: Utforska hur andra har inrett med våra gardiner för att skapa personliga och harmoniska miljöer.
+h2: Uppnå en perfekt passform
+p: Vår gardinguide hjälper dig genom hela processen att välja, mäta och installera gardiner.
+h1: Brand – Måttbeställda gardiner online sedan 2008
+p: Varje hem är unikt, och därför förtjänar även gardinerna att vara det. Med måttbeställda gardiner får du en lösning som är anpassad efter dina fönster, din stil och dina behov – för ett resultat som känns både genomtänkt och exklusivt.
+link: mörkläggningsgardiner
+link: linnegardiner
+link: tunna gardiner
+link: hotellgardiner
+link: bomullsgardiner
+link: ullgardiner
+link: wavegardiner
+link: vardagsrumsgardiner
+link: sovrumsgardiner
+link: köksgardiner
+link: kontorsgardiner
+link: gardinbutik i Malmö
+link: boka en kostnadsfri gardinrådgivning
+h2: Varför välja Brand gardiner?
+link: måttbeställda gardiner
+button: Läs mer
+h3: Vårt nyhetsbrev
+button: Prenumerera på vårt nyhetsbrev
+button: Cookie Settings
+
+Images:
+IMAGE 0: https://a.storyblok.com/f/289027173619632/2500x1406/7d2ee32412/banner-3.png/m/2400x0/filters:quality(75)  (alt: Måttbeställda Gardiner)
+IMAGE 1: https://a.storyblok.com/f/289027173619632/2100x2800/8f6f7fefd3/gardiner-matning-installation.jpg/m/2400x0/filters:quality(75)  (alt: Måttbeställda Gardiner)
+IMAGE 2: https://a.storyblok.com/f/289027173619632/1080x1920/3cc00bfb43/beiga-gardiner-mattbestallda.png/m/2400x0/filters:quality(75)  (alt: Mörkläggningsgardiner)
+IMAGE 3: https://a.storyblok.com/f/289027173619632/2150x2688/28bdd0eec1/mattsydda-gardiner.jpg/m/2400x0/filters:quality(75)  (alt: Måttsydda Gardiner)
+IMAGE 4: https://a.storyblok.com/f/289027173619632/2165x2887/85dff08c72/mattbestallda-gardiner.jpg/m/2400x0/filters:quality(75)  (alt: Måttbeställda Gardiner)
+IMAGE 5: https://a.storyblok.com/f/289027173619632/1950x2925/c44d7c65fd/skraddarsydda-gardiner.jpg/m/2400x0/filters:quality(75)  (alt: Skräddarsydda Gardiner)
+IMAGE 6: https://a.storyblok.com/f/289027173619632/2000x3000/4e1940d2e4/gardinex_roman238523.jpg/m/2400x0/filters:quality(75)  (alt: Gratis Gardinprover)
+IMAGE 7: https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263369.jpg%3Fv%3D1777973780&w=2400&q=75  (alt: Product image)
+IMAGE 8: https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263607.jpg%3Fv%3D1779912230&w=2400&q=75  (alt: Product image)
+IMAGE 9: https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263368.jpg%3Fv%3D1779912236&w=2400&q=75  (alt: Product image)
+IMAGE 10: https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FGardinex_Silke263575.jpg%3Fv%3D1777974201&w=2400&q=75  (alt: Product image)
+IMAGE 11: https://www.gardinex.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0625%2F0669%2F6926%2Ffiles%2FNotre_1.png%3Fv%3D1777009125&w=2400&q=75  (alt: Tunn gardin ljusinsläpp)

@@ -7,7 +7,7 @@
   "original": {
     "page_height": 5859,
     "captured_height": 5859,
-    "blank_fraction": 0.25
+    "blank_fraction": 0.24
   },
   "ai": {
     "generator": "deepseek-v4.1-flash",
@@ -24,11 +24,13 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 7251,
-    "captured_height": 7251,
+    "page_height": 7281,
+    "captured_height": 7281,
     "blank_fraction": 0.41
   },
   "length_ratio": 1.24,
   "kept": true,
-  "qa_notes": ""
+  "qa_notes": "",
+  "display_name": "SLOWRAT",
+  "brand_stripped": false
 }
