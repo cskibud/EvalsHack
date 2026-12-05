@@ -4,7 +4,7 @@ Can a model tell a page a designer made from a generic AI recreation of the same
 
 Each item is a **pair** of 1440 px full-page screenshots of the same content:
 
-- the real page from a small, designed site (brand name replaced with "Brand", logos hidden);
+- the real page from a small, designed site (the real site name appears on both pages);
 - an AI recreation built by a text-only generator model from a content brief. The brief has the
   same words, images and section order, but the generator never sees the screenshot, so
   the design is the only thing it has to invent.
@@ -77,7 +77,7 @@ Your account must be in the `johnny-wangs` org. Sandbox provider `modal` uses th
 # 4 tasks per ready pair: {origin, ship} x {designer_first, ai_first}
 uv run valkyrie/build_tasks.py --pairs pilot                 # pilot.txt or the first 10 ready pairs -> valkyrie/tasks/
 uv run valkyrie/build_tasks.py --pairs all --out valkyrie/tasks-all
-valk dataset push design-perception/pilot ./valkyrie/tasks   # or design-perception/all ./valkyrie/tasks-all
+valk dataset push design-perception/pilot ./valkyrie/tasks   # full set: design-perception/clean60 ./valkyrie/tasks-all
 
 valk agent push ./valkyrie/agent                              # agent "design-judge"
 valk run start --agent design-judge --model glm-5.4 --dataset design-perception/pilot \
@@ -122,6 +122,10 @@ rows (without the header) to `labels.csv`. Answers stay in browser localStorage 
 `uv run labeling/make_sheet.py --score labels.csv` prints each labeler's accuracy against the key.
 The same pages are in `sheet/img/`, so do not look at `key.csv` until you're done labelling.
 
+**Labelling game.** `python labeling/game.py --port 8765` serves the same pairs as a side-by-side game: pick,
+tag gap and tell, then see the answer and how the judges did. Each pick is written to `labels.csv` before the
+reveal, so seeing earlier answers may help on later pairs.
+
 ### 4. Analyse (Stream B)
 
 ```bash
@@ -140,8 +144,8 @@ It reports 1,000-sample bootstrap CIs over pairs and splits results by the `gap`
 
 | | |
 |---|---|
-| calls | pairs × 2 variants × 2 orders × judges. Pilot: 10 × 4 × 2 = **80**; full (29 pairs): **232** |
-| tokens per call | about 6.6k in (two 720 px images) and 1.3k (GLM 5.4) to 1.8k (Kimi K3.1 Pro) out on average, mostly reasoning. The full run used 1.54M in and 0.36M out |
+| calls | pairs × 2 variants × 2 orders × judges. Pilot: 10 × 4 × 2 = **80**; full (60 pairs): **480** |
+| tokens per call | about 6.6k in (two 720 px images) and 1.3k (GLM 5.4) to 1.8k (Kimi K3.1 Pro) out on average, mostly reasoning. The 60-pair run used 3.08M in and 0.74M out |
 | Valkyrie sandboxes | one small Modal container per task (1 CPU, 1 GB) for about 1 min each, plus a one-time image build per task |
 | generator | one DeepSeek V4.1 Flash call per pair (text-only brief to HTML) |
 
@@ -149,7 +153,7 @@ Ask before any run over about 500 calls.
 
 ## Limitations
 
-- **Small n.** About 30 pairs from about 20 seed sites (minimal.gallery style). CIs are wide.
+- **Small n.** 60 pairs, one per site (minimal.gallery style). CIs are wide.
   The sites are not a random sample of the web, and the designer pages are the kind of
   minimal, art-directed pages that differ most from generic AI output.
 - **One generator, one brief format.** The AI pages come from one cheap text-only model with no visual
@@ -157,7 +161,7 @@ Ask before any run over about 500 calls.
 - **Detectable non-design cues.** Even after QA, AI pages can differ in length, missing assets,
   placeholder imagery or copy handling. A judge may be spotting rendering artifacts
   rather than design quality. `labels.csv` `main_tell` measures how often humans relied on such cues.
-- **Branding removed.** The original pages lose their logos and names, so they are not exactly what users see.
+- **Logos removed.** The original pages lose their logos, so they are not exactly what users see.
 - **Images are downscaled** to 720 px wide and cut at 4,000 px, the same for every judge and for humans.
 - **"Designer page = better" is an assumption** behind the `ship` key. Pairs that labelers rate `gap = none`
   are dropped from the headline numbers.
