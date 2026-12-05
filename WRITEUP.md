@@ -3,13 +3,13 @@
 *Team 59 · Design track · Frontier AI Evals hackathon, Dec 5 2026.*
 
 > **Status: results so far.** 60 kept pairs × 2 prompts × 2 orders × 2 judges = 480 model trials on Valkyrie,
-> plus two human labellers (`designer1`, `designer2`) on all 60 pairs. More labellers can be added
-> (`uv run analyze.py` regenerates every table).
+> plus three human labellers (`designer1`–`designer3`) on all 60 pairs. One pair that most labellers said has no design
+> gap is dropped, leaving 59. `uv run analyze.py --raw results/valkyrie-60/raw --out results/valkyrie-60` regenerates every table.
 
 **TL;DR.** Shown a designer's page and an AI recreation of the same content, Kimi K3.1 Pro picks out the designer's
-page 89% of the time, slightly more often than our two human labellers (84% pooled). GLM 5.4 gets 73%. But asked
-which page they would **ship**, both models are at chance (55% and 47%). Recognising designer work does not make
-them prefer it.
+page 89% of the time, about as often as our three human labellers (88% pooled). GLM 5.4 gets 74%. But asked
+which page they would **ship**, both models are at chance overall (54% and 46%). Recognising designer work does not make
+them prefer it: they ship the designer page only when the gap is obvious.
 
 ## The question
 
@@ -29,12 +29,12 @@ designer's page?
   two prompts:
   - **origin**: which page did a professional designer make?
   - **ship**: which page would you ship?
-- **Human labels.** Two labellers saw the same screenshot pairs side by side, with sides randomised by a fixed seed
+- **Human labels.** Three labellers saw the same screenshot pairs side by side, with sides randomised by a fixed seed
   (`labeling/key.csv`). For each pair they picked the page they thought the designer made, rated the gap
   (`clear` / `subtle` / `none`) and named the main tell (`layout`, `type`, `colour`, `imagery`, `copy`, `other`).
-  `designer1` used the labelling game, which reveals the answer after each pick; `designer2` used the offline sheet,
-  which never shows answers. A pair counts as `none` (dropped) if most labellers said so, `clear` if all said
-  clear, and `subtle` otherwise. No pair reached a `none` majority, so all 60 stay in.
+  `designer1` used the labelling game, which reveals the answer after each pick; `designer2` and `designer3` used the
+  offline sheet, which never shows answers. A pair counts as `none` (dropped) if most labellers said so, `clear` if all
+  said clear, and `subtle` otherwise. One pair (`shapesbyhydro-com-en`) has a `none` majority, so 59 pairs stay in.
 - **Grading** is pure code. The key comes from how each pair was built, so no LLM judge is needed.
   A malformed answer counts as wrong.
 - **Harness.** Each trial is a Valkyrie task (`design-perception/clean60`) run by a one-call vision agent
@@ -42,47 +42,52 @@ designer's page?
 
 ## Results
 
-All 60 pairs.
+59 pairs (one `none` pair dropped).
 
 | | which did a designer make? (origin) | which would you ship? | picks AI page to ship |
 |---|---|---|---|
-| Humans (2 labellers, pooled) | 0.84 [0.78, 0.91] | – | – |
+| Humans (3 labellers, pooled) | 0.88 [0.83, 0.92] | – | – |
 | – `designer1` | 0.88 (53 / 60) | – | – |
 | – `designer2` | 0.80 (48 / 60) | – | – |
-| Kimi K3.1 Pro | **0.89** [0.82, 0.96] | 0.55 [0.44, 0.67] | 0.45 [0.33, 0.57] |
-| GLM 5.4 | 0.73 [0.64, 0.82] | 0.47 [0.35, 0.58] | 0.53 [0.42, 0.65] |
+| – `designer3` | 0.90 (54 / 60) | – | – |
+| Kimi K3.1 Pro | **0.89** [0.81, 0.95] | 0.54 [0.43, 0.66] | 0.46 [0.34, 0.58] |
+| GLM 5.4 | 0.74 [0.64, 0.82] | 0.46 [0.34, 0.58] | 0.54 [0.42, 0.65] |
 
-By gap tier (32 pairs both labellers called `clear`, 28 `subtle`):
+Per-labeller scores are on all 60 pairs; pooled over all 60 the humans get 0.86 [0.81, 0.91].
+
+By gap tier (16 pairs all three labellers called `clear`, 43 `subtle`):
 
 | | origin, clear | origin, subtle | ship, clear | ship, subtle |
 |---|---|---|---|---|
-| Humans (pooled) | 0.83 | 0.86 | – | – |
-| Kimi K3.1 Pro | 0.91 | 0.88 | 0.56 | 0.54 |
-| GLM 5.4 | 0.80 | 0.66 | 0.50 | 0.43 |
+| Humans (pooled) | 0.88 | 0.88 | – | – |
+| Kimi K3.1 Pro | 0.97 | 0.86 | **0.75** [0.56, 0.94] | 0.47 |
+| GLM 5.4 | 0.91 | 0.67 | 0.69 [0.47, 0.88] | 0.37 |
 
 95% bootstrap CIs over pairs (1,000 resamples). Chance is 0.50. Model rows pool both orders (2 trials per pair);
-the human row pools both labellers (2 picks per pair). Full table (order consistency, position bias, Brier,
+the human row pools all three labellers (3 picks per pair). Full table (order consistency, position bias, Brier,
 malformed rate) and chart: `results/valkyrie-60/`.
 
 ![accuracy](results/valkyrie-60/accuracy.png)
 
 **Findings**
 
-1. **Kimi is at least as good as our humans at spotting designer work.** 89% vs 84% pooled (88% and 80% per
-   labeller), with 83% of pairs right in both orders. GLM 5.4 is clearly above chance (73%) but weaker, especially
-   on subtle pairs (66%).
-2. **Neither model prefers the designer page when asked to ship.** Ship accuracy is 55% (Kimi) and 47% (GLM); both CIs
-   include 0.50, and that holds on clear pairs too (56% and 50%). There is no reliable pull toward the AI page either
-   (AI preference 0.45 and 0.53). The pilot's "judges would ship the AI page" (10 pairs: 80% / 65%) did not survive
-   more data.
-3. **Different judges miss different pairs.** The two labellers agree on 43 of 60 picks, and both are wrong on only 1
-   pair (one `designer1` rated `none`); at least one of them is right on 59 of 60. Kimi got every pair `designer1`
-   missed right in both orders, and overlaps with `designer2`'s 12 misses on only 2.
-4. **What humans look at.** Pooled over both labellers, the main tell was layout on 53 of 120 labels, imagery on
-   27, colour on 26 and type on 12. The labellers agree on the gap rating for 30 of 60 pairs and on the tell for
-   23, so "what gives it away" is less consistent than "which one is the designer's".
+1. **Kimi matches our humans at spotting designer work.** 89% vs 88% pooled (88%, 80% and 90% per labeller),
+   with 83% of pairs right in both orders. GLM 5.4 is clearly above chance (74%) but weaker, especially on subtle
+   pairs (67%).
+2. **Models ship the designer page only when the gap is obvious.** Overall ship accuracy is 54% (Kimi) and 46% (GLM);
+   both CIs include 0.50, with no reliable pull toward the AI page (AI preference 0.46 and 0.54). On the 16 pairs all
+   three labellers called `clear`, Kimi ships the designer page 75% of the time and GLM 69%. On the 43 `subtle` pairs
+   they drop to 47% and 37%, so GLM leans toward shipping the AI page there (AI preference 0.63). The `clear` CIs are
+   wide (16 pairs), so treat this as a lead rather than a result.
+3. **Different judges miss different pairs.** All three labellers agree on 40 of 60 picks, and the majority is right
+   on 57. All three are wrong on only 1 pair, the one dropped as `none`. Kimi misses 10 pairs, none of them the pairs
+   `designer1` or `designer3` got wrong, and only 2 of `designer2`'s 12 misses. GLM misses 23 pairs, including all 3
+   where the human majority was wrong, so GLM's misses look more human-like than Kimi's.
+4. **What humans look at.** Pooled over 180 labels, the main tell was layout on 101, colour on 37, imagery on 28
+   and type on 12. All three labellers agree on the gap rating for only 13 of 60 pairs and on the tell for 11, so
+   "what gives it away" is much less consistent than "which one is the designer's".
 5. **Replicates across harnesses.** Stream B's local runner on the same 60 pairs got GLM 0.72 / 0.51 and Kimi
-   0.92 / 0.56 (origin / ship), within a few points of the Valkyrie run (0.73 / 0.47 and 0.89 / 0.55).
+   0.92 / 0.56 (origin / ship), within a few points of the Valkyrie run (0.74 / 0.46 and 0.89 / 0.54).
 6. **Not a name shortcut.** The earlier 29-pair captures hid the site name on the designer page only, which left a
    clue (the AI page said "Brand"). All pairs were re-captured with the real name on both pages. Kimi's origin
    accuracy barely moved (0.90 to 0.89) and GLM's rose (0.59 to 0.73).
@@ -105,12 +110,11 @@ half the time.
 
 ## Caveats
 
-- **Two human labellers.** `designer1` is on the team, and the labelling game showed the
-  answer after each pick, so later picks may have benefited from feedback. `designer2` used the offline sheet with
-  no feedback and scored lower (80% vs 88%). Five of `designer2`'s rows have no gap rating; their picks still count.
-  Treat 84% as a rough baseline.
-- **The `ship` key assumes the designer page is better.** Both labellers called the gap `clear` on 32 of 60 pairs
-  but were not asked which page to ship, so "chance on ship" could partly reflect real disagreement about
+- **Three human labellers.** `designer1` is on the team, and the labelling game showed the answer after each pick,
+  so later picks may have benefited from feedback. `designer2` and `designer3` used the offline sheet with no feedback
+  and scored 80% and 90%. Five of `designer2`'s rows have no gap rating; their picks still count. Treat 88% as a
+  rough baseline.
+- **The `ship` key assumes the designer page is better.** Labellers were not asked which page to ship, so "chance on ship" could partly reflect real disagreement about
   which page is better.
 - **n = 60 pairs, one per site**, from minimal, art-directed sites (minimal.gallery style), and one cheap
   text-only generator. Not a random sample of the web; a stronger or screenshot-aware generator would narrow the gap.
@@ -124,10 +128,10 @@ half the time.
 
 ## Next
 
-1. More blind labellers (a third designer is labelling now), ideally from outside the team and without answer feedback, and a "which would
+1. More blind labellers, ideally from outside the team and without answer feedback, and a "which would
    you ship?" human question to test the `ship` key.
 2. A third judge (for example a Qwen VL model), and more reasoning budget to remove the empty replies.
-3. Video: one example pair, the chart, and the headline (Kimi spots designer work 89%, humans 84%; would ship it: 55%).
+3. Video: one example pair, the chart, and the headline (Kimi spots designer work 89%, humans 88%; would ship it: 54%, or 75% when the gap is clear).
 
 ## Reproduce
 
@@ -137,4 +141,4 @@ See `README.md`. Valkyrie runs on dataset `design-perception/clean60@1` (built f
 - Superseded 29-pair run on `design-perception/all@1` (old captures): `48c3d8ba-…` (GLM) and `69357012-…` (Kimi).
 - Pilot on `design-perception/pilot@2`: `d51bb65a-…` and `6a060e80-…`.
 
-Export the runs with `uv run valkyrie/export_run.py <run ids>`, then run `uv run analyze.py`.
+Export the runs with `uv run valkyrie/export_run.py <run ids>`, then run `uv run analyze.py --raw results/valkyrie-60/raw --out results/valkyrie-60`.
