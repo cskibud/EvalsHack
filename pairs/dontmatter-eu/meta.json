@@ -29,8 +29,8 @@
     "blank_fraction": 0.27
   },
   "length_ratio": 0.83,
-  "kept": true,
-  "qa_notes": "",
+  "kept": false,
+  "qa_notes": "override: AI page repeats 5 text blocks that appear once in the brief (duplicated copy)",
   "display_name": "DontMatter",
   "brand_stripped": false
 }

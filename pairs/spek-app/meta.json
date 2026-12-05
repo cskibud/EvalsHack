@@ -29,8 +29,8 @@
     "blank_fraction": 0.28
   },
   "length_ratio": 1.08,
-  "kept": true,
-  "qa_notes": "",
+  "kept": false,
+  "qa_notes": "override: AI page shows a broken-image icon",
   "display_name": "Spek",
   "brand_stripped": false
 }

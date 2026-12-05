@@ -18,9 +18,16 @@ from common import PAIRS, VIEWPORT, read_json, screenshot_page, write_json
 SET_NAME_JS = """
 (name) => {
   if (!name) return;
+  // The brief turned "Diffusion Studio" into "Brand Studio", so a plain swap would give
+  // "Diffusion Studio Studio". Swallow name words that already sit next to "Brand".
+  const esc = s => s.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');
+  const words = name.split(/\\s+/).filter(Boolean);
+  const tail = words.slice(1).map(w => '(?:\\\\s+' + esc(w) + ')?').join('');
+  const head = words.slice(0, -1).map(w => '(?:' + esc(w) + '\\\\s+)?').join('');
+  const re = new RegExp(head + '\\\\bBrand\\\\b' + tail + '(?:\\\\s+' + esc(name) + '\\\\b)?', 'gi');
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   let n; while ((n = walker.nextNode())) {
-    if (/\\bBrand\\b/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/\\bBrand\\b/g, name);
+    if (/\\bBrand\\b/i.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(re, name);
   }
   document.title = name;
 }

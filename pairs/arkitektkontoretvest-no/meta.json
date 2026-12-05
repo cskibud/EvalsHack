@@ -29,8 +29,8 @@
     "blank_fraction": 0.12
   },
   "length_ratio": 1.0,
-  "kept": true,
-  "qa_notes": "",
+  "kept": false,
+  "qa_notes": "override: AI page images all broken (grey boxes)",
   "display_name": "Arkitektkontoret Vest",
   "brand_stripped": false
 }

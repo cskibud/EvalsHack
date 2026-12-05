@@ -24,11 +24,11 @@
       "reasoning_tokens": 0,
       "completion_tokens_details": null
     },
-    "page_height": 6711,
-    "captured_height": 6711,
-    "blank_fraction": 0.18
+    "page_height": 6667,
+    "captured_height": 6667,
+    "blank_fraction": 0.19
   },
-  "length_ratio": 0.84,
+  "length_ratio": 0.83,
   "kept": true,
   "qa_notes": "",
   "display_name": "Mariona Agency",

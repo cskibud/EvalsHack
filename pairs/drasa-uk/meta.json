@@ -29,8 +29,8 @@
     "blank_fraction": 0.3
   },
   "length_ratio": 0.74,
-  "kept": true,
-  "qa_notes": "",
+  "kept": false,
+  "qa_notes": "override: AI page reuses the same photo and skips 5 brief images",
   "display_name": "DRĄSA",
   "brand_stripped": false
 }

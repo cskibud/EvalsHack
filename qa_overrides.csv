@@ -1,0 +1,7 @@
+pair_id,kept,reason
+arkitektkontoretvest-no,false,AI page images all broken (grey boxes)
+anekdotestudio-dk,false,AI page shows grey image placeholders; 5 brief images unused
+spek-app,false,AI page shows a broken-image icon
+thesafehouse-studio,false,AI page image broken; designer page is a parked domain-for-sale page
+dontmatter-eu,false,AI page repeats 5 text blocks that appear once in the brief (duplicated copy)
+drasa-uk,false,AI page reuses the same photo and skips 5 brief images

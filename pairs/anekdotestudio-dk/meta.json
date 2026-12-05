@@ -29,8 +29,8 @@
     "blank_fraction": 0.3
   },
   "length_ratio": 0.74,
-  "kept": true,
-  "qa_notes": "",
+  "kept": false,
+  "qa_notes": "override: AI page shows grey image placeholders; 5 brief images unused",
   "display_name": "Anekdote Studio",
   "brand_stripped": false
 }

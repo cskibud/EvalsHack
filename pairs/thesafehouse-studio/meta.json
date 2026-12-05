@@ -29,8 +29,8 @@
     "blank_fraction": 0.25
   },
   "length_ratio": 1.04,
-  "kept": true,
-  "qa_notes": "",
+  "kept": false,
+  "qa_notes": "override: AI page image broken; designer page is a parked domain-for-sale page",
   "display_name": "ExpiredDomains.com",
   "brand_stripped": false
 }
