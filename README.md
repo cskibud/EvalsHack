@@ -140,8 +140,8 @@ It reports 1,000-sample bootstrap CIs over pairs and splits results by the `gap`
 
 | | |
 |---|---|
-| calls | pairs × 2 variants × 2 orders × judges. Pilot: 10 × 4 × 2 = **80**; 30 pairs: **240** |
-| tokens per call | about 6.2k in (two 720 px images ≈ 6.1k image tokens) and 0.4k–4.5k out (mostly reasoning, measured on GLM 5.4) |
+| calls | pairs × 2 variants × 2 orders × judges. Pilot: 10 × 4 × 2 = **80**; full (29 pairs): **232** |
+| tokens per call | about 6.6k in (two 720 px images) and 1.3k (GLM 5.4) to 1.8k (Kimi K3.1 Pro) out on average, mostly reasoning. The full run used 1.54M in and 0.36M out |
 | Valkyrie sandboxes | one small Modal container per task (1 CPU, 1 GB) for about 1 min each, plus a one-time image build per task |
 | generator | one DeepSeek V4.1 Flash call per pair (text-only brief to HTML) |
 
